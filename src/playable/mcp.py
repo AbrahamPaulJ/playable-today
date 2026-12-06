@@ -1,0 +1,140 @@
+"""Playable Today as an MCP server (stdio), for Claude Code, Claude Desktop or any MCP host.
+
+    python -m playable.mcp [--store data/playable.rl]
+
+Read-only by construction: it opens the Relate store and only ever runs the project's read queries. Tools:
+
+- find_game(title)                     -> candidate games (Wikidata QIDs) for a title, fuzzy
+- ways_to_play(game, own, asof?)       -> every route on what you own, each a path through the graph with sources
+- what_to_buy(game, own, asof?)        -> when nothing you own works: the single purchases that would open a route
+- list_ids()                           -> the platform and service ids `own` accepts
+
+No dependencies beyond the project's own (newline-delimited JSON-RPC 2.0, MCP protocol 2025-06-18). Relate's own
+`relate serve --mcp stdio --read-only` also works on the store for ad-hoc Cypher (get_schema, read_cypher), but its
+read tool refuses the route query's CALL subquery in 1.5.0 (relatedb/relate#1343), so these domain tools are the way
+in for agents.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+
+import relate
+
+from playable.cli import STORE, find, ids, routes, unlocks
+
+PROTOCOL = "2025-06-18"
+OWN = {"type": "array", "items": {"type": "string"},
+       "description": "platform and service ids you own, e.g. ['switch2', 'nso-expansion'] (see list_ids)"}
+ASOF = {"type": "string", "description": "YYYY-MM-DD; default today. Past dates replay what was true then."}
+GAME = {"type": "string", "description": "a Wikidata QID from find_game (e.g. Q639955) or a title"}
+TOOLS = [
+    {"name": "find_game", "description": "Find games by title (fuzzy). Returns Wikidata QIDs to pass to the other tools.",
+     "inputSchema": {"type": "object", "properties": {"title": {"type": "string"}}, "required": ["title"]},
+     "annotations": {"readOnlyHint": True}},
+    {"name": "ways_to_play",
+     "description": "Every legal way to play a game on the consoles and subscriptions you own, as of a date: buy it "
+                    "(also inside a compilation, remaster or port), a subscription tier that includes it, or your own "
+                    "copy through backward compatibility. Each route is a path through the graph with a source per hop. "
+                    "'buy (listing not checked)' means we have no store data for that console release: say so.",
+     "inputSchema": {"type": "object", "properties": {"game": GAME, "own": OWN, "asof": ASOF}, "required": ["game", "own"]},
+     "annotations": {"readOnlyHint": True}},
+    {"name": "what_to_buy",
+     "description": "When nothing you own plays a game: each single purchase (a console or a subscription tier), then "
+                    "console + subscription pairs, that would open at least one route, with the number of routes.",
+     "inputSchema": {"type": "object", "properties": {"game": GAME, "own": OWN, "asof": ASOF}, "required": ["game", "own"]},
+     "annotations": {"readOnlyHint": True}},
+    {"name": "list_ids", "description": "The platform and service ids accepted in `own`.",
+     "inputSchema": {"type": "object", "properties": {}}, "annotations": {"readOnlyHint": True}},
+]
+
+
+class Server:
+    def __init__(self, store: Path):
+        self.conn = relate.connect(str(store))
+        self.plats, self.svcs = ids()
+
+    def resolve(self, game: str) -> dict | None:
+        if game.startswith("Q") and game[1:].isdigit():
+            hit = self.conn.execute("MATCH (w:Work {key: $k}) RETURN w.key AS key, w.title AS title, w.year AS year",
+                                    {"k": game}).fetchall()
+        else:
+            hit = find(self.conn, game)
+        return hit[0] if hit else None
+
+    def args(self, a: dict) -> tuple[dict, list[str], dt.date]:
+        game = self.resolve(str(a.get("game", "")))
+        if not game:
+            raise ValueError(f"no game matching {a.get('game')!r}; try find_game")
+        own = [str(x) for x in a.get("own") or []]
+        bad = [x for x in own if x not in self.plats and x not in self.svcs]
+        if bad:
+            raise ValueError(f"unknown id(s) {bad}; see list_ids")
+        asof = dt.date.fromisoformat(a["asof"]) if a.get("asof") else dt.date.today()
+        return game, own, asof
+
+    def call(self, name: str, a: dict):
+        if name == "list_ids":
+            return {"platforms": {k: v["name"] for k, v in self.plats.items()},
+                    "services": {k: v["name"] for k, v in self.svcs.items()}}
+        if name == "find_game":
+            return find(self.conn, str(a["title"]))
+        if name == "ways_to_play":
+            game, own, asof = self.args(a)
+            rows = routes(self.conn, game["key"], own, asof)
+            return {"game": game, "own": own, "asof": asof.isoformat(), "routes": rows}
+        if name == "what_to_buy":
+            game, own, asof = self.args(a)
+            return {"game": game, "own": own, "asof": asof.isoformat(),
+                    "purchases": [{"buy": k.split("+"), "routes": n} for k, n in unlocks(self.conn, game["key"], own, asof)]}
+        raise KeyError(name)
+
+    def handle(self, m: dict) -> dict | None:
+        mid, method = m.get("id"), m.get("method")
+        if mid is None:  # a notification
+            return None
+        if method == "initialize":
+            res = {"protocolVersion": PROTOCOL, "capabilities": {"tools": {}},
+                   "serverInfo": {"name": "playable-today", "version": "0.1.0"}}
+        elif method == "ping":
+            res = {}
+        elif method == "tools/list":
+            res = {"tools": TOOLS}
+        elif method == "tools/call":
+            p = m.get("params") or {}
+            try:
+                out = self.call(p.get("name", ""), p.get("arguments") or {})
+                res = {"content": [{"type": "text", "text": json.dumps(out, default=str, ensure_ascii=False)}]}
+            except KeyError as e:
+                return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": f"unknown tool {e}"}}
+            except Exception as e:  # tool errors go back to the model, not the transport
+                res = {"content": [{"type": "text", "text": str(e)}], "isError": True}
+        else:
+            return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32601, "message": f"method not found: {method}"}}
+        return {"jsonrpc": "2.0", "id": mid, "result": res}
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--store", type=Path, default=STORE)
+    a = ap.parse_args(argv)
+    srv = Server(a.store)
+    out = sys.stdout
+    for line in sys.stdin:
+        if not line.strip():
+            continue
+        try:
+            reply = srv.handle(json.loads(line))
+        except json.JSONDecodeError:
+            reply = {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "parse error"}}
+        if reply is not None:
+            out.write(json.dumps(reply, default=str, ensure_ascii=False) + "\n")
+            out.flush()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
