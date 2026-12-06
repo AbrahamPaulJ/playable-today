@@ -224,7 +224,7 @@ def main(argv: list[str] | None = None) -> int:
     for i, r in enumerate(rows, 1):
         print(f"{i}. {r['how']}: {r['via']}  on {r['device']}")
         print(f"     {describe_chain(r)}")
-        print("     sources: " + " | ".join(str(s) for s in r["sources"] if s))
+        print("     sources: " + " | ".join(source_url(s) for s in r["sources"] if s))
     print_related(rel)
     return 0
 
@@ -235,11 +235,18 @@ def print_related(rel: list[dict]) -> None:
             f"{x['title']} ({x['kind']}{', ' + str(x['year']) if x.get('year') else ''})" for x in rel[:5]))
 
 
+def source_url(s) -> str:
+    """A bare Wikidata QID becomes its URL, so every source printed is clickable."""
+    s = str(s)
+    return f"https://www.wikidata.org/wiki/{s}" if re.fullmatch(r"Q\d+", s) else s
+
+
 def describe_chain(r: dict) -> str:
     """Halo: Combat Evolved -> included in Halo: The Master Chief Collection -> released as ... (Xbox One)."""
     out = r["chain"][0]
     for title, kind in zip(r["chain"][1:], r["chain_kinds"]):
-        out += f" -> included in {title}" if kind == "compilation" else f" -> {title} ({kind or 'derived'})"
+        label = "edition" if kind in ("remake", "derivative") else (kind or "derived")  # same-game links only
+        out += f" -> included in {title}" if kind == "compilation" else f" -> {title} ({label})"
     return out + f" -> released as {r['release']}"
 
 

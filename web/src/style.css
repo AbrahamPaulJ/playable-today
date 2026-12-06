@@ -269,7 +269,7 @@ pre.code .pa { color: var(--accent-strong); }
 .bars .fill { height: 14px; border-radius: 0 4px 4px 0; background: var(--accent); min-width: 6px; }
 .bars .val { font-size: 13px; color: var(--text-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .bars .games { grid-column: 2; font-size: 12.5px; color: var(--text-3); margin-top: -2px; }
-.bars li:first-child .lbl::after { content: "best buy"; margin-left: 8px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent-strong); }
+.bars li:first-child .lbl::after { content: "opens the most"; margin-left: 8px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent-strong); }
 @media (prefers-color-scheme: dark) { .bars li:first-child .lbl::after { color: var(--accent); } }
 
 /* Footer */

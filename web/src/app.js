@@ -315,6 +315,7 @@ async function refresh() {
 
 const SOURCE_NAMES = [[/wikipedia\.org/, 'Wikipedia'], [/blog\.playstation\.com/, 'PlayStation Blog'], [/wikidata\.org/, 'Wikidata'], [/gamehistory\.org/, 'VGHF']];
 function sourceLink(url) {
+  if (typeof url === 'string' && /^Q\d+$/.test(url)) url = `https://www.wikidata.org/wiki/${url}`;  // bare QID source
   if (typeof url !== 'string' || !/^https?:\/\//.test(url)) return null;
   let label;
   try { const u = new URL(url); label = SOURCE_NAMES.find(([re]) => re.test(u.hostname))?.[1] || u.hostname.replace(/^www\./, ''); } catch { return null; }
