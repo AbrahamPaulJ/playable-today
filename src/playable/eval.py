@@ -61,10 +61,17 @@ def evaluate(store: Path, labels_csv: Path) -> dict:
     then, now = owner(SURVEY_DATE), owner(TODAY)
 
     per = []
+    skipped = Counter()
     for r in rows:
         lab = (r.get("available") or "").strip().upper()
         w = (r.get("work") or "").strip()
         if lab not in ("Y", "N") or not w or w not in in_graph:
+            continue
+        if (r.get("work_flag") or "").strip() == "date":  # Wikidata item dated 5+ years after the game: a wrong match
+            skipped["wrong Wikidata match (date)"] += 1
+            continue
+        if (r.get("forthcoming") or "").strip().lower() in ("1", "true", "yes", "y"):  # not out yet on the survey date
+            skipped["forthcoming at the survey date"] += 1
             continue
         routes_then = [x for x in c.execute(q, {"work": w, "owned": then, "asof": SURVEY_DATE}).fetchall()
                        if x["how"] != "your copy (backward compatible)" and "remake" not in (x.get("chain_kinds") or [])]
@@ -90,6 +97,7 @@ def evaluate(store: Path, labels_csv: Path) -> dict:
     sheets = sorted({p["sheet"] for p in per})
     result = {
         "survey_date": SURVEY_DATE, "today": TODAY, "labelled_rows": len(rows), "evaluated": len(per),
+        "skipped": dict(skipped),
         "overall": {"direct": score("direct", per), "graph": score("graph", per)},
         "by_sheet": {s: {"n": sum(1 for p in per if p["sheet"] == s),
                          "direct": score("direct", [p for p in per if p["sheet"] == s]),
