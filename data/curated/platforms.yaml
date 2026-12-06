@@ -1,0 +1,43 @@
+# Platform IDs. `qid` maps Wikidata P400 values; fill it in only after checking the item on wikidata.org.
+# `current: true` = hardware you can still buy new or that a judge plausibly owns today.
+platforms:
+  nes:        {name: "NES", qid: null}
+  snes:       {name: "Super NES", qid: null}
+  n64:        {name: "Nintendo 64", qid: null}
+  gamecube:   {name: "GameCube", qid: null}
+  wii:        {name: "Wii", qid: null}
+  wiiu:       {name: "Wii U", qid: null}
+  switch:     {name: "Nintendo Switch", qid: null, current: true}
+  switch2:    {name: "Nintendo Switch 2", qid: null, current: true}
+  gb:         {name: "Game Boy", qid: null}
+  gbc:        {name: "Game Boy Color", qid: null}
+  gba:        {name: "Game Boy Advance", qid: null}
+  ds:         {name: "Nintendo DS", qid: null}
+  3ds:        {name: "Nintendo 3DS", qid: null}
+  virtualboy: {name: "Virtual Boy", qid: null}
+  ps1:        {name: "PlayStation", qid: null}
+  ps2:        {name: "PlayStation 2", qid: null}
+  ps3:        {name: "PlayStation 3", qid: null}
+  ps4:        {name: "PlayStation 4", qid: null, current: true}
+  ps5:        {name: "PlayStation 5", qid: null, current: true}
+  psp:        {name: "PlayStation Portable", qid: null}
+  vita:       {name: "PlayStation Vita", qid: null}
+  xbox:       {name: "Xbox", qid: null}
+  xbox360:    {name: "Xbox 360", qid: null}
+  xboxone:    {name: "Xbox One", qid: null, current: true}
+  xboxseries: {name: "Xbox Series X/S", qid: null, current: true}
+  pc:         {name: "Windows PC", qid: null, current: true}
+  mac:        {name: "macOS", qid: null, current: true}
+  linux:      {name: "Linux / Steam Deck", qid: null, current: true}
+  genesis:    {name: "Sega Genesis / Mega Drive", qid: null}
+  mastersystem: {name: "Sega Master System", qid: null}
+  saturn:     {name: "Sega Saturn", qid: null}
+  dreamcast:  {name: "Dreamcast", qid: null}
+  gamegear:   {name: "Game Gear", qid: null}
+  arcade:     {name: "Arcade", qid: null}
+  c64:        {name: "Commodore 64", qid: null}
+  dos:        {name: "MS-DOS", qid: null}
+
+# Platform-wide backward compatibility: `a` plays releases made for `b`. Title-specific BC (Xbox BC list) is in runs_on.csv.
+# Each rule needs a source URL and any exceptions noted. Filled in by the curation step.
+plays: []
