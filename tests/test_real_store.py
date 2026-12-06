@@ -1,0 +1,66 @@
+"""Tests on the real store (data/playable.rl, or $PLAYABLE_STORE): title search and the demo flips.
+
+Skipped when the store is absent. CI rebuilds the store from the committed CSVs and runs these against it.
+"""
+import datetime as dt
+import json
+import os
+from pathlib import Path
+
+import pytest
+import relate
+
+from playable.cli import find, routes, unlocks
+
+ROOT = Path(__file__).resolve().parents[1]
+STORE = Path(os.environ.get("PLAYABLE_STORE", ROOT / "data" / "playable.rl"))
+pytestmark = pytest.mark.skipif(not STORE.exists(), reason=f"no store at {STORE}")
+
+
+@pytest.fixture(scope="module")
+def conn():
+    c = relate.connect(str(STORE), read_only=True)
+    yield c
+    c.close()
+
+
+@pytest.mark.parametrize("typed, want", [
+    ("Super Mario Sunshine", "Super Mario Sunshine"),
+    ("super mario sunshine", "Super Mario Sunshine"),
+    ("Metal Gear Solid 3", "Metal Gear Solid 3: Snake Eater"),     # the original, not Subsistence
+    ("Snake Eater", "Metal Gear Solid 3: Snake Eater"),
+    ("halo", "Halo: Combat Evolved"),                              # the original, not Halo 2
+    ("Pokemon Red", "Pokémon Red"),                                # accents folded
+    ("turtles in time", "Teenage Mutant Ninja Turtles: Turtles in Time"),
+    ("zelda ocarina", "The Legend of Zelda: Ocarina of Time"),
+])
+def test_search_finds_the_game_meant(conn, typed, want):
+    hits = find(conn, typed)
+    assert hits and hits[0]["how"] in ("exact", "words") and hits[0]["title"] == want
+
+
+@pytest.mark.parametrize("typed", ["Panzer Dragoon Saga", "symphony of the nite"])
+def test_search_never_answers_for_a_guess(conn, typed):
+    hits = find(conn, typed)
+    assert not hits or hits[0]["how"] == "fuzzy"
+
+
+CASES = json.loads((ROOT / "web" / "test" / "cases.json").read_text(encoding="utf-8"))
+
+
+@pytest.mark.parametrize("case", CASES, ids=[c["name"] for c in CASES])
+def test_demo_flips(conn, case):
+    q = (ROOT / "queries" / "routes.cypher").read_text(encoding="utf-8")
+    rows = conn.execute(q, {"work": case["work"], "owned": case["owned"], "asof": case["asof"]}).fetchall()
+    assert sorted(f"{r['how']} | {r['release']} | {r['device']}" for r in rows) == sorted(case["expect"])
+
+
+def test_f_zero_gx_on_switch_1_suggests_a_switch_2(conn):
+    sugg = dict(unlocks(conn, "Q1940315", ["switch", "nso-expansion"], dt.date(2026, 12, 7)))
+    assert "switch2" in sugg
+
+
+def test_every_route_cites_its_hops(conn):
+    for case in CASES:
+        for r in routes(conn, case["work"], case["owned"], dt.date.fromisoformat(case["asof"])):
+            assert r["sources"] and all(r["sources"]), (case["name"], r["how"], r["release"])

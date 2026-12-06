@@ -19,6 +19,9 @@ jobs:
         run: python -m pytest -q tests
       - name: Rebuild the store from the committed CSVs
         run: python -m playable.build --out ci.rl
+      - name: Search and demo flips on the rebuilt store
+        run: python -m pytest -q tests/test_real_store.py
+        env: {PLAYABLE_STORE: ci.rl}
       - name: The demo flips still hold on the rebuilt store
         run: python tools/flip_cases.py --check --store ci.rl
       - name: The committed store answers the same

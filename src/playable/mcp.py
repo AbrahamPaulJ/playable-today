@@ -63,6 +63,9 @@ class Server:
                                     {"k": game}).fetchall()
         else:
             hit = find(self.conn, game)
+            if hit and hit[0].get("how") == "fuzzy":  # never answer for a guess
+                raise ValueError(f"no game titled {game!r}; did you mean: "
+                                 + "; ".join(f"{h['title']} ({h['key']})" for h in hit[:5]))
         return hit[0] if hit else None
 
     def args(self, a: dict) -> tuple[dict, list[str], dt.date]:
@@ -81,6 +84,8 @@ class Server:
             return {"platforms": {k: v["name"] for k, v in self.plats.items()},
                     "services": {k: v["name"] for k, v in self.svcs.items()}}
         if name == "find_game":
+            if not a.get("title"):
+                raise ValueError("missing argument: title")
             return find(self.conn, str(a["title"]))
         if name == "ways_to_play":
             game, own, asof = self.args(a)
@@ -90,7 +95,7 @@ class Server:
             game, own, asof = self.args(a)
             return {"game": game, "own": own, "asof": asof.isoformat(),
                     "purchases": [{"buy": k.split("+"), "routes": n} for k, n in unlocks(self.conn, game["key"], own, asof)]}
-        raise KeyError(name)
+        raise LookupError(name)
 
     def handle(self, m: dict) -> dict | None:
         mid, method = m.get("id"), m.get("method")
@@ -108,7 +113,10 @@ class Server:
             try:
                 out = self.call(p.get("name", ""), p.get("arguments") or {})
                 res = {"content": [{"type": "text", "text": json.dumps(out, default=str, ensure_ascii=False)}]}
-            except KeyError as e:
+            except LookupError as e:
+                if isinstance(e, KeyError):  # a required argument is missing
+                    res = {"content": [{"type": "text", "text": f"missing argument: {e}"}], "isError": True}
+                    return {"jsonrpc": "2.0", "id": mid, "result": res}
                 return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": f"unknown tool {e}"}}
             except Exception as e:  # tool errors go back to the model, not the transport
                 res = {"content": [{"type": "text", "text": str(e)}], "isError": True}

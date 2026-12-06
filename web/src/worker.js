@@ -13,7 +13,7 @@ const FIND = `MATCH (w:Work) SEARCH w IN (FULLTEXT INDEX work_title FOR $q LIMIT
 RETURN w.key AS key, w.title AS title, w.year AS year, s ORDER BY s DESC`;
 const WORK = 'MATCH (w:Work {key: $k}) RETURN w.key AS key, w.title AS title, w.year AS year';
 
-let db, ROUTES, ids, streamKeys, meta;
+let db, ROUTES, ids, streamKeys, meta, titles;
 
 const post = (m) => self.postMessage(m);
 
@@ -165,10 +165,25 @@ function search(text, log) {
   const seen = new Set();
   const add = (rows, how) => { for (const r of rows) if (!seen.has(r.key)) { seen.add(r.key); out.push({ ...r, how }); } };
   add(q(FIND_EXACT, { t: text }, log, 'exact title'), 'exact');
+  const fold = (t) => (t || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9']+/g, ' ').trim();
+  if (!out.length) {  // same title up to accents and punctuation ("Pokemon Red" is "Pokémon Red")
+    titles ||= q('MATCH (w:Work) RETURN w.key AS key, w.title AS title, w.year AS year', null, log, 'all titles (once)');
+    const f = fold(text);
+    add(titles.filter((r) => fold(r.title) === f).sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999)), 'exact');
+  }
   const words = text.toLowerCase().replace(/[^\p{L}\p{N}']+/gu, ' ').split(' ').filter((w) => w && !OPS.has(w));
   if (words.length) {
     const typing = words.map((w, i) => (i === words.length - 1 ? `${w}*` : w)).join(' AND ');
-    try { add(q(FIND, { q: typing }, log, 'full-text, every word'), 'prefix'); } catch (e) { /* a term the parser refuses */ }
+    // Titles starting with what was typed first, and among those the original (earliest) before sequels and
+    // re-releases, as the CLI ranks them (src/playable/cli.py `find`).
+    const norm = (t) => (t || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9']+/g, ' ').trim();
+    const typed = norm(text);
+    try {
+      const hits = q(FIND, { q: typing }, log, 'full-text, every word');
+      hits.sort((a, b) => (norm(b.title).startsWith(typed) - norm(a.title).startsWith(typed))
+        || (a.year ?? 9999) - (b.year ?? 9999) || a.title.length - b.title.length);
+      add(hits, 'prefix');
+    } catch (e) { /* a term the parser refuses */ }
     if (out.length < 3) {
       const fuzzy = words.map((w) => (w.length > 4 ? `${w}~` : w)).join(' ');
       try { add(q(FIND, { q: fuzzy }, log, 'full-text, fuzzy (as the CLI)'), 'fuzzy'); } catch (e) { /* ignore */ }

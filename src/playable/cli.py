@@ -10,6 +10,8 @@ When nothing you own works, it tries each single purchase (a console or a subscr
 from __future__ import annotations
 
 import argparse
+import re
+import unicodedata
 from collections import Counter
 import datetime as dt
 import json
@@ -34,13 +36,65 @@ def ids() -> tuple[dict, dict]:
     return p, s["services"]
 
 
+OPS = {"and", "or", "not", "to"}
+
+
+def _norm(t: str) -> str:
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+    return " ".join(re.sub(r"[^a-z0-9']+", " ", t).split())
+
+
+_TITLES: dict[int, list[dict]] = {}
+
+
+def _titles(conn) -> list[dict]:
+    if id(conn) not in _TITLES:
+        _TITLES[id(conn)] = conn.execute("MATCH (w:Work) RETURN w.key AS key, w.title AS title, w.year AS year, "
+                                         "1.0 AS s").fetchall()
+    return _TITLES[id(conn)]
+
+
 def find(conn, text: str) -> list[dict]:
-    exact = conn.execute("MATCH (w:Work) WHERE toLower(w.title) = toLower($t) RETURN w.key AS key, w.title AS title, "
-                         "w.year AS year, 1.0 AS s", {"t": text}).fetchall()
-    if exact:
-        return exact
-    terms = " ".join(f"{t}~" if len(t) > 4 else t for t in text.replace(":", " ").split())
-    return conn.execute(FIND, {"q": terms}).fetchall()
+    """Games for a typed title, best first, each with `how`: exact | words | fuzzy.
+
+    The same policy as the page (web/src/worker.js `search`): an exact title wins; then full-text where every word
+    must match (the last word as a prefix), titles starting with what was typed first; fuzzy matches (`term~`) only
+    as suggestions. Callers answer only for `exact` or `words` hits and offer `fuzzy` ones as "did you mean".
+    """
+    text = text.strip()
+    if not text:
+        return []
+    out, seen = [], set()
+
+    def add(rows, how):
+        for r in rows:
+            if r["key"] not in seen:
+                seen.add(r["key"])
+                out.append({**r, "how": how})
+
+    add(conn.execute("MATCH (w:Work) WHERE toLower(w.title) = toLower($t) RETURN w.key AS key, w.title AS title, "
+                     "w.year AS year, 1.0 AS s", {"t": text}).fetchall(), "exact")
+    q = _norm(text)
+    if not out:  # same title up to accents and punctuation ("Pokemon Red" is "Pokémon Red")
+        add(sorted((r for r in _titles(conn) if _norm(r["title"]) == q), key=lambda r: r["year"] or 9999), "exact")
+    words = [w for w in re.sub(r"[^\w']+", " ", text.lower()).split() if w not in OPS]
+    if words:
+        typing = " AND ".join(w + ("*" if i == len(words) - 1 else "") for i, w in enumerate(words))
+        try:
+            hits = conn.execute(FIND, {"q": typing}).fetchall()
+        except Exception:  # a term the full-text parser refuses
+            hits = []
+        # Titles that start with what was typed first, and among those the original (earliest) before its sequels
+        # and re-releases: "halo" is Halo: Combat Evolved, "metal gear solid 3" is Snake Eater, not Subsistence.
+        hits.sort(key=lambda r: (not _norm(r["title"]).startswith(q), r["year"] or 9999, len(r["title"]), -r["s"]))
+        add(hits, "words")
+        if len(out) < 3:
+            fuzzy = " ".join(f"{w}~" if len(w) > 4 else w for w in words)
+            try:
+                add(conn.execute(FIND, {"q": fuzzy}).fetchall(), "fuzzy")
+            except Exception:
+                pass
+    return out[:8]
 
 
 ORDER = {"subscription": 0, "buy": 1, "your copy (backward compatible)": 2, "buy (listing not checked)": 3}
@@ -85,6 +139,9 @@ def unlocks(conn, work: str, owned: list[str], asof: dt.date) -> list[tuple[str,
 
 
 def main(argv: list[str] | None = None) -> int:
+    for stream in (sys.stdout, sys.stderr):  # titles are Unicode; a Windows console or pipe may not be
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(prog="playable", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("game", help="a game title (fuzzy), a Wikidata QID, or 'ids'")
     ap.add_argument("--own", default="", help="comma-separated platform and service ids (see: playable ids)")
@@ -117,6 +174,11 @@ def main(argv: list[str] | None = None) -> int:
     if not hits:
         print(f"no game matching {a.game!r}", file=sys.stderr)
         return 1
+    if hits[0].get("how") == "fuzzy":  # never answer for a guess
+        print(f"no game titled {a.game!r} in the graph. Did you mean:", file=sys.stderr)
+        for h in hits[:5]:
+            print(f"  {h['title']} ({h.get('year') or '?'})  [{h['key']}]", file=sys.stderr)
+        return 1
     game = hits[0]
     rows = routes(conn, game["key"], owned, asof)
     extra = [] if rows else unlocks(conn, game["key"], owned, asof)
@@ -132,7 +194,9 @@ def main(argv: list[str] | None = None) -> int:
     print(f"{game['title']}{year}  [{game['key']}]")
     print(f"you own: {', '.join(names[o] for o in owned) or 'nothing listed'}   as of {asof}")
     if len(hits) > 1:
-        print("  (also matched: " + "; ".join(h["title"] for h in hits[1:4]) + ")")
+        also = [h["title"] for h in hits[1:] if h.get("how") != "fuzzy"][:3]
+        if also:
+            print("  (also matched: " + "; ".join(also) + ")")
     print()
     if not rows:
         print("No legal route on what you own.")
