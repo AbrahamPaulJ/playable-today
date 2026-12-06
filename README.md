@@ -43,7 +43,7 @@ The relationships that matter:
 
 ## How it uses Relate
 
-- **Mode: single file** (`data/playable.rl`, about 17 MB).
+- **Mode: single file** (`data/playable.rl`, about 2 MB, compacted with `relate clone`).
 - **Why this mode:** the graph is a dataset you download, open and query, not a service. One file is what a judge
   clones, what CI rebuilds on three operating systems, and what the CLI, Relate's own CLI and the MCP server open
   read-only (several readers at once). For the browser the same graph is built as a **directory** store and packed

@@ -11,8 +11,10 @@ import argparse
 import csv
 import datetime as dt
 import sys
+import os
 import re
 import shutil
+import subprocess
 import unicodedata
 import time
 from collections import defaultdict
@@ -238,6 +240,23 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
     return counts
 
 
+def compact(out: Path) -> str:
+    """Rewrite a .rl bundle with `relate clone` (Relate's CLI), which writes one fresh snapshot: ~18 MB -> ~2 MB here.
+
+    Uses `relate` on PATH or $RELATE_BIN; without the CLI the store is left as built (it is valid either way).
+    """
+    exe = os.environ.get("RELATE_BIN") or shutil.which("relate")
+    if out.suffix != ".rl" or not exe:
+        return "skipped (no relate CLI)" if out.suffix == ".rl" else "skipped (directory store)"
+    tmp = out.with_name(out.stem + ".compact.rl")
+    if tmp.exists():
+        tmp.unlink()
+    subprocess.run([exe, "clone", str(out), str(tmp)], check=True, capture_output=True)
+    before = out.stat().st_size
+    tmp.replace(out)
+    return f"{before / 1e6:.1f} MB -> {out.stat().st_size / 1e6:.1f} MB"
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
@@ -246,6 +265,7 @@ def main(argv: list[str] | None = None) -> int:
     counts = build(a.out, a.sources)
     for k, v in counts.items():
         print(f"{k}: {v}")
+    print(f"compact: {compact(a.out)}")
     return 0
 
 
