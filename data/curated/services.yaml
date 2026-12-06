@@ -18,9 +18,11 @@ services:
   antstream:          {name: "Antstream Arcade", platforms: [pc, mac, linux, xboxone, xboxseries, ps4, ps5], includes: [], source: "https://www.antstream.com/download", note: "Retro game streaming subscription. Official download page (checked Dec 7, 2026): Windows, Mac, Android, Amazon, Snapcraft (Linux) apps; PlayStation ('Play on PlayStation 4 and PlayStation 5') and Xbox ('Play on Xbox One and Xbox Series X|S'); also web, iOS and smart TVs (not modelled). Current platforms only: when each console app launched is not modelled."}
 
 stores:
+  # sells_for: the console platforms whose games this first-party store is the shop for. A native release on one of
+  # them with no listing data at all becomes a 'buy (listing not checked)' route, never a checked one.
   steam:        {name: "Steam", platforms: [pc, linux, mac]}
   gog:          {name: "GOG", platforms: [pc, mac, linux]}
-  eshop-switch: {name: "Nintendo eShop (Switch)", platforms: [switch, switch2]}
-  eshop-switch2: {name: "Nintendo eShop (Switch 2)", platforms: [switch2]}
-  ps-store:     {name: "PlayStation Store", platforms: [ps4, ps5]}
-  ms-store:     {name: "Microsoft Store (Xbox)", platforms: [xboxone, xboxseries]}
+  eshop-switch: {name: "Nintendo eShop (Switch)", platforms: [switch, switch2], sells_for: [switch]}
+  eshop-switch2: {name: "Nintendo eShop (Switch 2)", platforms: [switch2], sells_for: [switch2]}
+  ps-store:     {name: "PlayStation Store", platforms: [ps4, ps5], sells_for: [ps4, ps5]}
+  ms-store:     {name: "Microsoft Store (Xbox)", platforms: [xboxone, xboxseries], sells_for: [xboxone, xboxseries]}

@@ -1,35 +1,46 @@
-// Every legal way to play one game ($work) on what you own ($owned: platform, service ids), as of $asof
-// (a date or a 'YYYY-MM-DD' string, so the same file runs from Python, the CLI and the browser).
-// One statement. Each row is a route; `chain` and `sources` are the path it walked, edge by edge.
-// Note: variable-length patterns are written from their bound end; Relate 1.5.0 expands from the left node.
+// Every legal way to play one game ($work) on what you own ($owned: platform and service ids), as of $asof.
+// One statement: game -> remasters/ports/compilations (DERIVED_FROM, up to 3 hops) -> releases -> how to get them.
+// Every variable-length pattern is written from its bound end (see relatedb/relate#1339).
 MATCH (w:Work {key: $work})
 WITH w, date($asof) AS asof
 MATCH dpath = (w)<-[:DERIVED_FROM]-{0,3}(v:Work)
 MATCH (r:Release)-[ro:RELEASE_OF]->(v)
 CALL (r, asof) {
-  // 1. Buy it now: a store sells this release, and it runs on hardware you own (directly or by backward compatibility).
+  // 1. Buy it: a store listing that is live on the date, for a release that runs on something you own.
   MATCH (st:Store)-[s:SELLS]->(r)
   WHERE (s.from IS NULL OR s.from <= asof) AND (s.until IS NULL OR asof < s.until)
-  MATCH (r)-[ru:RUNS_ON {mode: 'native'}]->(p:Platform)
-  WHERE (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
+  MATCH (r)-[ru:RUNS_ON]->(p:Platform)
+  WHERE ru.mode IN ['native', 'bc']
+    AND (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
   MATCH (p)<-[:PLAYS]-{0,2}(hw:Platform)
   WHERE hw.id IN $owned AND (st)-[:ON]->(hw) AND (hw.released IS NULL OR hw.released <= asof)
   RETURN 'buy' AS how, st.name AS via, hw.name AS device, [s.source, ru.source] AS hop_sources
   UNION
-  // 2. A subscription you have (or a tier it includes) offers this release on hardware you own.
+  // 2. Buy it, listing not checked: a console release with no listing data at all in that console's own store
+  //    (no listing, live or delisted, and no search that came back empty). Shown apart from checked listings, never as one.
+  MATCH (r)-[ru:RUNS_ON {mode: 'native'}]->(p:Platform)<-[:SHOP_FOR]-(st:Store)
+  WHERE (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
+    AND (ru.from IS NOT NULL OR r.year IS NULL OR r.year <= asof.year)
+    AND NOT EXISTS { (st)-[:SELLS|NOT_LISTED]->(r) }
+  MATCH (p)<-[:PLAYS]-{0,2}(hw:Platform)
+  WHERE hw.id IN $owned AND (st)-[:ON]->(hw) AND (hw.released IS NULL OR hw.released <= asof)
+  RETURN 'buy (listing not checked)' AS how, st.name AS via, hw.name AS device, [ru.source] AS hop_sources
+  UNION
+  // 3. A subscription you hold (or a lower tier it includes) offers it, on a device you own that can run it.
   MATCH (svc:Service)-[o:OFFERS]->(r)
   WHERE (o.from IS NULL OR o.from <= asof) AND (o.until IS NULL OR asof < o.until)
   MATCH (svc)<-[:INCLUDES_TIER]-{0,2}(top:Service)
   WHERE top.id IN $owned
   MATCH (svc)-[:ON]->(hw:Platform)
   WHERE hw.id IN $owned AND (hw.released IS NULL OR hw.released <= asof)
-  // One route per subscription you own, even when several of its tiers list the same release.
+    AND (NOT EXISTS { (r)-[:RUNS_ON]->() }
+         OR EXISTS { (hw)-[:PLAYS]->{0,2}(:Platform)<-[:RUNS_ON]-(r) })
   WITH top, hw, collect(DISTINCT svc.name) AS tiers, collect(o.source)[0] AS src
   RETURN 'subscription' AS how,
          CASE WHEN top.name IN tiers THEN top.name ELSE top.name + ' > ' + tiers[0] END AS via,
          hw.name AS device, [src] AS hop_sources
   UNION
-  // 3. A copy you already have still plays: title-specific backward compatibility.
+  // 4. A copy you already own still plays, through backward compatibility.
   MATCH (r)-[ru:RUNS_ON {mode: 'bc'}]->(p:Platform)
   WHERE (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
   MATCH (p)<-[:PLAYS]-{0,2}(hw:Platform)
@@ -37,9 +48,9 @@ CALL (r, asof) {
   RETURN 'your copy (backward compatible)' AS how, 'disc or earlier purchase' AS via, hw.name AS device,
          [ru.source] AS hop_sources
 }
-RETURN how, via, device,
-       r.title AS release, r.kind AS release_kind,
-       ro.via = 'includes' AS in_compilation,
+WITH DISTINCT how, via, device, r, ro, dpath, hop_sources
+RETURN how, via, device, r.title AS release, r.kind AS release_kind,
+       'compilation' IN [x IN relationships(dpath) | x.kind] AS in_compilation,
        [n IN nodes(dpath) | n.title] AS chain,
        [x IN relationships(dpath) | x.kind] AS chain_kinds,
        [x IN relationships(dpath) | x.source] + [ro.source] + hop_sources AS sources

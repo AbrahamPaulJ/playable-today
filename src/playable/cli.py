@@ -128,12 +128,17 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     for i, r in enumerate(rows, 1):
         print(f"{i}. {r['how']}: {r['via']}  on {r['device']}")
-        chain = " -> ".join(r["chain"])
-        kinds = ", ".join(k for k in r["chain_kinds"] if k)
-        step = "included in" if r["in_compilation"] else "released as"
-        print(f"     {chain}{f' ({kinds})' if kinds else ''} -> {step} {r['release']}")
+        print(f"     {describe_chain(r)}")
         print("     sources: " + " | ".join(str(s) for s in r["sources"] if s))
     return 0
+
+
+def describe_chain(r: dict) -> str:
+    """Halo: Combat Evolved -> included in Halo: The Master Chief Collection -> released as ... (Xbox One)."""
+    out = r["chain"][0]
+    for title, kind in zip(r["chain"][1:], r["chain_kinds"]):
+        out += f" -> included in {title}" if kind == "compilation" else f" -> {title} ({kind or 'derived'})"
+    return out + f" -> released as {r['release']}"
 
 
 if __name__ == "__main__":

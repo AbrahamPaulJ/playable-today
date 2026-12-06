@@ -26,6 +26,7 @@ Dates are ISO `YYYY-MM-DD`; an empty `until` means "still true".
 | `runs_on.csv` | `release,platform,mode,from,until,source` | `mode`: native, bc (title-specific backward compatibility, e.g. Xbox BC list) |
 | `offers.csv` | `service,release,from,until,source` | subscription catalogue membership (dated) |
 | `sells.csv` | `store,release,from,until,source` | currently or formerly sold in a store (dated; `until` set when delisted) |
+| `not_listed.csv` | `store,release,checked,query,source` | we searched that store for this release on `checked` (ISO date) and found no listing; blocks the 'listing not checked' route |
 
 Platform-wide rules (Switch 2 plays Switch games, PS5 plays most PS4 games, Series plays One) and tier inclusion are
 **not** CSV. They live in `data/curated/*.yaml`, hand-written, each with a source URL.

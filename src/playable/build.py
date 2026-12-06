@@ -69,9 +69,27 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
 
     release_of = read("release_of", sources)
     derived = read("derived", sources)
+
+    # A compilation is a work of its own that contains other works. Harvesters write its contents as
+    # RELEASE_OF {via: includes} from the compilation's release; here each one becomes
+    # (compilation work)-[:DERIVED_FROM {kind: 'compilation'}]->(game), and the compilation's release a direct
+    # release of the compilation work. Every other release of that work (the Xbox One SKU on Game Pass, the
+    # PS5 disc) then reaches the games inside too.
+    plain = []
+    for r in release_of:
+        if r.get("via") != "includes":
+            plain.append(r)
+            continue
+        c = r["release"]
+        works.setdefault(c, {"key": c, "title": releases.get(c, {}).get("title") or c,
+                             "year": releases.get(c, {}).get("year"), "mobygames": None, "source": r["source"]})
+        derived.append({"work": c, "from_work": r["work"], "kind": "compilation", "source": r["source"]})
+        plain.append({"release": c, "work": c, "via": "direct", "source": releases.get(c, {}).get("source") or r["source"]})
+    release_of = plain
     runs_on = read("runs_on", sources)
     offers = read("offers", sources)
     sells = read("sells", sources)
+    not_listed = read("not_listed", sources)
 
     # Placeholders for keys referenced but never described, so no edge is dropped silently.
     for r in release_of:
@@ -121,6 +139,8 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
         [r for r in on_rows if r["label"] == "stores"])
     run(conn, "UNWIND $rows AS r MATCH (a:Service {id: r.hi}), (b:Service {id: r.lo}) CREATE (a)-[:INCLUDES_TIER]->(b)",
         tier_rows)
+    run(conn, "UNWIND $rows AS r MATCH (s:Store {id: r.id}), (p:Platform {id: r.p}) CREATE (s)-[:SHOP_FOR]->(p)",
+        [{"id": k, "p": p} for k, v in services["stores"].items() for p in v.get("sells_for", [])])
 
     run(conn, "UNWIND $rows AS r CREATE (:Work {key: r.key, title: r.title, year: r.year, mobygames: r.mobygames, source: r.source})",
         list(works.values()))
@@ -169,12 +189,16 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
         se.append({**r, "from": date(r.get("from")), "until": date(r.get("until"))})
     run(conn, """UNWIND $rows AS r MATCH (s:Store {id: r.store}), (a:Release {key: r.release})
                  CREATE (s)-[:SELLS {from: r.from, until: r.until, source: r.source}]->(a)""", se)
+    nl = [{**r, "checked": date(r.get("checked"))} for r in dedupe(not_listed, ("store", "release"))
+          if r["store"] in store_ids and r["release"] in releases]
+    run(conn, """UNWIND $rows AS r MATCH (s:Store {id: r.store}), (a:Release {key: r.release})
+                 CREATE (s)-[:NOT_LISTED {checked: r.checked, query: r.query, source: r.source}]->(a)""", nl)
 
     conn.execute("CREATE FULLTEXT INDEX work_title IF NOT EXISTS FOR (n:Work) ON EACH [n.title]").fetchall()
     conn.commit()
     counts = {
         "works": len(works), "releases": len(releases), "release_of": len(release_of), "derived": len(derived),
-        "runs_on": len(ro), "offers": len(of), "sells": len(se), "skipped": dict(bad), "seconds": round(time.time() - t0, 1),
+        "runs_on": len(ro), "offers": len(of), "sells": len(se), "not_listed": len(nl), "skipped": dict(bad), "seconds": round(time.time() - t0, 1),
     }
     conn.close()
     return counts
