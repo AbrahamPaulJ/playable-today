@@ -8,3 +8,4 @@ web/dist/
 .env
 *.egg-info/
 web/public/graph.json
+web/test/screens/
