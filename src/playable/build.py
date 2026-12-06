@@ -1,0 +1,195 @@
+"""Build the Relate store from data/sources/*/*.csv and data/curated/*.yaml.
+
+    python -I -m playable.build            # writes data/playable.rl
+    python -I -m playable.build --out x.rl
+
+The build reads only local files, so it is reproducible offline. Every relationship keeps the `source` it came from.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import datetime as dt
+import sys
+import time
+from collections import defaultdict
+from pathlib import Path
+
+import relate
+import yaml
+
+ROOT = Path(__file__).resolve().parents[2]
+SOURCES = ROOT / "data" / "sources"
+CURATED = ROOT / "data" / "curated"
+DEFAULT_OUT = ROOT / "data" / "playable.rl"
+BATCH = 2000
+
+
+def read(kind: str, sources: Path = SOURCES) -> list[dict]:
+    """All rows of <kind>.csv across harvester folders, each tagged with its harvester."""
+    rows = []
+    for path in sorted(sources.glob(f"*/{kind}.csv")):
+        with path.open(encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                r["_h"] = path.parent.name
+                rows.append({k: (v.strip() if isinstance(v, str) else v) for k, v in r.items()})
+    return rows
+
+
+def date(s: str | None):
+    if not s:
+        return None
+    try:
+        return dt.date.fromisoformat(s[:10])
+    except ValueError:
+        return None
+
+
+def run(conn, query: str, rows: list[dict]) -> None:
+    for i in range(0, len(rows), BATCH):
+        conn.execute(query, {"rows": rows[i:i + BATCH]}).fetchall()
+
+
+def build(out: Path, sources: Path = SOURCES) -> dict:
+    t0 = time.time()
+    platforms = yaml.safe_load((CURATED / "platforms.yaml").read_text(encoding="utf-8"))
+    services = yaml.safe_load((CURATED / "services.yaml").read_text(encoding="utf-8"))
+
+    works: dict[str, dict] = {}
+    for r in read("works", sources):
+        w = works.setdefault(r["work"], {"key": r["work"], "title": "", "year": None, "mobygames": None, "source": r["source"]})
+        w["title"] = w["title"] or r.get("title", "")
+        w["year"] = w["year"] or (int(r["year"]) if (r.get("year") or "").isdigit() else None)
+        w["mobygames"] = w["mobygames"] or (r.get("mobygames_id") or None)
+    releases: dict[str, dict] = {}
+    for r in read("releases", sources):
+        rel = releases.setdefault(r["release"], {"key": r["release"], "title": r.get("title", ""), "kind": r.get("kind", ""),
+                                                 "year": None, "source": r["source"]})
+        rel["year"] = rel["year"] or (int(r["year"]) if (r.get("year") or "").isdigit() else None)
+
+    release_of = read("release_of", sources)
+    derived = read("derived", sources)
+    runs_on = read("runs_on", sources)
+    offers = read("offers", sources)
+    sells = read("sells", sources)
+
+    # Placeholders for keys referenced but never described, so no edge is dropped silently.
+    for r in release_of:
+        works.setdefault(r["work"], {"key": r["work"], "title": r["work"], "year": None, "mobygames": None, "source": r["source"]})
+        releases.setdefault(r["release"], {"key": r["release"], "title": "", "kind": "", "year": None, "source": r["source"]})
+    for r in derived:
+        for k in (r["work"], r["from_work"]):
+            works.setdefault(k, {"key": k, "title": k, "year": None, "mobygames": None, "source": r["source"]})
+    for rows in (runs_on, offers, sells):
+        for r in rows:
+            releases.setdefault(r["release"], {"key": r["release"], "title": "", "kind": "", "year": None, "source": r["source"]})
+
+    if out.exists():
+        out.unlink()
+    conn = relate.connect(str(out))
+    for stmt in (
+        "CREATE INDEX work_key IF NOT EXISTS FOR (n:Work) ON (n.key)",
+        "CREATE INDEX release_key IF NOT EXISTS FOR (n:Release) ON (n.key)",
+        "CREATE INDEX platform_id IF NOT EXISTS FOR (n:Platform) ON (n.id)",
+        "CREATE INDEX service_id IF NOT EXISTS FOR (n:Service) ON (n.id)",
+        "CREATE INDEX store_id IF NOT EXISTS FOR (n:Store) ON (n.id)",
+    ):
+        conn.execute(stmt).fetchall()
+
+    run(conn, "UNWIND $rows AS r CREATE (:Platform {id: r.id, name: r.name, current: r.current, qid: r.qid})",
+        [{"id": k, "name": v["name"], "current": bool(v.get("current")), "qid": v.get("qid")}
+         for k, v in platforms["platforms"].items()])
+    run(conn, """UNWIND $rows AS r MATCH (a:Platform {id: r.a}), (b:Platform {id: r.b})
+                 CREATE (a)-[:PLAYS {source: r.source, note: r.note}]->(b)""",
+        [{"a": p["a"], "b": p["b"], "source": p.get("source"), "note": p.get("note")} for p in platforms.get("plays") or []])
+    run(conn, "UNWIND $rows AS r CREATE (:Service {id: r.id, name: r.name, source: r.source})",
+        [{"id": k, "name": v["name"], "source": v.get("source")} for k, v in services["services"].items()])
+    run(conn, "UNWIND $rows AS r CREATE (:Store {id: r.id, name: r.name})",
+        [{"id": k, "name": v["name"]} for k, v in services["stores"].items()])
+    on_rows, tier_rows = [], []
+    for kind in ("services", "stores"):
+        for k, v in services[kind].items():
+            # YAML 1.1 reads a bare `on:` key as True, so the key is `platforms:`; accept the old spellings too.
+            plats = v.get("platforms") or v.get("on") or v.get(True) or []
+            on_rows += [{"label": kind, "id": k, "p": p} for p in plats]
+            if kind == "services":
+                tier_rows += [{"hi": k, "lo": lo} for lo in v.get("includes", [])]
+                tier_rows += [{"hi": hi, "lo": k} for hi in v.get("included_in", [])]
+    run(conn, "UNWIND $rows AS r MATCH (s:Service {id: r.id}), (p:Platform {id: r.p}) CREATE (s)-[:ON]->(p)",
+        [r for r in on_rows if r["label"] == "services"])
+    run(conn, "UNWIND $rows AS r MATCH (s:Store {id: r.id}), (p:Platform {id: r.p}) CREATE (s)-[:ON]->(p)",
+        [r for r in on_rows if r["label"] == "stores"])
+    run(conn, "UNWIND $rows AS r MATCH (a:Service {id: r.hi}), (b:Service {id: r.lo}) CREATE (a)-[:INCLUDES_TIER]->(b)",
+        tier_rows)
+
+    run(conn, "UNWIND $rows AS r CREATE (:Work {key: r.key, title: r.title, year: r.year, mobygames: r.mobygames, source: r.source})",
+        list(works.values()))
+    run(conn, "UNWIND $rows AS r CREATE (:Release {key: r.key, title: r.title, kind: r.kind, year: r.year, source: r.source})",
+        list(releases.values()))
+
+    def dedupe(rows, keys):
+        seen, out_rows = set(), []
+        for r in rows:
+            k = tuple(r.get(x) for x in keys)
+            if k not in seen:
+                seen.add(k)
+                out_rows.append(r)
+        return out_rows
+
+    run(conn, """UNWIND $rows AS r MATCH (a:Release {key: r.release}), (b:Work {key: r.work})
+                 CREATE (a)-[:RELEASE_OF {via: r.via, source: r.source}]->(b)""",
+        dedupe(release_of, ("release", "work", "via")))
+    run(conn, """UNWIND $rows AS r MATCH (a:Work {key: r.work}), (b:Work {key: r.from_work})
+                 CREATE (a)-[:DERIVED_FROM {kind: r.kind, source: r.source}]->(b)""",
+        dedupe([r for r in derived if r["work"] != r["from_work"]], ("work", "from_work")))
+    plat_ids = set(platforms["platforms"])
+    bad = defaultdict(int)
+    ro = []
+    for r in dedupe(runs_on, ("release", "platform", "mode")):
+        if r["platform"] not in plat_ids:
+            bad[f"runs_on unknown platform {r['platform']}"] += 1
+            continue
+        ro.append({**r, "from": date(r.get("from")), "until": date(r.get("until"))})
+    run(conn, """UNWIND $rows AS r MATCH (a:Release {key: r.release}), (p:Platform {id: r.platform})
+                 CREATE (a)-[:RUNS_ON {mode: r.mode, from: r.from, until: r.until, source: r.source}]->(p)""", ro)
+    svc_ids, store_ids = set(services["services"]), set(services["stores"])
+    of = []
+    for r in offers:
+        if r["service"] not in svc_ids:
+            bad[f"offers unknown service {r['service']}"] += 1
+            continue
+        of.append({**r, "from": date(r.get("from")), "until": date(r.get("until"))})
+    run(conn, """UNWIND $rows AS r MATCH (s:Service {id: r.service}), (a:Release {key: r.release})
+                 CREATE (s)-[:OFFERS {from: r.from, until: r.until, source: r.source}]->(a)""", of)
+    se = []
+    for r in sells:
+        if r["store"] not in store_ids:
+            bad[f"sells unknown store {r['store']}"] += 1
+            continue
+        se.append({**r, "from": date(r.get("from")), "until": date(r.get("until"))})
+    run(conn, """UNWIND $rows AS r MATCH (s:Store {id: r.store}), (a:Release {key: r.release})
+                 CREATE (s)-[:SELLS {from: r.from, until: r.until, source: r.source}]->(a)""", se)
+
+    conn.execute("CREATE FULLTEXT INDEX work_title IF NOT EXISTS FOR (n:Work) ON EACH [n.title]").fetchall()
+    conn.commit()
+    counts = {
+        "works": len(works), "releases": len(releases), "release_of": len(release_of), "derived": len(derived),
+        "runs_on": len(ro), "offers": len(of), "sells": len(se), "skipped": dict(bad), "seconds": round(time.time() - t0, 1),
+    }
+    conn.close()
+    return counts
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
+    ap.add_argument("--sources", type=Path, default=SOURCES)
+    a = ap.parse_args(argv)
+    counts = build(a.out, a.sources)
+    for k, v in counts.items():
+        print(f"{k}: {v}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
