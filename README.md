@@ -132,8 +132,11 @@ then `pytest`. Evaluation (about 10 minutes): `python -m playable.eval`.
   [`docs/DATA.md`](docs/DATA.md). Hand-curated facts (platforms, subscription tiers, which console plays which) are
   in [`data/curated/`](data/curated/), each with an official URL.
 - **Ground truth:** [`data/vghf/`](data/vghf/) (the VGHF / Software Preservation Network survey workbook, CC BY 4.0).
-- **Live updates:** a nightly GitHub Action re-reads the Game Pass catalogue; joins get an `OFFERS` edge dated that
-  day, leaves get their edge closed, so the history stays in the graph.
+- **Live updates:** a nightly GitHub Action re-reads the Game Pass catalogue and writes the changes into
+  `data/playable.rl` in **one Relate transaction** ([`src/playable/live.py`](src/playable/live.py)): joins get an
+  `OFFERS` edge dated that day, leaves get their edge closed (`until`), a `(:FeedRun)` node records the run, and a
+  feed that would change more than 25% of the catalogue at once is refused. History stays in the graph, so `$asof`
+  replays any day.
 
 ## Evaluation
 

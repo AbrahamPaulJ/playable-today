@@ -1,5 +1,7 @@
-# The live part: every night, re-read the Game Pass catalogue. Games that joined get an OFFERS edge dated today;
-# games that left get their edge closed (`until` = today), so the graph keeps the history. Then redeploy the page.
+# The live part: every night, re-read the Game Pass catalogue and write the changes into the committed Relate store
+# in one transaction (src/playable/live.py): games that joined get an OFFERS edge dated today, games that left get
+# their edge closed (`until` = today), a (:FeedRun) node records the run, and a feed that changes more than 25% of
+# the catalogue at once is refused. Then the page is redeployed.
 name: nightly
 on:
   schedule: [{cron: "17 9 * * *"}]   # 09:17 UTC
@@ -14,17 +16,29 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - run: pip install -e ".[harvest,dev]"
-      - name: Refresh Game Pass (joins and leaves, dated)
-        run: python src/playable/harvest/xbox.py --gamepass-only | tee gamepass-diff.txt
-      - name: Rebuild and test
-        run: python -m playable.build --out nightly.rl && python -m pytest -q tests
-      - name: Commit the dated changes
+      - name: Relate CLI (for relate clone, which compacts the store)
         run: |
-          if git diff --quiet -- data/sources/xbox; then echo "no catalogue change"; exit 0; fi
+          curl -sSfL https://relatedb.ai/install.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Refresh Game Pass from the live feed (dated joins and leaves into data/sources/xbox)
+        run: python src/playable/harvest/xbox.py --gamepass-only | tee gamepass-diff.txt
+      - name: Write the changes into the store in one Relate transaction
+        run: python -m playable.live | tee live.txt
+      - name: Compact the store
+        run: python -c "from pathlib import Path; from playable.build import compact; print(compact(Path('data/playable.rl')))"
+      - name: The updated store answers like a full rebuild from the CSVs, and the tests pass
+        run: |
+          python -m playable.build --out rebuilt.rl
+          python tools/flip_cases.py --check --store data/playable.rl
+          python tools/flip_cases.py --check --store rebuilt.rl
+          python -m pytest -q tests
+      - name: Commit
+        run: |
+          if git diff --quiet -- data/sources/xbox data/playable.rl; then echo "no catalogue change"; exit 0; fi
           git config user.name "playable-today nightly"
           git config user.email "actions@users.noreply.github.com"
-          git add data/sources/xbox
-          git commit -m "Game Pass catalogue $(date -u +%F)" -m "$(tail -n 20 gamepass-diff.txt)"
+          git add data/sources/xbox data/playable.rl
+          git commit -m "Game Pass catalogue $(date -u +%F): $(cat live.txt)" -m "$(tail -n 20 gamepass-diff.txt)"
           git push
   pages:
     needs: gamepass
