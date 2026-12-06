@@ -104,6 +104,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     out = apply(a.store, dt.date.fromisoformat(a.today), a.max_change, a.dry_run)
+    if "new_releases" in out:  # something was written: rewrite the bundle compactly (needs Relate's CLI)
+        from playable.build import compact
+        out["compact"] = compact(a.store)
     print(out)
     return 3 if "refused" in out else 0
 

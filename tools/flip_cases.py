@@ -2,6 +2,7 @@
 
     python -I tools/flip_cases.py [--store data/playable.rl]            # rewrite web/test/cases.json
     python -I tools/flip_cases.py --check [--store data/playable.rl]    # CI: fail if any flip changed
+    python -I tools/flip_cases.py --store A.rl --against B.rl            # nightly: two stores give the same answers
 """
 import argparse, json, sys
 from pathlib import Path
@@ -25,7 +26,7 @@ CASES = [
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--store", default=str(ROOT / "data" / "playable.rl"))
-    ap.add_argument("--check", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--check", action="store_true"); ap.add_argument("--against", default=None); a = ap.parse_args()
     q = (ROOT / "queries" / "routes.cypher").read_text(encoding="utf-8")
     c = relate.connect(a.store, read_only=True)
     out = []
@@ -35,6 +36,14 @@ def main():
                     "expect": sorted(f"{r['how']} | {r['release']} | {r['device']}" for r in rows)})
         print(f"{len(rows)} route(s)  {name}")
     path = ROOT / "web" / "test" / "cases.json"
+    if a.against:
+        c2 = relate.connect(a.against, read_only=True)
+        bad = [o["name"] for o, (name, work, owned, asof) in zip(out, CASES)
+               if o["expect"] != sorted(f"{r['how']} | {r['release']} | {r['device']}"
+                                        for r in c2.execute(q, {"work": work, "owned": owned, "asof": asof}).fetchall())]
+        for b in bad:
+            print(f"DIFFERS from {a.against}: {b}")
+        return 1 if bad else 0
     if a.check:
         want = {c["name"]: c["expect"] for c in json.loads(path.read_text(encoding="utf-8"))}
         bad = [o["name"] for o in out if want.get(o["name"]) != o["expect"]]

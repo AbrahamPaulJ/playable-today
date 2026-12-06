@@ -24,13 +24,10 @@ jobs:
         run: python src/playable/harvest/xbox.py --gamepass-only | tee gamepass-diff.txt
       - name: Write the changes into the store in one Relate transaction
         run: python -m playable.live | tee live.txt
-      - name: Compact the store
-        run: python -c "from pathlib import Path; from playable.build import compact; print(compact(Path('data/playable.rl')))"
       - name: The updated store answers like a full rebuild from the CSVs, and the tests pass
         run: |
           python -m playable.build --out rebuilt.rl
-          python tools/flip_cases.py --check --store data/playable.rl
-          python tools/flip_cases.py --check --store rebuilt.rl
+          python tools/flip_cases.py --store data/playable.rl --against rebuilt.rl
           python -m pytest -q tests
       - name: Commit
         run: |
