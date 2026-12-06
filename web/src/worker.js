@@ -1,9 +1,10 @@
-// The page's database thread. Owns one in-memory RelateDb (Relate compiled to WebAssembly), replays
-// public/graph.json into it, then answers search / routes / unlock / my-list requests with Cypher.
+// The page's database thread. Owns one RelateDb (Relate compiled to WebAssembly) opened read-only on the same store
+// the Python CLI builds: `python -m playable.export` packs it into Relate's OPFS layout (public/data/store/), this
+// worker copies those files into the browser's origin-private file system once per store version, then opens
+// `opfs://playable-<version>`. It answers search / routes / unlock / my-list requests with Cypher.
 // The route query is public/queries/routes.cypher, a byte-for-byte copy of queries/routes.cypher
 // (tools/web_assets.py), so the browser runs the same statement as the Python CLI.
 import init, { RelateDb } from 'https://cdn.jsdelivr.net/npm/@relate/relate-wasm@1.5.0/relate.js';
-import { loadGraph } from './load.js';
 
 const PUBLIC = new URL('../public/', import.meta.url);
 const FIND_EXACT = `MATCH (w:Work) WHERE toLower(w.title) = toLower($t)
@@ -26,12 +27,10 @@ function q(cypher, params, log, label) {
   return env.rows;
 }
 
-async function fetchWithProgress(url, onBytes) {
+async function fetchBytes(url, onBytes) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url.pathname.split('/').pop()}: HTTP ${res.status}`);
-  const encoded = res.headers.get('content-encoding');
-  const total = encoded ? 0 : Number(res.headers.get('content-length')) || 0;
-  if (!res.body) return res.text();
+  if (!res.body) return new Uint8Array(await res.arrayBuffer());
   const reader = res.body.getReader();
   const chunks = [];
   let got = 0;
@@ -40,12 +39,33 @@ async function fetchWithProgress(url, onBytes) {
     if (done) break;
     chunks.push(value);
     got += value.length;
-    onBytes(got, total);
+    onBytes(value.length);
   }
   const all = new Uint8Array(got);
   let o = 0;
   for (const c of chunks) { all.set(c, o); o += c.length; }
-  return new TextDecoder().decode(all);
+  return all;
+}
+
+// Copy the packed store into OPFS (relate/<name>/catalog, slot-NN), once per version; a `.complete` file written
+// last marks a finished copy. Older versions are removed. Returns true when it had to download.
+async function installStore(store, onProgress) {
+  const root = await navigator.storage.getDirectory();
+  const base = await root.getDirectoryHandle('relate', { create: true });
+  for await (const [name] of base.entries()) {
+    if (name.startsWith('playable-') && name !== store.name) await base.removeEntry(name, { recursive: true }).catch(() => {});
+  }
+  const dir = await base.getDirectoryHandle(store.name, { create: true });
+  try { await dir.getFileHandle('.complete'); return false; } catch { /* not installed yet */ }
+  const total = store.files.reduce((n, f) => n + f.bytes, 0);
+  let got = 0;
+  for (const f of store.files) {
+    const bytes = await fetchBytes(new URL(`data/store/${f.served}`, PUBLIC), (n) => { got += n; onProgress(got, total); });
+    const handle = await (await dir.getFileHandle(f.opfs, { create: true })).createSyncAccessHandle();
+    try { handle.truncate(0); handle.write(bytes, { at: 0 }); handle.flush(); } finally { handle.close(); }
+  }
+  await dir.getFileHandle('.complete', { create: true });
+  return true;
 }
 
 // The curated files' order (Nintendo, PlayStation, Xbox, computers), not the export's alphabetical one.
@@ -57,36 +77,37 @@ function inOrder(rows, curated) {
 async function boot() {
   const t0 = performance.now();
   post({ type: 'progress', phase: 'Starting Relate (WebAssembly)', frac: 0.02 });
-  const [, routesText, idsText] = await Promise.all([
+  const [, routesText, idsText, m] = await Promise.all([
     init(),
     fetch(new URL('queries/routes.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`routes.cypher: HTTP ${r.status}`); return r.text(); }),
     fetch(new URL('ids.json', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`ids.json: HTTP ${r.status}`); return r.json(); }),
+    fetch(new URL('data/meta.json', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`meta.json: HTTP ${r.status}`); return r.json(); }),
   ]);
   ROUTES = routesText;
   ids = idsText;
-  const text = await fetchWithProgress(new URL('graph.json', PUBLIC), (got, total) => {
-    const mb = (got / 1e6).toFixed(1);
-    post({ type: 'progress', phase: `Downloading the graph (${mb} MB)`, frac: total ? 0.05 + 0.35 * (got / total) : 0.2 });
-  });
+  const downloaded = await installStore(m.store, (got, total) => post({
+    type: 'progress', phase: `Downloading the Relate store (${(got / 1e6).toFixed(1)} of ${(total / 1e6).toFixed(1)} MB)`,
+    frac: 0.05 + 0.45 * (total ? got / total : 0),
+  }));
   const tDl = performance.now();
-  const g = JSON.parse(text);
-  db = new RelateDb();
-  loadGraph(db, g, (step, f) => post({ type: 'progress', phase: `Loading into Relate: ${step.replace('_', ' ')}`, frac: 0.4 + 0.6 * f }));
-  // The route rows carry release titles; a release is a streaming route when its key starts with `stream:`.
-  streamKeys = new Set(g.releases.filter((r) => r.key.startsWith('stream:')).map((r) => `${r.title}|${r.kind}`));
-  const nodes = g.platforms.length + g.services.length + g.stores.length + g.works.length + g.releases.length;
-  const rels = Object.values(g.rels).reduce((n, v) => n + v.length, 0);
-  const includes = {};
-  for (const { a, b } of g.rels.INCLUDES_TIER) (includes[a] ||= []).push(b);
+  post({ type: 'progress', phase: `Opening the store (opfs://${m.store.name}, read-only)`, frac: 0.55 });
+  try {
+    db = await RelateDb.open(`opfs://${m.store.name}`, true);
+  } catch (e) {
+    const msg = String(e?.message || e);
+    throw new Error(msg.includes('locked') ? 'Playable Today is already open in another tab of this browser: close it and reload.' : msg);
+  }
+  q('MATCH (w:Work {key: $k}) RETURN w.key AS k', { k: 'Q639955' });  // warm the plan cache and indexes
+  streamKeys = new Set(m.stream_releases);
   meta = {
-    generated: g.generated,
-    nodes, rels,
-    works: g.works.length,
+    generated: m.generated,
+    nodes: m.nodes, rels: m.rels, works: m.works,
+    store: m.store.name, storeBytes: m.store.bytes, downloaded,
     downloadMs: tDl - t0,
     loadMs: performance.now() - tDl,
     totalMs: performance.now() - t0,
-    platforms: inOrder(g.platforms, ids.platforms).map((p) => ({ ...p, current: ids.platforms[p.id]?.current ?? p.current })),
-    services: inOrder(g.services, ids.services).map((s) => ({ ...s, includes: includes[s.id] || [], included_in: ids.services[s.id]?.included_in || [] })),
+    platforms: inOrder(m.platforms, ids.platforms).map((p) => ({ ...p, current: ids.platforms[p.id]?.current ?? p.current })),
+    services: inOrder(m.services, ids.services).map((s) => ({ ...s, included_in: ids.services[s.id]?.included_in || [] })),
     routesCypher: ROUTES,
   };
   post({ type: 'ready', meta });

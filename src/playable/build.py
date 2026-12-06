@@ -11,6 +11,7 @@ import argparse
 import csv
 import datetime as dt
 import sys
+import shutil
 import time
 from collections import defaultdict
 from pathlib import Path
@@ -103,7 +104,9 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
             releases.setdefault(r["release"], {"key": r["release"], "title": "", "kind": "", "year": None, "source": r["source"]})
 
     if out.exists():
-        out.unlink()
+        shutil.rmtree(out) if out.is_dir() else out.unlink()
+    if not out.suffix:  # a path without an extension is a directory store (what tools/opfs_pack.py packs)
+        out.mkdir(parents=True)
     conn = relate.connect(str(out))
     for stmt in (
         "CREATE INDEX work_key IF NOT EXISTS FOR (n:Work) ON (n.key)",

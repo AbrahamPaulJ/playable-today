@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: {node-version: "20"}
       - run: pip install -e .
-      - run: python -m playable.build --out ci.rl && python -m playable.export --store ci.rl && python tools/web_assets.py
-      - name: WASM in Node gives the same routes as Python
+      - run: python -m playable.export && python tools/web_assets.py
+      - name: The packed store, opened by relate-wasm as the page does, gives the same routes as Python
         working-directory: web
         run: npm ci --omit=dev && node test/parity.mjs

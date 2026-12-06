@@ -1,21 +1,29 @@
-"""Export the Relate store as JSON for the browser (Relate's WASM build runs in memory and cannot open a .rl file).
+"""Ship the Relate store to the browser as a ready-made OPFS store (no Cypher replay on the page).
 
-    python -I -m playable.export                  # data/playable.rl -> web/public/graph.json
+    python -I -m playable.export            # -> web/public/store/{catalog,slot-NN,files.json} + web/public/meta.json
 
-The page replays this file into an in-memory Relate database with the same CREATE statements (web/src/load.js),
-then runs the same queries/*.cypher files. Dates travel as 'YYYY-MM-DD' strings and are turned back into dates on load.
+Relate's WASM build opens `opfs://<name>` stores: an ordinary directory store's files laid out as slots in the
+browser's origin-private file system. So we build the same graph as a directory store with a JSON snapshot (the
+codec the WASM build reads), pack it with tools/opfs_pack.py, and the page copies the files into OPFS and calls
+`RelateDb.open('opfs://playable-<version>', true)`. Replaying the graph with CREATE statements in WASM took over two
+minutes for this graph; opening the packed store takes seconds.
+
+meta.json carries what the page shows before its first query: counts, platforms, services and their tiers.
 """
 from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import json
+import os
+import shutil
 import sys
+import tempfile
 from pathlib import Path
 
-import relate
-
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
 
 
 def plain(v):
@@ -24,52 +32,61 @@ def plain(v):
     return v
 
 
-def export(store: Path) -> dict:
-    c = relate.connect(str(store))
-    q = lambda s: c.execute(s).fetchall()
-    out = {
+def meta(conn) -> dict:
+    q = lambda s: [{k: plain(v) for k, v in r.items()} for r in conn.execute(s).fetchall()]
+    one = lambda s: conn.execute(s).fetchall()[0]["n"]
+    return {
         "generated": dt.date.today().isoformat(),
+        "nodes": one("MATCH (n) RETURN count(n) AS n"),
+        "rels": one("MATCH ()-[r]->() RETURN count(r) AS n"),
+        "works": one("MATCH (n:Work) RETURN count(n) AS n"),
         "platforms": q("MATCH (n:Platform) RETURN n.id AS id, n.name AS name, n.current AS current, n.released AS released ORDER BY id"),
-        "services": q("MATCH (n:Service) RETURN n.id AS id, n.name AS name, n.source AS source ORDER BY id"),
+        "services": q("MATCH (n:Service) OPTIONAL MATCH (n)-[:INCLUDES_TIER]->(b:Service) "
+                      "RETURN n.id AS id, n.name AS name, n.source AS source, collect(b.id) AS includes ORDER BY id"),
         "stores": q("MATCH (n:Store) RETURN n.id AS id, n.name AS name ORDER BY id"),
-        "works": q("MATCH (n:Work) RETURN n.key AS key, n.title AS title, n.year AS year ORDER BY key"),
-        "releases": q("MATCH (n:Release) RETURN n.key AS key, n.title AS title, n.kind AS kind, n.year AS year ORDER BY key"),
-        "rels": {
-            "PLAYS": q("MATCH (a:Platform)-[r:PLAYS]->(b:Platform) RETURN a.id AS a, b.id AS b, r.source AS source"),
-            "SERVICE_ON": q("MATCH (a:Service)-[:ON]->(b:Platform) RETURN a.id AS a, b.id AS b"),
-            "STORE_ON": q("MATCH (a:Store)-[:ON]->(b:Platform) RETURN a.id AS a, b.id AS b"),
-            "INCLUDES_TIER": q("MATCH (a:Service)-[:INCLUDES_TIER]->(b:Service) RETURN a.id AS a, b.id AS b"),
-            "RELEASE_OF": q("MATCH (a:Release)-[r:RELEASE_OF]->(b:Work) RETURN a.key AS a, b.key AS b, r.via AS via, r.source AS source"),
-            "DERIVED_FROM": q("MATCH (a:Work)-[r:DERIVED_FROM]->(b:Work) RETURN a.key AS a, b.key AS b, r.kind AS kind, r.source AS source"),
-            "RUNS_ON": q("MATCH (a:Release)-[r:RUNS_ON]->(b:Platform) RETURN a.key AS a, b.id AS b, r.mode AS mode, "
-                         "r.from AS from, r.until AS until, r.source AS source"),
-            "OFFERS": q("MATCH (a:Service)-[r:OFFERS]->(b:Release) RETURN a.id AS a, b.key AS b, r.from AS from, "
-                        "r.until AS until, r.source AS source"),
-            "SELLS": q("MATCH (a:Store)-[r:SELLS]->(b:Release) RETURN a.id AS a, b.key AS b, r.from AS from, "
-                       "r.until AS until, r.source AS source"),
-            "SHOP_FOR": q("MATCH (a:Store)-[:SHOP_FOR]->(b:Platform) RETURN a.id AS a, b.id AS b"),
-            "NOT_LISTED": q("MATCH (a:Store)-[r:NOT_LISTED]->(b:Release) RETURN a.id AS a, b.key AS b, r.checked AS checked"),
-        },
+        # A route is a streaming route when its release key starts with `stream:` (rows carry title and kind).
+        "stream_releases": [f"{r['t']}|{r['k']}" for r in q(
+            "MATCH (r:Release) WHERE r.key STARTS WITH 'stream:' RETURN DISTINCT r.title AS t, r.kind AS k")],
     }
-    c.close()
-    for rows in [out["platforms"], out["works"], out["releases"], *out["rels"].values()]:
-        for r in rows:
-            for k, v in r.items():
-                r[k] = plain(v)
-    return out
+
+
+def export(out: Path, sources: Path | None = None) -> dict:
+    os.environ["RELATE_SNAPSHOT_FORMAT"] = "json"  # the WASM build reads JSON snapshots
+    import relate
+
+    from opfs_pack import pack
+    from playable.build import SOURCES, build
+
+    tmp = Path(tempfile.mkdtemp(prefix="playable-webstore-"))
+    try:
+        store = tmp / "store"
+        counts = build(store, sources or SOURCES)
+        conn = relate.connect(str(store))
+        m = meta(conn)
+        conn.close()
+        if out.exists():
+            shutil.rmtree(out)
+        listing = pack(store, out / "store")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    h = hashlib.sha1()
+    for x in sorted((out / "store").iterdir()):
+        h.update(x.name.encode())
+        h.update(x.read_bytes())
+    m["store"] = {"name": f"playable-{h.hexdigest()[:10]}", "files": [{"served": x["served"], "opfs": x["opfs"],
+                  "bytes": x["bytes"]} for x in listing], "bytes": sum(x["bytes"] for x in listing), "build": counts}
+    (out / "meta.json").write_text(json.dumps(m, indent=1, ensure_ascii=False), encoding="utf-8")
+    return m
 
 
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--store", type=Path, default=ROOT / "data" / "playable.rl")
-    ap.add_argument("--out", type=Path, default=ROOT / "web" / "public" / "graph.json")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--out", type=Path, default=ROOT / "web" / "public" / "data")
+    ap.add_argument("--sources", type=Path, default=None)
     a = ap.parse_args(argv)
-    data = export(a.store)
-    a.out.parent.mkdir(parents=True, exist_ok=True)
-    a.out.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
-    n = len(data["works"]) + len(data["releases"])
-    e = sum(len(v) for v in data["rels"].values())
-    print(f"{a.out}: {n} nodes, {e} relationships, {a.out.stat().st_size / 1e6:.1f} MB")
+    m = export(a.out, a.sources)
+    print(f"{a.out}: store {m['store']['name']} ({m['store']['bytes'] / 1e6:.1f} MB), "
+          f"{m['nodes']} nodes, {m['rels']} relationships")
     return 0
 
 

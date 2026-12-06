@@ -249,6 +249,20 @@
    ],
    "includes": [],
    "included_in": []
+  },
+  "antstream": {
+   "name": "Antstream Arcade",
+   "platforms": [
+    "pc",
+    "mac",
+    "linux",
+    "xboxone",
+    "xboxseries",
+    "ps4",
+    "ps5"
+   ],
+   "includes": [],
+   "included_in": []
   }
  }
 }

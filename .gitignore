@@ -9,3 +9,5 @@ web/dist/
 *.egg-info/
 web/public/graph.json
 web/test/screens/
+web/test/.relate-wasm-node/
+web/public/data/

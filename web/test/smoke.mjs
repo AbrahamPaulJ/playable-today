@@ -1,7 +1,7 @@
 // Headless smoke test of the page: serves web/ with `python -m http.server`, drives the installed Chrome
 // (playwright-core, no bundled browser), checks the demo flips and the unlock suggestions, fails on any console
 // error, and writes screenshots to test/screens/.
-//   node test/smoke.mjs            (needs web/public/graph.json and internet access to cdn.jsdelivr.net)
+//   node test/smoke.mjs            (needs web/public/data/ from `python -m playable.export` and internet access to cdn.jsdelivr.net)
 //   CHROME=/path/to/chrome node test/smoke.mjs
 import { spawn } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';

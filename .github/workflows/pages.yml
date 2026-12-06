@@ -1,4 +1,4 @@
-# The browser demo: build the store from the CSVs, export it for Relate WASM, publish web/ on GitHub Pages.
+# The browser demo: build the store from the CSVs, pack it into Relate's OPFS layout, publish web/ on GitHub Pages.
 name: pages
 on:
   push:
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - run: pip install -e .
-      - run: python -m playable.build --out site.rl && python -m playable.export --store site.rl && python tools/web_assets.py
+      - run: python -m playable.export && python tools/web_assets.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: {path: web}

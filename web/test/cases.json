@@ -63,7 +63,9 @@
   ],
   "asof": "2026-12-07",
   "expect": [
-   "buy | Jak and Daxter: The Precursor Legacy (PS2 Classic, PS4/PS5) | PlayStation 5"
+   "buy | Jak and Daxter: The Precursor Legacy (PS2 Classic, PS4/PS5) | PlayStation 5",
+   "buy | Jak and Daxter: The Precursor Legacy | PlayStation 5",
+   "buy | Jak and Daxter: The Precursor Legacy | PlayStation 5"
   ]
  },
  {
@@ -75,7 +77,73 @@
   ],
   "asof": "2026-12-07",
   "expect": [
+   "buy | Demon's Souls | PlayStation 5",
    "subscription | Demon's Souls (PS3, PS Plus Premium cloud streaming) | PlayStation 5"
+  ]
+ },
+ {
+  "name": "Turtles in Time, PS5 (only inside the Cowabunga Collection)",
+  "work": "Q2297364",
+  "owned": [
+   "ps5"
+  ],
+  "asof": "2026-12-07",
+  "expect": [
+   "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection | PlayStation 5",
+   "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection | PlayStation 5"
+  ]
+ },
+ {
+  "name": "MGS3, PS5 (Master Collection or the Delta remake)",
+  "work": "Q247935",
+  "owned": [
+   "ps5"
+  ],
+  "asof": "2026-12-07",
+  "expect": [
+   "buy (listing not checked) | Metal Gear Solid Delta: Snake Eater | PlayStation 5",
+   "buy | Metal Gear Solid: Master Collection Vol. 1 | PlayStation 5"
+  ]
+ },
+ {
+  "name": "Halo CE, Xbox Series + Game Pass Ultimate",
+  "work": "Q276217",
+  "owned": [
+   "xboxseries",
+   "gamepass-ultimate"
+  ],
+  "asof": "2026-12-07",
+  "expect": [
+   "buy (listing not checked) | Halo: Combat Evolved | Xbox Series X/S",
+   "buy (listing not checked) | Halo: Combat Evolved | Xbox Series X/S",
+   "buy | Halo: Campaign Evolved - Standard Edition | Xbox Series X/S",
+   "buy | Halo: Campaign Evolved | Xbox Series X/S",
+   "buy | Halo: The Master Chief Collection | Xbox Series X/S",
+   "buy | Halo: The Master Chief Collection | Xbox Series X/S",
+   "subscription | Halo: Campaign Evolved - Standard Edition | Xbox Series X/S",
+   "subscription | Halo: The Master Chief Collection | Xbox Series X/S",
+   "your copy (backward compatible) | Halo: Combat Evolved Anniversary | Xbox Series X/S"
+  ]
+ },
+ {
+  "name": "Red Dead Redemption, PS5, survey day 2023",
+  "work": "Q548203",
+  "owned": [
+   "ps5"
+  ],
+  "asof": "2023-04-15",
+  "expect": []
+ },
+ {
+  "name": "Red Dead Redemption, PS5, today",
+  "work": "Q548203",
+  "owned": [
+   "ps5"
+  ],
+  "asof": "2026-12-07",
+  "expect": [
+   "buy | Red Dead Redemption | PlayStation 5",
+   "buy | Red Dead Redemption | PlayStation 5"
   ]
  }
 ]

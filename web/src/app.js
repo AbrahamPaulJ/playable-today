@@ -500,7 +500,7 @@ async function onReady(meta) {
   resolveReady();
   const secs = (meta.totalMs / 1000).toFixed(1);
   $('#engine').classList.add('ready');
-  $('#engine-text').replaceChildren(h('span', {}, 'Relate 1.5.0 in WebAssembly'), h('span', { class: 'e2' }, ` · ${nf.format(meta.nodes)} nodes · ${nf.format(meta.rels)} relationships · ready in ${secs} s`));
+  $('#engine-text').replaceChildren(h('span', {}, 'Relate 1.5.0 in WebAssembly'), h('span', { class: 'e2' }, ` · the CLI's own store, opened read-only from opfs://${meta.store} · ${nf.format(meta.nodes)} nodes · ${nf.format(meta.rels)} relationships · ready in ${secs} s`));
   $('#graph-built').textContent = `graph built ${meta.generated}`;
   renderOwned();
   renderAsof();
