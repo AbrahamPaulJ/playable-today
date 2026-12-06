@@ -1,2 +1,3 @@
 - #1339 (filed 2026-12-07): quantified pattern expanded from the unbound end. https://github.com/relatedb/relate/issues/1339
 - #1343 (filed 2026-12-07): MCP read_cypher refuses read-only CALL { } subqueries; a --read-only server cannot run them. https://github.com/relatedb/relate/issues/1343 (repro: repro_mcp_call_subquery.py)
+- #1343 follow-up comment (2026-12-07): reframed as a design question; text in COMMENT-1343.md
