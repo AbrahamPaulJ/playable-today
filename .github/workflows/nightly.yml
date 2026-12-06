@@ -1,0 +1,32 @@
+# The live part: every night, re-read the Game Pass catalogue. Games that joined get an OFFERS edge dated today;
+# games that left get their edge closed (`until` = today), so the graph keeps the history. Then redeploy the page.
+name: nightly
+on:
+  schedule: [{cron: "17 9 * * *"}]   # 09:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gamepass:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -e ".[harvest,dev]"
+      - name: Refresh Game Pass (joins and leaves, dated)
+        run: python src/playable/harvest/xbox.py --gamepass-only | tee gamepass-diff.txt
+      - name: Rebuild and test
+        run: python -m playable.build --out nightly.rl && python -m pytest -q tests
+      - name: Commit the dated changes
+        run: |
+          if git diff --quiet -- data/sources/xbox; then echo "no catalogue change"; exit 0; fi
+          git config user.name "playable-today nightly"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/sources/xbox
+          git commit -m "Game Pass catalogue $(date -u +%F)" -m "$(tail -n 20 gamepass-diff.txt)"
+          git push
+  pages:
+    needs: gamepass
+    uses: ./.github/workflows/pages.yml
+    permissions: {contents: read, pages: write, id-token: write}
