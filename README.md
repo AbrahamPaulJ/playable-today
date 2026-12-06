@@ -76,7 +76,8 @@ The relationships that matter:
   [relatedb/relate#1339](https://github.com/relatedb/relate/issues/1339) (a quantified pattern bound at its right end
   is expanded from the left: 250–1000× slower, linear in graph size) and
   [relatedb/relate#1343](https://github.com/relatedb/relate/issues/1343) (MCP `read_cypher` refuses read-only
-  `CALL { }` subqueries). Minimal repros are in [`docs/upstream/`](docs/upstream/).
+  `CALL { }` subqueries, so a `--read-only` server cannot run them; deliberate in the planner, so we raised it as a
+  design question with the narrow case that could be allowed). Minimal repros are in [`docs/upstream/`](docs/upstream/).
 
 ## Setup and run
 
