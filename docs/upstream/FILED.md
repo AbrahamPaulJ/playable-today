@@ -1,0 +1,1 @@
+- #1339 (filed 2026-12-07): quantified pattern expanded from the unbound end. https://github.com/relatedb/relate/issues/1339
