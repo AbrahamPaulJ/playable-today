@@ -151,8 +151,10 @@ On the whole-game sheets (Historical games + PlayStation 2, 1,200 games that map
 
 - The walk finds 33 more of the available games at the same precision. Across all six sheets, of the available
   games only a hop finds, 56 come through a subscription tier, 27 through a compilation and 4 through a remaster.
-- **26 games the survey marked unavailable on these sheets have come back since** (Metal Gear through the Master
-  Collection, Mario Clash through Nintendo Classics, ...): the same query, run as of today.
+- **Games come back:** the same query run as of today finds 26 games the survey marked unavailable on these sheets.
+  We checked each by hand ([`eval/came-back-check.md`](eval/came-back-check.md)): **20 confirmed** (Metal Gear
+  through the Master Collection, Mario Clash through Nintendo Classics, ...), 2 were in fact already available in
+  2023, 3 have no arrival date we can prove, and 1 was our matching error (now fixed).
 - Remakes never count: the walk follows only same-game links, on both dates.
 - Disagreements are listed in `eval/results.json`, not hidden. On the Game Boy, Game Boy Color, Game Boy Advance and
   Commodore 64 sheets precision is low (23–62%): those sheets ask about one platform's version, and Wikidata keeps

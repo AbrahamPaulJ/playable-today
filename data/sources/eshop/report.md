@@ -195,3 +195,7 @@ in the checklist.
   each failure seen, but the remaining risk is the same kind: a store name far from the Wikidata title (regional names,
   series prefixes not in the list). A fair estimate for `not_listed.csv` is 5 to 15% wrong; treat a "not listed" as
   "not found under this name" rather than proof.
+
+## Hand corrections
+
+- Removed `Q3362873@switch` (Paper Airplane Chase -> "Paper Plane", an unrelated 2025 Pix Arts game matched on the European title). Found by the came-back hand check (eval/came-back-check.md), Dec 7.
