@@ -1,0 +1,81 @@
+[
+ {
+  "name": "Sunshine, Switch 1, Dec 2020 (in 3D All-Stars)",
+  "work": "Q639955",
+  "owned": [
+   "switch",
+   "nso-expansion"
+  ],
+  "asof": "2020-12-01",
+  "expect": [
+   "buy | Super Mario 3D All-Stars | Nintendo Switch"
+  ]
+ },
+ {
+  "name": "Sunshine, Switch 1, Jan 2022 (delisted)",
+  "work": "Q639955",
+  "owned": [
+   "switch",
+   "nso-expansion"
+  ],
+  "asof": "2022-01-01",
+  "expect": []
+ },
+ {
+  "name": "Sunshine, Switch 2 + Expansion, today",
+  "work": "Q639955",
+  "owned": [
+   "switch2",
+   "nso-expansion"
+  ],
+  "asof": "2026-12-07",
+  "expect": [
+   "subscription | Super Mario Sunshine | Nintendo Switch 2"
+  ]
+ },
+ {
+  "name": "F-Zero GX, Switch 1 + Expansion",
+  "work": "Q1940315",
+  "owned": [
+   "switch",
+   "nso-expansion"
+  ],
+  "asof": "2026-12-07",
+  "expect": []
+ },
+ {
+  "name": "F-Zero GX, Switch 2 + Expansion",
+  "work": "Q1940315",
+  "owned": [
+   "switch2",
+   "nso-expansion"
+  ],
+  "asof": "2026-12-07",
+  "expect": [
+   "subscription | F-Zero GX | Nintendo Switch 2"
+  ]
+ },
+ {
+  "name": "Jak and Daxter, PS5",
+  "work": "Q1784103",
+  "owned": [
+   "ps5"
+  ],
+  "asof": "2026-12-07",
+  "expect": [
+   "buy | Jak and Daxter: The Precursor Legacy (PS2 Classic, PS4/PS5) | PlayStation 5"
+  ]
+ },
+ {
+  "name": "Demon's Souls, PS5 + Premium",
+  "work": "Q1153708",
+  "owned": [
+   "ps5",
+   "psplus-premium"
+  ],
+  "asof": "2026-12-07",
+  "expect": [
+   "subscription | Demon's Souls (PS3, PS Plus Premium cloud streaming) | PlayStation 5"
+  ]
+ }
+]

@@ -7,3 +7,4 @@ web/dist/
 *.rl.lock
 .env
 *.egg-info/
+web/public/graph.json
