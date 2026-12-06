@@ -1,0 +1,140 @@
+"""playable: every legal way to play an old game on what you own.
+
+    playable "Super Mario Sunshine" --own switch2,nso-expansion
+    playable "Super Mario Sunshine" --own switch --asof 2020-12-01
+    playable "Turtles in Time" --own ps5 --json
+    playable ids                                   # the platform, service and store ids you can pass to --own
+
+When nothing you own works, it tries each single purchase (a console or a subscription) and says which ones would.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+
+import relate
+import yaml
+
+ROOT = Path(__file__).resolve().parents[2]
+STORE = ROOT / "data" / "playable.rl"
+QUERIES = ROOT / "queries"
+CURATED = ROOT / "data" / "curated"
+
+FIND = """MATCH (w:Work) SEARCH w IN (FULLTEXT INDEX work_title FOR $q LIMIT 8) SCORE AS s
+RETURN w.key AS key, w.title AS title, w.year AS year, s ORDER BY s DESC"""
+
+
+def ids() -> tuple[dict, dict]:
+    p = yaml.safe_load((CURATED / "platforms.yaml").read_text(encoding="utf-8"))["platforms"]
+    s = yaml.safe_load((CURATED / "services.yaml").read_text(encoding="utf-8"))
+    return p, s["services"]
+
+
+def find(conn, text: str) -> list[dict]:
+    exact = conn.execute("MATCH (w:Work) WHERE toLower(w.title) = toLower($t) RETURN w.key AS key, w.title AS title, "
+                         "w.year AS year, 1.0 AS s", {"t": text}).fetchall()
+    if exact:
+        return exact
+    terms = " ".join(f"{t}~" if len(t) > 4 else t for t in text.replace(":", " ").split())
+    return conn.execute(FIND, {"q": terms}).fetchall()
+
+
+def routes(conn, work: str, owned: list[str], asof: dt.date) -> list[dict]:
+    q = (QUERIES / "routes.cypher").read_text(encoding="utf-8")
+    return conn.execute(q, {"work": work, "owned": owned, "asof": asof}).fetchall()
+
+
+def unlocks(conn, work: str, owned: list[str], asof: dt.date) -> list[tuple[str, int]]:
+    """Each single purchase (a current platform or a service) that would open at least one route."""
+    plats, svcs = ids()
+    buyable = [k for k, v in svcs.items() if not v.get("included_in")]  # sub-catalogues come with a tier
+    candidates = [k for k, v in plats.items() if v.get("current")] + buyable
+    out = []
+    for c in candidates:
+        if c in owned:
+            continue
+        n = len(routes(conn, work, owned + [c], asof))
+        if n:
+            out.append((c, n))
+    if not out:  # nothing single works: try a console plus a subscription together
+        for pl in (k for k, v in plats.items() if v.get("current") and k not in owned):
+            for sv in (k for k in buyable if k not in owned):
+                n = len(routes(conn, work, owned + [pl, sv], asof))
+                if n:
+                    out.append((f"{pl}+{sv}", n))
+    return sorted(out, key=lambda x: -x[1])
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="playable", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("game", help="a game title (fuzzy), a Wikidata QID, or 'ids'")
+    ap.add_argument("--own", default="", help="comma-separated platform and service ids (see: playable ids)")
+    ap.add_argument("--asof", default=None, help="YYYY-MM-DD; default today")
+    ap.add_argument("--store", type=Path, default=STORE)
+    ap.add_argument("--json", action="store_true", help="machine-readable output")
+    a = ap.parse_args(argv)
+
+    plats, svcs = ids()
+    if a.game == "ids":
+        print("platforms:", ", ".join(plats))
+        print("services: ", ", ".join(svcs))
+        return 0
+    owned = [x.strip() for x in a.own.split(",") if x.strip()]
+    unknown = [x for x in owned if x not in plats and x not in svcs]
+    if unknown:
+        print(f"unknown id(s): {', '.join(unknown)} (run: playable ids)", file=sys.stderr)
+        return 2
+    asof = dt.date.fromisoformat(a.asof) if a.asof else dt.date.today()
+    if not a.store.exists():
+        print(f"no store at {a.store}; build it with: python -m playable.build", file=sys.stderr)
+        return 2
+
+    conn = relate.connect(str(a.store))
+    if a.game.startswith("Q") and a.game[1:].isdigit():
+        hits = conn.execute("MATCH (w:Work {key: $k}) RETURN w.key AS key, w.title AS title, w.year AS year",
+                            {"k": a.game}).fetchall()
+    else:
+        hits = find(conn, a.game)
+    if not hits:
+        print(f"no game matching {a.game!r}", file=sys.stderr)
+        return 1
+    game = hits[0]
+    rows = routes(conn, game["key"], owned, asof)
+    extra = [] if rows else unlocks(conn, game["key"], owned, asof)
+
+    if a.json:
+        print(json.dumps({"game": game, "owned": owned, "asof": asof.isoformat(), "routes": rows,
+                          "would_unlock": [{"buy": k, "routes": n} for k, n in extra],
+                          "other_matches": hits[1:4]}, default=str, indent=2))
+        return 0
+
+    names = {**{k: v["name"] for k, v in plats.items()}, **{k: v["name"] for k, v in svcs.items()}}
+    year = f" ({game['year']})" if game.get("year") else ""
+    print(f"{game['title']}{year}  [{game['key']}]")
+    print(f"you own: {', '.join(names[o] for o in owned) or 'nothing listed'}   as of {asof}")
+    if len(hits) > 1:
+        print("  (also matched: " + "; ".join(h["title"] for h in hits[1:4]) + ")")
+    print()
+    if not rows:
+        print("No legal route on what you own.")
+        if extra:
+            print("Purchases that would open a route:")
+            for k, n in extra[:6]:
+                label = " + ".join(names.get(x, x) for x in k.split("+"))
+                print(f"  + {label}  ({n} route{'s' if n > 1 else ''})")
+        return 0
+    for i, r in enumerate(rows, 1):
+        print(f"{i}. {r['how']}: {r['via']}  on {r['device']}")
+        chain = " -> ".join(r["chain"])
+        kinds = ", ".join(k for k in r["chain_kinds"] if k)
+        step = "included in" if r["in_compilation"] else "released as"
+        print(f"     {chain}{f' ({kinds})' if kinds else ''} -> {step} {r['release']}")
+        print("     sources: " + " | ".join(str(s) for s in r["sources"] if s))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
