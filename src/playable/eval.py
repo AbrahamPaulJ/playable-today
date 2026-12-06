@@ -82,9 +82,9 @@ def evaluate(store: Path, labels_csv: Path) -> dict:
             skipped["forthcoming at the survey date"] += 1
             continue
         routes_then = [x for x in c.execute(q, {"work": w, "owned": then, "asof": SURVEY_DATE}).fetchall()
-                       if x["how"] != "your copy (backward compatible)" and "remake" not in (x.get("chain_kinds") or [])]
+                       if not x["how"].startswith("your copy")]
         routes_now = [x for x in c.execute(q, {"work": w, "owned": now, "asof": TODAY}).fetchall()
-                      if x["how"] != "your copy (backward compatible)"]
+                      if not x["how"].startswith("your copy")]
         kinds_then = sorted({classify(x) for x in routes_then})
         checked_then = [k for k in kinds_then if not k.startswith("unchecked")]
         # A store listing found delisted on the day we checked, with no delisting date: it may or may not have been

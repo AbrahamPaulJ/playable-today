@@ -24,7 +24,7 @@ from pathlib import Path
 
 import relate
 
-from playable.cli import STORE, find, ids, routes, unlocks
+from playable.cli import STORE, find, ids, related, routes, unlocks
 
 PROTOCOL = "2025-06-18"
 OWN = {"type": "array", "items": {"type": "string"},
@@ -90,7 +90,8 @@ class Server:
         if name == "ways_to_play":
             game, own, asof = self.args(a)
             rows = routes(self.conn, game["key"], own, asof)
-            return {"game": game, "own": own, "asof": asof.isoformat(), "routes": rows}
+            return {"game": game, "own": own, "asof": asof.isoformat(), "routes": rows,
+                    "related_not_same_game": related(self.conn, game["key"])}
         if name == "what_to_buy":
             game, own, asof = self.args(a)
             return {"game": game, "own": own, "asof": asof.isoformat(),

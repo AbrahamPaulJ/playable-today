@@ -11,7 +11,9 @@ import argparse
 import csv
 import datetime as dt
 import sys
+import re
 import shutil
+import unicodedata
 import time
 from collections import defaultdict
 from pathlib import Path
@@ -49,6 +51,33 @@ def date(s: str | None):
 def run(conn, query: str, rows: list[dict]) -> None:
     for i in range(0, len(rows), BATCH):
         conn.execute(query, {"rows": rows[i:i + BATCH]}).fetchall()
+
+
+EDITION = re.compile(r"\b(hd|remaster(ed)?|definitive|deluxe|anniversary|special edition|enhanced|complete|"
+                     r"director'?s cut|reloaded|redux|edition|classic|collection)\b")
+
+
+def _norm_title(t: str) -> str:
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+    return " ".join(re.sub(r"[^a-z0-9']+", " ", t).split())
+
+
+def same_game(kind: str, new: dict, old: dict) -> bool:
+    """Is the derived work a way to play the original itself, or a different game?
+
+    Compilations, remasters and ports are the same game. Wikidata's "remake" and "based on" (derivative) links mix
+    true remakes, sequels and spin-offs with plain re-releases, so those count only when the new title is the old
+    one plus an edition word ("Halo: Combat Evolved Anniversary", "... Special Edition", "... HD"), or the very same
+    title in the same year (a duplicate item). Everything else is shown as related, never as a route.
+    """
+    if kind in ("compilation", "remaster", "port"):
+        return True
+    a, b = _norm_title(new.get("title", "")), _norm_title(old.get("title", ""))
+    if not a or not b:
+        return False
+    if a == b:
+        return bool(new.get("year")) and new.get("year") == old.get("year")
+    return a.startswith(b + " ") and bool(EDITION.search(a[len(b):]))
 
 
 def build(out: Path, sources: Path = SOURCES) -> dict:
@@ -162,9 +191,11 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
     run(conn, """UNWIND $rows AS r MATCH (a:Release {key: r.release}), (b:Work {key: r.work})
                  CREATE (a)-[:RELEASE_OF {via: r.via, source: r.source}]->(b)""",
         dedupe(release_of, ("release", "work", "via")))
+    dr = dedupe([r for r in derived if r["work"] != r["from_work"]], ("work", "from_work"))
+    for r in dr:
+        r["same"] = same_game(r["kind"], works.get(r["work"], {}), works.get(r["from_work"], {}))
     run(conn, """UNWIND $rows AS r MATCH (a:Work {key: r.work}), (b:Work {key: r.from_work})
-                 CREATE (a)-[:DERIVED_FROM {kind: r.kind, source: r.source}]->(b)""",
-        dedupe([r for r in derived if r["work"] != r["from_work"]], ("work", "from_work")))
+                 CREATE (a)-[:DERIVED_FROM {kind: r.kind, same: r.same, source: r.source}]->(b)""", dr)
     plat_ids = set(platforms["platforms"])
     bad = defaultdict(int)
     ro = []

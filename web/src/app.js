@@ -325,7 +325,7 @@ function node(cls, k, v, src, tag) {
   return h('li', { class: 'hop' }, h('div', { class: `node ${cls}` },
     h('span', { class: 'k' }, k), h('span', { class: 'v' }, v, tag ? h('span', { class: 'tag' }, ` · ${tag}`) : null), sourceLink(src)));
 }
-const KIND = { remake: 'Remake', remaster: 'Remaster', port: 'Port', compilation: 'Included in', derivative: 'Based on it' };
+const KIND = { remake: 'Edition', remaster: 'Remaster', port: 'Port', compilation: 'Included in', derivative: 'Edition' };
 function routeCard(r) {
   const k = r.chain.length - 1;
   const S = r.sources;

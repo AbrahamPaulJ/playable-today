@@ -77,7 +77,6 @@
   ],
   "asof": "2026-12-07",
   "expect": [
-   "buy | Demon's Souls | PlayStation 5",
    "subscription | Demon's Souls (PS3, PS Plus Premium cloud streaming) | PlayStation 5"
   ]
  },
@@ -89,7 +88,6 @@
   ],
   "asof": "2026-12-07",
   "expect": [
-   "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection | PlayStation 5",
    "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection | PlayStation 5"
   ]
  },
@@ -101,7 +99,6 @@
   ],
   "asof": "2026-12-07",
   "expect": [
-   "buy (listing not checked) | Metal Gear Solid Delta: Snake Eater | PlayStation 5",
    "buy | Metal Gear Solid: Master Collection Vol. 1 | PlayStation 5"
   ]
  },
@@ -114,13 +111,8 @@
   ],
   "asof": "2026-12-07",
   "expect": [
-   "buy (listing not checked) | Halo: Combat Evolved | Xbox Series X/S",
-   "buy (listing not checked) | Halo: Combat Evolved | Xbox Series X/S",
-   "buy | Halo: Campaign Evolved - Standard Edition | Xbox Series X/S",
-   "buy | Halo: Campaign Evolved | Xbox Series X/S",
    "buy | Halo: The Master Chief Collection | Xbox Series X/S",
    "buy | Halo: The Master Chief Collection | Xbox Series X/S",
-   "subscription | Halo: Campaign Evolved - Standard Edition | Xbox Series X/S",
    "subscription | Halo: The Master Chief Collection | Xbox Series X/S",
    "your copy (backward compatible) | Halo: Combat Evolved Anniversary | Xbox Series X/S"
   ]

@@ -193,7 +193,7 @@ function search(text, log) {
 }
 
 // One route per (how, where, device, release), keeping the shortest chain; checked routes first (as the CLI does).
-const ORDER = { subscription: 0, buy: 1, 'your copy (backward compatible)': 2, 'buy (listing not checked)': 3 };
+const ORDER = { subscription: 0, buy: 1, 'your copy (backward compatible)': 2, 'your copy (on its own console)': 2, 'buy (listing not checked)': 3 };
 function routes(work, owned, asof, log, label = 'routes.cypher') {
   const best = new Map();
   for (const r of q(ROUTES, { work, owned, asof }, log, label)) {

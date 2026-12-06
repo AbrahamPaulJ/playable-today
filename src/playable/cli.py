@@ -97,7 +97,8 @@ def find(conn, text: str) -> list[dict]:
     return out[:8]
 
 
-ORDER = {"subscription": 0, "buy": 1, "your copy (backward compatible)": 2, "buy (listing not checked)": 3}
+ORDER = {"subscription": 0, "buy": 1, "your copy (backward compatible)": 2, "your copy (on its own console)": 2,
+         "buy (listing not checked)": 3}
 
 
 def routes(conn, work: str, owned: list[str], asof: dt.date) -> list[dict]:
@@ -109,6 +110,11 @@ def routes(conn, work: str, owned: list[str], asof: dt.date) -> list[dict]:
         if k not in best or len(r["chain"]) < len(best[k]["chain"]):
             best[k] = r
     return sorted(best.values(), key=lambda r: (ORDER.get(r["how"], 9), len(r["chain"]), r["via"], r["release"]))
+
+
+def related(conn, work: str) -> list[dict]:
+    """Remakes, sequels and games based on this one: not the same game, so never a route (queries/related.cypher)."""
+    return conn.execute((QUERIES / "related.cypher").read_text(encoding="utf-8"), {"work": work}).fetchall()
 
 
 def needs(r: dict, owned: set[str]) -> frozenset[str] | None:
@@ -182,10 +188,11 @@ def main(argv: list[str] | None = None) -> int:
     game = hits[0]
     rows = routes(conn, game["key"], owned, asof)
     extra = [] if rows else unlocks(conn, game["key"], owned, asof)
+    rel = related(conn, game["key"])
 
     if a.json:
         print(json.dumps({"game": game, "owned": owned, "asof": asof.isoformat(), "routes": rows,
-                          "would_unlock": [{"buy": k, "routes": n} for k, n in extra],
+                          "would_unlock": [{"buy": k, "routes": n} for k, n in extra], "related": rel,
                           "other_matches": hits[1:4]}, default=str, indent=2))
         return 0
 
@@ -200,6 +207,7 @@ def main(argv: list[str] | None = None) -> int:
     print()
     if not rows:
         print("No legal route on what you own.")
+        print_related(rel)
         if extra:
             print("Purchases that would open a route:")
             for k, n in extra[:6]:
@@ -210,7 +218,14 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{i}. {r['how']}: {r['via']}  on {r['device']}")
         print(f"     {describe_chain(r)}")
         print("     sources: " + " | ".join(str(s) for s in r["sources"] if s))
+    print_related(rel)
     return 0
+
+
+def print_related(rel: list[dict]) -> None:
+    if rel:
+        print("Not the same game, but related: " + "; ".join(
+            f"{x['title']} ({x['kind']}{', ' + str(x['year']) if x.get('year') else ''})" for x in rel[:5]))
 
 
 def describe_chain(r: dict) -> str:
