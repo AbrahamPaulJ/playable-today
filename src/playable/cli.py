@@ -42,9 +42,18 @@ def find(conn, text: str) -> list[dict]:
     return conn.execute(FIND, {"q": terms}).fetchall()
 
 
+ORDER = {"subscription": 0, "buy": 1, "your copy (backward compatible)": 2, "buy (listing not checked)": 3}
+
+
 def routes(conn, work: str, owned: list[str], asof: dt.date) -> list[dict]:
+    """Every route, one per (how, where, device, release), keeping the shortest chain; checked routes first."""
     q = (QUERIES / "routes.cypher").read_text(encoding="utf-8")
-    return conn.execute(q, {"work": work, "owned": owned, "asof": asof}).fetchall()
+    best: dict[tuple, dict] = {}
+    for r in conn.execute(q, {"work": work, "owned": owned, "asof": asof}).fetchall():
+        k = (r["how"], r["via"], r["device"], r["release"])
+        if k not in best or len(r["chain"]) < len(best[k]["chain"]):
+            best[k] = r
+    return sorted(best.values(), key=lambda r: (ORDER.get(r["how"], 9), len(r["chain"]), r["via"], r["release"]))
 
 
 def unlocks(conn, work: str, owned: list[str], asof: dt.date) -> list[tuple[str, int]]:

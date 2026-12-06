@@ -114,8 +114,16 @@ function search(text, log) {
   return out.slice(0, 8);
 }
 
+// One route per (how, where, device, release), keeping the shortest chain; checked routes first (as the CLI does).
+const ORDER = { subscription: 0, buy: 1, 'your copy (backward compatible)': 2, 'buy (listing not checked)': 3 };
 function routes(work, owned, asof, log, label = 'routes.cypher') {
-  const rows = q(ROUTES, { work, owned, asof }, log, label);
+  const best = new Map();
+  for (const r of q(ROUTES, { work, owned, asof }, log, label)) {
+    const k = [r.how, r.via, r.device, r.release].join('|');
+    if (!best.has(k) || r.chain.length < best.get(k).chain.length) best.set(k, r);
+  }
+  const rows = [...best.values()].sort((a, b) => (ORDER[a.how] ?? 9) - (ORDER[b.how] ?? 9)
+    || a.chain.length - b.chain.length || a.via.localeCompare(b.via) || a.release.localeCompare(b.release));
   for (const r of rows) r.streaming = streamKeys.has(`${r.release}|${r.release_kind}`);
   return rows;
 }

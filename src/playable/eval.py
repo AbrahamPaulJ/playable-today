@@ -39,18 +39,26 @@ def owner(asof: str) -> list[str]:
     return hw + list(svcs)
 
 
+UNCHECKED = "buy (listing not checked)"
+# Sheets whose games are whole works, like Wikidata items. The platform sheets (Game Boy, GBC, GBA, C64) ask about one
+# platform's version, which Wikidata folds into the same item as every other version.
+CORE_SHEETS = ("Historical games", "PlayStation 2")
+
+
 def classify(r: dict) -> str:
     """The kind of hop that made this route possible."""
     kinds = [k for k in (r.get("chain_kinds") or []) if k]
     if r["how"] == "subscription":
-        return "subscription"
-    if r["in_compilation"]:
-        return "compilation"
-    if kinds:
-        return "derived:" + kinds[-1]
-    if (r.get("release_kind") or "") == "emulated":
-        return "emulated re-release"
-    return "direct"
+        base = "subscription"
+    elif "compilation" in kinds:
+        base = "compilation"
+    elif kinds:
+        base = "derived:" + kinds[-1]
+    elif (r.get("release_kind") or "") == "emulated":
+        base = "emulated re-release"
+    else:
+        base = "direct"
+    return f"unchecked {base}" if r["how"] == UNCHECKED else base
 
 
 def evaluate(store: Path, labels_csv: Path) -> dict:
@@ -78,10 +86,17 @@ def evaluate(store: Path, labels_csv: Path) -> dict:
         routes_now = [x for x in c.execute(q, {"work": w, "owned": now, "asof": TODAY}).fetchall()
                       if x["how"] != "your copy (backward compatible)"]
         kinds_then = sorted({classify(x) for x in routes_then})
+        checked_then = [k for k in kinds_then if not k.startswith("unchecked")]
+        # A store listing found delisted on the day we checked, with no delisting date: it may or may not have been
+        # on sale on the survey date. Routes that rest only on such listings are "undated".
+        dated_then = [x for x in routes_then if x["how"] != UNCHECKED
+                      and not any("(delisted:" in str(s_) for s_ in x["sources"])]
         per.append({
             "sheet": r["sheet"], "title": r["title"], "work": w, "label": lab,
-            "direct": "direct" in kinds_then, "graph": bool(routes_then), "kinds": kinds_then,
-            "now": sorted({classify(x) for x in routes_now}),
+            "direct": "direct" in kinds_then, "graph": bool(checked_then), "graph_all": bool(kinds_then),
+            "graph_dated": bool(dated_then),
+            "kinds": kinds_then,
+            "now": sorted({classify(x) for x in routes_now if not classify(x).startswith("unchecked")}),
         })
     c.close()
 
@@ -95,15 +110,19 @@ def evaluate(store: Path, labels_csv: Path) -> dict:
         return {"tp": tp, "fp": fp, "fn": fn, "tn": tn, "precision": prec, "recall": rec}
 
     sheets = sorted({p["sheet"] for p in per})
+    core = [p for p in per if p["sheet"] in CORE_SHEETS]
     result = {
         "survey_date": SURVEY_DATE, "today": TODAY, "labelled_rows": len(rows), "evaluated": len(per),
         "skipped": dict(skipped),
-        "overall": {"direct": score("direct", per), "graph": score("graph", per)},
+        "overall": {"direct": score("direct", per), "graph": score("graph", per), "graph_all": score("graph_all", per),
+                    "graph_dated": score("graph_dated", per)},
+        "core": {"n": len(core), "direct": score("direct", core), "graph": score("graph", core),
+                 "graph_all": score("graph_all", core), "graph_dated": score("graph_dated", core)},
         "by_sheet": {s: {"n": sum(1 for p in per if p["sheet"] == s),
                          "direct": score("direct", [p for p in per if p["sheet"] == s]),
                          "graph": score("graph", [p for p in per if p["sheet"] == s])} for s in sheets},
         "found_only_by_a_hop": Counter(k for p in per if p["graph"] and not p["direct"] and p["label"] == "Y"
-                                       for k in p["kinds"] if k != "direct"),
+                                       for k in p["kinds"] if k != "direct" and not k.startswith("unchecked")),
         "came_back_since_survey": [{"title": p["title"], "work": p["work"], "sheet": p["sheet"], "via": p["now"]}
                                    for p in per if p["label"] == "N" and p["now"] and not p["graph"]],
         "graph_says_yes_survey_says_no": [{"title": p["title"], "work": p["work"], "via": p["kinds"]}
@@ -117,37 +136,47 @@ def evaluate(store: Path, labels_csv: Path) -> dict:
 def report(res: dict) -> str:
     def pct(x):
         return "n/a" if x is None else f"{100 * x:.0f}%"
-    o = res["overall"]
+
+    def row(label, m):
+        return (f"| {label} | {pct(m['recall'])} | {pct(m['precision'])} | {m['tp']} | {m['fp']} | {m['fn']} | {m['tn']} |")
+
+    def table(block):
+        return ["| Answer | Recall (survey Y found) | Precision | TP | FP | FN | TN |", "|---|---|---|---|---|---|---|",
+                row("Direct lookup (the game sold as itself)", block["direct"]),
+                row("**Graph walk** (checked routes, remakes excluded)", block["graph"]),
+                row("Graph walk, without listings delisted at an unknown date", block["graph_dated"]),
+                row("Graph walk + console listings not checked", block["graph_all"])]
+
+    c, o = res["core"], res["overall"]
     lines = [
-        "# Evaluation against the VGHF / SPN survey",
-        "",
-        f"Survey labels are as of **{res['survey_date']}**. {res['evaluated']} of {res['labelled_rows']} labelled games map to a",
-        "Wikidata item in our graph and are evaluated. The owner owns every then-current console and every subscription tier.",
-        "",
-        "| Answer | Recall (survey Y found) | Precision | TP | FP | FN | TN |",
-        "|---|---|---|---|---|---|---|",
-        f"| Direct lookup (the game sold as itself) | {pct(o['direct']['recall'])} | {pct(o['direct']['precision'])} | "
-        f"{o['direct']['tp']} | {o['direct']['fp']} | {o['direct']['fn']} | {o['direct']['tn']} |",
-        f"| Graph walk (all routes, remakes excluded) | {pct(o['graph']['recall'])} | {pct(o['graph']['precision'])} | "
-        f"{o['graph']['tp']} | {o['graph']['fp']} | {o['graph']['fn']} | {o['graph']['tn']} |",
-        "",
-        "## Survey-available games found only through a hop",
-        "",
+        "# Evaluation against the VGHF / SPN survey", "",
+        f"Survey labels are as of **{res['survey_date']}**; we replay the graph as of that date for an owner of every",
+        "then-current console and every subscription tier, and ask: is there any legal way to get this game?",
+        f"{res['evaluated']} of {res['labelled_rows']} labelled games map to a Wikidata item in our graph and are evaluated.", "",
+        f"## Headline: whole-game sheets (Historical games + PlayStation 2, n = {c['n']})", "",
+        *table(c), "",
+        "## All sheets", "", *table(o), "",
+        "## Survey-available games found only through a hop", "",
     ]
     for k, n in sorted(res["found_only_by_a_hop"].items(), key=lambda x: -x[1]):
         lines.append(f"- {k}: {n}")
     lines += ["", "## By sheet", "", "| Sheet | n | Direct recall | Graph recall | Graph precision |", "|---|---|---|---|---|"]
-    for s, v in res["by_sheet"].items():
-        lines.append(f"| {s} | {v['n']} | {pct(v['direct']['recall'])} | {pct(v['graph']['recall'])} | {pct(v['graph']['precision'])} |")
+    for s_, v in res["by_sheet"].items():
+        lines.append(f"| {s_} | {v['n']} | {pct(v['direct']['recall'])} | {pct(v['graph']['recall'])} | {pct(v['graph']['precision'])} |")
     lines += ["", f"## Came back since the survey ({len(res['came_back_since_survey'])})", ""]
     for x in res["came_back_since_survey"][:40]:
         lines.append(f"- {x['title']} ({x['sheet']}): {', '.join(x['via'])}")
-    lines += ["", f"## Where the graph disagrees with the survey", "",
+    lines += ["", "## Where the graph disagrees with the survey", "",
               f"- Graph says available, survey says not: {len(res['graph_says_yes_survey_says_no'])} (listed in results.json)",
               f"- Survey says available, graph finds nothing: {len(res['missed'])} (listed in results.json)",
               "", "## Caveats", "",
-              "- Store listings without a known start date are treated as on sale since forever; delistings before 2023 that",
-              "  no source dates are invisible, so the 2023 replay can overstate availability.",
+              "- **Platform sheets measure version conflation.** The Game Boy, Game Boy Color, Game Boy Advance and Commodore 64",
+              "  sheets ask whether *that platform's version* is available. Wikidata keeps one item for every version of a game",
+              "  (Donkey Kong Country on SNES and on GBA are one item), so the SNES original on Nintendo Switch Online counts",
+              "  for the GBA port. That is why their precision is low; the headline uses the whole-game sheets.",
+              "- Store listings without a known start date are treated as on sale since forever; delistings that no source",
+              "  dates are invisible before the day we checked, so the 2023 replay can overstate availability. Steam/GOG",
+              "  listings we found delisted, with no date, are shown with and without.",
               "- Games whose MobyGames ID has no Wikidata item, or whose item is not in the graph, are not evaluated.",
               "- The survey records one route per available game; we only check that some route exists."]
     return "\n".join(lines) + "\n"

@@ -47,6 +47,8 @@ def export(store: Path) -> dict:
                         "r.until AS until, r.source AS source"),
             "SELLS": q("MATCH (a:Store)-[r:SELLS]->(b:Release) RETURN a.id AS a, b.key AS b, r.from AS from, "
                        "r.until AS until, r.source AS source"),
+            "SHOP_FOR": q("MATCH (a:Store)-[:SHOP_FOR]->(b:Platform) RETURN a.id AS a, b.id AS b"),
+            "NOT_LISTED": q("MATCH (a:Store)-[r:NOT_LISTED]->(b:Release) RETURN a.id AS a, b.key AS b, r.checked AS checked"),
         },
     }
     c.close()

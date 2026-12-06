@@ -1,0 +1,2480 @@
+{
+ "survey_date": "2023-04-15",
+ "today": "2026-12-07",
+ "labelled_rows": 4173,
+ "evaluated": 2764,
+ "skipped": {
+  "forthcoming at the survey date": 12,
+  "wrong Wikidata match (date)": 4
+ },
+ "overall": {
+  "direct": {
+   "tp": 140,
+   "fp": 70,
+   "fn": 185,
+   "tn": 2369,
+   "precision": 0.6666666666666666,
+   "recall": 0.4307692307692308
+  },
+  "graph": {
+   "tp": 233,
+   "fp": 125,
+   "fn": 92,
+   "tn": 2314,
+   "precision": 0.6508379888268156,
+   "recall": 0.7169230769230769
+  },
+  "graph_all": {
+   "tp": 256,
+   "fp": 166,
+   "fn": 69,
+   "tn": 2273,
+   "precision": 0.6066350710900474,
+   "recall": 0.7876923076923077
+  }
+ },
+ "by_sheet": {
+  "Commodore 64": {
+   "n": 227,
+   "direct": {
+    "tp": 3,
+    "fp": 9,
+    "fn": 11,
+    "tn": 204,
+    "precision": 0.25,
+    "recall": 0.21428571428571427
+   },
+   "graph": {
+    "tp": 8,
+    "fp": 15,
+    "fn": 6,
+    "tn": 198,
+    "precision": 0.34782608695652173,
+    "recall": 0.5714285714285714
+   }
+  },
+  "Game Boy": {
+   "n": 399,
+   "direct": {
+    "tp": 3,
+    "fp": 18,
+    "fn": 19,
+    "tn": 359,
+    "precision": 0.14285714285714285,
+    "recall": 0.13636363636363635
+   },
+   "graph": {
+    "tp": 16,
+    "fp": 42,
+    "fn": 6,
+    "tn": 335,
+    "precision": 0.27586206896551724,
+    "recall": 0.7272727272727273
+   }
+  },
+  "Game Boy Advance": {
+   "n": 623,
+   "direct": {
+    "tp": 10,
+    "fp": 13,
+    "fn": 45,
+    "tn": 555,
+    "precision": 0.43478260869565216,
+    "recall": 0.18181818181818182
+   },
+   "graph": {
+    "tp": 41,
+    "fp": 26,
+    "fn": 14,
+    "tn": 542,
+    "precision": 0.6119402985074627,
+    "recall": 0.7454545454545455
+   }
+  },
+  "Game Boy Color": {
+   "n": 315,
+   "direct": {
+    "tp": 2,
+    "fp": 12,
+    "fn": 8,
+    "tn": 293,
+    "precision": 0.14285714285714285,
+    "recall": 0.2
+   },
+   "graph": {
+    "tp": 6,
+    "fp": 18,
+    "fn": 4,
+    "tn": 287,
+    "precision": 0.25,
+    "recall": 0.6
+   }
+  },
+  "Historical games": {
+   "n": 834,
+   "direct": {
+    "tp": 97,
+    "fp": 11,
+    "fn": 81,
+    "tn": 645,
+    "precision": 0.8981481481481481,
+    "recall": 0.5449438202247191
+   },
+   "graph": {
+    "tp": 127,
+    "fp": 16,
+    "fn": 51,
+    "tn": 640,
+    "precision": 0.8881118881118881,
+    "recall": 0.7134831460674157
+   }
+  },
+  "PlayStation 2": {
+   "n": 366,
+   "direct": {
+    "tp": 25,
+    "fp": 7,
+    "fn": 21,
+    "tn": 313,
+    "precision": 0.78125,
+    "recall": 0.5434782608695652
+   },
+   "graph": {
+    "tp": 35,
+    "fp": 8,
+    "fn": 11,
+    "tn": 312,
+    "precision": 0.813953488372093,
+    "recall": 0.7608695652173914
+   }
+  }
+ },
+ "found_only_by_a_hop": {
+  "subscription": 62,
+  "compilation": 23,
+  "derived:remaster": 5,
+  "derived:derivative": 2,
+  "emulated re-release": 6
+ },
+ "came_back_since_survey": [
+  {
+   "title": "Mario Clash",
+   "work": "Q2215664",
+   "sheet": "Historical games",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Rally Cross",
+   "work": "Q5294700",
+   "sheet": "Historical games",
+   "via": [
+    "emulated re-release",
+    "subscription"
+   ]
+  },
+  {
+   "title": "Dropship: United Peace Force",
+   "work": "Q5308495",
+   "sheet": "Historical games",
+   "via": [
+    "emulated re-release"
+   ]
+  },
+  {
+   "title": "Whomp 'Em",
+   "work": "Q7997606",
+   "sheet": "Historical games",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Metal Gear",
+   "work": "Q6552947",
+   "sheet": "Historical games",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Command & Conquer: Renegade",
+   "work": "Q838003",
+   "sheet": "Historical games",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Star Wars: The Empire Strikes Back",
+   "work": "Q54329",
+   "sheet": "Historical games",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Fire Fighter",
+   "work": "Q85760969",
+   "sheet": "Historical games",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Wargame Construction Set III: Age of Rifles 1846-1905",
+   "work": "Q7969356",
+   "sheet": "Historical games",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Arthur's Birthday",
+   "work": "Q63225437",
+   "sheet": "Historical games",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Zapper: One Wicked Cricket!",
+   "work": "Q3574828",
+   "sheet": "Historical games",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "SoulCalibur: Broken Destiny",
+   "work": "Q2635263",
+   "sheet": "Historical games",
+   "via": [
+    "emulated re-release",
+    "subscription"
+   ]
+  },
+  {
+   "title": "Batty Builders",
+   "work": "Q134359632",
+   "sheet": "Historical games",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Army Moves",
+   "work": "Q55611",
+   "sheet": "Historical games",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Las Vegas Poker & Blackjack",
+   "work": "Q3218250",
+   "sheet": "Historical games",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Revenge of the 'Gator",
+   "work": "Q3608223",
+   "sheet": "Historical games",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Wizardry: Proving Grounds of the Mad Overlord",
+   "work": "Q1886140",
+   "sheet": "Commodore 64",
+   "via": [
+    "derived:remake"
+   ]
+  },
+  {
+   "title": "Defender of the Crown",
+   "work": "Q1182594",
+   "sheet": "Commodore 64",
+   "via": [
+    "derived:remaster"
+   ]
+  },
+  {
+   "title": "Mercs",
+   "work": "Q2527624",
+   "sheet": "Commodore 64",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Medieval Lords: Soldier Kings of Europe",
+   "work": "Q29907226",
+   "sheet": "Commodore 64",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Beamrider",
+   "work": "Q4876224",
+   "sheet": "Commodore 64",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "River Raid",
+   "work": "Q88972",
+   "sheet": "Commodore 64",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Weird Dreams",
+   "work": "Q4018803",
+   "sheet": "Commodore 64",
+   "via": [
+    "direct",
+    "subscription"
+   ]
+  },
+  {
+   "title": "Space Shuttle: A Journey into Space",
+   "work": "Q15726502",
+   "sheet": "Commodore 64",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Butcher Hill",
+   "work": "Q5002449",
+   "sheet": "Commodore 64",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Metal Gear",
+   "work": "Q6552947",
+   "sheet": "Commodore 64",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Alleyway",
+   "work": "Q2601198",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Avenging Spirit",
+   "work": "Q4828099",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Balloon Kid",
+   "work": "Q2881381",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Battletoads / Double Dragon",
+   "work": "Q2532676",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Bionic Commando",
+   "work": "Q4915184",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Captain America and the Avengers",
+   "work": "Q948387",
+   "sheet": "Game Boy",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Castlevania Legends",
+   "work": "Q2454468",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Disney's Toy Story",
+   "work": "Q2414752",
+   "sheet": "Game Boy",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Donkey Kong",
+   "work": "Q2564684",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Donkey Kong Land",
+   "work": "Q2718657",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Donkey Kong Land 2",
+   "work": "Q2733190",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Donkey Kong Land III",
+   "work": "Q2569337",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Golf",
+   "work": "Q2731595",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Gradius: The Interstellar Assault",
+   "work": "Q4390180",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Kid Icarus: Of Myths and Monsters",
+   "work": "Q2565757",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Killer Instinct",
+   "work": "Q973459",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Kirby's Star Stacker",
+   "work": "Q2619421",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Marble Madness",
+   "work": "Q582642",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mario's Picross",
+   "work": "Q1621156",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mega Man II",
+   "work": "Q731612",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mega Man III",
+   "work": "Q2110486",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mega Man IV",
+   "work": "Q605032",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mega Man V",
+   "work": "Q10328213",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mega Man: Dr. Wily's Revenge",
+   "work": "Q2987019",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Metal Masters",
+   "work": "Q6822673",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mole Mania",
+   "work": "Q6141895",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mortal Kombat 3",
+   "work": "Q925253",
+   "sheet": "Game Boy",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Mortal Kombat II",
+   "work": "Q843486",
+   "sheet": "Game Boy",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Mr. Do!",
+   "work": "Q1557589",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Revenge of the 'Gator",
+   "work": "Q3608223",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Road Rash",
+   "work": "Q20712563",
+   "sheet": "Game Boy",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Snow Bros. Nick & Tom",
+   "work": "Q1152295",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Spider-Man / X-Men: Arcade's Revenge",
+   "work": "Q2748343",
+   "sheet": "Game Boy",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Star Wars",
+   "work": "Q54320",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Star Wars: The Empire Strikes Back",
+   "work": "Q54329",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Super Mario Land",
+   "work": "Q647249",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Sword of Hope II",
+   "work": "Q7767760",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "The Rugrats Movie",
+   "work": "Q3235095",
+   "sheet": "Game Boy",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "The Sword of Hope",
+   "work": "Q7767759",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Turrican",
+   "work": "Q1929662",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Wario Land: Super Mario Land 3",
+   "work": "Q1634866",
+   "sheet": "Game Boy",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Blaster Master: Enemy Below",
+   "work": "Q723623",
+   "sheet": "Game Boy Color",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Disney•Pixar Buzz Lightyear of Star Command",
+   "work": "Q5003536",
+   "sheet": "Game Boy Color",
+   "via": [
+    "compilation",
+    "emulated re-release",
+    "subscription"
+   ]
+  },
+  {
+   "title": "Disney•Pixar Toy Story 2",
+   "work": "Q113793937",
+   "sheet": "Game Boy Color",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Disney•Pixar Toy Story Racer",
+   "work": "Q2447854",
+   "sheet": "Game Boy Color",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Dragon Warrior III",
+   "work": "Q81288",
+   "sheet": "Game Boy Color",
+   "via": [
+    "derived:remake"
+   ]
+  },
+  {
+   "title": "Marble Madness",
+   "work": "Q582642",
+   "sheet": "Game Boy Color",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Metal Gear Solid",
+   "work": "Q2600361",
+   "sheet": "Game Boy Color",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Quest for Camelot",
+   "work": "Q7271470",
+   "sheet": "Game Boy Color",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Rugrats in Paris: The Movie",
+   "work": "Q3235100",
+   "sheet": "Game Boy Color",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Rugrats: Time Travelers",
+   "work": "Q18754123",
+   "sheet": "Game Boy Color",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Tetris DX",
+   "work": "Q2745604",
+   "sheet": "Game Boy Color",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "The Rugrats Movie",
+   "work": "Q3235095",
+   "sheet": "Game Boy Color",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Turok 3: Shadow of Oblivion",
+   "work": "Q28452572",
+   "sheet": "Game Boy Color",
+   "via": [
+    "derived:remaster"
+   ]
+  },
+  {
+   "title": "Yars' Revenge",
+   "work": "Q1507926",
+   "sheet": "Game Boy Color",
+   "via": [
+    "derived:remake",
+    "subscription"
+   ]
+  },
+  {
+   "title": "Advance Wars",
+   "work": "Q953229",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Advance Wars 2: Black Hole Rising",
+   "work": "Q2569478",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Backyard Basketball",
+   "work": "Q136808764",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Big Mutha Truckers",
+   "work": "Q4906062",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Bomberman",
+   "work": "Q28464434",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Circle of Blood",
+   "work": "Q2291123",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "derived:remaster"
+   ]
+  },
+  {
+   "title": "Dark Arena",
+   "work": "Q5223138",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Double Dragon",
+   "work": "Q3714563",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "F-Zero: GP Legend",
+   "work": "Q5219604",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Fire Emblem: The Sacred Stones",
+   "work": "Q150169",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Golden Sun: The Lost Age",
+   "work": "Q2342264",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Klonoa: Empire of Dreams",
+   "work": "Q868057",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mario vs. Donkey Kong",
+   "work": "Q1574163",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "direct",
+    "subscription"
+   ]
+  },
+  {
+   "title": "Metal Slug Advance",
+   "work": "Q863600",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Metroid: Zero Mission",
+   "work": "Q2012171",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Monster Rancher Advance",
+   "work": "Q11344719",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Mortal Kombat: Deadly Alliance",
+   "work": "Q775543",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Mortal Kombat: Tournament Edition",
+   "work": "Q2259234",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Mr. Driller 2",
+   "work": "Q3327153",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Ninja Five-O",
+   "work": "Q7038903",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Punch King",
+   "work": "Q52158532",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Rock n' Roll Racing",
+   "work": "Q2140297",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Rugrats: Castle Capers",
+   "work": "Q7378612",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Sigma Star Saga",
+   "work": "Q3483555",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "derived:remaster"
+   ]
+  },
+  {
+   "title": "Star X",
+   "work": "Q3497066",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "The Legend of Zelda: A Link to the Past/Four Swords",
+   "work": "Q1358804",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Turbo Turtle Adventure",
+   "work": "Q135928202",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Pac-Man World",
+   "work": "Q2569791",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "derived:remake"
+   ]
+  },
+  {
+   "title": "Pac-Man World 2",
+   "work": "Q2737135",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "derived:remaster"
+   ]
+  },
+  {
+   "title": "Need for Speed: Most Wanted",
+   "work": "Q220365",
+   "sheet": "PlayStation 2",
+   "via": [
+    "derived:remake"
+   ]
+  },
+  {
+   "title": "SoulCalibur II",
+   "work": "Q2067832",
+   "sheet": "PlayStation 2",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Dokapon Kingdom",
+   "work": "Q3283936",
+   "sheet": "PlayStation 2",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Pac-Man World 2",
+   "work": "Q2737135",
+   "sheet": "PlayStation 2",
+   "via": [
+    "derived:remaster"
+   ]
+  },
+  {
+   "title": "Dynasty Warriors 3",
+   "work": "Q3042081",
+   "sheet": "PlayStation 2",
+   "via": [
+    "derived:remaster"
+   ]
+  },
+  {
+   "title": "SpongeBob SquarePants: Battle for Bikini Bottom",
+   "work": "Q3288573",
+   "sheet": "PlayStation 2",
+   "via": [
+    "derived:remake"
+   ]
+  },
+  {
+   "title": "Ghosthunter",
+   "work": "Q1992543",
+   "sheet": "PlayStation 2",
+   "via": [
+    "emulated re-release",
+    "subscription"
+   ]
+  }
+ ],
+ "graph_says_yes_survey_says_no": [
+  {
+   "title": "The Space Bar",
+   "work": "Q7765627",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Jet-Boot Jack",
+   "work": "Q2254026",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Brothers in Arms: Earned in Blood",
+   "work": "Q865237",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Bone: Out from Boneville",
+   "work": "Q892286",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Marvel Ultimate Alliance 2",
+   "work": "Q2627580",
+   "via": [
+    "direct",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "The Great Escape",
+   "work": "Q7737737",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Disney's Bonkers",
+   "work": "Q16382836",
+   "via": [
+    "compilation",
+    "unchecked compilation"
+   ]
+  },
+  {
+   "title": "Brian Lara International Cricket 2007",
+   "work": "Q4964441",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Overturn",
+   "work": "Q7114062",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Wolfenstein 3D",
+   "work": "Q18940",
+   "via": [
+    "derived:derivative",
+    "direct"
+   ]
+  },
+  {
+   "title": "Republic: The Revolution",
+   "work": "Q936008",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Strider",
+   "work": "Q1780344",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Spanky's Quest",
+   "work": "Q7573503",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "The Chronicles of Narnia: Prince Caspian",
+   "work": "Q2025168",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Ratchet & Clank",
+   "work": "Q170003",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Need for Speed: Shift",
+   "work": "Q4104",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Teenage Mutant Ninja Turtles",
+   "work": "Q1508297",
+   "via": [
+    "compilation",
+    "unchecked compilation"
+   ]
+  },
+  {
+   "title": "King's Bounty",
+   "work": "Q1742178",
+   "via": [
+    "derived:derivative"
+   ]
+  },
+  {
+   "title": "Conflict in Vietnam",
+   "work": "Q29947479",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Death Knights of Krynn",
+   "work": "Q3020724",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Montezuma's Revenge",
+   "work": "Q1946230",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "The Bard's Tale III: Thief of Fate",
+   "work": "Q7715624",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Fast Break",
+   "work": "Q2609804",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Search for the Titanic",
+   "work": "Q85800114",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Zak McKracken and the Alien Mindbenders",
+   "work": "Q144559",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Airborne Ranger",
+   "work": "Q1984503",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Heroes of the Lance",
+   "work": "Q88582",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Wasteland",
+   "work": "Q737653",
+   "via": [
+    "derived:derivative",
+    "direct",
+    "unchecked derived:remaster"
+   ]
+  },
+  {
+   "title": "Battle Chess",
+   "work": "Q810986",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Strider",
+   "work": "Q1780344",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Xevious",
+   "work": "Q1327963",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Asteroids",
+   "work": "Q748890",
+   "via": [
+    "direct",
+    "unchecked derived:derivative"
+   ]
+  },
+  {
+   "title": "Baseball",
+   "work": "Q1041292",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Bubble Bobble",
+   "work": "Q88759",
+   "via": [
+    "subscription",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "Bubble Ghost",
+   "work": "Q2927389",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Centipede",
+   "work": "Q1053648",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Crystal Quest",
+   "work": "Q5191327",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Dig Dug",
+   "work": "Q204105",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Disney's Darkwing Duck",
+   "work": "Q2381494",
+   "via": [
+    "compilation",
+    "unchecked compilation"
+   ]
+  },
+  {
+   "title": "Disney's DuckTales",
+   "work": "Q933328",
+   "via": [
+    "compilation",
+    "derived:remaster",
+    "unchecked compilation"
+   ]
+  },
+  {
+   "title": "Disney's DuckTales 2",
+   "work": "Q2630920",
+   "via": [
+    "compilation",
+    "unchecked compilation"
+   ]
+  },
+  {
+   "title": "Disney's TaleSpin",
+   "work": "Q17177267",
+   "via": [
+    "compilation",
+    "unchecked compilation"
+   ]
+  },
+  {
+   "title": "Double Dragon 3: The Rosetta Stone",
+   "work": "Q1937488",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Dr. Mario",
+   "work": "Q1198580",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Earthworm Jim",
+   "work": "Q727139",
+   "via": [
+    "direct",
+    "subscription"
+   ]
+  },
+  {
+   "title": "Frogger",
+   "work": "Q524267",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Joshua & the Battle of Jericho",
+   "work": "Q3186013",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Maui Mallard in Cold Shadow",
+   "work": "Q2642154",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Mortal Kombat",
+   "work": "Q150294",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Ms. Pac-Man",
+   "work": "Q2141683",
+   "via": [
+    "compilation",
+    "direct"
+   ]
+  },
+  {
+   "title": "Nobunaga's Ambition",
+   "work": "Q10856190",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Pac-Attack",
+   "work": "Q3282001",
+   "via": [
+    "compilation"
+   ]
+  },
+  {
+   "title": "Pinball Dreams",
+   "work": "Q683630",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Prehistorik Man",
+   "work": "Q1093995",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Prince of Persia",
+   "work": "Q4047361",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Prophecy: Viking Child",
+   "work": "Q7929454",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "R-Type",
+   "work": "Q55673",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Samurai Shodown",
+   "work": "Q1209867",
+   "via": [
+    "compilation",
+    "unchecked compilation",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "Side Pocket",
+   "work": "Q2034580",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Spanky's Quest",
+   "work": "Q7573503",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Spiritual Warfare",
+   "work": "Q2405612",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Street Fighter II",
+   "work": "Q1133204",
+   "via": [
+    "compilation",
+    "unchecked compilation",
+    "unchecked derived:derivative"
+   ]
+  },
+  {
+   "title": "Street Racer",
+   "work": "Q2059628",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Super Star Wars: Return of the Jedi",
+   "work": "Q54335",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Tecmo Bowl",
+   "work": "Q3516981",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Tennis",
+   "work": "Q2700588",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Tetris Attack",
+   "work": "Q2316943",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Titus the Fox: To Marrakech and Back",
+   "work": "Q969612",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Tower Toppler",
+   "work": "Q1973612",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Xenon 2: Megablast",
+   "work": "Q1738113",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Yoshi",
+   "work": "Q1194285",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Zool",
+   "work": "Q220174",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Tumble Pop",
+   "work": "Q933967",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Army Men",
+   "work": "Q3623450",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Cannon Fodder",
+   "work": "Q254723",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Carmageddon",
+   "work": "Q379169",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Centipede",
+   "work": "Q1053648",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Crystalis",
+   "work": "Q5191424",
+   "via": [
+    "compilation",
+    "subscription",
+    "unchecked compilation"
+   ]
+  },
+  {
+   "title": "Donkey Kong Country",
+   "work": "Q518987",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Frogger",
+   "work": "Q524267",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Grand Theft Auto 2",
+   "work": "Q94460",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Mortal Kombat 4",
+   "work": "Q925269",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Mr. Driller",
+   "work": "Q3276305",
+   "via": [
+    "emulated re-release",
+    "subscription"
+   ]
+  },
+  {
+   "title": "Prince of Persia",
+   "work": "Q4047361",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Star Wars: Episode I - Racer",
+   "work": "Q55217",
+   "via": [
+    "direct",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "Street Fighter Alpha: Warriors' Dreams",
+   "work": "Q2081133",
+   "via": [
+    "compilation",
+    "unchecked compilation"
+   ]
+  },
+  {
+   "title": "Titus the Fox: To Marrakech and Back",
+   "work": "Q969612",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Toki Tori",
+   "work": "Q914334",
+   "via": [
+    "direct",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "Tom Clancy's Rainbow Six",
+   "work": "Q1068778",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Worms: Armageddon",
+   "work": "Q953922",
+   "via": [
+    "direct",
+    "emulated re-release",
+    "subscription"
+   ]
+  },
+  {
+   "title": "Magical Drop",
+   "work": "Q3276912",
+   "via": [
+    "subscription",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "Bookworm Deluxe",
+   "work": "Q4943317",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Breath of Fire",
+   "work": "Q2532658",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Breath of Fire II",
+   "work": "Q2414743",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Donkey Kong Country",
+   "work": "Q518987",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Donkey Kong Country 2: Diddy's Kong Quest",
+   "work": "Q1072051",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+   "work": "Q1241664",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "Final Fantasy II",
+   "work": "Q911226",
+   "via": [
+    "derived:remaster"
+   ]
+  },
+  {
+   "title": "Final Fantasy III",
+   "work": "Q535940",
+   "via": [
+    "derived:remaster",
+    "direct",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "Final Fantasy V Advance",
+   "work": "Q900305",
+   "via": [
+    "derived:remaster",
+    "direct"
+   ]
+  },
+  {
+   "title": "Ford Racing 3",
+   "work": "Q4895987",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "LEGO Star Wars II: The Original Trilogy",
+   "work": "Q55239",
+   "via": [
+    "derived:derivative"
+   ]
+  },
+  {
+   "title": "LEGO Star Wars: The Video Game",
+   "work": "Q55216",
+   "via": [
+    "derived:derivative"
+   ]
+  },
+  {
+   "title": "Marvel Ultimate Alliance",
+   "work": "Q2337304",
+   "via": [
+    "direct",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "Nancy Drew: Message in a Haunted Mansion",
+   "work": "Q4044070",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Oddworld: Munch's Oddysee",
+   "work": "Q1091127",
+   "via": [
+    "direct",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "Paws & Claws: Pet Vet",
+   "work": "Q3898391",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Prehistorik Man",
+   "work": "Q10353565",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "River City Ransom",
+   "work": "Q1194412",
+   "via": [
+    "subscription",
+    "unchecked direct"
+   ]
+  },
+  {
+   "title": "SimCity 2000",
+   "work": "Q1767176",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Snood",
+   "work": "Q7547922",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Star Wars: Episode III - Revenge of the Sith",
+   "work": "Q54846",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Street Fighter Alpha 3",
+   "work": "Q2633628",
+   "via": [
+    "compilation",
+    "unchecked compilation"
+   ]
+  },
+  {
+   "title": "Super Ghouls 'N Ghosts",
+   "work": "Q275122",
+   "via": [
+    "subscription"
+   ]
+  },
+  {
+   "title": "The Sum of All Fears",
+   "work": "Q7767243",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Wing Commander: Prophecy",
+   "work": "Q477882",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Wings",
+   "work": "Q389344",
+   "via": [
+    "derived:remaster"
+   ]
+  },
+  {
+   "title": "Dead to Rights",
+   "work": "Q4116562",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Mojo!",
+   "work": "Q6895088",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Romance of the Three Kingdoms VIII",
+   "work": "Q7362424",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Romance of the Three Kingdoms X",
+   "work": "Q7362441",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Worms 3D",
+   "work": "Q949730",
+   "via": [
+    "compilation",
+    "derived:derivative"
+   ]
+  },
+  {
+   "title": "Unreal Tournament",
+   "work": "Q627877",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "NBA 2K12",
+   "work": "Q2412291",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Midnight Club II",
+   "work": "Q2314853",
+   "via": [
+    "direct"
+   ]
+  }
+ ],
+ "missed": [
+  {
+   "title": "Jinxter",
+   "work": "Q3530595",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Lunar Lander",
+   "work": "Q2590391",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Viva Piñata",
+   "work": "Q913218",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "The Pawn",
+   "work": "Q1721167",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Loopz",
+   "work": "Q512624",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Marble Madness",
+   "work": "Q582642",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Wizard of Wor",
+   "work": "Q488692",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Wizard's Crown",
+   "work": "Q14942715",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Where the Wild Things Are",
+   "work": "Q7993492",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Ninja Commando",
+   "work": "Q3342010",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "RayCrisis: Series Termination",
+   "work": "Q7297111",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Axe of Rage",
+   "work": "Q15121695",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Ghost Pilots",
+   "work": "Q3104947",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Cake Mania 3",
+   "work": "Q110160484",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "James Pond 2: Codename: RoboCod",
+   "work": "Q44346",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Front Line",
+   "work": "Q1040033",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Thrash Rally",
+   "work": "Q16267227",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Aero Fighters 2",
+   "work": "Q2825607",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "SUPER Volley ball",
+   "work": "Q3504318",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "MotoRace USA",
+   "work": "Q2079413",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Crystal Mines II",
+   "work": "Q2579468",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Darius Gaiden",
+   "work": "Q2110870",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Vigilante 8: Arcade",
+   "work": "Q7928919",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Impossible Mission",
+   "work": "Q6007482",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Growl",
+   "work": "Q285065",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Space Quest V: The Next Mutation",
+   "work": "Q1114596",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Rome: Total War - Alexander",
+   "work": "Q864291",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Christmas NiGHTS into Dreams...",
+   "work": "Q2966017",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Killer Instinct",
+   "work": "Q973459",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "The King of Fighters 2003",
+   "work": "Q1071749",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Might and Magic: Book One - Secret of the Inner Sanctum",
+   "work": "Q636411",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "WarCraft II: Tides of Darkness",
+   "work": "Q741716",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Dangerous Dave in the Haunted Mansion",
+   "work": "Q2470115",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Code-Name: Iceman",
+   "work": "Q2168378",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "The Secrets of Atlantis",
+   "work": "Q692741",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Jimmy Connors' Tennis",
+   "work": "Q6199858",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Seal Online",
+   "work": "Q4189309",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Top Gear",
+   "work": "Q2721899",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Basketbrawl",
+   "work": "Q4867758",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Crime Time",
+   "work": "Q64030627",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "MX vs. ATV: Untamed",
+   "work": "Q6720312",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Exile II: Crystal Souls",
+   "work": "Q72118522",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Atari Video Cube",
+   "work": "Q4812844",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Soldier of Fortune: Platinum Edition",
+   "work": "Q127527181",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Lock On: Modern Air Combat",
+   "work": "Q1477686",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Doritos: Dash of Destruction",
+   "work": "Q5226564",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Shackled",
+   "work": "Q65673166",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Sid Meier's Civilization: Revolution",
+   "work": "Q1200940",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Super Baseball 2020",
+   "work": "Q2081774",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Astyanax",
+   "work": "Q3985728",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Dunnet",
+   "work": "Q5315586",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "Crush, Crumble and Chomp!",
+   "work": "Q5190179",
+   "sheet": "Commodore 64"
+  },
+  {
+   "title": "Space Doubt",
+   "work": "Q58181072",
+   "sheet": "Commodore 64"
+  },
+  {
+   "title": "Rad Warrior",
+   "work": "Q2089719",
+   "sheet": "Commodore 64"
+  },
+  {
+   "title": "Flip and Flop",
+   "work": "Q1428892",
+   "sheet": "Commodore 64"
+  },
+  {
+   "title": "Zig-Zag",
+   "work": "Q100320013",
+   "sheet": "Commodore 64"
+  },
+  {
+   "title": "Championship Wrestling",
+   "work": "Q2191592",
+   "sheet": "Commodore 64"
+  },
+  {
+   "title": "Burger Time Deluxe",
+   "work": "Q122575363",
+   "sheet": "Game Boy"
+  },
+  {
+   "title": "Final Fantasy Adventure",
+   "work": "Q2333557",
+   "sheet": "Game Boy"
+  },
+  {
+   "title": "Fortified Zone",
+   "work": "Q3748752",
+   "sheet": "Game Boy"
+  },
+  {
+   "title": "Jeep Jamboree: Off Road Adventure",
+   "work": "Q6172914",
+   "sheet": "Game Boy"
+  },
+  {
+   "title": "Kid Dracula",
+   "work": "Q2636763",
+   "sheet": "Game Boy"
+  },
+  {
+   "title": "Operation C",
+   "work": "Q2639874",
+   "sheet": "Game Boy"
+  },
+  {
+   "title": "Kirby Tilt 'n' Tumble",
+   "work": "Q2356104",
+   "sheet": "Game Boy Color"
+  },
+  {
+   "title": "Pokémon Trading Card Game",
+   "work": "Q2560049",
+   "sheet": "Game Boy Color"
+  },
+  {
+   "title": "Shantae",
+   "work": "Q7489029",
+   "sheet": "Game Boy Color"
+  },
+  {
+   "title": "The Legend of Zelda: Oracle of Ages",
+   "work": "Q2078596",
+   "sheet": "Game Boy Color"
+  },
+  {
+   "title": "Blackthorne",
+   "work": "Q880945",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Defender of the Crown",
+   "work": "Q1182594",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Disney's Aladdin",
+   "work": "Q2829467",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "F-Zero: Maximum Velocity",
+   "work": "Q953869",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Fire Emblem",
+   "work": "Q150180",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Golden Sun",
+   "work": "Q1545555",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Golf",
+   "work": "Q2731595",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "James Pond 2: Codename: RoboCod",
+   "work": "Q44346",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Kirby & The Amazing Mirror",
+   "work": "Q2306443",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Robotech: The Macross Saga",
+   "work": "Q7353400",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Super Collapse! II",
+   "work": "Q125528175",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Super Puzzle Fighter II Turbo",
+   "work": "Q2351652",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "The Lost Vikings",
+   "work": "Q1052386",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Urban Champion",
+   "work": "Q668757",
+   "sheet": "Game Boy Advance"
+  },
+  {
+   "title": "Final Fantasy X",
+   "work": "Q223381",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Kingdom Hearts",
+   "work": "Q225912",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Silent Hill 2",
+   "work": "Q752835",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "GRiMgRiMoiRe",
+   "work": "Q307273",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Disgaea: Hour of Darkness",
+   "work": "Q1639864",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Kingdom Hearts II",
+   "work": "Q626802",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Grand Theft Auto: Liberty City Stories",
+   "work": "Q94778",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Phantasy Star Universe",
+   "work": "Q2084884",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Crash of the Titans",
+   "work": "Q869532",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Rez",
+   "work": "Q693311",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Odin Sphere",
+   "work": "Q2014577",
+   "sheet": "PlayStation 2"
+  }
+ ]
+}

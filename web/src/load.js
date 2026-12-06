@@ -33,12 +33,14 @@ export function loadGraph(db, g, onProgress = () => {}) {
       run(db, 'UNWIND $rows AS r MATCH (a:Service {id: r.a}), (b:Platform {id: r.b}) CREATE (a)-[:ON]->(b)', R.SERVICE_ON);
       run(db, 'UNWIND $rows AS r MATCH (a:Store {id: r.a}), (b:Platform {id: r.b}) CREATE (a)-[:ON]->(b)', R.STORE_ON);
       run(db, 'UNWIND $rows AS r MATCH (a:Service {id: r.a}), (b:Service {id: r.b}) CREATE (a)-[:INCLUDES_TIER]->(b)', R.INCLUDES_TIER);
+      run(db, 'UNWIND $rows AS r MATCH (a:Store {id: r.a}), (b:Platform {id: r.b}) CREATE (a)-[:SHOP_FOR]->(b)', R.SHOP_FOR || []);
     }],
     ['release_of', () => run(db, 'UNWIND $rows AS r MATCH (a:Release {key: r.a}), (b:Work {key: r.b}) CREATE (a)-[:RELEASE_OF {via: r.via, source: r.source}]->(b)', g.rels.RELEASE_OF)],
     ['derived_from', () => run(db, 'UNWIND $rows AS r MATCH (a:Work {key: r.a}), (b:Work {key: r.b}) CREATE (a)-[:DERIVED_FROM {kind: r.kind, source: r.source}]->(b)', g.rels.DERIVED_FROM)],
     ['runs_on', () => run(db, `UNWIND $rows AS r MATCH (a:Release {key: r.a}), (b:Platform {id: r.b}) CREATE (a)-[:RUNS_ON {mode: r.mode, from: ${D('from')}, until: ${D('until')}, source: r.source}]->(b)`, g.rels.RUNS_ON)],
     ['offers', () => run(db, `UNWIND $rows AS r MATCH (a:Service {id: r.a}), (b:Release {key: r.b}) CREATE (a)-[:OFFERS {from: ${D('from')}, until: ${D('until')}, source: r.source}]->(b)`, g.rels.OFFERS)],
     ['sells', () => run(db, `UNWIND $rows AS r MATCH (a:Store {id: r.a}), (b:Release {key: r.b}) CREATE (a)-[:SELLS {from: ${D('from')}, until: ${D('until')}, source: r.source}]->(b)`, g.rels.SELLS)],
+    ['not_listed', () => run(db, `UNWIND $rows AS r MATCH (a:Store {id: r.a}), (b:Release {key: r.b}) CREATE (a)-[:NOT_LISTED {checked: ${D('checked')}}]->(b)`, g.rels.NOT_LISTED || [])],
     ['fulltext', () => db.execute('CREATE FULLTEXT INDEX work_title IF NOT EXISTS FOR (n:Work) ON EACH [n.title]')],
   ];
   steps.forEach(([name, fn], i) => { fn(); onProgress(name, (i + 1) / steps.length); });

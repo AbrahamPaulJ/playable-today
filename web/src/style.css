@@ -202,6 +202,8 @@ input[type="range"]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px 
 .badge { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; padding: 3px 9px 3px 7px; border-radius: 999px; background: var(--surface-2); color: var(--text-2); border: 1px solid var(--border); white-space: nowrap; }
 .badge svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .badge.b-sub { background: var(--accent-soft); color: var(--text); border-color: var(--accent-line); }
+.badge.b-unchecked { border-style: dashed; color: var(--text-3); }
+.card[data-how='buy (listing not checked)'] { opacity: .82; }
 
 .chain { list-style: none; margin: 14px 0 0; padding: 0; display: flex; align-items: stretch; flex-wrap: wrap; gap: 8px 0; }
 .hop { display: flex; align-items: stretch; min-width: 0; }

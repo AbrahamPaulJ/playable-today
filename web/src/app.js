@@ -325,14 +325,14 @@ function node(cls, k, v, src, tag) {
   return h('li', { class: 'hop' }, h('div', { class: `node ${cls}` },
     h('span', { class: 'k' }, k), h('span', { class: 'v' }, v, tag ? h('span', { class: 'tag' }, ` · ${tag}`) : null), sourceLink(src)));
 }
-const KIND = { remake: 'Remake', remaster: 'Remaster', port: 'Port', compilation: 'Compilation' };
+const KIND = { remake: 'Remake', remaster: 'Remaster', port: 'Port', compilation: 'Included in', derivative: 'Based on it' };
 function routeCard(r) {
   const k = r.chain.length - 1;
   const S = r.sources;
   const hops = [node('game', 'Game', r.chain[0])];
   for (let i = 1; i <= k; i++) hops.push(node('', KIND[r.chain_kinds[i - 1]] || 'Version', r.chain[i], S[i - 1]));
   const tag = ['original', 'compilation'].includes(r.release_kind) ? null : r.release_kind;
-  hops.push(node('', r.in_compilation ? 'Included in' : 'Released as', r.release, S[k], tag));
+  hops.push(node('', 'Released as', r.release, S[k], tag));
   const svcByName = Object.fromEntries(state.meta.services.map((s) => [s.name, s]));
   let title;
   const badges = [];
@@ -346,6 +346,11 @@ function routeCard(r) {
     badges.push(['subscription', 'Subscription', 'b-sub']);
     hops.push(node('', 'Subscription', r.via.replace(' > ', ' › '), S[k + 1]));
     hops.push(node('device', 'Your device', r.device, svcByName[r.via.split(' > ').pop()]?.source));
+  } else if (r.how === 'buy (listing not checked)') {
+    title = `Probably on sale: ${r.via}`;
+    badges.push(['buy', 'Listing not checked', 'b-unchecked']);
+    hops.push(node('', 'Store', `${r.via} (we have no listing data for this release)`));
+    hops.push(node('device', 'Your device', r.device, S[k + 1]));
   } else {
     title = 'Play the copy you already have';
     badges.push(['copy', 'Your copy (BC)', 'b-copy']);
