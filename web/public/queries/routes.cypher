@@ -23,9 +23,11 @@ CALL (r, asof) {
   WHERE top.id IN $owned
   MATCH (svc)-[:ON]->(hw:Platform)
   WHERE hw.id IN $owned AND (hw.released IS NULL OR hw.released <= asof)
+  // One route per subscription you own, even when several of its tiers list the same release.
+  WITH top, hw, collect(DISTINCT svc.name) AS tiers, collect(o.source)[0] AS src
   RETURN 'subscription' AS how,
-         CASE WHEN top = svc THEN svc.name ELSE top.name + ' > ' + svc.name END AS via,
-         hw.name AS device, [o.source] AS hop_sources
+         CASE WHEN top.name IN tiers THEN top.name ELSE top.name + ' > ' + tiers[0] END AS via,
+         hw.name AS device, [src] AS hop_sources
   UNION
   // 3. A copy you already have still plays: title-specific backward compatibility.
   MATCH (r)-[ru:RUNS_ON {mode: 'bc'}]->(p:Platform)
