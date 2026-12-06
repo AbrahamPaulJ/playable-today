@@ -97,6 +97,7 @@ def steam_details(appids: list[str], stats: Counter) -> dict[str, dict]:
             print(f"  steam {calls} calls", flush=True)
     _save("steam_appdetails.json", cache)
     stats["steam appdetails calls this run"] = calls
+    stats["steam apps checked in total (cached results)"] = len(cache)
     return cache
 
 
@@ -198,6 +199,10 @@ def harvest() -> dict:
         title = label(ents[q])
         # Steam
         checked = [(a, steam[a]) for a in sids if a in steam]
+        other = [(a, i) for a, i in checked if i["success"] and i["type"] not in ("game", "")]
+        if other:  # an advertising page, DLC, mod or soundtrack is not a standalone sale of this release
+            stats["steam: app is not a game (advertising/dlc/mod), ignored"] += len(other)
+            checked = [x for x in checked if x not in other]
         if checked:
             sold = [(a, i) for a, i in checked if steam_status(i) == "sold"]
             soon = [(a, i) for a, i in checked if steam_status(i) == "coming soon"]
@@ -214,8 +219,8 @@ def harvest() -> dict:
                 rows.append({"store": "steam", "release": rk, "from": "", "until": TODAY,
                              "source": f"https://store.steampowered.com/app/{a}/ (delisted: {why} on {TODAY}, US store)"})
                 stats["steam: not sold now (delisted row)"] += 1
-        elif sids:
-            stats["steam: not checked"] += 1
+        elif any(a not in steam for a in sids):
+            stats["steam: not checked (call cap)"] += 1
         # GOG
         if slugs or gids:
             hit = None
