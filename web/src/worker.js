@@ -13,7 +13,7 @@ const FIND = `MATCH (w:Work) SEARCH w IN (FULLTEXT INDEX work_title FOR $q LIMIT
 RETURN w.key AS key, w.title AS title, w.year AS year, s ORDER BY s DESC`;
 const WORK = 'MATCH (w:Work {key: $k}) RETURN w.key AS key, w.title AS title, w.year AS year';
 
-let db, ROUTES, ids, streamKeys, meta, titles;
+let db, ROUTES, RELATED, ids, streamKeys, meta, titles;
 
 const post = (m) => self.postMessage(m);
 
@@ -109,13 +109,15 @@ function inOrder(rows, curated) {
 async function boot() {
   const t0 = performance.now();
   post({ type: 'progress', phase: 'Starting Relate (WebAssembly)', frac: 0.02 });
-  const [, routesText, idsText, m] = await Promise.all([
+  const [, routesText, relatedText, idsText, m] = await Promise.all([
     init(),
     fetch(new URL('queries/routes.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`routes.cypher: HTTP ${r.status}`); return r.text(); }),
+    fetch(new URL('queries/related.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`related.cypher: HTTP ${r.status}`); return r.text(); }),
     fetch(new URL('ids.json', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`ids.json: HTTP ${r.status}`); return r.json(); }),
     fetch(new URL('data/meta.json', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`meta.json: HTTP ${r.status}`); return r.json(); }),
   ]);
   ROUTES = routesText;
+  RELATED = relatedText;
   ids = idsText;
   const downloaded = await installStore(m.store, (got, total) => post({
     type: 'progress', phase: `Downloading the Relate store (${(got / 1e6).toFixed(1)} of ${(total / 1e6).toFixed(1)} MB)`,
@@ -295,7 +297,7 @@ self.onmessage = (ev) => {
         would = unlocks(work, owned, asof, pl);
         if (pl.p.count) log.push(pl.p);
       }
-      result = { rows, would };
+      result = { rows, would, related: q(RELATED, { work }, log, 'related.cypher (not the same game)') };
     } else if (type === 'mylist') {
       const pl = probeLog();
       result = myList(ev.data.works, ev.data.owned, ev.data.asof, pl);

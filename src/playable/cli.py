@@ -166,7 +166,11 @@ def main(argv: list[str] | None = None) -> int:
     if unknown:
         print(f"unknown id(s): {', '.join(unknown)} (run: playable ids)", file=sys.stderr)
         return 2
-    asof = dt.date.fromisoformat(a.asof) if a.asof else dt.date.today()
+    try:
+        asof = dt.date.fromisoformat(a.asof) if a.asof else dt.date.today()
+    except ValueError:
+        print(f"--asof must be a date like 2020-12-01, not {a.asof!r}", file=sys.stderr)
+        return 2
     if not a.store.exists():
         print(f"no store at {a.store}; build it with: python -m playable.build", file=sys.stderr)
         return 2
@@ -205,6 +209,9 @@ def main(argv: list[str] | None = None) -> int:
         if also:
             print("  (also matched: " + "; ".join(also) + ")")
     print()
+    if not rows and game.get("year") and asof.year < game["year"]:
+        print(f"Not released yet as of {asof} (first released {game['year']}).")
+        return 0
     if not rows:
         print("No legal route on what you own.")
         print_related(rel)

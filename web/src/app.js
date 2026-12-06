@@ -383,10 +383,13 @@ function renderResult(q, m) {
     result.replaceChildren(head, h('div', { class: 'error-box', role: 'alert' }, `The query failed: ${m.error}`));
     return;
   }
-  const { rows, would } = m.result;
+  const { rows, would, related = [] } = m.result;
   result.dataset.routes = String(rows.length);
+  const rel = related.length ? h('p', { class: 'related hint', id: 'related' }, 'Not the same game, but related: ',
+    related.slice(0, 5).map((x, i) => [i ? '; ' : '', h('a', { href: '#', onclick: (e) => { e.preventDefault(); choose({ key: x.key, title: x.title, year: x.year }); } }, x.title),
+      ` (${x.kind}${x.year ? `, ${x.year}` : ''})`])) : null;
   if (rows.length) {
-    result.replaceChildren(head, h('div', { class: 'cards' }, rows.map(routeCard)));
+    result.replaceChildren(head, h('div', { class: 'cards' }, rows.map(routeCard)), ...(rel ? [rel] : []));
     return;
   }
   const n = names();
@@ -401,7 +404,7 @@ function renderResult(q, m) {
   } else {
     empty.append(h('p', { class: 'hint' }, 'No console or subscription you could add opens a route on this date: the game was not legally on sale or on a service anywhere the graph tracks. Try another date.'));
   }
-  result.replaceChildren(head, empty);
+  result.replaceChildren(head, empty, ...(rel ? [rel] : []));
 }
 
 // ---------- Show the Cypher ----------
