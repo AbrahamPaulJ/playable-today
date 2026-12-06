@@ -1,0 +1,10 @@
+relate-db==1.5.0
+pyyaml>=6
+
+[dev]
+pytest>=8
+
+[harvest]
+requests>=2.31
+mwparserfromhell>=0.6
+openpyxl>=3.1
