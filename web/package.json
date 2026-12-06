@@ -2,6 +2,14 @@
   "name": "playable-today-web",
   "private": true,
   "type": "module",
-  "scripts": { "parity": "node test/parity.mjs" },
-  "dependencies": { "@relate/relate-wasm": "1.5.0" }
+  "scripts": {
+    "parity": "node test/parity.mjs",
+    "smoke": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@relate/relate-wasm": "1.5.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.57.0"
+  }
 }

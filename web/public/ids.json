@@ -1,0 +1,254 @@
+{
+ "platforms": {
+  "nes": {
+   "name": "NES",
+   "current": false
+  },
+  "snes": {
+   "name": "Super NES",
+   "current": false
+  },
+  "n64": {
+   "name": "Nintendo 64",
+   "current": false
+  },
+  "gamecube": {
+   "name": "GameCube",
+   "current": false
+  },
+  "wii": {
+   "name": "Wii",
+   "current": false
+  },
+  "wiiu": {
+   "name": "Wii U",
+   "current": false
+  },
+  "switch": {
+   "name": "Nintendo Switch",
+   "current": true
+  },
+  "switch2": {
+   "name": "Nintendo Switch 2",
+   "current": true
+  },
+  "gb": {
+   "name": "Game Boy",
+   "current": false
+  },
+  "gbc": {
+   "name": "Game Boy Color",
+   "current": false
+  },
+  "gba": {
+   "name": "Game Boy Advance",
+   "current": false
+  },
+  "ds": {
+   "name": "Nintendo DS",
+   "current": false
+  },
+  "3ds": {
+   "name": "Nintendo 3DS",
+   "current": false
+  },
+  "virtualboy": {
+   "name": "Virtual Boy",
+   "current": false
+  },
+  "ps1": {
+   "name": "PlayStation",
+   "current": false
+  },
+  "ps2": {
+   "name": "PlayStation 2",
+   "current": false
+  },
+  "ps3": {
+   "name": "PlayStation 3",
+   "current": false
+  },
+  "ps4": {
+   "name": "PlayStation 4",
+   "current": true
+  },
+  "ps5": {
+   "name": "PlayStation 5",
+   "current": true
+  },
+  "psp": {
+   "name": "PlayStation Portable",
+   "current": false
+  },
+  "vita": {
+   "name": "PlayStation Vita",
+   "current": false
+  },
+  "xbox": {
+   "name": "Xbox",
+   "current": false
+  },
+  "xbox360": {
+   "name": "Xbox 360",
+   "current": false
+  },
+  "xboxone": {
+   "name": "Xbox One",
+   "current": true
+  },
+  "xboxseries": {
+   "name": "Xbox Series X/S",
+   "current": true
+  },
+  "pc": {
+   "name": "Windows PC",
+   "current": true
+  },
+  "mac": {
+   "name": "macOS",
+   "current": true
+  },
+  "linux": {
+   "name": "Linux / Steam Deck",
+   "current": true
+  },
+  "genesis": {
+   "name": "Sega Genesis / Mega Drive",
+   "current": false
+  },
+  "mastersystem": {
+   "name": "Sega Master System",
+   "current": false
+  },
+  "saturn": {
+   "name": "Sega Saturn",
+   "current": false
+  },
+  "dreamcast": {
+   "name": "Dreamcast",
+   "current": false
+  },
+  "gamegear": {
+   "name": "Game Gear",
+   "current": false
+  },
+  "arcade": {
+   "name": "Arcade",
+   "current": false
+  },
+  "c64": {
+   "name": "Commodore 64",
+   "current": false
+  },
+  "dos": {
+   "name": "MS-DOS",
+   "current": false
+  }
+ },
+ "services": {
+  "nso": {
+   "name": "Nintendo Switch Online",
+   "platforms": [
+    "switch",
+    "switch2"
+   ],
+   "includes": [],
+   "included_in": []
+  },
+  "nso-expansion": {
+   "name": "Nintendo Switch Online + Expansion Pack",
+   "platforms": [
+    "switch",
+    "switch2"
+   ],
+   "includes": [
+    "nso"
+   ],
+   "included_in": []
+  },
+  "nso-gamecube": {
+   "name": "Nintendo Classics: GameCube (Expansion Pack, Switch 2 only)",
+   "platforms": [
+    "switch2"
+   ],
+   "includes": [],
+   "included_in": [
+    "nso-expansion"
+   ]
+  },
+  "psplus-essential": {
+   "name": "PlayStation Plus Essential",
+   "platforms": [
+    "ps4",
+    "ps5"
+   ],
+   "includes": [],
+   "included_in": []
+  },
+  "psplus-extra": {
+   "name": "PlayStation Plus Extra",
+   "platforms": [
+    "ps4",
+    "ps5"
+   ],
+   "includes": [
+    "psplus-essential"
+   ],
+   "included_in": []
+  },
+  "psplus-premium": {
+   "name": "PlayStation Plus Premium",
+   "platforms": [
+    "ps4",
+    "ps5",
+    "pc"
+   ],
+   "includes": [
+    "psplus-extra"
+   ],
+   "included_in": []
+  },
+  "gamepass-essential": {
+   "name": "Xbox Game Pass Essential",
+   "platforms": [
+    "xboxone",
+    "xboxseries",
+    "pc"
+   ],
+   "includes": [],
+   "included_in": []
+  },
+  "gamepass-premium": {
+   "name": "Xbox Game Pass Premium",
+   "platforms": [
+    "xboxone",
+    "xboxseries",
+    "pc"
+   ],
+   "includes": [
+    "gamepass-essential"
+   ],
+   "included_in": []
+  },
+  "gamepass-ultimate": {
+   "name": "Xbox Game Pass Ultimate",
+   "platforms": [
+    "xboxone",
+    "xboxseries",
+    "pc"
+   ],
+   "includes": [
+    "gamepass-premium"
+   ],
+   "included_in": []
+  },
+  "pc-gamepass": {
+   "name": "PC Game Pass",
+   "platforms": [
+    "pc"
+   ],
+   "includes": [],
+   "included_in": []
+  }
+ }
+}
