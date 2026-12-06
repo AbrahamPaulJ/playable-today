@@ -15,6 +15,7 @@ services:
   gamepass-premium:   {name: "Xbox Game Pass Premium", platforms: [xboxone, xboxseries, pc], includes: [gamepass-essential], source: "https://www.xbox.com/en-US/xbox-game-pass"}
   gamepass-ultimate:  {name: "Xbox Game Pass Ultimate", platforms: [xboxone, xboxseries, pc], includes: [gamepass-premium], source: "https://www.xbox.com/en-US/xbox-game-pass"}
   pc-gamepass:        {name: "PC Game Pass", platforms: [pc], includes: [], source: "https://www.xbox.com/en-US/xbox-game-pass"}
+  antstream:          {name: "Antstream Arcade", platforms: [pc, mac, linux, xboxone, xboxseries, ps4, ps5], includes: [], source: "https://www.antstream.com/download", note: "Retro game streaming subscription. Official download page (checked Dec 7, 2026): Windows, Mac, Android, Amazon, Snapcraft (Linux) apps; PlayStation ('Play on PlayStation 4 and PlayStation 5') and Xbox ('Play on Xbox One and Xbox Series X|S'); also web, iOS and smart TVs (not modelled). Current platforms only: when each console app launched is not modelled."}
 
 stores:
   steam:        {name: "Steam", platforms: [pc, linux, mac]}
