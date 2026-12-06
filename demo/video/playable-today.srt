@@ -1,0 +1,139 @@
+1
+00:00:08,057 --> 00:00:10,634
+Playable Today answers that for what you own:
+
+2
+00:00:10,634 --> 00:00:12,409
+every legal way to play a game,
+
+3
+00:00:12,409 --> 00:00:15,844
+as a path through a Relate graph, right here in the browser.
+
+4
+00:00:16,118 --> 00:00:18,717
+Turtles in Time isn't sold on its own.
+
+5
+00:00:18,717 --> 00:00:22,205
+On a PS5, it lives inside the Cowabunga Collection:
+
+6
+00:00:22,205 --> 00:00:25,419
+a compilation hop, with a source on every step.
+
+7
+00:00:25,677 --> 00:00:27,144
+Now tell it what you own:
+
+8
+00:00:27,144 --> 00:00:29,080
+a Switch with the Expansion Pack.
+
+9
+00:00:29,080 --> 00:00:30,840
+And pick Super Mario Sunshine.
+
+10
+00:00:31,667 --> 00:00:32,867
+December 2020:
+
+11
+00:00:32,867 --> 00:00:36,296
+buy it, inside Super Mario 3D All-Stars.
+
+12
+00:00:36,567 --> 00:00:37,540
+January 2022:
+
+13
+00:00:37,540 --> 00:00:39,635
+the collection was delisted.
+
+14
+00:00:39,635 --> 00:00:41,282
+No legal route at all.
+
+15
+00:00:41,545 --> 00:00:41,876
+Today:
+
+16
+00:00:41,876 --> 00:00:43,421
+still nothing on a Switch 1.
+
+17
+00:00:43,421 --> 00:00:46,345
+But the page knows which purchase would open a route.
+
+18
+00:00:46,611 --> 00:00:47,293
+A Switch 2.
+
+19
+00:00:47,293 --> 00:00:50,700
+Now it's in the GameCube library of the Expansion Pack.
+
+20
+00:00:50,700 --> 00:00:53,054
+One query, three dates, three answers.
+
+21
+00:00:53,322 --> 00:00:56,497
+Halo, on an Xbox Series with Game Pass Ultimate:
+
+22
+00:00:56,497 --> 00:01:00,466
+the Anniversary edition, inside the Master Chief Collection,
+
+23
+00:01:00,466 --> 00:01:02,053
+inside the subscription.
+
+24
+00:01:02,053 --> 00:01:04,501
+The remake is only listed as related.
+
+25
+00:01:05,333 --> 00:01:07,226
+It's all one Cypher statement:
+
+26
+00:01:07,226 --> 00:01:10,571
+a quantified path through remasters and compilations,
+
+27
+00:01:10,571 --> 00:01:12,717
+then one branch per way to get it.
+
+28
+00:01:12,717 --> 00:01:15,936
+Every edge is dated, so time travel is a parameter.
+
+29
+00:01:16,205 --> 00:01:19,509
+Give it a wish list, and it ranks the one purchase that unlocks
+
+30
+00:01:19,509 --> 00:01:19,981
+the most.
+
+31
+00:01:41,340 --> 00:01:42,633
+One Relate store:
+
+32
+00:01:42,633 --> 00:01:44,611
+our CLI, Relate's own CLI,
+
+33
+00:01:44,611 --> 00:01:48,642
+the browser and an MCP server for agents all open it.
+
+34
+00:01:48,642 --> 00:01:52,673
+A nightly job writes catalogue changes into it in one
+
+35
+00:01:52,673 --> 00:01:53,585
+transaction.
