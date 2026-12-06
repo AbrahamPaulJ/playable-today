@@ -39,4 +39,30 @@ jobs:
       - run: python -m playable.export && python tools/web_assets.py
       - name: The packed store, opened by relate-wasm as the page does, gives the same routes as Python
         working-directory: web
-        run: npm ci --omit=dev && node test/parity.mjs
+        run: npm ci && node test/parity.mjs
+  page:
+    # The real page in headless Chrome: demo flips, unlock suggestions, my list, phone layouts, two tabs, and how long
+    # a first visit takes to open the store (OPFS) on a clean Linux and macOS machine.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "20"}
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - run: pip install -e .
+      - run: python -m playable.export && python tools/web_assets.py
+      - working-directory: web
+        run: npm ci && node test/smoke.mjs && node test/twotabs.mjs
+        env:
+          CHROME: ${{ steps.chrome.outputs.chrome-path }}
+          PYTHON: python
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "screens-${{ matrix.os }}", path: web/test/screens/}
