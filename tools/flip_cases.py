@@ -27,7 +27,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--store", default=str(ROOT / "data" / "playable.rl"))
     ap.add_argument("--check", action="store_true"); a = ap.parse_args()
     q = (ROOT / "queries" / "routes.cypher").read_text(encoding="utf-8")
-    c = relate.connect(a.store)
+    c = relate.connect(a.store, read_only=True)
     out = []
     for name, work, owned, asof in CASES:
         rows = c.execute(q, {"work": work, "owned": owned, "asof": asof}).fetchall()

@@ -15,7 +15,7 @@ QUERY = (ROOT / "queries" / "routes.cypher").read_text(encoding="utf-8")
 def conn(tmp_path_factory):
     store = tmp_path_factory.mktemp("store") / "fixture.rl"
     build(store, ROOT / "tests" / "fixtures" / "sources")
-    c = relate.connect(str(store))
+    c = relate.connect(str(store), read_only=True)
     yield c
     c.close()
 

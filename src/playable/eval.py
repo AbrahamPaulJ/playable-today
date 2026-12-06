@@ -63,7 +63,7 @@ def classify(r: dict) -> str:
 
 def evaluate(store: Path, labels_csv: Path) -> dict:
     q = (ROOT / "queries/routes.cypher").read_text(encoding="utf-8")
-    c = relate.connect(str(store))
+    c = relate.connect(str(store), read_only=True)
     in_graph = {r["k"] for r in c.execute("MATCH (w:Work) RETURN w.key AS k").fetchall()}
     rows = list(csv.DictReader(labels_csv.open(encoding="utf-8")))
     then, now = owner(SURVEY_DATE), owner(TODAY)

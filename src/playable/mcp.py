@@ -54,7 +54,7 @@ TOOLS = [
 
 class Server:
     def __init__(self, store: Path):
-        self.conn = relate.connect(str(store))
+        self.conn = relate.connect(str(store), read_only=True)
         self.plats, self.svcs = ids()
 
     def resolve(self, game: str) -> dict | None:

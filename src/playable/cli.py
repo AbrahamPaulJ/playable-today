@@ -108,7 +108,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"no store at {a.store}; build it with: python -m playable.build", file=sys.stderr)
         return 2
 
-    conn = relate.connect(str(a.store))
+    conn = relate.connect(str(a.store), read_only=True)  # reads only: other readers may share the store
     if a.game.startswith("Q") and a.game[1:].isdigit():
         hits = conn.execute("MATCH (w:Work {key: $k}) RETURN w.key AS key, w.title AS title, w.year AS year",
                             {"k": a.game}).fetchall()
