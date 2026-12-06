@@ -48,3 +48,9 @@ def test_turtles_only_through_a_compilation(conn):
     assert [(r["how"], r["release"], r["in_compilation"]) for r in rows] == [
         ("buy", "Teenage Mutant Ninja Turtles: The Cowabunga Collection", True)]
     assert all(s for s in rows[0]["sources"]), "every hop cites a source"
+
+
+def test_a_console_plays_nothing_before_it_launched(conn):
+    # Switch 2 launched 2025-06-05: in Dec 2020 it cannot be the device, even though it plays Switch games.
+    assert routes(conn, SUNSHINE, ["switch2"], "2020-12-01") == []
+    assert routes(conn, SUNSHINE, ["switch2"], "2020-12-01") != routes(conn, SUNSHINE, ["switch"], "2020-12-01")

@@ -96,8 +96,8 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
     ):
         conn.execute(stmt).fetchall()
 
-    run(conn, "UNWIND $rows AS r CREATE (:Platform {id: r.id, name: r.name, current: r.current, qid: r.qid})",
-        [{"id": k, "name": v["name"], "current": bool(v.get("current")), "qid": v.get("qid")}
+    run(conn, "UNWIND $rows AS r CREATE (:Platform {id: r.id, name: r.name, current: r.current, qid: r.qid, released: r.released})",
+        [{"id": k, "name": v["name"], "current": bool(v.get("current")), "qid": v.get("qid"), "released": v.get("released")}
          for k, v in platforms["platforms"].items()])
     run(conn, """UNWIND $rows AS r MATCH (a:Platform {id: r.a}), (b:Platform {id: r.b})
                  CREATE (a)-[:PLAYS {source: r.source, note: r.note}]->(b)""",

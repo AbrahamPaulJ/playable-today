@@ -29,7 +29,7 @@ def export(store: Path) -> dict:
     q = lambda s: c.execute(s).fetchall()
     out = {
         "generated": dt.date.today().isoformat(),
-        "platforms": q("MATCH (n:Platform) RETURN n.id AS id, n.name AS name, n.current AS current ORDER BY id"),
+        "platforms": q("MATCH (n:Platform) RETURN n.id AS id, n.name AS name, n.current AS current, n.released AS released ORDER BY id"),
         "services": q("MATCH (n:Service) RETURN n.id AS id, n.name AS name, n.source AS source ORDER BY id"),
         "stores": q("MATCH (n:Store) RETURN n.id AS id, n.name AS name ORDER BY id"),
         "works": q("MATCH (n:Work) RETURN n.key AS key, n.title AS title, n.year AS year ORDER BY key"),
@@ -50,7 +50,7 @@ def export(store: Path) -> dict:
         },
     }
     c.close()
-    for rows in [out["works"], out["releases"], *out["rels"].values()]:
+    for rows in [out["platforms"], out["works"], out["releases"], *out["rels"].values()]:
         for r in rows:
             for k, v in r.items():
                 r[k] = plain(v)

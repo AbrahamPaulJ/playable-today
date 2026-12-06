@@ -1,31 +1,32 @@
 # Platform IDs. `qid` maps Wikidata P400 values; fill it in only after checking the item on wikidata.org.
 # `current: true` = hardware you can still buy new or that a judge plausibly owns today.
+# `released` = North American launch (Wikipedia); a console plays nothing before it existed.
 platforms:
   nes:        {name: "NES", qid: Q172742}
   snes:       {name: "Super NES", qid: Q183259}
   n64:        {name: "Nintendo 64", qid: Q184839}
   gamecube:   {name: "GameCube", qid: Q182172}
   wii:        {name: "Wii", qid: Q8079}
-  wiiu:       {name: "Wii U", qid: Q56942}
-  switch:     {name: "Nintendo Switch", qid: Q19610114, current: true}
-  switch2:    {name: "Nintendo Switch 2", qid: Q122761124, current: true}
+  wiiu:       {name: "Wii U", qid: Q56942, released: 2012-11-18}
+  switch:     {name: "Nintendo Switch", qid: Q19610114, current: true, released: 2017-03-03}
+  switch2:    {name: "Nintendo Switch 2", qid: Q122761124, current: true, released: 2025-06-05}
   gb:         {name: "Game Boy", qid: Q186437}
   gbc:        {name: "Game Boy Color", qid: Q203992}
   gba:        {name: "Game Boy Advance", qid: Q188642}
   ds:         {name: "Nintendo DS", qid: Q170323}
-  3ds:        {name: "Nintendo 3DS", qid: Q203597}
+  3ds:        {name: "Nintendo 3DS", qid: Q203597, released: 2011-03-27}
   virtualboy: {name: "Virtual Boy", qid: Q164651}
   ps1:        {name: "PlayStation", qid: Q10677}
   ps2:        {name: "PlayStation 2", qid: Q10680}
-  ps3:        {name: "PlayStation 3", qid: Q10683}
-  ps4:        {name: "PlayStation 4", qid: Q5014725, current: true}
-  ps5:        {name: "PlayStation 5", qid: Q63184502, current: true}
+  ps3:        {name: "PlayStation 3", qid: Q10683, released: 2006-11-17}
+  ps4:        {name: "PlayStation 4", qid: Q5014725, current: true, released: 2013-11-15}
+  ps5:        {name: "PlayStation 5", qid: Q63184502, current: true, released: 2020-11-12}
   psp:        {name: "PlayStation Portable", qid: Q170325}
-  vita:       {name: "PlayStation Vita", qid: Q188808}
+  vita:       {name: "PlayStation Vita", qid: Q188808, released: 2012-02-22}
   xbox:       {name: "Xbox", qid: Q132020}
-  xbox360:    {name: "Xbox 360", qid: Q48263}
-  xboxone:    {name: "Xbox One", qid: Q13361286, current: true}
-  xboxseries: {name: "Xbox Series X/S", qid: Q98973368, current: true}
+  xbox360:    {name: "Xbox 360", qid: Q48263, released: 2005-11-22}
+  xboxone:    {name: "Xbox One", qid: Q13361286, current: true, released: 2013-11-22}
+  xboxseries: {name: "Xbox Series X/S", qid: Q98973368, current: true, released: 2020-11-10}
   pc:         {name: "Windows PC", qid: Q1406, current: true}
   mac:        {name: "macOS", qid: Q14116, current: true}
   linux:      {name: "Linux / Steam Deck", qid: Q388, current: true}

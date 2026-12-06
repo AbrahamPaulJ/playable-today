@@ -22,7 +22,7 @@ export function loadGraph(db, g, onProgress = () => {}) {
         'CREATE INDEX store_id IF NOT EXISTS FOR (n:Store) ON (n.id)',
       ]) db.execute(s);
     }],
-    ['platforms', () => run(db, 'UNWIND $rows AS r CREATE (:Platform {id: r.id, name: r.name, current: r.current})', g.platforms)],
+    ['platforms', () => run(db, `UNWIND $rows AS r CREATE (:Platform {id: r.id, name: r.name, current: r.current, released: ${D('released')}})`, g.platforms)],
     ['services', () => run(db, 'UNWIND $rows AS r CREATE (:Service {id: r.id, name: r.name, source: r.source})', g.services)],
     ['stores', () => run(db, 'UNWIND $rows AS r CREATE (:Store {id: r.id, name: r.name})', g.stores)],
     ['works', () => run(db, 'UNWIND $rows AS r CREATE (:Work {key: r.key, title: r.title, year: r.year})', g.works)],

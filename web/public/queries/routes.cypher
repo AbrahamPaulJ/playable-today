@@ -13,7 +13,7 @@ CALL (r, asof) {
   MATCH (r)-[ru:RUNS_ON {mode: 'native'}]->(p:Platform)
   WHERE (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
   MATCH (p)<-[:PLAYS]-{0,2}(hw:Platform)
-  WHERE hw.id IN $owned AND (st)-[:ON]->(hw)
+  WHERE hw.id IN $owned AND (st)-[:ON]->(hw) AND (hw.released IS NULL OR hw.released <= asof)
   RETURN 'buy' AS how, st.name AS via, hw.name AS device, [s.source, ru.source] AS hop_sources
   UNION
   // 2. A subscription you have (or a tier it includes) offers this release on hardware you own.
@@ -22,7 +22,7 @@ CALL (r, asof) {
   MATCH (svc)<-[:INCLUDES_TIER]-{0,2}(top:Service)
   WHERE top.id IN $owned
   MATCH (svc)-[:ON]->(hw:Platform)
-  WHERE hw.id IN $owned
+  WHERE hw.id IN $owned AND (hw.released IS NULL OR hw.released <= asof)
   RETURN 'subscription' AS how,
          CASE WHEN top = svc THEN svc.name ELSE top.name + ' > ' + svc.name END AS via,
          hw.name AS device, [o.source] AS hop_sources
@@ -31,7 +31,7 @@ CALL (r, asof) {
   MATCH (r)-[ru:RUNS_ON {mode: 'bc'}]->(p:Platform)
   WHERE (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
   MATCH (p)<-[:PLAYS]-{0,2}(hw:Platform)
-  WHERE hw.id IN $owned
+  WHERE hw.id IN $owned AND (hw.released IS NULL OR hw.released <= asof)
   RETURN 'your copy (backward compatible)' AS how, 'disc or earlier purchase' AS via, hw.name AS device,
          [ru.source] AS hop_sources
 }
