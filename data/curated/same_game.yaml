@@ -1,0 +1,8 @@
+# Hand overrides for the same-game rule (src/playable/build.py: same_game). Wikidata links some ports with
+# "based on", which the rule treats as a different game unless the title says it is an edition. Each override names
+# the derived work, the original, what it really is, and the source that says so.
+- work: Q108219422          # Teenage Mutant Ninja Turtles IV: Turtles in Time (SNES, 1992)
+  from_work: Q2297364       # Teenage Mutant Ninja Turtles: Turtles in Time (arcade, 1991)
+  kind: port
+  source: https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles:_Turtles_in_Time
+  note: The SNES game is the home version of the arcade game (Wikipedia, "Super NES version").

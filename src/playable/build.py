@@ -86,6 +86,8 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
     t0 = time.time()
     platforms = yaml.safe_load((CURATED / "platforms.yaml").read_text(encoding="utf-8"))
     services = yaml.safe_load((CURATED / "services.yaml").read_text(encoding="utf-8"))
+    overrides = {(o["work"], o["from_work"]): o
+                 for o in yaml.safe_load((CURATED / "same_game.yaml").read_text(encoding="utf-8")) or []}
 
     works: dict[str, dict] = {}
     for r in read("works", sources):
@@ -196,6 +198,9 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
     dr = dedupe([r for r in derived if r["work"] != r["from_work"]], ("work", "from_work"))
     for r in dr:
         r["same"] = same_game(r["kind"], works.get(r["work"], {}), works.get(r["from_work"], {}))
+        o = overrides.get((r["work"], r["from_work"]))
+        if o:  # a hand override with its own source (data/curated/same_game.yaml)
+            r.update(kind=o["kind"], same=same_game(o["kind"], {}, {}), source=o["source"])
     run(conn, """UNWIND $rows AS r MATCH (a:Work {key: r.work}), (b:Work {key: r.from_work})
                  CREATE (a)-[:DERIVED_FROM {kind: r.kind, same: r.same, source: r.source}]->(b)""", dr)
     plat_ids = set(platforms["platforms"])
