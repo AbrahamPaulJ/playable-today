@@ -1,0 +1,23 @@
+# Subscription services and stores. IDs are fixed; harvesters write offers.csv / sells.csv against them.
+# `on`: platforms the service's games can be played on. `includes`: lower tiers whose catalogue this tier also gets.
+# Tier names and inclusions must be checked against the official page (URL in `source`) by the curation step.
+services:
+  nso:            {name: "Nintendo Switch Online", on: [switch, switch2], includes: [], source: null}
+  nso-expansion:  {name: "Nintendo Switch Online + Expansion Pack", on: [switch, switch2], includes: [nso], source: null}
+  # GameCube classics need Expansion Pack AND a Switch 2: modelled as a sub-catalogue playable only on switch2.
+  nso-gamecube:   {name: "Nintendo Classics: GameCube (Expansion Pack, Switch 2 only)", on: [switch2], includes: [], included_in: [nso-expansion], source: null}
+  psplus-essential: {name: "PlayStation Plus Essential", on: [ps4, ps5], includes: [], source: null}
+  psplus-extra:   {name: "PlayStation Plus Extra", on: [ps4, ps5], includes: [psplus-essential], source: null}
+  psplus-premium: {name: "PlayStation Plus Premium", on: [ps4, ps5, pc], includes: [psplus-extra], source: null}
+  gamepass-essential: {name: "Xbox Game Pass Essential", on: [xboxone, xboxseries, pc], includes: [], source: null}
+  gamepass-premium:   {name: "Xbox Game Pass Premium", on: [xboxone, xboxseries, pc], includes: [gamepass-essential], source: null}
+  gamepass-ultimate:  {name: "Xbox Game Pass Ultimate", on: [xboxone, xboxseries, pc], includes: [gamepass-premium], source: null}
+  pc-gamepass:        {name: "PC Game Pass", on: [pc], includes: [], source: null}
+
+stores:
+  steam:        {name: "Steam", on: [pc, linux, mac]}
+  gog:          {name: "GOG", on: [pc, mac, linux]}
+  eshop-switch: {name: "Nintendo eShop (Switch)", on: [switch, switch2]}
+  eshop-switch2: {name: "Nintendo eShop (Switch 2)", on: [switch2]}
+  ps-store:     {name: "PlayStation Store", on: [ps4, ps5]}
+  ms-store:     {name: "Microsoft Store (Xbox)", on: [xboxone, xboxseries]}
