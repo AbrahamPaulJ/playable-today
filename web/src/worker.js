@@ -47,6 +47,36 @@ async function fetchBytes(url, onBytes) {
   return all;
 }
 
+// Relate's OPFS layer reads its files through FileSystemSyncAccessHandle.read in many small reads; each call costs
+// far more in a browser than a plain file read (opening this store took ~36 s in Chrome against ~8 s in Node). The
+// store is opened read-only, so each file is read once into memory and later reads are served from that copy;
+// any write or truncate drops the copy.
+function cacheOpfsReads() {
+  const P = FileSystemSyncAccessHandle.prototype;
+  if (P.__playableCached) return P.__playableCached;
+  const read = P.read, write = P.write, truncate = P.truncate;
+  const cache = new WeakMap();
+  const io = { reads: 0, files: 0 };
+  P.read = function (buf, opts) {
+    let c = cache.get(this);
+    if (!c) {
+      c = new Uint8Array(this.getSize());
+      if (c.length) read.call(this, c, { at: 0 });
+      cache.set(this, c);
+      io.files++;
+    }
+    io.reads++;
+    const at = opts?.at ?? 0;
+    const n = Math.max(0, Math.min(buf.byteLength, c.length - at));
+    if (n) new Uint8Array(buf.buffer, buf.byteOffset, n).set(c.subarray(at, at + n));
+    return n;
+  };
+  P.write = function (...a) { cache.delete(this); return write.apply(this, a); };
+  P.truncate = function (...a) { cache.delete(this); return truncate.apply(this, a); };
+  P.__playableCached = io;
+  return io;
+}
+
 // Copy the packed store into OPFS (relate/<name>/catalog, slot-NN), once per version; a `.complete` file written
 // last marks a finished copy. Older versions are removed. Returns true when it had to download.
 async function installStore(store, onProgress) {
@@ -91,13 +121,25 @@ async function boot() {
   }));
   const tDl = performance.now();
   post({ type: 'progress', phase: `Opening the store (opfs://${m.store.name}, read-only)`, frac: 0.55 });
-  try {
-    db = await RelateDb.open(`opfs://${m.store.name}`, true);
-  } catch (e) {
-    const msg = String(e?.message || e);
-    throw new Error(msg.includes('locked') ? 'Playable Today is already open in another tab of this browser: close it and reload.' : msg);
+  const io = cacheOpfsReads();
+  const tOpen = performance.now();
+  // OPFS access handles are exclusive: a tab that just closed or reloaded may still hold them for a moment.
+  for (let attempt = 0; ; attempt++) {
+    try {
+      db = await RelateDb.open(`opfs://${m.store.name}`, true);
+      break;
+    } catch (e) {
+      const msg = String(e?.message || e);
+      if (!msg.includes('locked')) throw e;
+      if (attempt >= 20) throw new Error('Playable Today is already open in another tab of this browser: close it and reload.');
+      await new Promise((r) => setTimeout(r, 250));
+    }
   }
+  const openMs = performance.now() - tOpen;
+  const tWarm = performance.now();
   q('MATCH (w:Work {key: $k}) RETURN w.key AS k', { k: 'Q639955' });  // warm the plan cache and indexes
+  console.log(`[playable] opened opfs://${m.store.name} in ${openMs.toFixed(0)} ms (${io.reads} OPFS reads served from ${io.files} cached files), first query ${(performance.now() - tWarm).toFixed(0)} ms`);
+  if (self.name === 'debug') fetch(new URL(`../beacon?open=${openMs.toFixed(0)}&first=${(performance.now() - tWarm).toFixed(0)}&total=${(performance.now() - t0).toFixed(0)}`, PUBLIC)).catch(() => {});
   streamKeys = new Set(m.stream_releases);
   meta = {
     generated: m.generated,
@@ -157,44 +199,55 @@ function candidates() {
   return { plats, buyable };
 }
 
+// What a route needs you to buy: its device, plus its subscription tier; null for a disc you already own.
+function needs(r, have) {
+  if (r.how.startsWith('your copy')) return null;
+  const need = [r.device_id, ...(r.how === 'subscription' ? [r.via_id] : [])].filter((x) => !have.has(x));
+  return [...new Set(need)];
+}
+const svcFirst = (a, b) => (a in ids.services) - (b in ids.services) || a.localeCompare(b);
+
+// The purchases that would open a route: one run of routes.cypher with every current console and every
+// subscription tier owned; each route says what it needs beyond what you own. Single purchases if any, else pairs.
 function unlocks(work, owned, asof, probe) {
   const { plats, buyable } = candidates();
-  const out = [];
-  for (const c of [...plats, ...buyable]) {
-    if (owned.includes(c)) continue;
-    const n = routes(work, [...owned, c], asof, probe).length;
-    if (n) out.push({ buy: [c], routes: n });
+  const have = new Set(owned);
+  const counts = new Map();
+  for (const r of routes(work, [...new Set([...plats, ...buyable, ...owned])], asof, probe)) {
+    const need = needs(r, have);
+    if (!need || !need.length) continue;
+    const k = need.sort(svcFirst).join('+');
+    counts.set(k, (counts.get(k) || 0) + 1);
   }
-  if (!out.length) {
-    for (const pl of plats.filter((p) => !owned.includes(p))) {
-      for (const sv of buyable.filter((s) => !owned.includes(s))) {
-        const n = routes(work, [...owned, pl, sv], asof, probe).length;
-        if (n) out.push({ buy: [pl, sv], routes: n });
-      }
-    }
-  }
-  return out.sort((a, b) => b.routes - a.routes);
+  let out = [...counts].map(([k, n]) => ({ buy: k.split('+'), routes: n }));
+  if (out.some((x) => x.buy.length === 1)) out = out.filter((x) => x.buy.length === 1);
+  return out.sort((a, b) => b.routes - a.routes || a.buy.join().localeCompare(b.buy.join()));
 }
 
-// "Which one purchase unlocks the most?": for each single purchase, how many games in the list go from no route
-// to at least one.
+// "Which one purchase unlocks the most?": one route query per game (everything owned), then for each single
+// purchase, how many games in the list go from no route to at least one.
 function myList(works, owned, asof, probe) {
   const { plats, buyable } = candidates();
-  const already = works.filter((w) => routes(w, owned, asof, probe).length > 0);
-  const locked = works.filter((w) => !already.includes(w));
-  const ranked = [];
-  for (const c of [...plats, ...buyable]) {
-    if (owned.includes(c)) continue;
-    const opens = locked.filter((w) => routes(w, [...owned, c], asof, probe).length > 0);
-    if (opens.length) ranked.push({ buy: c, opens });
+  const have = new Set(owned);
+  const every = [...new Set([...plats, ...buyable, ...owned])];
+  const already = [], locked = [];
+  const opensBy = new Map();
+  for (const w of works) {
+    const sets = routes(w, every, asof, probe).map((r) => needs(r, have)).filter(Boolean);
+    if (sets.some((n) => n.length === 0)) { already.push(w); continue; }
+    locked.push(w);
+    for (const c of new Set(sets.filter((n) => n.length === 1).map((n) => n[0]))) {
+      if (!opensBy.has(c)) opensBy.set(c, []);
+      opensBy.get(c).push(w);
+    }
   }
-  ranked.sort((a, b) => b.opens.length - a.opens.length);
+  const ranked = [...opensBy].map(([buy, opens]) => ({ buy, opens })).sort((a, b) => b.opens.length - a.opens.length);
   return { already, locked, ranked };
 }
 
 // Probes (the many reruns of routes.cypher behind unlocks and my list) are summarised in the log, not listed one by one.
 function probeLog() {
-  const p = { label: 'routes.cypher, once per candidate purchase', count: 0, ms: 0, cypher: null, params: null };
+  const p = { label: 'routes.cypher, with every console and tier owned (what each route would need)', count: 0, ms: 0, cypher: null, params: null };
   return { p, push(e) { p.count++; p.ms += e.ms; if (!p.cypher) { p.cypher = e.cypher; p.params = e.params; } } };
 }
 

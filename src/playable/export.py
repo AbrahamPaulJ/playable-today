@@ -8,6 +8,12 @@ codec the WASM build reads), pack it with tools/opfs_pack.py, and the page copie
 `RelateDb.open('opfs://playable-<version>', true)`. Replaying the graph with CREATE statements in WASM took over two
 minutes for this graph; opening the packed store takes seconds.
 
+The browser store leaves out releases no route can use: a release with no store listing (live, delisted or searched
+for), no subscription offer, no backward compatibility and no current console to run on (a GameCube disc of a game
+that lives on elsewhere, say). Every route branch in queries/routes.cypher needs at least one of those, so the
+answers are the same (CI checks it), and the store opens about 4x faster. Every game is kept, so a search still
+finds a game with no route. The CLI store (data/playable.rl) keeps everything.
+
 meta.json carries what the page shows before its first query: counts, platforms, services and their tiers.
 """
 from __future__ import annotations
@@ -50,6 +56,14 @@ def meta(conn) -> dict:
     }
 
 
+UNUSABLE = """MATCH (r:Release)
+WHERE NOT EXISTS { (r)<-[:SELLS|OFFERS|NOT_LISTED]-() }
+  AND NOT EXISTS { (r)-[:RUNS_ON {mode: 'bc'}]->() }
+  AND NOT EXISTS { (r)-[:RUNS_ON]->(p:Platform) WHERE p.current }
+DETACH DELETE r
+RETURN count(*) AS n"""
+
+
 def export(out: Path, sources: Path | None = None) -> dict:
     os.environ["RELATE_SNAPSHOT_FORMAT"] = "json"  # the WASM build reads JSON snapshots
     import relate
@@ -62,7 +76,10 @@ def export(out: Path, sources: Path | None = None) -> dict:
         store = tmp / "store"
         counts = build(store, sources or SOURCES)
         conn = relate.connect(str(store))
+        pruned = conn.execute(UNUSABLE).fetchall()[0]["n"]
+        conn.commit()
         m = meta(conn)
+        m["pruned_releases"] = pruned
         conn.close()
         if out.exists():
             shutil.rmtree(out)

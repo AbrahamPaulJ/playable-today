@@ -14,7 +14,8 @@ CALL (r, asof) {
     AND (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
   MATCH (p)<-[:PLAYS]-{0,2}(hw:Platform)
   WHERE hw.id IN $owned AND (st)-[:ON]->(hw) AND (hw.released IS NULL OR hw.released <= asof)
-  RETURN 'buy' AS how, st.name AS via, hw.name AS device, [s.source, ru.source] AS hop_sources
+  RETURN 'buy' AS how, st.name AS via, st.id AS via_id, hw.name AS device, hw.id AS device_id,
+         [s.source, ru.source] AS hop_sources
   UNION
   // 2. Buy it, listing not checked: a console release with no listing data at all in that console's own store
   //    (no listing, live or delisted, and no search that came back empty). Shown apart from checked listings, never as one.
@@ -24,7 +25,8 @@ CALL (r, asof) {
     AND NOT EXISTS { (st)-[:SELLS|NOT_LISTED]->(r) }
   MATCH (p)<-[:PLAYS]-{0,2}(hw:Platform)
   WHERE hw.id IN $owned AND (st)-[:ON]->(hw) AND (hw.released IS NULL OR hw.released <= asof)
-  RETURN 'buy (listing not checked)' AS how, st.name AS via, hw.name AS device, [ru.source] AS hop_sources
+  RETURN 'buy (listing not checked)' AS how, st.name AS via, st.id AS via_id, hw.name AS device, hw.id AS device_id,
+         [ru.source] AS hop_sources
   UNION
   // 3. A subscription you hold (or a lower tier it includes) offers it, on a device you own that can run it.
   MATCH (svc:Service)-[o:OFFERS]->(r)
@@ -37,19 +39,19 @@ CALL (r, asof) {
          OR EXISTS { (hw)-[:PLAYS]->{0,2}(:Platform)<-[:RUNS_ON]-(r) })
   WITH top, hw, collect(DISTINCT svc.name) AS tiers, collect(o.source)[0] AS src
   RETURN 'subscription' AS how,
-         CASE WHEN top.name IN tiers THEN top.name ELSE top.name + ' > ' + tiers[0] END AS via,
-         hw.name AS device, [src] AS hop_sources
+         CASE WHEN top.name IN tiers THEN top.name ELSE top.name + ' > ' + tiers[0] END AS via, top.id AS via_id,
+         hw.name AS device, hw.id AS device_id, [src] AS hop_sources
   UNION
   // 4. A copy you already own still plays, through backward compatibility.
   MATCH (r)-[ru:RUNS_ON {mode: 'bc'}]->(p:Platform)
   WHERE (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
   MATCH (p)<-[:PLAYS]-{0,2}(hw:Platform)
   WHERE hw.id IN $owned AND (hw.released IS NULL OR hw.released <= asof)
-  RETURN 'your copy (backward compatible)' AS how, 'disc or earlier purchase' AS via, hw.name AS device,
-         [ru.source] AS hop_sources
+  RETURN 'your copy (backward compatible)' AS how, 'disc or earlier purchase' AS via, null AS via_id,
+         hw.name AS device, hw.id AS device_id, [ru.source] AS hop_sources
 }
-WITH DISTINCT how, via, device, r, ro, dpath, hop_sources
-RETURN how, via, device, r.title AS release, r.kind AS release_kind,
+WITH DISTINCT how, via, via_id, device, device_id, r, ro, dpath, hop_sources
+RETURN how, via, via_id, device, device_id, r.title AS release, r.kind AS release_kind,
        'compilation' IN [x IN relationships(dpath) | x.kind] AS in_compilation,
        [n IN nodes(dpath) | n.title] AS chain,
        [x IN relationships(dpath) | x.kind] AS chain_kinds,

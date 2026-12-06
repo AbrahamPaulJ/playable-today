@@ -71,7 +71,7 @@ function writeHash() {
 }
 
 // ---------- Worker ----------
-const worker = new Worker(new URL('./worker.js', import.meta.url), { type: 'module' });
+const worker = new Worker(new URL('./worker.js', import.meta.url), { type: 'module', name: location.hash.includes('debug') ? 'debug' : 'playable' });
 let seq = 0;
 const pending = new Map();
 let resolveReady;

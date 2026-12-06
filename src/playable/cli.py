@@ -10,6 +10,7 @@ When nothing you own works, it tries each single purchase (a console or a subscr
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import datetime as dt
 import json
 import sys
@@ -56,25 +57,31 @@ def routes(conn, work: str, owned: list[str], asof: dt.date) -> list[dict]:
     return sorted(best.values(), key=lambda r: (ORDER.get(r["how"], 9), len(r["chain"]), r["via"], r["release"]))
 
 
+def needs(r: dict, owned: set[str]) -> frozenset[str] | None:
+    """What you would have to buy for this route: its device, plus its subscription tier. None for a disc you own."""
+    if r["how"].startswith("your copy"):
+        return None
+    need = {r["device_id"]} | ({r["via_id"]} if r["how"] == "subscription" else set())
+    return frozenset(need - owned)
+
+
 def unlocks(conn, work: str, owned: list[str], asof: dt.date) -> list[tuple[str, int]]:
-    """Each single purchase (a current platform or a service) that would open at least one route."""
+    """The purchases that would open a route: single purchases (a console or a subscription tier) if any, else pairs.
+
+    One run of the route query with every current console and every subscription tier owned; each route then says
+    what it needs (its device and, for a subscription, its tier) beyond what you already own.
+    """
     plats, svcs = ids()
     buyable = [k for k, v in svcs.items() if not v.get("included_in")]  # sub-catalogues come with a tier
-    candidates = [k for k, v in plats.items() if v.get("current")] + buyable
-    out = []
-    for c in candidates:
-        if c in owned:
-            continue
-        n = len(routes(conn, work, owned + [c], asof))
-        if n:
-            out.append((c, n))
-    if not out:  # nothing single works: try a console plus a subscription together
-        for pl in (k for k, v in plats.items() if v.get("current") and k not in owned):
-            for sv in (k for k in buyable if k not in owned):
-                n = len(routes(conn, work, owned + [pl, sv], asof))
-                if n:
-                    out.append((f"{pl}+{sv}", n))
-    return sorted(out, key=lambda x: -x[1])
+    every = sorted({k for k, v in plats.items() if v.get("current")} | set(buyable) | set(owned))
+    have = set(owned)
+    counts: Counter = Counter()
+    for r in routes(conn, work, every, asof):
+        need = needs(r, have)
+        if need:
+            counts["+".join(sorted(need, key=lambda k: (k in svcs, k)))] += 1
+    singles = [(k, n) for k, n in counts.items() if "+" not in k]
+    return sorted(singles or counts.items(), key=lambda x: (-x[1], x[0]))
 
 
 def main(argv: list[str] | None = None) -> int:
