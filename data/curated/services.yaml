@@ -1,23 +1,25 @@
 # Subscription services and stores. IDs are fixed; harvesters write offers.csv / sells.csv against them.
-# `on`: platforms the service's games can be played on. `includes`: lower tiers whose catalogue this tier also gets.
+# `platforms`: platforms the service's games can be played on. `includes`: lower tiers whose catalogue this tier also gets.
 # Tier names and inclusions must be checked against the official page (URL in `source`) by the curation step.
 services:
-  nso:            {name: "Nintendo Switch Online", on: [switch, switch2], includes: [], source: null}
-  nso-expansion:  {name: "Nintendo Switch Online + Expansion Pack", on: [switch, switch2], includes: [nso], source: null}
+  nso:            {name: "Nintendo Switch Online", platforms: [switch, switch2], includes: [], source: "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"}
+  nso-expansion:  {name: "Nintendo Switch Online + Expansion Pack", platforms: [switch, switch2], includes: [nso], source: "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"}
   # GameCube classics need Expansion Pack AND a Switch 2: modelled as a sub-catalogue playable only on switch2.
-  nso-gamecube:   {name: "Nintendo Classics: GameCube (Expansion Pack, Switch 2 only)", on: [switch2], includes: [], included_in: [nso-expansion], source: null}
-  psplus-essential: {name: "PlayStation Plus Essential", on: [ps4, ps5], includes: [], source: null}
-  psplus-extra:   {name: "PlayStation Plus Extra", on: [ps4, ps5], includes: [psplus-essential], source: null}
-  psplus-premium: {name: "PlayStation Plus Premium", on: [ps4, ps5, pc], includes: [psplus-extra], source: null}
-  gamepass-essential: {name: "Xbox Game Pass Essential", on: [xboxone, xboxseries, pc], includes: [], source: null}
-  gamepass-premium:   {name: "Xbox Game Pass Premium", on: [xboxone, xboxseries, pc], includes: [gamepass-essential], source: null}
-  gamepass-ultimate:  {name: "Xbox Game Pass Ultimate", on: [xboxone, xboxseries, pc], includes: [gamepass-premium], source: null}
-  pc-gamepass:        {name: "PC Game Pass", on: [pc], includes: [], source: null}
+  nso-gamecube:   {name: "Nintendo Classics: GameCube (Expansion Pack, Switch 2 only)", platforms: [switch2], includes: [], included_in: [nso-expansion], source: "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"}
+  psplus-essential: {name: "PlayStation Plus Essential", platforms: [ps4, ps5], includes: [], source: "https://www.playstation.com/en-us/ps-plus/"}
+  psplus-extra:   {name: "PlayStation Plus Extra", platforms: [ps4, ps5], includes: [psplus-essential], source: "https://www.playstation.com/en-us/ps-plus/", note: "Extra = all Essential benefits + Game Catalog + Ubisoft+ Classics (official plan comparison, checked Dec 6, 2026)"}
+  psplus-premium: {name: "PlayStation Plus Premium", platforms: [ps4, ps5, pc], includes: [psplus-extra], source: "https://www.playstation.com/en-us/ps-plus/", note: "Premium = every Extra benefit + Classics Catalog, game trials, cloud streaming (hundreds of PS2 and PS3 classics stream). PS3 games are streaming-only, to PS4, PS5 and PC: https://blog.playstation.com/2022/05/16/20220516-psplus/ . PC access is through the PlayStation Plus PC app (streaming). In Asia the Premium-equivalent tier without streaming is Deluxe."}
+  # Xbox tier names and nesting checked Dec 6, 2026 on xbox.com/en-US/xbox-game-pass; the catalog.gamepass.com lists
+  # confirm Essential is a subset of Premium, Premium of Ultimate, and PC Game Pass of Ultimate (PC).
+  gamepass-essential: {name: "Xbox Game Pass Essential", platforms: [xboxone, xboxseries, pc], includes: [], source: "https://www.xbox.com/en-US/xbox-game-pass"}
+  gamepass-premium:   {name: "Xbox Game Pass Premium", platforms: [xboxone, xboxseries, pc], includes: [gamepass-essential], source: "https://www.xbox.com/en-US/xbox-game-pass"}
+  gamepass-ultimate:  {name: "Xbox Game Pass Ultimate", platforms: [xboxone, xboxseries, pc], includes: [gamepass-premium], source: "https://www.xbox.com/en-US/xbox-game-pass"}
+  pc-gamepass:        {name: "PC Game Pass", platforms: [pc], includes: [], source: "https://www.xbox.com/en-US/xbox-game-pass"}
 
 stores:
-  steam:        {name: "Steam", on: [pc, linux, mac]}
-  gog:          {name: "GOG", on: [pc, mac, linux]}
-  eshop-switch: {name: "Nintendo eShop (Switch)", on: [switch, switch2]}
-  eshop-switch2: {name: "Nintendo eShop (Switch 2)", on: [switch2]}
-  ps-store:     {name: "PlayStation Store", on: [ps4, ps5]}
-  ms-store:     {name: "Microsoft Store (Xbox)", on: [xboxone, xboxseries]}
+  steam:        {name: "Steam", platforms: [pc, linux, mac]}
+  gog:          {name: "GOG", platforms: [pc, mac, linux]}
+  eshop-switch: {name: "Nintendo eShop (Switch)", platforms: [switch, switch2]}
+  eshop-switch2: {name: "Nintendo eShop (Switch 2)", platforms: [switch2]}
+  ps-store:     {name: "PlayStation Store", platforms: [ps4, ps5]}
+  ms-store:     {name: "Microsoft Store (Xbox)", platforms: [xboxone, xboxseries]}
