@@ -9,24 +9,23 @@ then-current console and every subscription tier, and ask: is there any legal wa
 | Answer | Recall (survey Y found) | Precision | TP | FP | FN | TN |
 |---|---|---|---|---|---|---|
 | Direct lookup (the game sold as itself) | 61% | 87% | 137 | 20 | 87 | 956 |
-| **Graph walk** (checked routes, remakes excluded) | 78% | 86% | 175 | 28 | 49 | 948 |
-| Graph walk, without listings delisted at an unknown date | 73% | 90% | 164 | 19 | 60 | 957 |
-| Graph walk + console listings not checked | 79% | 86% | 177 | 30 | 47 | 946 |
+| **Graph walk** (checked routes; same-game links only, remakes excluded) | 76% | 87% | 170 | 25 | 54 | 951 |
+| Graph walk, without listings delisted at an unknown date | 71% | 91% | 160 | 16 | 64 | 960 |
+| Graph walk + console listings not checked | 76% | 86% | 170 | 27 | 54 | 949 |
 
 ## All sheets
 
 | Answer | Recall (survey Y found) | Precision | TP | FP | FN | TN |
 |---|---|---|---|---|---|---|
 | Direct lookup (the game sold as itself) | 48% | 66% | 157 | 82 | 168 | 2357 |
-| **Graph walk** (checked routes, remakes excluded) | 77% | 63% | 250 | 146 | 75 | 2293 |
-| Graph walk, without listings delisted at an unknown date | 72% | 65% | 235 | 129 | 90 | 2310 |
-| Graph walk + console listings not checked | 78% | 63% | 253 | 150 | 72 | 2289 |
+| **Graph walk** (checked routes; same-game links only, remakes excluded) | 75% | 64% | 244 | 136 | 81 | 2303 |
+| Graph walk, without listings delisted at an unknown date | 71% | 66% | 230 | 119 | 95 | 2320 |
+| Graph walk + console listings not checked | 75% | 64% | 244 | 138 | 81 | 2301 |
 
 ## Survey-available games found only through a hop
 
-- subscription: 57
+- subscription: 56
 - compilation: 27
-- derived:derivative: 6
 - derived:remaster: 4
 - emulated re-release: 1
 
@@ -34,14 +33,16 @@ then-current console and every subscription tier, and ask: is there any legal wa
 
 | Sheet | n | Direct recall | Graph recall | Graph precision |
 |---|---|---|---|---|
-| Commodore 64 | 227 | 21% | 57% | 33% |
-| Game Boy | 399 | 14% | 73% | 24% |
-| Game Boy Advance | 623 | 20% | 80% | 59% |
-| Game Boy Color | 315 | 30% | 70% | 26% |
-| Historical games | 834 | 61% | 77% | 87% |
-| PlayStation 2 | 366 | 63% | 83% | 83% |
+| Commodore 64 | 227 | 21% | 57% | 35% |
+| Game Boy | 399 | 14% | 68% | 23% |
+| Game Boy Advance | 623 | 20% | 80% | 62% |
+| Game Boy Color | 315 | 30% | 70% | 27% |
+| Historical games | 834 | 61% | 76% | 88% |
+| PlayStation 2 | 366 | 63% | 76% | 83% |
 
-## Came back since the survey (122)
+## Came back since the survey: 26 on the whole-game sheets
+
+(87 more on the platform sheets, where a route may be a different version of the game.)
 
 - Mario Clash (Historical games): subscription
 - Rally Cross (Historical games): emulated re-release, subscription
@@ -53,18 +54,22 @@ then-current console and every subscription tier, and ask: is there any legal wa
 - Fire Fighter (Historical games): subscription
 - Wargame Construction Set III: Age of Rifles 1846-1905 (Historical games): direct
 - Arthur's Birthday (Historical games): direct
-- Amplitude (Historical games): derived:remake
 - Paper Airplane Chase (Historical games): direct
 - Daxter (Historical games): direct
 - Zapper: One Wicked Cricket! (Historical games): direct
 - SoulCalibur: Broken Destiny (Historical games): emulated re-release, subscription
 - Batty Builders (Historical games): subscription
 - Army Moves (Historical games): subscription
-- Yakuza (Historical games): derived:derivative
 - Las Vegas Poker & Blackjack (Historical games): subscription
 - Sorcerian (Historical games): direct
 - Revenge of the 'Gator (Historical games): subscription
-- Wizardry: Proving Grounds of the Mad Overlord (Commodore 64): derived:remake
+- Jak and Daxter: The Lost Frontier (PlayStation 2): direct
+- SoulCalibur II (PlayStation 2): subscription
+- Dokapon Kingdom (PlayStation 2): direct
+- Pac-Man World 2 (PlayStation 2): derived:remaster
+- Dynasty Warriors 3 (PlayStation 2): derived:remaster
+- Syphon Filter: Logan's Shadow (PlayStation 2): direct
+- Ghosthunter (PlayStation 2): emulated re-release, subscription
 - Defender of the Crown (Commodore 64): derived:remaster
 - Mercs (Commodore 64): subscription
 - Medieval Lords: Soldier Kings of Europe (Commodore 64): direct
@@ -75,19 +80,11 @@ then-current console and every subscription tier, and ask: is there any legal wa
 - Butcher Hill (Commodore 64): subscription
 - Metal Gear (Commodore 64): compilation
 - Alleyway (Game Boy): subscription
-- Balloon Kid (Game Boy): subscription
-- Battletoads / Double Dragon (Game Boy): subscription
-- Bionic Commando (Game Boy): subscription
-- Captain America and the Avengers (Game Boy): compilation
-- Castlevania Legends (Game Boy): subscription
-- Disney's Toy Story (Game Boy): compilation
-- Donkey Kong (Game Boy): subscription
-- Donkey Kong Land (Game Boy): subscription
 
 ## Where the graph disagrees with the survey
 
-- Graph says available, survey says not: 146 (listed in results.json)
-- Survey says available, graph finds nothing: 75 (listed in results.json)
+- Graph says available, survey says not: 136 (listed in results.json)
+- Survey says available, graph finds nothing: 81 (listed in results.json)
 
 ## Caveats
 

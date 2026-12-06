@@ -79,13 +79,15 @@ function cacheOpfsReads() {
 
 // Copy the packed store into OPFS (relate/<name>/catalog, slot-NN), once per version; a `.complete` file written
 // last marks a finished copy. Older versions are removed. Returns true when it had to download.
-async function installStore(store, onProgress) {
+async function installStore(store, onProgress, dirName = store.name) {
   const root = await navigator.storage.getDirectory();
   const base = await root.getDirectoryHandle('relate', { create: true });
-  for await (const [name] of base.entries()) {
-    if (name.startsWith('playable-') && name !== store.name) await base.removeEntry(name, { recursive: true }).catch(() => {});
+  for await (const [name] of base.entries()) {  // older versions, and other tabs' copies no longer in use
+    if (name.startsWith('playable-') && name !== store.name && name !== dirName) {
+      await base.removeEntry(name, { recursive: true }).catch(() => { /* still open in another tab */ });
+    }
   }
-  const dir = await base.getDirectoryHandle(store.name, { create: true });
+  const dir = await base.getDirectoryHandle(dirName, { create: true });
   try { await dir.getFileHandle('.complete'); return false; } catch { /* not installed yet */ }
   const total = store.files.reduce((n, f) => n + f.bytes, 0);
   let got = 0;
@@ -120,18 +122,26 @@ async function boot() {
     frac: 0.05 + 0.45 * (total ? got / total : 0),
   }));
   const tDl = performance.now();
-  post({ type: 'progress', phase: `Opening the store (opfs://${m.store.name}, read-only)`, frac: 0.55 });
+  post({ type: 'progress', phase: `Opening the store (opfs://${m.store.name}, read-only; about 10 s on a first visit)`, frac: 0.55 });
   const io = cacheOpfsReads();
   const tOpen = performance.now();
-  // OPFS access handles are exclusive: a tab that just closed or reloaded may still hold them for a moment.
+  // OPFS access handles are exclusive. A tab that just reloaded may hold them for a moment, so retry briefly; if
+  // another tab really has the store open, this tab installs its own copy (from the HTTP cache) and opens that.
+  let opened = m.store.name;
   for (let attempt = 0; ; attempt++) {
     try {
-      db = await RelateDb.open(`opfs://${m.store.name}`, true);
+      db = await RelateDb.open(`opfs://${opened}`, true);
       break;
     } catch (e) {
       const msg = String(e?.message || e);
-      if (!msg.includes('locked')) throw e;
-      if (attempt >= 20) throw new Error('Playable Today is already open in another tab of this browser: close it and reload.');
+      if (!msg.includes('locked') || opened !== m.store.name && attempt > 8) throw e;
+      if (attempt === 8 && opened === m.store.name) {
+        opened = `${m.store.name}-tab${Math.random().toString(36).slice(2, 8)}`;
+        post({ type: 'progress', phase: 'Already open in another tab: making this tab its own copy', frac: 0.5 });
+        await installStore(m.store, () => {}, opened);
+        attempt = 0;
+        continue;
+      }
       await new Promise((r) => setTimeout(r, 250));
     }
   }
@@ -144,7 +154,7 @@ async function boot() {
   meta = {
     generated: m.generated,
     nodes: m.nodes, rels: m.rels, works: m.works,
-    store: m.store.name, storeBytes: m.store.bytes, downloaded,
+    store: opened, storeBytes: m.store.bytes, downloaded,
     downloadMs: tDl - t0,
     loadMs: performance.now() - tDl,
     totalMs: performance.now() - t0,

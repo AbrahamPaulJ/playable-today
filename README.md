@@ -1,7 +1,8 @@
 # Playable Today
 
-Every legal way to play an old game on the consoles and subscriptions you own, as of any date, each answer a path
-through a Relate graph with a source on every hop.
+You have a Switch 2 and Game Pass. Is the game you loved still playable on them, and if not, which one purchase
+would make it so? Playable Today answers with every legal way to play it, as of any date, each answer a path through
+a Relate graph with a source on every hop.
 
 **Try it in the browser (no install):** <PAGES_URL> · **Video (2 min):** <VIDEO_URL>
 
@@ -21,8 +22,9 @@ itself any more. It survives as a remaster, a port, a track inside a compilation
 of a subscription, or a disc your new console still reads. Each of those is a hop, and each hop has its own dates:
 collections get delisted, catalogue games leave, consoles launch.
 
-Who it is for: anyone deciding whether a game is worth chasing, which subscription tier to keep, or what one purchase
-unlocks most of their wish list, and the preservation people who measure how much of game history is still
+Who it is for: a player deciding whether a game is worth chasing, which subscription tier to keep, or which one
+console or tier unlocks most of their wish list (instead of buying the wrong $70 collection or a year of the wrong
+tier), and the preservation people who measure how much of game history is still
 available. The Video Game History Foundation's 2023 study found 87% of classic games out of release; we rebuild its
 answer from the graph and show which hop found each game (see [Evaluation](#evaluation)).
 
@@ -43,23 +45,33 @@ The relationships that matter:
 
 - **Mode: single file** (`data/playable.rl`, about 17 MB).
 - **Why this mode:** the graph is a dataset you download, open and query, not a service. One file is what a judge
-  clones, what CI rebuilds on three operating systems, what the nightly job regenerates, and what the MCP server
-  opens read-only. A directory store would work too; a single file is easier to ship and checksum.
+  clones, what CI rebuilds on three operating systems, and what the CLI, Relate's own CLI and the MCP server open
+  read-only (several readers at once). For the browser the same graph is built as a **directory** store and packed
+  into Relate's OPFS layout, so the page opens a ready-made store read-only instead of replaying inserts (see
+  [`tools/opfs_pack.py`](tools/opfs_pack.py)): one graph, three storage forms, each where it fits.
 - **What the graph models:** about 8k games and compilations (Wikidata items), 17k releases, 36 platforms, 11 subscription
-  tiers and 6 stores, joined by about 48k dated relationships; console store listings checked by hand-audited
+  tiers and 6 stores, joined by about 48k relationships (14k of them carry the dates a listing, offer or port started
+  or ended); console store listings checked by hand-audited
   harvesters for 2,300 releases (counts in [Where the data lives](#where-the-data-lives)).
 - **Where Relate does the work:**
   - **One Cypher statement answers the question** ([`queries/routes.cypher`](queries/routes.cypher)): a quantified
-    path `(w)<-[:DERIVED_FROM]-{0,3}(v)` from the game to everything it lives on in, then a `CALL (r, asof) { … UNION … }`
-    with one branch per way to get it (buy, subscription tier, your own disc through backward compatibility), each
-    filtered by the dates on its edges and by `(p)<-[:PLAYS]-{0,2}(hw)` for what your hardware runs.
-  - **Time travel is a parameter:** every edge carries `from`/`until`, so `$asof` replays any date. The evaluation
+    path `(w)<-[:DERIVED_FROM {same: true}]-{0,3}(v)` from the game to everything it lives on in, then a
+    `CALL (r, v, asof) { … UNION … }` with one branch per way to get it (buy, subscription tier, your own copy on
+    its console or through backward compatibility), each filtered by the dates on its edges and by
+    `(p)<-[:PLAYS]-{0,1}(hw)` for what your hardware runs.
+  - **Time travel is a parameter:** listing, offer, port and backward-compatibility edges carry `from`/`until` where a
+    source dates them, and consoles their launch date, so `$asof` replays any date. The evaluation
     replays April 15, 2023.
   - **Full-text search** (`CREATE FULLTEXT INDEX … ON EACH [n.title]`, `SEARCH … FOR $q`) finds the game from a
     misspelt title.
-  - **"What would unlock it"** re-runs the same statement with each candidate purchase added to `$owned`.
-  - **The same statement, byte for byte, runs in three places:** Python (`relate-db`), the browser (Relate WASM in a
-    Web Worker), and an MCP server for agents. CI checks the browser gives exactly the Python answers.
+  - **"What would unlock it"** runs the same statement once with every console and tier owned; each route says which
+    device and tier it needs (`device_id`, `via_id`), so the cheapest purchases fall out of one query.
+  - **Same game vs related game is an edge property:** remasters, ports, compilations and edition re-releases are
+    `DERIVED_FROM {same: true}` and the walk follows them; remakes and games merely based on it are listed beside
+    the answer as related ([`queries/related.cypher`](queries/related.cypher)), never as a way to play the original.
+  - **The same statement, byte for byte, runs in four places:** Python (`relate-db`), Relate's own CLI, the browser
+    (Relate WASM in a Web Worker, opening the store from OPFS), and an MCP server for agents. CI checks the browser
+    gives exactly the Python answers.
 - **Found while building, reported upstream:**
   [relatedb/relate#1339](https://github.com/relatedb/relate/issues/1339) (a quantified pattern bound at its right end
   is expanded from the left: 250–1000× slower, linear in graph size) and
@@ -68,18 +80,27 @@ The relationships that matter:
 
 ## Setup and run
 
-Prerequisites: Python 3.9+ (tested on 3.11). Nothing else for the CLI; the store is in the repo.
+Prerequisites: Python 3.10+ (tested on 3.11; on a Mac use a python.org or Homebrew Python, not the system 3.9).
+Nothing else for the CLI; the store is in the repo.
 
 ```bash
 git clone <REPO_URL> && cd playable-today
 python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -e .                                      # relate-db==1.5.0 and pyyaml
+python -m pip install -U pip && pip install -e .     # relate-db==1.5.0 and pyyaml
 
 playable "Super Mario Sunshine" --own switch2,nso-expansion
 playable "Super Mario Sunshine" --own switch,nso-expansion --asof 2020-12-01
 playable "Turtles in Time" --own ps5
 playable "F-Zero GX" --own switch,nso-expansion      # nothing yet: says which purchase would open a route
+playable "Super Mario 64" --own n64                  # your own copy on its own console counts too
 playable ids                                          # every platform and subscription id
+```
+
+**No Python at all:** Relate's own CLI runs the same statement on the same file
+([install](https://relatedb.ai/docs/get-started/install/)):
+
+```bash
+relate query --database data/playable.rl --read-only --param work='"Q639955"'   --param 'owned=["switch2","nso-expansion"]' --param asof='"2026-12-07"' < queries/routes.cypher
 ```
 
 **Agents (MCP).** Add to Claude Code / Claude Desktop (`.mcp.json` or `claude_desktop_config.json`):
@@ -95,8 +116,8 @@ Tools: `find_game`, `ways_to_play`, `what_to_buy`, `list_ids` (read-only). Relat
 **Browser.** <PAGES_URL>, or locally:
 
 ```bash
-python -m playable.export && python tools/web_assets.py   # writes web/public/graph.json
-cd web && npm ci && npx serve .                            # or any static file server
+python -m playable.export && python tools/web_assets.py   # packs the store into web/public/data/
+cd web && python -m http.server 8000                       # then open http://localhost:8000
 ```
 
 **Rebuild everything from the sources** (about 2 minutes): `python -m playable.build`. Tests: `pip install -e ".[dev]"`
@@ -125,19 +146,21 @@ On the whole-game sheets (Historical games + PlayStation 2, 1,200 games that map
 | Answer | Finds (recall) | Precision |
 |---|---|---|
 | Direct lookup: the game sold as itself | 61% | 87% |
-| **Graph walk: remasters, ports, compilations, subscription tiers** | **78%** | **86%** |
+| **Graph walk: remasters, ports, compilations, subscription tiers** | **76%** | **87%** |
 
-- The walk finds 38 more available games at the same precision. Of the available games only a hop finds,
-  57 come through a subscription tier, 27 through a compilation and 10 through a remaster or derived version.
-- **122 games the survey marked unavailable have come back since** (Metal Gear through the Master Collection,
-  Mario Clash through Nintendo Classics, ...): the same query run as of today.
+- The walk finds 33 more of the available games at the same precision. Across all six sheets, of the available
+  games only a hop finds, 56 come through a subscription tier, 27 through a compilation and 4 through a remaster.
+- **26 games the survey marked unavailable on these sheets have come back since** (Metal Gear through the Master
+  Collection, Mario Clash through Nintendo Classics, ...): the same query, run as of today.
+- Remakes never count: the walk follows only same-game links, on both dates.
 - Disagreements are listed in `eval/results.json`, not hidden. On the Game Boy, Game Boy Color, Game Boy Advance and
-  Commodore 64 sheets precision is low (24–59%): those sheets ask about one platform's version, and Wikidata keeps
+  Commodore 64 sheets precision is low (23–62%): those sheets ask about one platform's version, and Wikidata keeps
   one item for every version of a game, so the SNES original on Nintendo Switch Online counts for the GBA port.
 
 ## Limits (honest list)
 
-- US stores and catalogues only.
+- US stores and catalogues only, digital purchases and subscriptions. Buying a used disc is out of scope; a copy you
+  already own counts (on its own console, or through backward compatibility).
 - Wikidata is the backbone, so a game missing there is missing here, and Wikidata keeps one item for every version of
   a game (the SNES and GBA *Donkey Kong Country* are one item).
 - Some console store listings could not be checked; those routes say "listing not checked" instead of pretending.
@@ -146,6 +169,6 @@ On the whole-game sheets (Historical games + PlayStation 2, 1,200 games that map
 
 ## Credits and licences
 
-Code: MIT. Data: Wikidata (CC0), Wikipedia (CC BY-SA; every Wikipedia-derived edge cites the exact revision), VGHF /
+Code: Apache-2.0 ([LICENSE](LICENSE)). Data: Wikidata (CC0), Wikipedia (CC BY-SA; every Wikipedia-derived edge cites the exact revision), VGHF /
 SPN survey (CC BY 4.0), store and catalogue pages cited per edge. Built with Relate 1.5.0 (Apache 2.0). Not affiliated
 with Nintendo, Sony, Microsoft, Valve, GOG or Neo4j. Built with help from Claude Code (Anthropic).

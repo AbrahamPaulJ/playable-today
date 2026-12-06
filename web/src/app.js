@@ -13,8 +13,8 @@ const nf = new Intl.NumberFormat();
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
 const DEFAULT_OWNED = ['switch', 'nso-expansion', 'ps5', 'pc'];
-const DEFAULT_WORK = 'Super Mario Sunshine';
-const DEMO = ['Super Mario Sunshine', 'F-Zero GX', 'Jak and Daxter', "Demon's Souls", 'Teenage Mutant Ninja Turtles: Turtles in Time', 'Fable'];
+const DEFAULT_WORK = 'Teenage Mutant Ninja Turtles: Turtles in Time';  // lands on a working compilation hop
+const DEMO = ['Teenage Mutant Ninja Turtles: Turtles in Time', 'Super Mario Sunshine', 'F-Zero GX', 'Halo: Combat Evolved', 'Jak and Daxter', "Demon's Souls", 'Fable'];
 const DEMO_SHORT = { 'Teenage Mutant Ninja Turtles: Turtles in Time': 'Turtles in Time' };
 // Dates where the demo games change; each is a date in the graph's own OFFERS / SELLS edges.
 const MOMENTS = [
@@ -112,7 +112,7 @@ function fatal(msg) {
   result.setAttribute('aria-busy', 'false');
   result.replaceChildren(h('div', { class: 'error-box', role: 'alert' },
     h('strong', {}, 'The graph did not load. '), msg,
-    h('p', { class: 'hint' }, 'If you are running this locally, build web/public/graph.json with "python -I -m playable.export" and serve web/ over HTTP.')));
+    h('p', { class: 'hint' }, 'If you are running this locally, build the store with "python -I -m playable.export" (writes web/public/data/) and serve web/ over HTTP.')));
   console.error(msg);
 }
 

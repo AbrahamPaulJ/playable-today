@@ -17,28 +17,28 @@
    "recall": 0.48307692307692307
   },
   "graph": {
-   "tp": 250,
-   "fp": 146,
-   "fn": 75,
-   "tn": 2293,
-   "precision": 0.6313131313131313,
-   "recall": 0.7692307692307693
+   "tp": 244,
+   "fp": 136,
+   "fn": 81,
+   "tn": 2303,
+   "precision": 0.6421052631578947,
+   "recall": 0.7507692307692307
   },
   "graph_all": {
-   "tp": 253,
-   "fp": 150,
-   "fn": 72,
-   "tn": 2289,
-   "precision": 0.6277915632754343,
-   "recall": 0.7784615384615384
+   "tp": 244,
+   "fp": 138,
+   "fn": 81,
+   "tn": 2301,
+   "precision": 0.6387434554973822,
+   "recall": 0.7507692307692307
   },
   "graph_dated": {
-   "tp": 235,
-   "fp": 129,
-   "fn": 90,
-   "tn": 2310,
-   "precision": 0.6456043956043956,
-   "recall": 0.7230769230769231
+   "tp": 230,
+   "fp": 119,
+   "fn": 95,
+   "tn": 2320,
+   "precision": 0.6590257879656161,
+   "recall": 0.7076923076923077
   }
  },
  "core": {
@@ -52,28 +52,28 @@
    "recall": 0.6116071428571429
   },
   "graph": {
-   "tp": 175,
-   "fp": 28,
-   "fn": 49,
-   "tn": 948,
-   "precision": 0.8620689655172413,
-   "recall": 0.78125
+   "tp": 170,
+   "fp": 25,
+   "fn": 54,
+   "tn": 951,
+   "precision": 0.8717948717948718,
+   "recall": 0.7589285714285714
   },
   "graph_all": {
-   "tp": 177,
-   "fp": 30,
-   "fn": 47,
-   "tn": 946,
-   "precision": 0.855072463768116,
-   "recall": 0.7901785714285714
+   "tp": 170,
+   "fp": 27,
+   "fn": 54,
+   "tn": 949,
+   "precision": 0.8629441624365483,
+   "recall": 0.7589285714285714
   },
   "graph_dated": {
-   "tp": 164,
-   "fp": 19,
-   "fn": 60,
-   "tn": 957,
-   "precision": 0.8961748633879781,
-   "recall": 0.7321428571428571
+   "tp": 160,
+   "fp": 16,
+   "fn": 64,
+   "tn": 960,
+   "precision": 0.9090909090909091,
+   "recall": 0.7142857142857143
   }
  },
  "by_sheet": {
@@ -89,10 +89,10 @@
    },
    "graph": {
     "tp": 8,
-    "fp": 16,
+    "fp": 15,
     "fn": 6,
-    "tn": 197,
-    "precision": 0.3333333333333333,
+    "tn": 198,
+    "precision": 0.34782608695652173,
     "recall": 0.5714285714285714
    }
   },
@@ -107,12 +107,12 @@
     "recall": 0.13636363636363635
    },
    "graph": {
-    "tp": 16,
-    "fp": 51,
-    "fn": 6,
-    "tn": 326,
-    "precision": 0.23880597014925373,
-    "recall": 0.7272727272727273
+    "tp": 15,
+    "fp": 50,
+    "fn": 7,
+    "tn": 327,
+    "precision": 0.23076923076923078,
+    "recall": 0.6818181818181818
    }
   },
   "Game Boy Advance": {
@@ -127,10 +127,10 @@
    },
    "graph": {
     "tp": 44,
-    "fp": 31,
+    "fp": 27,
     "fn": 11,
-    "tn": 537,
-    "precision": 0.5866666666666667,
+    "tn": 541,
+    "precision": 0.6197183098591549,
     "recall": 0.8
    }
   },
@@ -146,10 +146,10 @@
    },
    "graph": {
     "tp": 7,
-    "fp": 20,
+    "fp": 19,
     "fn": 3,
-    "tn": 285,
-    "precision": 0.25925925925925924,
+    "tn": 286,
+    "precision": 0.2692307692307692,
     "recall": 0.7
    }
   },
@@ -164,12 +164,12 @@
     "recall": 0.6067415730337079
    },
    "graph": {
-    "tp": 137,
-    "fp": 20,
-    "fn": 41,
-    "tn": 636,
-    "precision": 0.8726114649681529,
-    "recall": 0.7696629213483146
+    "tp": 135,
+    "fp": 18,
+    "fn": 43,
+    "tn": 638,
+    "precision": 0.8823529411764706,
+    "recall": 0.7584269662921348
    }
   },
   "PlayStation 2": {
@@ -183,19 +183,18 @@
     "recall": 0.6304347826086957
    },
    "graph": {
-    "tp": 38,
-    "fp": 8,
-    "fn": 8,
-    "tn": 312,
-    "precision": 0.8260869565217391,
-    "recall": 0.8260869565217391
+    "tp": 35,
+    "fp": 7,
+    "fn": 11,
+    "tn": 313,
+    "precision": 0.8333333333333334,
+    "recall": 0.7608695652173914
    }
   }
  },
  "found_only_by_a_hop": {
-  "subscription": 57,
+  "subscription": 56,
   "compilation": 27,
-  "derived:derivative": 6,
   "derived:remaster": 4,
   "emulated re-release": 1
  },
@@ -282,14 +281,6 @@
    ]
   },
   {
-   "title": "Amplitude",
-   "work": "Q2844464",
-   "sheet": "Historical games",
-   "via": [
-    "derived:remake"
-   ]
-  },
-  {
    "title": "Paper Airplane Chase",
    "work": "Q3362873",
    "sheet": "Historical games",
@@ -339,14 +330,6 @@
    ]
   },
   {
-   "title": "Yakuza",
-   "work": "Q1608476",
-   "sheet": "Historical games",
-   "via": [
-    "derived:derivative"
-   ]
-  },
-  {
    "title": "Las Vegas Poker & Blackjack",
    "work": "Q3218250",
    "sheet": "Historical games",
@@ -368,14 +351,6 @@
    "sheet": "Historical games",
    "via": [
     "subscription"
-   ]
-  },
-  {
-   "title": "Wizardry: Proving Grounds of the Mad Overlord",
-   "work": "Q1886140",
-   "sheet": "Commodore 64",
-   "via": [
-    "derived:remake"
    ]
   },
   {
@@ -572,14 +547,6 @@
    ]
   },
   {
-   "title": "Marble Madness",
-   "work": "Q582642",
-   "sheet": "Game Boy",
-   "via": [
-    "subscription"
-   ]
-  },
-  {
    "title": "Mario's Picross",
    "work": "Q1621156",
    "sheet": "Game Boy",
@@ -657,14 +624,6 @@
    "sheet": "Game Boy",
    "via": [
     "compilation"
-   ]
-  },
-  {
-   "title": "Mr. Do!",
-   "work": "Q1557589",
-   "sheet": "Game Boy",
-   "via": [
-    "subscription"
    ]
   },
   {
@@ -798,22 +757,6 @@
    ]
   },
   {
-   "title": "Dragon Warrior III",
-   "work": "Q81288",
-   "sheet": "Game Boy Color",
-   "via": [
-    "derived:remake"
-   ]
-  },
-  {
-   "title": "Marble Madness",
-   "work": "Q582642",
-   "sheet": "Game Boy Color",
-   "via": [
-    "subscription"
-   ]
-  },
-  {
    "title": "Metal Gear Solid",
    "work": "Q2600361",
    "sheet": "Game Boy Color",
@@ -874,7 +817,6 @@
    "work": "Q1507926",
    "sheet": "Game Boy Color",
    "via": [
-    "derived:remake",
     "subscription"
    ]
   },
@@ -983,11 +925,19 @@
    ]
   },
   {
+   "title": "LEGO Star Wars II: The Original Trilogy",
+   "work": "Q55239",
+   "sheet": "Game Boy Advance",
+   "via": [
+    "emulated re-release",
+    "subscription"
+   ]
+  },
+  {
    "title": "Mario vs. Donkey Kong",
    "work": "Q1574163",
    "sheet": "Game Boy Advance",
    "via": [
-    "derived:remake",
     "direct",
     "subscription"
    ]
@@ -1097,14 +1047,6 @@
    ]
   },
   {
-   "title": "Pac-Man World",
-   "work": "Q2569791",
-   "sheet": "Game Boy Advance",
-   "via": [
-    "derived:remake"
-   ]
-  },
-  {
    "title": "Pac-Man World 2",
    "work": "Q2737135",
    "sheet": "Game Boy Advance",
@@ -1118,14 +1060,6 @@
    "sheet": "PlayStation 2",
    "via": [
     "direct"
-   ]
-  },
-  {
-   "title": "Need for Speed: Most Wanted",
-   "work": "Q220365",
-   "sheet": "PlayStation 2",
-   "via": [
-    "derived:remake"
    ]
   },
   {
@@ -1158,14 +1092,6 @@
    "sheet": "PlayStation 2",
    "via": [
     "derived:remaster"
-   ]
-  },
-  {
-   "title": "SpongeBob SquarePants: Battle for Bikini Bottom",
-   "work": "Q3288573",
-   "sheet": "PlayStation 2",
-   "via": [
-    "derived:remake"
    ]
   },
   {
@@ -1237,13 +1163,6 @@
    ]
   },
   {
-   "title": "Tony Hawk's Pro Skater",
-   "work": "Q2264782",
-   "via": [
-    "derived:derivative"
-   ]
-  },
-  {
    "title": "The Great Escape",
    "work": "Q7737737",
    "via": [
@@ -1275,7 +1194,6 @@
    "title": "Wolfenstein 3D",
    "work": "Q18940",
    "via": [
-    "derived:derivative",
     "direct"
    ]
   },
@@ -1322,24 +1240,10 @@
    ]
   },
   {
-   "title": "Pokémon Pearl Version",
-   "work": "Q49041874",
-   "via": [
-    "derived:derivative"
-   ]
-  },
-  {
    "title": "Teenage Mutant Ninja Turtles",
    "work": "Q1508297",
    "via": [
     "compilation"
-   ]
-  },
-  {
-   "title": "King's Bounty",
-   "work": "Q1742178",
-   "via": [
-    "derived:derivative"
    ]
   },
   {
@@ -1409,7 +1313,6 @@
    "title": "Wasteland",
    "work": "Q737653",
    "via": [
-    "derived:derivative",
     "derived:remaster",
     "direct"
    ]
@@ -1622,13 +1525,6 @@
    ]
   },
   {
-   "title": "Pokémon Yellow Version: Special Pikachu Edition",
-   "work": "Q1988120",
-   "via": [
-    "derived:derivative"
-   ]
-  },
-  {
    "title": "Prehistorik Man",
    "work": "Q1093995",
    "via": [
@@ -1674,8 +1570,7 @@
    "title": "Samurai Shodown",
    "work": "Q1209867",
    "via": [
-    "compilation",
-    "unchecked direct"
+    "compilation"
    ]
   },
   {
@@ -1710,8 +1605,7 @@
    "title": "Street Fighter II",
    "work": "Q1133204",
    "via": [
-    "compilation",
-    "derived:derivative"
+    "compilation"
    ]
   },
   {
@@ -1927,13 +1821,6 @@
    ]
   },
   {
-   "title": "Tony Hawk's Pro Skater",
-   "work": "Q2264782",
-   "via": [
-    "derived:derivative"
-   ]
-  },
-  {
    "title": "Worms: Armageddon",
    "work": "Q953922",
    "via": [
@@ -2004,8 +1891,7 @@
    "work": "Q535940",
    "via": [
     "derived:remaster",
-    "direct",
-    "unchecked direct"
+    "direct"
    ]
   },
   {
@@ -2035,34 +1921,6 @@
    "work": "Q5530555",
    "via": [
     "direct"
-   ]
-  },
-  {
-   "title": "Harvest Moon: Friends of Mineral Town",
-   "work": "Q1313985",
-   "via": [
-    "derived:derivative"
-   ]
-  },
-  {
-   "title": "Harvest Moon: More Friends of Mineral Town",
-   "work": "Q1313985",
-   "via": [
-    "derived:derivative"
-   ]
-  },
-  {
-   "title": "LEGO Star Wars II: The Original Trilogy",
-   "work": "Q55239",
-   "via": [
-    "derived:derivative"
-   ]
-  },
-  {
-   "title": "LEGO Star Wars: The Video Game",
-   "work": "Q55216",
-   "via": [
-    "derived:derivative"
    ]
   },
   {
@@ -2200,14 +2058,6 @@
    ]
   },
   {
-   "title": "Worms 3D",
-   "work": "Q949730",
-   "via": [
-    "compilation",
-    "derived:derivative"
-   ]
-  },
-  {
    "title": "Unreal Tournament",
    "work": "Q627877",
    "via": [
@@ -2258,6 +2108,16 @@
   {
    "title": "Wizard of Wor",
    "work": "Q488692",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "The Incredible Machine 2",
+   "work": "Q11287335",
+   "sheet": "Historical games"
+  },
+  {
+   "title": "LEGO Star Wars II: The Original Trilogy",
+   "work": "Q55239",
    "sheet": "Historical games"
   },
   {
@@ -2496,6 +2356,11 @@
    "sheet": "Game Boy"
   },
   {
+   "title": "The Legend of Zelda: Link's Awakening",
+   "work": "Q1060323",
+   "sheet": "Game Boy"
+  },
+  {
    "title": "Kirby Tilt 'n' Tumble",
    "work": "Q2356104",
    "sheet": "Game Boy Color"
@@ -2581,6 +2446,11 @@
    "sheet": "PlayStation 2"
   },
   {
+   "title": "GRiMgRiMoiRe",
+   "work": "Q307273",
+   "sheet": "PlayStation 2"
+  },
+  {
    "title": "Disgaea: Hour of Darkness",
    "work": "Q1639864",
    "sheet": "PlayStation 2"
@@ -2603,6 +2473,16 @@
   {
    "title": "Crash of the Titans",
    "work": "Q869532",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Rez",
+   "work": "Q693311",
+   "sheet": "PlayStation 2"
+  },
+  {
+   "title": "Odin Sphere",
+   "work": "Q2014577",
    "sheet": "PlayStation 2"
   }
  ]

@@ -143,7 +143,7 @@ def report(res: dict) -> str:
     def table(block):
         return ["| Answer | Recall (survey Y found) | Precision | TP | FP | FN | TN |", "|---|---|---|---|---|---|---|",
                 row("Direct lookup (the game sold as itself)", block["direct"]),
-                row("**Graph walk** (checked routes, remakes excluded)", block["graph"]),
+                row("**Graph walk** (checked routes; same-game links only, remakes excluded)", block["graph"]),
                 row("Graph walk, without listings delisted at an unknown date", block["graph_dated"]),
                 row("Graph walk + console listings not checked", block["graph_all"])]
 
@@ -163,8 +163,11 @@ def report(res: dict) -> str:
     lines += ["", "## By sheet", "", "| Sheet | n | Direct recall | Graph recall | Graph precision |", "|---|---|---|---|---|"]
     for s_, v in res["by_sheet"].items():
         lines.append(f"| {s_} | {v['n']} | {pct(v['direct']['recall'])} | {pct(v['graph']['recall'])} | {pct(v['graph']['precision'])} |")
-    lines += ["", f"## Came back since the survey ({len(res['came_back_since_survey'])})", ""]
-    for x in res["came_back_since_survey"][:40]:
+    cb = res["came_back_since_survey"]
+    core_cb = [x for x in cb if x["sheet"] in CORE_SHEETS]
+    lines += ["", f"## Came back since the survey: {len(core_cb)} on the whole-game sheets", "",
+              f"({len(cb) - len(core_cb)} more on the platform sheets, where a route may be a different version of the game.)", ""]
+    for x in core_cb + [x for x in cb if x["sheet"] not in CORE_SHEETS][:10]:
         lines.append(f"- {x['title']} ({x['sheet']}): {', '.join(x['via'])}")
     lines += ["", "## Where the graph disagrees with the survey", "",
               f"- Graph says available, survey says not: {len(res['graph_says_yes_survey_says_no'])} (listed in results.json)",
