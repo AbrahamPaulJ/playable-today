@@ -20,12 +20,12 @@ Dates are ISO `YYYY-MM-DD`; an empty `until` means "still true".
 | File | Columns | Meaning |
 |---|---|---|
 | `works.csv` | `work,title,year,orig_platforms,mobygames_id,source` | `orig_platforms` is `;`-separated platform IDs |
-| `releases.csv` | `release,title,kind,year,source` | `kind`: original, port, remaster, remake, compilation, emulated |
+| `releases.csv` | `release,title,kind,year,source` | `kind`: original, port, remaster, remake, compilation, emulated, re-release (a publisher's emulated reissue sold as its own product, e.g. Arcade Archives), edition (a later edition with its own Wikidata item, e.g. Skullgirls 2nd Encore) |
 | `release_of.csv` | `release,work,via,source` | `via`: direct (the release *is* that work), includes (a compilation contains it) |
-| `derived.csv` | `work,from_work,kind,source` | remaster/remake/port relation between works when the derivative is its own work item |
+| `derived.csv` | `work,from_work,kind,source` | remaster/remake/port/edition relation between works when the derivative is its own work item (remaster, port, edition and compilation are followed as the same game; `data/curated/same_game.yaml` overrides a wrong kind, with a source) |
 | `runs_on.csv` | `release,platform,mode,from,until,source` | `mode`: native, bc (title-specific backward compatibility, e.g. Xbox BC list) |
 | `offers.csv` | `service,release,from,until,source` | subscription catalogue membership (dated) |
-| `sells.csv` | `store,release,from,until,source` | currently or formerly sold in a store (dated; `until` set when delisted) |
+| `sells.csv` | `store,release,from,until,source` | currently or formerly sold in a store (dated; `until` set when delisted). Only from a store check, never inferred from a list: an Xbox 360 / original Xbox title on the backward-compatibility list is sold only if `msstore_bc` finds it in the Microsoft Store. A delisting with no known date has `until` = the check day and `(delisted:` in `source` |
 | `not_listed.csv` | `store,release,checked,query,source` | we searched that store for this release on `checked` (ISO date) and found no listing; blocks the 'listing not checked' route |
 
 Platform-wide rules (Switch 2 plays Switch games, PS5 plays most PS4 games, Series plays One) and tier inclusion are
