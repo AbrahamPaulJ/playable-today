@@ -475,15 +475,32 @@ _DATE = re.compile(rf"\b(?:({MONTHS})\s+(\d{{1,2}}),?\s+(\d{{4}})|(\d{{1,2}})\s+
 _MONTH_YEAR = re.compile(rf"\b({MONTHS})\s+(\d{{4}})\b")
 
 
-def dates_in(text: str) -> list[str]:
-    out = []
-    for m in _DATE.finditer(text):
-        if m.group(1):
-            mo, d, y = m.group(1), m.group(2), m.group(3)
+_DAY_ONLY = re.compile(rf"\b({MONTHS})\s+(\d{{1,2}})\b(?!,?\s+\d{{4}})")
+
+
+def _dated(text: str) -> list[tuple[int, str]]:
+    """(position, YYYY-MM-DD) for every full date in a text; a "November 8" after a full date in the same text takes
+    that date's year ("released on September 26, 2024, with the latter arriving on November 8")."""
+    out, last_year = [], None
+    hits = sorted([(m.start(), "full", m) for m in _DATE.finditer(text)] +
+                  [(m.start(), "day", m) for m in _DAY_ONLY.finditer(text)], key=lambda x: x[0])
+    for pos, kind, m in hits:
+        if kind == "full":
+            if m.group(1):
+                mo, d, y = m.group(1), m.group(2), m.group(3)
+            else:
+                d, mo, y = m.group(4), m.group(5), m.group(6)
+            last_year = y
+        elif last_year:
+            mo, d, y = m.group(1), m.group(2), last_year
         else:
-            d, mo, y = m.group(4), m.group(5), m.group(6)
-        out.append(f"{y}-{MONTHS.split('|').index(mo) + 1:02d}-{int(d):02d}")
+            continue
+        out.append((pos, f"{y}-{MONTHS.split('|').index(mo) + 1:02d}-{int(d):02d}"))
     return out
+
+
+def dates_in(text: str) -> list[str]:
+    return [d for _, d in _dated(text)]
 
 
 _RELEASE_WORD = re.compile(r"(?:releas\w*|launch\w*|available|out|arriv\w*|went live)\W+(?:\w+\W+){0,3}$", re.I)
@@ -494,9 +511,9 @@ def release_dates(text: str) -> list[str]:
     """Full dates in a sentence that say when something came out: those right after a release word ("released on
     June 23, 2023") if any, else every date not right after an announcement word ("announced on March 23, 2023")."""
     hits = []
-    for m in _DATE.finditer(text):
-        before = text[max(0, m.start() - 60):m.start()]
-        hits.append((dates_in(m.group(0))[0], bool(_RELEASE_WORD.search(before)), bool(_ANNOUNCE_WORD.search(before))))
+    for start, d in _dated(text):
+        before = text[max(0, start - 60):start]
+        hits.append((d, bool(_RELEASE_WORD.search(before)), bool(_ANNOUNCE_WORD.search(before))))
     rel = [d for d, r, _ in hits if r]
     return rel or [d for d, _, a in hits if not a]
 
@@ -604,6 +621,7 @@ _ILINK = re.compile(r"''+\s*\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]")
 _ALINK = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]")
 _LEAD_REMAKE = re.compile(r"\b(?:is|are|was) an? (?:[\w-]+ ){0,3}remake\b|\bremakes of\b|\bcompilation of remakes\b",
                           re.I)
+_IS_COMP = re.compile(r"\b(?:is|was) an? (?:[\w\-'’&/,]+ ){0,8}?(?:video game )?(?:compilation|collection|anthology|bundle)\b(?! of (?:mini-?games|microgames|short|levels|stages|puzzles|songs))", re.I)
 _NOT_REL = re.compile(r"\b(sequel|prequel|spin-?off|successor|follow-?up|spiritual|inspired|loosely|reboot)\b", re.I)
 _PLURAL_KIND = {"remakes": "remake", "remasters": "remaster", "remastered versions": "remaster", "ports": "port",
                 "versions": "edition", "editions": "edition"}
@@ -622,6 +640,8 @@ def lead_relations(text: str) -> list[tuple[str, list[str], str]]:
             m = _REL.search(sent) or _REL2.search(sent)
             if not m:
                 continue
+            if re.search(r"\b(?:which|that|who|whose|itself)\s*,?\s*$", sent[max(0, m.start() - 15):m.start()]):
+                continue  # "..., which was an updated version of Fatal Fury 2": about another game, not this one
             noun = m.group(2).lower().strip()
             pre = (m.group(1) or "").lower()
             last = noun.split()[-1] if noun.split() else ""
@@ -676,6 +696,12 @@ def _norm_head(h: str) -> str:
     return " ".join(urllib.parse.unquote(h).lower().split())
 
 
+def _plain(t: str) -> str:
+    """Lowercase letters and digits only, without wiki markup ("''Contra Anniversary Collection''" -> "contra...")."""
+    t = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", t or "").replace("''", "")
+    return re.sub(r"[^a-z0-9]+", "", t.lower())
+
+
 def section_of(text: str, fragment: str) -> str | None:
     """The body of the section a redirect's #fragment points at, with its subsections."""
     want = _norm_head(fragment.replace(".27", "'").replace(".22", '"'))
@@ -692,32 +718,59 @@ def section_of(text: str, fragment: str) -> str | None:
 
 
 def _sentences(body: str):
+    """(sentence, the sentence before it, the two sentences before it plus the last one of the paragraph before)."""
+    last_para = ""
     for para in body.split("\n"):
+        if not para.strip():
+            continue
         sents = re.split(r"(?<=[.!?])\s+(?=[A-Z'\[])", para)
         for i, sent in enumerate(sents):
-            yield sent, (sents[i - 1] if i else "")
+            back = sents[max(0, i - 2):i] or [last_para]
+            yield sent, (sents[i - 1] if i else ""), " ".join(back)
+        last_para = sents[-1]
 
 
-def later_additions(body: str, whole: bool = True) -> list[tuple[str, list[str], str]]:
-    """(date, [linked titles], sentence) for sentences that say a later edition or update added games. The date is
-    the earliest full date in the sentence, else in the sentence before it (which must itself speak of the later
-    edition: "In September 2021, an expanded collection was announced for release on November 9, 2021 ... This
-    updated version ... includes ''[[The Jungle Book (video game)|The Jungle Book]]''"). With `whole`, `body` is a
-    whole article and reception/development/plot sections are skipped."""
+_ADDS = re.compile(r"\b(add(?:s|ed)|addition(?:al)?|new games)\b", re.I)
+
+
+def later_additions(body: str, whole: bool = True, own: str = "") -> list[tuple[str, list[str], str]]:
+    """(date, [linked titles], sentence) for sentences that say a later edition or update added games.
+
+    The date is the earliest release date in the sentence; else, when the sentence before it speaks of the later
+    edition ("In September 2021, an expanded collection was announced for release on November 9, 2021 ... This updated
+    version ... includes ''[[The Jungle Book (video game)|The Jungle Book]]''"), or the sentence itself says games were
+    added ("The games added in 'The First Console War' are: ..."), the latest release date in the two sentences before
+    it (the latest, so a game is never dated before it came). With `whole`, `body` is a whole article and
+    reception/development/plot sections are skipped."""
     out = []
-    secs = [(h, b) for _, h, b in sections(body)] if whole else [("", body)]
-    for head, b in secs:
-        if whole and _SKIP_HEAD.search(head):
+    secs = sections(body) if whole else [(0, "", body)]
+    skip_below = None  # a section headed by another work's title ("''Capcom Arcade 2nd Stadium''") and its subsections
+    for lvl, head, b in secs:
+        if skip_below is not None:
+            if lvl > skip_below:
+                continue
+            skip_below = None
+        ital = re.findall(r"''+([^']+)''+", head)
+        if whole and own and ital and ital[0].split()[:1] == own.split()[:1] and _plain(ital[0]) != _plain(own):
+            skip_below = lvl  # a sibling or sequel named like this one
             continue
-        for sent, prev in _sentences(b):
+        if whole and _SKIP_HEAD.search(head) and not re.search(r"downloadable|dlc|update|edition|content", head, re.I):
+            continue
+        for sent, prev, back in _sentences(b):
             if not _ADDED.search(sent) or _NEG.search(_PREV_OMIT.sub('', sent)):
                 continue
             ds = release_dates(sent) if _LATER.search(sent) else []
-            if not ds and _LATER.search(prev) and (_LATER.search(sent) or re.match(r"(This|The|It)\b", sent)):
-                ds = release_dates(prev)
+            if ds:
+                d = min(ds)
+            elif _LATER.search(prev) and (_LATER.search(sent) or re.match(r"(This|The|It)\b", sent)) and release_dates(prev):
+                d = max(release_dates(prev))
+            elif _ADDS.search(sent) and release_dates(back) and _LATER.search(back + " " + head):
+                d = max(release_dates(back))
+            else:
+                continue
             games = [g.strip() for g in _ANYLINK.findall(sent)]
-            if ds and games:
-                out.append((min(ds), list(dict.fromkeys(games)), re.sub(r"\s+", " ", sent)[:400]))
+            if games:
+                out.append((d, list(dict.fromkeys(games)), re.sub(r"\s+", " ", sent)[:400]))
     return out
 
 
@@ -730,7 +783,7 @@ def section_contents(body: str) -> list[tuple[list[str], str]]:
     """([linked titles], sentence) for sentences of a section about a compilation that say what it includes, up to
     the first sentence about a later edition (those are read by later_additions)."""
     out = []
-    for sent, prev in _sentences(body):
+    for sent, prev, _ in _sentences(body):
         if _LATER.search(sent) and _ADDED.search(sent):
             continue
         if _INCL.search(sent) and _COLL.search(sent + " " + prev) and not _NEG.search(sent):
@@ -1001,6 +1054,17 @@ def harvest() -> dict:
 
     # a compilation whose lead calls it a remake ("it is a remake of two point-and-click adventure games") holds
     # remakes: its has-part games are related to it, not inside it
+    # an item Wikidata calls a plain video game whose article opens "X is a 2022 ... video game compilation developed
+    # by ..." (Atari 50: The Anniversary Celebration) is a compilation too
+    for q, (pg, _, _) in parsed.items():
+        if q in comps or q not in ents or not is_game(ents[q]) or not has_current(q):
+            continue
+        first = lead_paragraphs(pg["text"])[:1]
+        first = _KIND_LINK.sub(lambda m: m.group(2) or m.group(3), first[0]) if first else ""
+        first = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", re.split(r"(?<=[.!?])\s+(?=[A-Z'\[])", first)[0])
+        if _IS_COMP.search(first):
+            comps.add(q)
+            stats["compilations found from the lead's first sentence"] += 1
     for q, (pg, _, _) in parsed.items():
         if q in comps and any(_LEAD_REMAKE.search(_KIND_LINK.sub(lambda m: m.group(2) or m.group(3), x))
                               for x in lead_paragraphs(pg["text"])[:2]):
@@ -1042,7 +1106,13 @@ def harvest() -> dict:
                 stats["section skipped: shared by several compilations (volumes)"] += 1
                 continue
             # a heading named like the compilation first (redirect fragments go stale when articles are rearranged)
-            body = section_of(pg["text"], t) or section_of(pg["text"], pg["fragment"])
+            body = section_of(pg["text"], t)
+            if body is None and pg["fragment"]:
+                # a broader section ("Later releases", "Ports"): only the sentences that name this compilation
+                body = section_of(pg["text"], pg["fragment"]) or ""
+                key = _plain(t)
+                body = " ".join(sn for sn, _, _ in _sentences(body) if key and key in _plain(sn))
+                stats["section: broader section, only sentences naming the compilation"] += 1
             if body and _COLL.search(body):
                 texts[c] = ("section", pg, body)
             else:
@@ -1054,7 +1124,7 @@ def harvest() -> dict:
     later, sec_parts, struct = {}, {}, {}
     more_titles = {}
     for c, (mode, pg, body) in texts.items():
-        later[c] = later_additions(body, whole=(mode == "article"))
+        later[c] = later_additions(body, whole=(mode == "article"), own=pg["title"])
         if mode == "section":
             sec_parts[c] = section_contents(body)
         elif c not in comp_keys:
@@ -1112,6 +1182,26 @@ def harvest() -> dict:
                 pl = plat_of(lt)
                 if pl and pl in CURRENT and pl not in plats_here and plat_of(lt) == pl and len(lt) < 30:
                     plats_here.append(pl)
+        if not in_graph and c in remake_comps and (c in works or c in graph_q):
+            # a collection of remakes that no source has as a compilation: it stays a game, related to the originals
+            pg_c = parsed.get(c, (None,))[0]
+            for x in parts_wd.get(c, []) + [x for x, _ in lead_parts.get(c, [])]:
+                if x in ents and is_game(ents[x]) and not is_comp(ents[x]) and add_work(x, "original (remake collection)"):
+                    add_derived(c, x, "remake", oldid_url(pg_c["title"], pg_c["rev"]) if pg_c else WD + c,
+                                "enwiki lead (collection of remakes)")
+            for c2, o, src in comp_remakes:
+                if c2 == c:
+                    add_derived(c, o, "remake", src, "enwiki lead (collection of remakes)")
+            continue
+        if not in_graph and c not in remake_comps:
+            def ok_part(x):
+                xe = ents.get(x)
+                return bool(xe) and x != c and is_game(xe) and not is_comp(xe) and not (
+                    year(xe) and cy and int(year(xe)) > int(cy))
+            if not any(ok_part(x) for x, _ in [(x, 0) for x in parts_wd.get(c, [])] + lead_parts.get(c, [])) \
+                    and not any(game_q(g) for _, gs, _ in later.get(c, []) for g in gs):
+                stats["compilation skipped: no game found inside it (kept as a game)"] += 1
+                continue
         if not in_graph:
             if c in works:  # a game item that turned out to be a compilation: its contents, not its own work
                 del works[c]
@@ -1139,9 +1229,15 @@ def harvest() -> dict:
             parts = []
             stats["remake collection: has-part not used as contents"] += 1
         seen = set(known)
+        # games the article says a later update or edition added are not launch contents (they go in the dated
+        # release below), even when the article's game list shows them
+        later_ids = {game_q(g) for d, gs, _ in later.get(c, []) if cy and d[:4] > cy for g in gs} - {None}
         for x, src in parts:
             xe = ents.get(x)
             if x in seen or not xe or not is_game(xe) or is_comp(xe):
+                continue
+            if x in later_ids and not src.startswith(WD):
+                stats["part dated later by the article (in the dated release instead)"] += 1
                 continue
             xy = year(xe)
             if xy and cy and int(xy) > int(cy):
@@ -1200,7 +1296,8 @@ def harvest() -> dict:
         have_wd = set(platforms_of(e, pmap))
         if q in comps:
             key = q
-            have = have_wd | ex["runs"].get(q, set())
+            have = have_wd | ex["runs"].get(q, set()) | {  # another source's release of the same compilation counts
+                p for rk in ex["release_of"].get(q, set()) for p in ex["runs"].get(rk, set())}
             for p, d in ib.items():
                 if p in CURRENT and p not in have:
                     if p in ("switch2", "ps5", "xboxseries") and not d or p == "pc" and (d or year(e) or "9999")[:4] < "1995":
@@ -1247,7 +1344,9 @@ def harvest() -> dict:
     if old_path.exists():
         with old_path.open(encoding="utf-8") as f:
             seen_w = {(r["release"], r["work"]) for r in wrong}
-            wrong = [r for r in csv.DictReader(f) if (r["release"], r["work"]) not in seen_w] + wrong
+            # only rows already deleted from their source; one still there and not found again is no longer wrong
+            wrong = [r for r in csv.DictReader(f) if (r["release"], r["work"]) not in seen_w
+                     and r["work"] not in ex["includes"].get(r["release"], set())] + wrong
     write_csv(H, "wrong_contents.csv", ["release", "work", "work_title", "reason", "source"], wrong)
 
     # ---- write
@@ -1395,10 +1494,177 @@ def stores(limit: int | None = None, only: str | None = None) -> Counter:
     write_csv(H, "not_listed.csv", ["store", "release", "checked", "query", "source"], not_listed)
     stats["sells rows"] = len(sells)
     stats["not_listed rows"] = len(not_listed)
+    (RAW / "stores_stats.json").write_text(json.dumps(stats, indent=1), encoding="utf-8")
     return stats
 
 
+REPORT_METHOD = """## 1. Why games were missing
+
+`wikidata.py` never asks Wikidata for "all games". Its works are a seed set: every QID another source already names
+(store, catalogue and subscription sources), a 46-game test set, and 300 pre-2010 games from the enwiki "List of
+best-selling ... video games" pages; from those seeds it follows only remaster/remake/port links (P144, P4969,
+P5059). There was no platform, sitelink or VGHF filter beyond that: the seed set was the filter. A game no store or
+catalogue source named and no best-seller list showed (Chibi-Robo!, Scott Pilgrim vs. the World: The Game, Panzer
+Dragoon Saga) could not enter the graph. A second gap: sources added after the Wikidata harvest ran (subscription
+history, closed Nintendo stores, Arcade Archives) name QIDs whose other Wikidata platforms were never written.
+
+## 2. Selection rule (the notability threshold)
+
+A Wikidata item becomes a work when it
+
+1. is a video game: P31 video game / video game remaster / remake / edition, or a class whose English label says
+   "video game" and is not a series, franchise, mechanic, term, genre, developer, hardware, unfinished project, mod
+   ... (`NOT_GAME` in the harvester: "parallax scrolling" is a *video game term*, not a game);
+2. has an **English Wikipedia article** (the notability threshold: someone wrote it up, with sources); and
+3. lists in P400 at least one platform we model (`data/curated/platforms.yaml`).
+
+Each such work gets one `<QID>@<platform>` release per modelled P400 platform (`original`/`port`, the
+platform-qualified P577 date), exactly as `wikidata.py` writes them (its helpers are reused). Works already in another
+source keep that source's rows; works a later source added get the `<QID>@<platform>` releases they lack.
+
+## 3. Compilations
+
+Candidates on current platforms (Switch, Switch 2, PS4, PS5, Xbox One, Xbox Series, PC): Wikidata P31 compilation or
+bundle; a game item whose P527 lists two or more full games (episodes and series excluded); an item whose enwiki lead
+opens "is a ... compilation/collection" (Atari 50); the compilations the compilations source already has; and items
+with no enwiki article whose label looks like a collection, read through the redirect their label makes (Disney
+Classic Games: Aladdin and The Lion King is a section of *Disney's Aladdin (Genesis video game)*).
+
+Contents: Wikidata P527 / inverse P361; the enwiki lead ("It is a high-definition remaster of *Final Fantasy X* and
+*Final Fantasy X-2*"); for compilations new to the graph, the compilations source's own table/list parser; for a
+compilation described in a section of another article, that section's sentences (in a broader section such as
+"Later releases" only the sentences that name the compilation; the article's own game counts as inside it). A part
+released after the compilation is dropped.
+
+**Contents added later.** Sentences saying an update, DLC or later edition added games are read with their date (the
+release date in the sentence; else, when the sentence says games were added or the one before it speaks of the later
+edition, the latest release date in the two sentences before it). Those games go into a dated release
+`<QID>+<YYYY-MM-DD>` of the compilation that runs on its current platforms from that date (`later_additions.csv`), and
+are kept out of the launch contents even when the article's game list shows them. A section headed by a sibling's
+title (*Capcom Arcade 2nd Stadium* inside the *Capcom Arcade Stadium* article) is not read as this compilation's.
+
+A collection whose lead says it holds remakes (Another Code: Recollection) gets no contents: its originals are linked
+as `remake`, which routes do not follow.
+
+## 4. Remasters, ports, editions
+
+For a derived work with a current-platform release: Wikidata P144 based on, P4969 derivative work (stated on the
+original), P8646 expansion of, P5059 modified version of, P629 edition of; then the enwiki lead of every game in the
+graph ("is a remake of", "is an enhanced version of", "is a port of", "It includes remakes of"). The relation must be
+about the article's subject ("..., which was an updated version of *Fatal Fury 2*" is skipped) and only the object of
+"of" counts ("a remake of *The Journeyman Project*, using some of the actors from *Buried in Time*" links only the
+first). Kinds: remaster, port, edition, remake, compilation, expansion (P8646, not followed as the same game) and
+derivative (Wikidata says only "based on"; build.py's title rule decides). A lead's specific kind replaces a bare
+Wikidata `derivative`. Pairs another source already states are left to it.
+
+**Missing platforms from the infobox.** Wikidata P400 often lacks a later port. For every game and compilation article
+read, current platforms in the infobox `platforms` field that the graph lacks are added with the earliest date the
+`released` field gives for that platform ('''Switch''', '''Xbox One''' {{Vgrelease|JP|April 11, 2019|...}}). Not added:
+Switch 2 / PS5 / Xbox Series with no date (often only backward compatibility) and "PC" before 1995 (DOS, not Windows).
+
+**Store listings** for the new console releases (released no earlier than the console, not already listed or
+checked by another source): the store harvesters' own search and decision code, as `editions.py` uses it. Listed ->
+`sells.csv` (the listing's own release date); not listed -> `not_listed.csv` (check date); unsure -> neither, so the
+release shows as "listing not checked".
+
+## 5. How rows match our ids
+
+- Works and releases use Wikidata QIDs; a release is `<QID>@<platform>` (as `wikidata.py`), a compilation's release
+  is its QID (as `compilations.py`), a later-contents release `<QID>+<YYYY-MM-DD>`.
+- An enwiki title becomes a QID through the page's `wikibase_item` (redirects followed); a linked title counts only if
+  its item passes the video-game test (a console, a company or a character link is dropped there).
+- Every row's `source` is the Wikidata item (`https://www.wikidata.org/wiki/Q...`), the enwiki revision it was read
+  from (`...&oldid=...`) or the store page/search.
+"""
+
+REPORT_GAPS = """## Known errors and gaps
+
+- **Notability = enwiki article.** Games with only another language's article, or no P400, are not added. Wikidata
+  P400 over-claims (a 2001 game listed for Xbox Series): the route query ignores a native release older than its
+  console, and the store checks skip them.
+- **Same-year Deluxe/Gold editions** (P629) are added as editions (the same game); `editions.py` leaves them out. A
+  bought Deluxe edition does play the game, but they are near-duplicates.
+- **Later additions** are found only where the article links the added games and dates them (Sonic Origins Plus,
+  Atari 50's 2023 update and 2024 Expanded Edition, Disney Classic Games Collection). SNK 40th Anniversary
+  Collection's 2018 DLC names its games without links and is missed. Atari 50's two 2024 timelines are both dated
+  2024-11-08 (the later date in the text; "The Wider World of Atari" came on 2024-09-26): six weeks late, never early.
+- **Lead parse** reads the first two lead paragraphs only; a lead that calls a remake a "remaster" is taken at its
+  word (`tools/audit_same_game.py` is the check, section "Same-game audit").
+- **Infobox dates** are the earliest date the infobox gives for that platform (often Japan's). A 2027 date in an
+  infobox (an announced release) is kept: the route appears only from that date.
+- **Section-described compilations** list only games the section links; the article's own game is assumed inside.
+- **Store checks**: "unsure" writes neither row, so those releases show as "listing not checked" on consoles. PC
+  releases are not checked here. A not-listed row says only that the US store search found no purchasable match.
+- `compilations.py` still accepts any class whose label says "video game"; rerunning it would bring back the four
+  mechanic/term rows removed below until it uses a stricter test.
+"""
+
+
+def write_report() -> None:
+    """report.md from the run's stats, the CSVs, the store tallies and the hand checks (hand_checks.csv,
+    before_after.csv)."""
+    D = SOURCES / H
+    rd = lambda n: list(csv.DictReader((D / n).open(encoding="utf-8"))) if (D / n).exists() else []
+    st = json.loads((RAW / "stats.json").read_text(encoding="utf-8"))
+    stats, counts = st["stats"], st["counts"]
+    sst = json.loads((RAW / "stores_stats.json").read_text(encoding="utf-8")) if (RAW / "stores_stats.json").exists() else {}
+    rel, ro, der = rd("releases.csv"), rd("release_of.csv"), rd("derived.csv")
+    inc = [r for r in ro if r["via"] == "includes"]
+    L = [f"# Coverage source report ({TODAY})", "",
+         "Harvester: `src/playable/harvest/coverage.py`. Sources: Wikidata (CC0) through the query service; English "
+         "Wikipedia (CC BY-SA 4.0) leads, infoboxes and compilation articles, each row citing the revision read "
+         "(`oldid`); the Microsoft Store, PlayStation Store and Nintendo eShop for listings.", "", REPORT_METHOD,
+         "## 6. Counts", "",
+         f"- items with an enwiki article and a modelled P400 platform: {stats.get('items with an enwiki article and a modelled P400', 0)}; "
+         f"already in the graph: {stats.get('already in the graph', 0)}; not a video game class: "
+         f"{stats.get('skipped: not a video game class', 0)}",
+         f"- new works: {counts['works.csv']} ({stats.get('new works: enwiki article + modelled platform', 0)} by the "
+         "selection rule, the rest reached through links: originals of remasters, games inside compilations)",
+         f"- releases: {counts['releases.csv']} ({sum(1 for r in rel if r['kind'] == 'compilation')} compilation releases, "
+         f"{sum(1 for r in rel if '+' in r['release'])} of them dated later-contents releases); "
+         f"{stats.get('releases added to works already in the graph (their Wikidata platforms)', 0)} are releases added "
+         "to works another source added after the Wikidata harvest",
+         f"- platforms from infoboxes: " + ", ".join(f"{k.rsplit(': ', 1)[1]} {v}" for k, v in sorted(stats.items())
+                                                     if k.startswith("work platform from infobox")) +
+         " (works); " + ", ".join(f"{k.rsplit(': ', 1)[1]} {v}" for k, v in sorted(stats.items())
+                                  if k.startswith("compilation platform from infobox")) + " (compilations)",
+         f"- compilation contents: {len(inc)} rows in {len({r['release'].split('+')[0] for r in inc})} compilations "
+         f"({sum(1 for r in inc if 'wikidata.org' in r['source'])} from Wikidata, "
+         f"{sum(1 for r in inc if 'wikipedia.org' in r['source'])} from enwiki); later additions: "
+         f"{counts.get('later_additions.csv', 0)} games (`later_additions.csv`)",
+         f"- derived links: {counts['derived.csv']} (" + ", ".join(f"{k} {v}" for k, v in
+                                                       Counter(r['kind'] for r in der).most_common()) + "); "
+         f"{sum(1 for r in der if 'wikipedia.org' in r['source'])} from enwiki leads; pairs already stated by "
+         f"another source left to it: {sum(v for k, v in stats.items() if k.startswith('derived: already stated'))}",
+         "- store checks: " + (", ".join(f"{k} {v}" for k, v in sorted(sst.items())) or "not run"), "",
+         "Skips and other counts from the last run:", ""]
+    L += [f"- {k}: {v}" for k, v in sorted(stats.items())]
+    wrong = rd("wrong_contents.csv")
+    L += ["", "## 7. Wrong rows removed from other sources", "",
+          f"`wrong_contents.csv` ({len(wrong)} rows), deleted from the other sources' `release_of.csv` with "
+          "`--remove-wrong`:", "", '| compilation | "game" removed | why | source |', "|---|---|---|---|"]
+    L += [f"| {r['release']} | {r['work_title']} ({r['work']}) | {r['reason']} | {r['source']} |" for r in wrong]
+    hc = rd("hand_checks.csv")
+    L += ["", "## 8. Hand checks", "",
+          f"{len(hc)} rows read by hand against their source (Wikidata item, the enwiki revision cited, or the store "
+          f"page): {sum(1 for r in hc if r['verdict'] == 'ok')} right, "
+          f"{sum(1 for r in hc if r['verdict'] == 'fixed')} wrong and fixed in the harvester before the final run, "
+          f"{sum(1 for r in hc if r['verdict'] not in ('ok', 'fixed'))} with a remaining issue.", "",
+          "| what | row | verdict | note |", "|---|---|---|---|"]
+    L += [f"| {r['what']} | {r['row']} | {r['verdict']} | {r['note']} |" for r in hc]
+    ba = rd("before_after.csv")
+    if ba:
+        L += ["", "## 9. Before and after (built stores, same other sources)", "",
+              "| measure | before | after |", "|---|---|---|"]
+        L += [f"| {r['measure']} | {r['before']} | {r['after']} |" for r in ba]
+    L += ["", REPORT_GAPS]
+    (D / "report.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
+
+
 def main() -> int:
+    if "--report" in sys.argv:
+        write_report()
+        return 0
     if "--remove-wrong" in sys.argv:
         for k, v in sorted(remove_wrong().items()):
             log(f"  {k}: {v}")

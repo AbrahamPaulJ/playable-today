@@ -1,0 +1,63 @@
+what,row,verdict,note
+derived,Mafia: Definitive Edition (Q94628102) -> Mafia (Q213217) remake,ok,"enwiki oldid 1388781702: ""It is a remake of the 2002 video game Mafia""; title rule would follow it, so it is in same_game.yaml"
+derived,Ninja Gaiden 3: Razor's Edge -> Ninja Gaiden 3 edition,ok,enwiki lead: an enhanced version of Ninja Gaiden 3
+derived,Lode Runner: The Legend Returns -> Lode Runner remake,ok,enwiki lead: remake of the 1983 game
+derived,Perfect Dark (2010) -> Perfect Dark (2000) remaster,ok,enwiki lead: remaster of the N64 game; same game
+derived,Ultra Street Fighter II -> Super Street Fighter II Turbo edition,ok,enwiki lead: updated version of Super Street Fighter II Turbo
+derived,Cossacks 3 -> Cossacks: European Wars remake,ok,enwiki lead: remake of the 2000 game
+derived,Fatal Fury 3 -> Fatal Fury 2 edition,fixed,"the lead's ""which was an updated version of Fatal Fury 2"" is about Fatal Fury Special; relative clauses are now skipped and the row is gone"
+derived,Worms Battlegrounds -> Worms: Clan Wars port,ok,enwiki lead: console port of Clan Wars
+derived,Planet M.U.L.E. -> M.U.L.E. remake,ok,enwiki lead: remake of M.U.L.E.
+derived,Lunar: Silver Star Story Complete -> Lunar: The Silver Star remake,ok,enwiki lead: remake of the 1992 game
+derived,Super DX-Ball Deluxe -> Super DX-Ball edition,ok,Wikidata P629 edition of
+derived,Mafia III: Definitive Edition -> Mafia III derivative,ok,Wikidata P144; build.py's title rule follows it as the same game (it is the same game with DLC)
+derived,Reanimal: Digital Deluxe Edition -> Reanimal edition,ok,"Wikidata P629; a launch SKU, same game"
+derived,The Settlers: New Allies - Deluxe Edition -> The Settlers: New Allies edition,ok,Wikidata P629
+derived,Cel Damage HD -> Cel Damage remaster,ok,Wikidata P144 and the title
+derived,Team Fortress 2 Classified -> Team Fortress 2 derivative,ok,"a community project based on TF2; not followed as the same game"
+derived,Metro 2033 Redux -> Metro 2033 derivative,ok,"Wikidata P144; title rule (""Redux"") follows it as the same game: it is the remaster"
+derived,SiN: Reloaded -> SiN remaster,ok,Wikidata P144; Nightdive remaster
+derived,Hoshizora no Memoria: Eternal Heart -> Hoshizora no Memoria derivative,ok,fan disc / sequel; related only
+derived,Two Worlds II: Pirates of the Flying Fortress -> Two Worlds II expansion,ok,Wikidata P8646; not followed as the same game
+derived,Persona 5: Dancing in Starlight -> Persona 5 derivative,ok,spin-off; related only
+derived,The Exit 8 VR -> The Exit 8 derivative,issue,"a VR version of the same game; ""derivative"" so not followed (understated)"
+derived,PICO PARK: Classic Edition -> Pico Park edition,ok,Wikidata P629
+derived,Spider-Man Remastered -> Spider-Man (2018) remaster,ok,Wikidata P144 and title
+derived,Area 51 (2005) -> Area 51 (1996) remake,ok,Wikidata: a different game of the same name; related only
+derived,The Journeyman Project: Pegasus Prime -> Buried in Time remake,fixed,"""a remake of The Journeyman Project, using some of the actors from Buried in Time"": only the object of ""of"" is read now"
+derived,Project CARS - Pagani Edition -> Project CARS edition,issue,"Wikidata P629; it is a free cut-down standalone release, so ""same game"" overstates it"
+derived,Strife: Veteran Edition -> Strife remake,issue,"Wikidata calls it a ""2014 video game remake""; it is an enhanced re-release (title rule follows it anyway)"
+derived,World of Final Fantasy Maxima -> World of Final Fantasy derivative,issue,an enhanced edition; derivative so not followed (understated)
+compilation,Final Fantasy X/X-2 HD Remaster includes Final Fantasy X and X-2,ok,"enwiki oldid 1388635112: ""It is a high-definition remaster of Final Fantasy X (2001) and Final Fantasy X-2 (2003)"""
+compilation,Disney Classic Games: Aladdin and The Lion King includes Disney's Aladdin (Genesis),ok,section of Disney's Aladdin (Genesis video game) oldid 1390096866
+compilation,Disney Classic Games +2021-11-09 includes The Jungle Book and SNES Aladdin,ok,"same revision: ""an expanded collection was announced for release on November 9, 2021 ... adds the previously omitted SNES Aladdin ... and includes multiple versions of The Jungle Book"""
+compilation,Sonic Origins +2023-06-23 includes the Game Gear Sonic games,ok,"Sonic Origins oldid 1384347583: Sonic Origins Plus ""released on June 23, 2023"" adds emulations of the 12 Game Gear games"
+compilation,Atari 50 +2023-12-05 includes Bowling / Double Dunk / Maze Craze ...,ok,"Atari 50 oldid 1387752193: ""A free update ... released on December 5, 2023, adding twelve games"""
+compilation,Atari 50 includes Astrosmash at launch,fixed,"the article's game list shows Expanded Edition games; games the article dates later are now kept out of the launch contents"
+compilation,Contra Anniversary Collection includes Contra 4,fixed,"the Contra article's ""Later releases"" section speaks of several compilations; only sentences naming the compilation are read now"
+compilation,Capcom Arcade Stadium +2022-07-22 includes SonSon,fixed,the sentence is in the Capcom Arcade 2nd Stadium section; sibling sections are skipped now
+compilation,Daytona USA: Championship Circuit Edition includes Sega Rally Championship,fixed,"""an extended version of Daytona USA, and runs on ... Sega Rally Championship"": now an edition of Daytona USA only"
+compilation,Overcooked! All You Can Eat includes Overcooked,ok,section of the Overcooked article
+compilation,Collection of Mana includes Trials of Mana,ok,section of the Mana (series) article
+compilation,Suikoden I & II includes Suikoden II,ok,enwiki article
+compilation,Resident Evil: Origins Collection includes Resident Evil (2002),ok,the remake of Resident Evil is in the collection
+compilation,The Binding of Isaac: Rebirth Complete Bundle includes Rebirth,ok,Wikidata P527
+compilation,Far Cry Bundle (2022) includes Far Cry 4 and Far Cry Primal,ok,Wikidata P527
+compilation,Toaplan Arcade Shoot 'Em Up Ultimate Collection includes Dogyuun,ok,Wikidata P527
+compilation,Space Quest Collection (2006) includes Space Quest II,ok,Wikidata P527
+compilation,Another Code: Recollection includes Two Memories and R,fixed,"""it is a remake of two point-and-click adventure games"": now remake links, not contents"
+infobox platform,Mafia: Definitive Edition on PS5 / Xbox Series from 2026-08-14,ok,infobox oldid 1388781702
+infobox platform,Doom II on PS4 from 2019-07-26,ok,infobox
+infobox platform,Resident Evil 6 on Switch from 2019-10-29,ok,infobox
+infobox platform,NASCAR 26 on PS5 from 2026-09-15,ok,infobox
+infobox platform,The King of Fighters '98 Ultimate Match on PS4 from 2022-06-21,ok,infobox
+infobox platform,Super Dodge Ball on pc from 1990-03-30,fixed,"a DOS release; ""PC"" before 1995 is no longer read as Windows"
+infobox platform,Nioh 3 on Xbox Series from 2027-01-28,issue,an announced date; the route opens only from that date
+store,Taxi Chaos on the Switch eShop,ok,listing page matches
+store,Harry Potter: Quidditch Champions on the Switch eShop from 2024-11-08,ok,listing page matches
+store,Sky: Children of the Light on the Switch eShop,ok,listing page matches
+store,Lego Harry Potter: Years 1-4 not on the Switch eShop,ok,only the Lego Harry Potter Collection is sold on Switch
+store,Dead Rising on the PS Store (PS4) from 2016-09-13,ok,the 2016 remaster's listing
+store,New Game! The Challenge Stage! not on the US PS Store,ok,a Japan-only release
+store,Plague Inc: Evolved on the Microsoft Store from 2015-09-18,ok,listing page matches
+store,BloodRayne: ReVamped on the Microsoft Store,ok,listing page matches

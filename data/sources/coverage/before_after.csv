@@ -1,0 +1,17 @@
+measure,before,after
+"store size (relate clone compacted; built Dec 8 from the same other sources, before = without this source and with the 6 removed rows restored)",2.9 MB,7.2 MB
+works,"10,423","29,516"
+releases,"24,113","66,504"
+releases running natively on a current platform,"10,621","39,350"
+works with a native current-platform release,"5,176","16,926"
+works that reach a current-platform release through same-game links,"5,629","17,457"
+works with a live store listing on the way (SELLS without an end date),"3,709","6,938"
+store listings (SELLS) / checked not-listed (NOT_LISTED),"10,315 / 570","18,447 / 2,130"
+compilations with contents,347,448
+compilation contents edges (DERIVED_FROM compilation),"1,853","2,285"
+"same-game derived links (remaster, port, edition, title-rule)",174,599
+"not-same derived links (remake, derivative, expansion)",492,971
+relationships,"74,656","172,636"
+"example: playable ""Final Fantasy X"" --own switch,xboxone --asof 2026-12-08",no route,"buy on the Microsoft Store (Xbox One) and the Switch eShop, via Final Fantasy X/X-2 HD Remaster"
+"example: playable Q2080333 (Scott Pilgrim vs. the World: The Game) --own xboxseries --asof 2026-12-08","no route (the work had only a PS Plus history row)","buy on the Microsoft Store (Complete Edition listing, from 2021-01-14), Xbox One release on Series X/S"
+"example: playable Q1974580 (Disney's The Jungle Book) --own switch --asof 2026-12-08 (and --asof 2021-06-01)",no route,"buy on the Switch eShop (listing not checked) via the Disney Classic Games release with the games added 2021-11-09; still no route as of 2021-06-01"
