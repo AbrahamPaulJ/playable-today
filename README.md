@@ -141,7 +141,9 @@ relate query --database data/playable.rl --read-only --param work='"Q639955"'   
 
 Tools: `find_game`, `ways_to_play`, `what_to_buy`, `what_opens_my_list`, `what_if_delisted`, `list_ids` (read-only). Relate's own
 `relate serve --database data/playable.rl --mcp stdio --read-only` also works for ad-hoc Cypher (`get_schema`,
-`read_cypher`), except for statements with `CALL { }` until #1343 is resolved.
+`read_cypher`), except for statements with `CALL { }` until #1343 is resolved: a scripted session (schema, three
+saved queries, the refused route query) is in [`docs/relate-mcp-transcript.md`](docs/relate-mcp-transcript.md), and a
+test checks its answers equal the Python library's.
 
 **Browser.** <PAGES_URL>, or locally:
 
