@@ -73,7 +73,11 @@ FIRST_HARVEST = "2026-12-07"
 
 
 def harvest_day(r: dict) -> dict:
-    return {"fh": (r.get("from") or "") == FIRST_HARVEST, "uh": (r.get("until") or "") == FIRST_HARVEST}
+    """A one-off check made on another day marks its own rows: optional CSV columns `from_is_harvest_day` /
+    `until_is_harvest_day` ("true") say the date is only when we checked (data/sources/legacy/: 2026-12-08)."""
+    flag = lambda k: (r.get(k) or "").strip().lower() in ("true", "1", "yes")
+    return {"fh": (r.get("from") or "") == FIRST_HARVEST or flag("from_is_harvest_day"),
+            "uh": (r.get("until") or "") == FIRST_HARVEST or flag("until_is_harvest_day")}
 
 
 def same_game(kind: str, new: dict, old: dict) -> bool:
