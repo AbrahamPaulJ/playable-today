@@ -78,12 +78,12 @@ def harvest_day(r: dict) -> dict:
 def same_game(kind: str, new: dict, old: dict) -> bool:
     """Is the derived work a way to play the original itself, or a different game?
 
-    Compilations, remasters and ports are the same game. Wikidata's "remake" and "based on" (derivative) links mix
+    Compilations, remasters, ports and editions (Wikidata "edition of", e.g. Skullgirls 2nd Encore) are the same game. Wikidata's "remake" and "based on" (derivative) links mix
     true remakes, sequels and spin-offs with plain re-releases, so those count only when the new title is the old
     one plus an edition word ("Halo: Combat Evolved Anniversary", "... Special Edition", "... HD"), or the very same
     title in the same year (a duplicate item). Everything else is shown as related, never as a route.
     """
-    if kind in ("compilation", "remaster", "port"):
+    if kind in ("compilation", "remaster", "port", "edition"):
         return True
     a, b = _norm_title(new.get("title", "")), _norm_title(old.get("title", ""))
     if not a or not b:

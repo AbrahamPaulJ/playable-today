@@ -329,7 +329,7 @@ function node(cls, k, v, src, tag, rel) {
   return h('li', { class: 'hop', 'data-rel': rel || null, title: rel ? `follows :${rel}` : null }, h('div', { class: `node ${cls}` },
     h('span', { class: 'k' }, k), h('span', { class: 'v' }, v, tag ? h('span', { class: 'tag' }, ` · ${tag}`) : null), sourceLink(src)));
 }
-const KIND = { remake: 'Edition', remaster: 'Remaster', port: 'Port', compilation: 'Included in', derivative: 'Edition' };
+const KIND = { remake: 'Edition', remaster: 'Remaster', port: 'Port', compilation: 'Included in', derivative: 'Edition', edition: 'Edition' };
 // A route's headline, as on its card (and on its chip in the graph view).
 function routeTitle(r) {
   if (r.how === 'buy') return `Buy from ${r.via}`;
