@@ -17,6 +17,8 @@ jobs:
       - run: pip install -e ".[dev]"
       - name: Unit tests (fixture graph)
         run: python -m pytest -q tests
+      - name: purchases.cypher is generated from routes.cypher and up to date
+        run: python tools/gen_queries.py --check
       - name: Rebuild the store from the committed CSVs
         run: python -m playable.build --out ci.rl
       - name: Search and demo flips on the rebuilt store
