@@ -337,6 +337,24 @@ function routeTitle(r) {
   if (r.how === 'buy (listing not checked)') return `Probably on sale: ${r.via}`;
   return 'Play the copy you already have';
 }
+// Where a "buy" route can send you: the store page itself when the listing came from the store, else a search there.
+const STORE_PAGE = /^https:\/\/(store\.playstation\.com|www\.xbox\.com|www\.nintendo\.com|store\.steampowered\.com|www\.gog\.com)\//;
+const STORE_SEARCH = [
+  [/playstation/i, (q) => `https://store.playstation.com/en-us/search/${encodeURIComponent(q)}`],
+  [/microsoft|xbox/i, (q) => `https://www.xbox.com/en-US/search/results/games?q=${encodeURIComponent(q)}`],
+  [/nintendo|eshop/i, (q) => `https://www.nintendo.com/us/search/#q=${encodeURIComponent(q)}`],
+  [/steam/i, (q) => `https://store.steampowered.com/search/?term=${encodeURIComponent(q)}`],
+  [/gog/i, (q) => `https://www.gog.com/en/games?query=${encodeURIComponent(q)}`],
+];
+function storeLink(store, release, src) {
+  const page = src && STORE_PAGE.test(src) ? src.split(' ')[0] : null;
+  const search = STORE_SEARCH.find(([re]) => re.test(store || ''));
+  const href = page || (search && search[1](release));
+  if (!href) return null;
+  return h('a', { class: 'btn sm store-link', href, target: '_blank', rel: 'noopener noreferrer',
+    title: page ? `${store}: the listing this route comes from` : `Search ${store} for "${release}" (we have no store page for this listing)` },
+    page ? 'Store page ↗' : `Search ${store.replace(/ \(.*\)$/, '')} ↗`);
+}
 function routeCard(r) {
   const k = r.chain.length - 1;
   const S = r.sources;
@@ -365,10 +383,12 @@ function routeCard(r) {
     hops.push(node('device', 'Your device', r.device, S[k + 1], null, 'RUNS_ON'));
   }
   if (r.streaming) badges.push(['stream', 'Streaming', 'b-stream']);
+  const shop = r.how === 'buy' ? storeLink(r.via, r.release, S[k + 1])
+    : r.how === 'buy (listing not checked)' ? storeLink(r.via, r.release, null) : null;
   return h('article', { class: 'card', 'data-how': r.how },
     h('div', { class: 'card-top' },
       h('div', { class: 'badges' }, badges.map(([ic, label, cls]) => h('span', { class: `badge ${cls}` }, svg(ICON[ic]), label))),
-      h('span', { class: 'card-title' }, title, h('span', { style: 'color:var(--text-3);font-weight:500' }, ` on ${r.device}`))),
+      h('span', { class: 'card-title' }, title, h('span', { style: 'color:var(--text-3);font-weight:500' }, ` on ${r.device}`)), shop),
     h('ol', { class: 'chain', 'aria-label': 'Path through the graph' }, hops));
 }
 function renderResult(q, m) {
