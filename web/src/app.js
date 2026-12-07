@@ -322,8 +322,9 @@ function sourceLink(url) {
   const rev = url.match(/[?&]oldid=(\d+)/);
   return h('a', { class: 'src', href: url, target: '_blank', rel: 'noopener noreferrer', title: url }, rev ? `${label} rev. ${rev[1]}` : label);
 }
-function node(cls, k, v, src, tag) {
-  return h('li', { class: 'hop' }, h('div', { class: `node ${cls}` },
+// `rel`: the Relate relationship the arrow into this hop follows, drawn on the arrow.
+function node(cls, k, v, src, tag, rel) {
+  return h('li', { class: 'hop', 'data-rel': rel || null, title: rel ? `follows :${rel}` : null }, h('div', { class: `node ${cls}` },
     h('span', { class: 'k' }, k), h('span', { class: 'v' }, v, tag ? h('span', { class: 'tag' }, ` · ${tag}`) : null), sourceLink(src)));
 }
 const KIND = { remake: 'Edition', remaster: 'Remaster', port: 'Port', compilation: 'Included in', derivative: 'Edition' };
@@ -331,32 +332,32 @@ function routeCard(r) {
   const k = r.chain.length - 1;
   const S = r.sources;
   const hops = [node('game', 'Game', r.chain[0])];
-  for (let i = 1; i <= k; i++) hops.push(node('', KIND[r.chain_kinds[i - 1]] || 'Version', r.chain[i], S[i - 1]));
+  for (let i = 1; i <= k; i++) hops.push(node('', KIND[r.chain_kinds[i - 1]] || 'Version', r.chain[i], S[i - 1], null, 'DERIVED_FROM'));
   const tag = ['original', 'compilation'].includes(r.release_kind) ? null : r.release_kind;
-  hops.push(node('', 'Released as', r.release, S[k], tag));
+  hops.push(node('', 'Released as', r.release, S[k], tag, 'RELEASE_OF'));
   const svcByName = Object.fromEntries(state.meta.services.map((s) => [s.name, s]));
   let title;
   const badges = [];
   if (r.how === 'buy') {
     title = `Buy from ${r.via}`;
     badges.push(['buy', 'Buy', 'b-buy']);
-    hops.push(node('', 'Store', r.via, S[k + 1]));
-    hops.push(node('device', 'Your device', r.device, S[k + 2]));
+    hops.push(node('', 'Store', r.via, S[k + 1], null, 'SELLS'));
+    hops.push(node('device', 'Your device', r.device, S[k + 2], null, 'ON'));
   } else if (r.how === 'subscription') {
     title = `${r.streaming ? 'Stream with' : 'Included with'} ${r.via.split(' > ')[0]}`;
     badges.push(['subscription', 'Subscription', 'b-sub']);
-    hops.push(node('', 'Subscription', r.via.replace(' > ', ' › '), S[k + 1]));
-    hops.push(node('device', 'Your device', r.device, svcByName[r.via.split(' > ').pop()]?.source));
+    hops.push(node('', 'Subscription', r.via.replace(' > ', ' › '), S[k + 1], null, 'OFFERS'));
+    hops.push(node('device', 'Your device', r.device, svcByName[r.via.split(' > ').pop()]?.source, null, 'ON'));
   } else if (r.how === 'buy (listing not checked)') {
     title = `Probably on sale: ${r.via}`;
     badges.push(['buy', 'Listing not checked', 'b-unchecked']);
-    hops.push(node('', 'Store', `${r.via} (we have no listing data for this release)`));
-    hops.push(node('device', 'Your device', r.device, S[k + 1]));
+    hops.push(node('', 'Store', `${r.via} (we have no listing data for this release)`, null, null, 'SHOP_FOR'));
+    hops.push(node('device', 'Your device', r.device, S[k + 1], null, 'ON'));
   } else {
     title = 'Play the copy you already have';
     badges.push(['copy', 'Your copy (BC)', 'b-copy']);
     hops.push(node('', 'Your copy', 'Disc or earlier purchase'));
-    hops.push(node('device', 'Your device', r.device, S[k + 1]));
+    hops.push(node('device', 'Your device', r.device, S[k + 1], null, 'RUNS_ON'));
   }
   if (r.streaming) badges.push(['stream', 'Streaming', 'b-stream']);
   return h('article', { class: 'card', 'data-how': r.how },
@@ -434,7 +435,7 @@ function entry(e, open) {
 }
 function renderCypher() {
   const body = $('#cypher-body');
-  const parts = [h('p', { class: 'schema' }, '(:Work)<-[:DERIVED_FROM*0..3]-(:Work)<-[:RELEASE_OF]-(:Release)<-[:SELLS|OFFERS]-(:Store|:Service)-[:ON]->(:Platform)<-[:PLAYS*0..2]-(:Platform)')];
+  const parts = [h('p', { class: 'schema' }, '(:Work)<-[:DERIVED_FROM*0..3]-(:Work)<-[:RELEASE_OF]-(:Release)<-[:SELLS|OFFERS]-(:Store|:Service)-[:ON]->(:Platform)<-[:PLAYS*0..1]-(:Platform)')];
   const r = logs.routes;
   if (r) {
     const [main, ...rest] = r.log;
