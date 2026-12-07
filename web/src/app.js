@@ -14,7 +14,10 @@ const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
 const DEFAULT_OWNED = ['switch', 'nso-expansion', 'ps5', 'pc'];
 const DEFAULT_WORK = 'Teenage Mutant Ninja Turtles: Turtles in Time';  // lands on a working compilation hop
-const DEMO = ['Teenage Mutant Ninja Turtles: Turtles in Time', 'Super Mario Sunshine', 'F-Zero GX', 'Halo: Combat Evolved', 'Jak and Daxter', "Demon's Souls", 'Fable'];
+const DEMO = ['Teenage Mutant Ninja Turtles: Turtles in Time', 'Super Mario Sunshine', 'F-Zero GX', 'Halo: Combat Evolved', 'Jak and Daxter', "Demon's Souls"];
+// Pinned by Wikidata QID: a lookup by key is instant, and titles such as "Demon's Souls" also name a remake.
+const DEMO_KEYS = { 'Teenage Mutant Ninja Turtles: Turtles in Time': 'Q2297364', 'Super Mario Sunshine': 'Q639955', 'F-Zero GX': 'Q1940315',
+  'Halo: Combat Evolved': 'Q276217', 'Jak and Daxter': 'Q1784103', "Demon's Souls": 'Q1153708' };
 const DEMO_SHORT = { 'Teenage Mutant Ninja Turtles: Turtles in Time': 'Turtles in Time' };
 // Dates where the demo games change; each is a date in the graph's own OFFERS / SELLS edges.
 const MOMENTS = [
@@ -280,8 +283,8 @@ const demoWorks = {};
 async function buildDemo() {
   const chips = [];
   for (const title of DEMO) {
-    const m = await ask('search', { text: title });
-    const hit = m.ok ? m.result.hits.find((x) => x.how !== 'fuzzy' && x.title.toLowerCase().startsWith(title.toLowerCase())) : null;
+    const m = await ask('work', { key: DEMO_KEYS[title] });
+    const hit = m.ok ? m.result.work : null;
     if (hit) demoWorks[title] = hit;
     chips.push(h('button', { type: 'button', class: 'chip', disabled: !hit, 'data-key': hit?.key, title: hit ? hit.title : 'Not in this build of the graph',
       onclick: () => hit && choose(hit) }, DEMO_SHORT[title] || title));
