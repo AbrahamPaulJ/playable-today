@@ -1,0 +1,1366 @@
+{
+ "q01": {
+  "work": "Q1109914",
+  "title": "Pokémon Puzzle League",
+  "set": "switch2-exp",
+  "seconds": 0.017233100021257997,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "Nintendo Switch Online + Expansion Pack",
+    "via_id": "nso-expansion",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Pokémon Puzzle League",
+    "release_key": "emu:nso-expansion:Q1109914",
+    "release_kind": "emulated",
+    "chain": [
+     "Pokémon Puzzle League"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q02": {
+  "work": "Q2746704",
+  "title": "Sorcerian",
+  "set": "switch-nso",
+  "seconds": 0.007478199899196625,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Sorcerian",
+    "release_key": "Q2746704@switch",
+    "release_kind": "original",
+    "chain": [
+     "Sorcerian"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q2746704",
+     "https://www.nintendo.com/us/store/products/eggconsole-sorcerian-pc-8801mkiisr-switch/",
+     "Q2746704"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q03": {
+  "work": "Q804850",
+  "title": "Baldur's Gate: Dark Alliance II",
+  "set": "xsx-ultimate",
+  "seconds": 0.00886880001053214,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Microsoft Store (Xbox)",
+    "via_id": "ms-store",
+    "device": "Xbox Series X/S",
+    "device_id": "xboxseries",
+    "release": "Baldur's Gate: Dark Alliance II",
+    "release_key": "Q804850@xboxseries",
+    "release_kind": "port",
+    "chain": [
+     "Baldur's Gate: Dark Alliance II"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q804850",
+     "https://www.xbox.com/en-US/games/store/x/9PL5RJXSK896",
+     "Q804850"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q04": {
+  "work": "Q548203",
+  "title": "Red Dead Redemption",
+  "set": "ps5",
+  "seconds": 0.008497999981045723,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Red Dead Redemption",
+    "release_key": "Q548203@ps5",
+    "release_kind": "port",
+    "chain": [
+     "Red Dead Redemption"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q548203",
+     "https://store.playstation.com/en-us/product/UP1004-PPSA30528_00-REDEMPTION000001",
+     "Q548203"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q05": {
+  "work": "Q3283936",
+  "title": "Dokapon Kingdom",
+  "set": "pc",
+  "seconds": 0.007297400152310729,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Dokapon Kingdom",
+    "release_key": "Q3283936@pc",
+    "release_kind": "port",
+    "chain": [
+     "Dokapon Kingdom"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q3283936",
+     "https://store.steampowered.com/app/2338140/",
+     "Q3283936"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q06": {
+  "work": "Q5575485",
+  "title": "Street Fighter II: Champion Edition",
+  "set": "pc",
+  "seconds": 0.007153900107368827,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Street Fighter 30th Anniversary Collection",
+    "release_key": "Q47474004",
+    "release_kind": "compilation",
+    "chain": [
+     "Street Fighter II: Champion Edition",
+     "Street Fighter 30th Anniversary Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Street_Fighter_30th_Anniversary_Collection&oldid=1385211948",
+     "Q47474004",
+     "https://store.steampowered.com/app/586200/",
+     "Q47474004"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q07": {
+  "work": "Q1300673",
+  "title": "Mortal Kombat Mythologies: Sub-Zero",
+  "set": "switch2-exp",
+  "seconds": 0.00790989981032908,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch 2)",
+    "via_id": "eshop-switch2",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Mortal Kombat: Legacy Kollection",
+    "release_key": "Q134707692",
+    "release_kind": "compilation",
+    "chain": [
+     "Mortal Kombat Mythologies: Sub-Zero",
+     "Mortal Kombat: Legacy Kollection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Mortal_Kombat%3A_Legacy_Kollection&oldid=1384515546",
+     "Q134707692",
+     "https://www.nintendo.com/us/store/products/mortal-kombat-legacy-kollection-switch-2/",
+     "Q134707692"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Mortal Kombat: Legacy Kollection",
+    "release_key": "Q134707692",
+    "release_kind": "compilation",
+    "chain": [
+     "Mortal Kombat Mythologies: Sub-Zero",
+     "Mortal Kombat: Legacy Kollection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Mortal_Kombat%3A_Legacy_Kollection&oldid=1384515546",
+     "Q134707692",
+     "https://www.nintendo.com/us/store/products/mortal-kombat-legacy-kollection-switch/",
+     "Q134707692"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q08": {
+  "work": "Q6552947",
+  "title": "Metal Gear",
+  "set": "ps5",
+  "seconds": 0.010321500012651086,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Metal Gear Solid: Master Collection Vol. 1",
+    "release_key": "Q118650385",
+    "release_kind": "compilation",
+    "chain": [
+     "Metal Gear",
+     "Metal Gear Solid: Master Collection Vol. 1"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Metal_Gear_Solid%3A_Master_Collection&oldid=1381812845",
+     "Q118650385",
+     "https://store.playstation.com/en-us/product/UP0101-PPSA14363_00-MGSCOLLECTION001",
+     "Q118650385"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q09": {
+  "work": "Q7460445",
+  "title": "Shadow Assault: Tenchu",
+  "set": "pc",
+  "seconds": 0.05017860000953078,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "xboxone",
+    "routes": 1
+   },
+   {
+    "buy": "xboxseries",
+    "routes": 1
+   }
+  ]
+ },
+ "q10": {
+  "work": "Q6296588",
+  "title": "Slalom",
+  "set": "xsx-ultimate",
+  "seconds": 0.008128700079396367,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Microsoft Store (Xbox)",
+    "via_id": "ms-store",
+    "device": "Xbox Series X/S",
+    "device_id": "xboxseries",
+    "release": "Rare Replay",
+    "release_key": "Q20538675@xboxone",
+    "release_kind": "",
+    "chain": [
+     "Slalom",
+     "Rare Replay"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Rare_Replay&oldid=1384343658",
+     "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=C22T53SQ7FLM&market=US",
+     "https://www.xbox.com/en-US/games/store/x/C22T53SQ7FLM",
+     "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=C22T53SQ7FLM&market=US"
+    ]
+   },
+   {
+    "how": "subscription",
+    "via": "Xbox Game Pass Ultimate",
+    "via_id": "gamepass-ultimate",
+    "device": "Xbox Series X/S",
+    "device_id": "xboxseries",
+    "release": "Rare Replay",
+    "release_key": "Q20538675@xboxone",
+    "release_kind": "",
+    "chain": [
+     "Slalom",
+     "Rare Replay"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Rare_Replay&oldid=1384343658",
+     "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=C22T53SQ7FLM&market=US",
+     "https://catalog.gamepass.com/sigls/v3?id=09a72c0d-c466-426a-9580-b78955d8173a&market=US&platformContext=console"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q11": {
+  "work": "Q1166314",
+  "title": "Darksiders II",
+  "set": "pc",
+  "seconds": 0.0084973000921309,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "GOG",
+    "via_id": "gog",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Darksiders II: Deathinitive Edition",
+    "release_key": "Q99943187",
+    "release_kind": "remaster",
+    "chain": [
+     "Darksiders II",
+     "Darksiders II: Deathinitive Edition"
+    ],
+    "chain_kinds": [
+     "remaster"
+    ],
+    "hop": "remaster/port",
+    "sources": [
+     "Q99943187",
+     "Q99943187",
+     "https://www.gog.com/en/game/darksiders_ii_deathinitive_edition",
+     "Q99943187"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Darksiders II: Deathinitive Edition",
+    "release_key": "Q99943187",
+    "release_kind": "remaster",
+    "chain": [
+     "Darksiders II",
+     "Darksiders II: Deathinitive Edition"
+    ],
+    "chain_kinds": [
+     "remaster"
+    ],
+    "hop": "remaster/port",
+    "sources": [
+     "Q99943187",
+     "Q99943187",
+     "https://store.steampowered.com/app/388410/",
+     "Q99943187"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q12": {
+  "work": "Q7707744",
+  "title": "Texas Hold 'em",
+  "set": "xsx-ultimate",
+  "seconds": 0.005420000059530139,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Microsoft Store (Xbox)",
+    "via_id": "ms-store",
+    "device": "Xbox Series X/S",
+    "device_id": "xboxseries",
+    "release": "Texas Hold 'em",
+    "release_key": "Q7707744@xbox360",
+    "release_kind": "original",
+    "chain": [
+     "Texas Hold 'em"
+    ],
+    "chain_kinds": [],
+    "hop": "backward compat",
+    "sources": [
+     "Q7707744",
+     "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471",
+     "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q13": {
+  "work": "Q247935",
+  "title": "Metal Gear Solid 3: Snake Eater",
+  "set": "switch2-exp",
+  "seconds": 0.009971900144591928,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Metal Gear Solid: Master Collection Vol. 1",
+    "release_key": "Q118650385",
+    "release_kind": "compilation",
+    "chain": [
+     "Metal Gear Solid 3: Snake Eater",
+     "Metal Gear Solid: Master Collection Vol. 1"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Metal_Gear_Solid%3A_Master_Collection&oldid=1381812845",
+     "Q118650385",
+     "https://www.nintendo.com/us/store/products/metal-gear-solid-master-collection-vol-1-switch/",
+     "Q118650385"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q14": {
+  "work": "Q2635263",
+  "title": "Soulcalibur: Broken Destiny",
+  "set": "ps5",
+  "seconds": 0.005344100063666701,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Soulcalibur: Broken Destiny (PSP Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q2635263",
+    "release_kind": "emulated",
+    "chain": [
+     "Soulcalibur: Broken Destiny"
+    ],
+    "chain_kinds": [],
+    "hop": "emulated re-release",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_Portable_games&oldid=1374465186",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_Portable_games&oldid=1374465186",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_Portable_games&oldid=1374465186"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q15": {
+  "work": "Q2964474",
+  "title": "Chopper I",
+  "set": "switch-nso",
+  "seconds": 0.0068894000723958015,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "SNK 40th Anniversary Collection",
+    "release_key": "Q65040546",
+    "release_kind": "compilation",
+    "chain": [
+     "Chopper I",
+     "SNK 40th Anniversary Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=SNK_40th_Anniversary_Collection&oldid=1339946877",
+     "Q65040546",
+     "https://www.nintendo.com/us/store/products/snk-40th-anniversary-collection-switch/",
+     "Q65040546"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q16": {
+  "work": "Q1742194",
+  "title": "King's Quest: Quest for the Crown",
+  "set": "pc",
+  "seconds": 0.00555579992942512,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "King's Quest Collection",
+    "release_key": "Q113575045",
+    "release_kind": "compilation",
+    "chain": [
+     "King's Quest I",
+     "King's Quest Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q113575045",
+     "Q113575045",
+     "https://store.steampowered.com/app/10100/",
+     "Q113575045"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q17": {
+  "work": "Q569822",
+  "title": "Crash Bandicoot 2: Cortex Strikes Back",
+  "set": "pc",
+  "seconds": 0.008420800091698766,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Crash Bandicoot N. Sane Trilogy",
+    "release_key": "Q26698531",
+    "release_kind": "compilation",
+    "chain": [
+     "Crash Bandicoot 2: Cortex Strikes Back",
+     "Crash Bandicoot N. Sane Trilogy"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q26698531",
+     "Q26698531",
+     "https://store.steampowered.com/app/731490/",
+     "Q26698531"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q18": {
+  "work": "Q2450676",
+  "title": "Armored Core: Project Phantasma",
+  "set": "ps5-premium",
+  "seconds": 0.006736799841746688,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Armored Core: Project Phantasma (PS1 Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q2450676",
+    "release_kind": "emulated",
+    "chain": [
+     "Armored Core: Project Phantasma"
+    ],
+    "chain_kinds": [],
+    "hop": "emulated re-release",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_games_(North_America)&oldid=1384131667",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_games_(North_America)&oldid=1384131667",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_games_(North_America)&oldid=1384131667"
+    ]
+   },
+   {
+    "how": "subscription",
+    "via": "PlayStation Plus Premium",
+    "via_id": "psplus-premium",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Armored Core: Project Phantasma (PS1 Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q2450676",
+    "release_kind": "emulated",
+    "chain": [
+     "Armored Core: Project Phantasma"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_games_(North_America)&oldid=1384131667",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_games_(North_America)&oldid=1384131667"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q19": {
+  "work": "Q97171201",
+  "title": "Naughty Boy",
+  "set": "ps5-premium",
+  "seconds": 0.07882090006023645,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "antstream",
+    "routes": 1
+   },
+   {
+    "buy": "switch",
+    "routes": 1
+   },
+   {
+    "buy": "switch2",
+    "routes": 1
+   }
+  ]
+ },
+ "q20": {
+  "work": "Q795360",
+  "title": "Thief: Deadly Shadows",
+  "set": "switch-nso",
+  "seconds": 0.050152699928730726,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "pc",
+    "routes": 2
+   }
+  ]
+ },
+ "q21": {
+  "work": "Q2366086",
+  "title": "Toy Soldiers",
+  "set": "ps5-premium",
+  "seconds": 0.006899799918755889,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Toy Soldiers HD",
+    "release_key": "Q109007175",
+    "release_kind": "remaster",
+    "chain": [
+     "Toy Soldiers",
+     "Toy Soldiers HD"
+    ],
+    "chain_kinds": [
+     "remaster"
+    ],
+    "hop": "remaster/port",
+    "sources": [
+     "Q109007175",
+     "Q109007175",
+     "https://store.playstation.com/en-us/product/UP6345-CUSA24211_00-TOYSOLDIERSHDPS4",
+     "Q109007175"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q22": {
+  "work": "Q5332836",
+  "title": "echoshift",
+  "set": "ps5-premium",
+  "seconds": 0.007024500053375959,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "echoshift (PSP Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q5332836",
+    "release_kind": "emulated",
+    "chain": [
+     "echoshift"
+    ],
+    "chain_kinds": [],
+    "hop": "emulated re-release",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_Portable_games&oldid=1374465186",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_Portable_games&oldid=1374465186",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_Portable_games&oldid=1374465186"
+    ]
+   },
+   {
+    "how": "subscription",
+    "via": "PlayStation Plus Premium",
+    "via_id": "psplus-premium",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "echoshift (PSP Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q5332836",
+    "release_kind": "emulated",
+    "chain": [
+     "echoshift"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_Portable_games&oldid=1374465186",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_Portable_games&oldid=1374465186"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q23": {
+  "work": "Q1300499",
+  "title": "Mortal Kombat Trilogy",
+  "set": "switch2-exp",
+  "seconds": 0.008197699906304479,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch 2)",
+    "via_id": "eshop-switch2",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Mortal Kombat: Legacy Kollection",
+    "release_key": "Q134707692",
+    "release_kind": "compilation",
+    "chain": [
+     "Mortal Kombat Trilogy",
+     "Mortal Kombat: Legacy Kollection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Mortal_Kombat%3A_Legacy_Kollection&oldid=1384515546",
+     "Q134707692",
+     "https://www.nintendo.com/us/store/products/mortal-kombat-legacy-kollection-switch-2/",
+     "Q134707692"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Mortal Kombat: Legacy Kollection",
+    "release_key": "Q134707692",
+    "release_kind": "compilation",
+    "chain": [
+     "Mortal Kombat Trilogy",
+     "Mortal Kombat: Legacy Kollection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Mortal_Kombat%3A_Legacy_Kollection&oldid=1384515546",
+     "Q134707692",
+     "https://www.nintendo.com/us/store/products/mortal-kombat-legacy-kollection-switch/",
+     "Q134707692"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q24": {
+  "work": "Q692715",
+  "title": "X-Men: Children of the Atom",
+  "set": "ps5",
+  "seconds": 0.007525000022724271,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Marvel vs. Capcom Fighting Collection: Arcade Classics",
+    "release_key": "Q126723314",
+    "release_kind": "compilation",
+    "chain": [
+     "X-Men: Children of the Atom",
+     "Marvel vs. Capcom Fighting Collection: Arcade Classics"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q126723314",
+     "Q126723314",
+     "https://store.playstation.com/en-us/product/JP0102-CUSA46747_00-CFCMAE0000000000",
+     "Q126723314"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q25": {
+  "work": "Q214232",
+  "title": "Final Fantasy VII",
+  "set": "ps5-premium",
+  "seconds": 0.007156300125643611,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Final Fantasy VII",
+    "release_key": "Q214232@ps4",
+    "release_kind": "port",
+    "chain": [
+     "Final Fantasy VII"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q214232",
+     "https://store.playstation.com/en-us/product/UP0082-CUSA01875_00-FINALFANTASY7ZZZ",
+     "Q214232"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q26": {
+  "work": "Q3023029",
+  "title": "Nancy Drew: Curse of Blackmoor Manor",
+  "set": "pc",
+  "seconds": 0.0056057998444885015,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "GOG",
+    "via_id": "gog",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Curse of Blackmoor Manor",
+    "release_key": "Q3023029@pc",
+    "release_kind": "original",
+    "chain": [
+     "Nancy Drew: Curse of Blackmoor Manor"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q3023029",
+     "https://www.gog.com/en/game/nancy_drew_curse_of_blackmoor_manor",
+     "Q3023029"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Curse of Blackmoor Manor",
+    "release_key": "Q3023029@pc",
+    "release_kind": "original",
+    "chain": [
+     "Nancy Drew: Curse of Blackmoor Manor"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q3023029",
+     "https://store.steampowered.com/app/31830/",
+     "Q3023029"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q27": {
+  "work": "Q25377021",
+  "title": "Space Invaders Part II",
+  "set": "switch-nso",
+  "seconds": 0.006649400107562542,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Space Invaders Invincible Collection",
+    "release_key": "Q96603713",
+    "release_kind": "compilation",
+    "chain": [
+     "Space Invaders Part II",
+     "Space Invaders Invincible Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q96603713",
+     "Q96603713",
+     "https://www.nintendo.com/us/store/products/space-invaders-invincible-collection-switch/",
+     "Q96603713"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q28": {
+  "work": "Q7800668",
+  "title": "Ticket to Ride",
+  "set": "switch2-exp",
+  "seconds": 0.049704300006851554,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "xboxone",
+    "routes": 1
+   },
+   {
+    "buy": "xboxseries",
+    "routes": 1
+   }
+  ]
+ },
+ "q29": {
+  "work": "Q2737135",
+  "title": "Pac-Man World 2",
+  "set": "pc",
+  "seconds": 0.009135999949648976,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Pac-Man World 2 Re-Pac",
+    "release_key": "Q135528850",
+    "release_kind": "remaster",
+    "chain": [
+     "Pac-Man World 2",
+     "Pac-Man World 2 Re-Pac"
+    ],
+    "chain_kinds": [
+     "remaster"
+    ],
+    "hop": "remaster/port",
+    "sources": [
+     "Q135528850",
+     "Q135528850",
+     "https://store.steampowered.com/app/2324290/",
+     "Q135528850"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q30": {
+  "work": "Q1050284",
+  "title": "Resident Evil – Code: Veronica X",
+  "set": "ps5",
+  "seconds": 0.009193599922582507,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Resident Evil – Code: Veronica X (PS2 Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q1050284",
+    "release_kind": "emulated",
+    "chain": [
+     "Resident Evil – Code: Veronica X"
+    ],
+    "chain_kinds": [],
+    "hop": "emulated re-release",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q31": {
+  "work": "Q5308495",
+  "title": "Dropship: United Peace Force",
+  "set": "ps5",
+  "seconds": 0.006149600027129054,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Dropship: United Peace Force (PS2 Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q5308495",
+    "release_kind": "emulated",
+    "chain": [
+     "Dropship: United Peace Force"
+    ],
+    "chain_kinds": [],
+    "hop": "emulated re-release",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q32": {
+  "work": "Q275950",
+  "title": "Resident Evil 4",
+  "set": "switch2-exp",
+  "seconds": 0.010245000012218952,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Resident Evil 4",
+    "release_key": "Q275950@switch",
+    "release_kind": "port",
+    "chain": [
+     "Resident Evil 4 (Premium Edition)"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q275950",
+     "https://www.nintendo.com/us/store/products/resident-evil-4-switch/",
+     "Q275950"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q33": {
+  "work": "Q7877787",
+  "title": "Ugly Americans: Apocalypsegeddon",
+  "set": "xsx-ultimate",
+  "seconds": 0.006210499908775091,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Microsoft Store (Xbox)",
+    "via_id": "ms-store",
+    "device": "Xbox Series X/S",
+    "device_id": "xboxseries",
+    "release": "Ugly Americans: Apocalypsegeddon",
+    "release_key": "Q7877787@xbox360",
+    "release_kind": "original",
+    "chain": [
+     "Ugly Americans: Apocalypsegeddon"
+    ],
+    "chain_kinds": [],
+    "hop": "backward compat",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471",
+     "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471",
+     "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q34": {
+  "work": "Q15733047",
+  "title": "Elevator Action Returns",
+  "set": "switch-nso",
+  "seconds": 0.00832080002874136,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Elevator Action -Returns- S-Tribute",
+    "release_key": "Q117075604",
+    "release_kind": "remaster",
+    "chain": [
+     "Elevator Action Returns",
+     "Elevator Action -Returns- S-Tribute"
+    ],
+    "chain_kinds": [
+     "remaster"
+    ],
+    "hop": "remaster/port",
+    "sources": [
+     "Q117075604",
+     "Q117075604",
+     "https://www.nintendo.com/us/store/products/elevator-action-returns-s-tribute-switch/",
+     "Q117075604"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q35": {
+  "work": "Q1071278",
+  "title": "Doom 64",
+  "set": "switch-nso",
+  "seconds": 0.007435699924826622,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Doom 64",
+    "release_key": "Q1071278@switch",
+    "release_kind": "port",
+    "chain": [
+     "Doom 64"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q1071278",
+     "https://www.nintendo.com/us/store/products/doom-64-switch/",
+     "Q1071278"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q36": {
+  "work": "Q5968677",
+  "title": "Tuff E Nuff",
+  "set": "ps5",
+  "seconds": 0.08678629994392395,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "antstream",
+    "routes": 1
+   }
+  ]
+ },
+ "q37": {
+  "work": "Q4049891",
+  "title": "Spellcasting 101: Sorcerers Get All the Girls",
+  "set": "xsx-ultimate",
+  "seconds": 0.05039229989051819,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "pc",
+    "routes": 2
+   }
+  ]
+ },
+ "q38": {
+  "work": "Q766633",
+  "title": "Skullgirls",
+  "set": "xsx-ultimate",
+  "seconds": 0.006470400141552091,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Microsoft Store (Xbox)",
+    "via_id": "ms-store",
+    "device": "Xbox Series X/S",
+    "device_id": "xboxseries",
+    "release": "Skullgirls",
+    "release_key": "Q766633@xbox360",
+    "release_kind": "original",
+    "chain": [
+     "Skullgirls"
+    ],
+    "chain_kinds": [],
+    "hop": "backward compat",
+    "sources": [
+     "Q766633",
+     "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471",
+     "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q39": {
+  "work": "Q2360194",
+  "title": "Mega Man 5",
+  "set": "switch-nso",
+  "seconds": 0.007922400021925569,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Mega Man Legacy Collection",
+    "release_key": "Q24866529",
+    "release_kind": "compilation",
+    "chain": [
+     "Mega Man 5",
+     "Mega Man Legacy Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q24866529",
+     "Q24866529",
+     "https://www.nintendo.com/us/store/products/mega-man-legacy-collection-switch/",
+     "Q24866529"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "q40": {
+  "work": "Q2467868",
+  "title": "Mega Man X5",
+  "set": "ps5",
+  "seconds": 0.00828499998897314,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Mega Man X Legacy Collection",
+    "release_key": "Q66834302",
+    "release_kind": "compilation",
+    "chain": [
+     "Mega Man X5",
+     "Mega Man X Legacy Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Mega_Man_X_Legacy_Collection&oldid=1376618494",
+     "Q66834302",
+     "https://store.playstation.com/en-us/product/UP0102-CUSA10785_00-RXAC100000000001",
+     "Q66834302"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Mega Man X: Legacy Collection 2",
+    "release_key": "Q66834359",
+    "release_kind": "compilation",
+    "chain": [
+     "Mega Man X5",
+     "Mega Man X: Legacy Collection 2"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q66834359",
+     "Q66834359",
+     "https://store.playstation.com/en-us/product/UP0102-CUSA10788_00-RXAC200000000001",
+     "Q66834359"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ }
+}
