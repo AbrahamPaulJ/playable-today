@@ -23,12 +23,15 @@ CALL (r, v, asof) {
   UNION
   // 2. Buy it, listing not checked: a console release with no listing data at all in that console's own store
   //    (no listing, live or delisted, and no search that came back empty). Shown apart from checked listings, never as one.
-  MATCH (r)-[ru:RUNS_ON {mode: 'native'}]->(p:Platform)<-[:SHOP_FOR]-(st:Store)
-  WHERE (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
+  //    A backward-compatible title counts too (an Xbox 360 game the store check could not settle).
+  MATCH (r)-[ru:RUNS_ON]->(p:Platform)<-[:SHOP_FOR]-(st:Store)
+  WHERE ru.mode IN ['native', 'bc']
+    AND (ru.from IS NULL OR ru.from <= asof) AND (ru.until IS NULL OR asof < ru.until)
     AND (ru.from IS NOT NULL OR r.year IS NULL OR r.year <= asof.year)
-    // A release older than the console it supposedly runs on is a platform list over-claiming (Wikidata lists the
-    // 2001 Halo for Xbox Series): not a sign of a store listing.
-    AND (coalesce(r.year, v.year) IS NULL OR p.released IS NULL OR coalesce(r.year, v.year) >= p.released.year)
+    // A native release older than the console it supposedly runs on is a platform list over-claiming (Wikidata lists
+    // the 2001 Halo for Xbox Series): not a sign of a store listing.
+    AND (ru.mode = 'bc' OR coalesce(r.year, v.year) IS NULL OR p.released IS NULL
+         OR coalesce(r.year, v.year) >= p.released.year)
     AND NOT EXISTS { (st)-[:SELLS|NOT_LISTED]->(r) }
   MATCH (p)<-[:PLAYS]-{0,1}(hw:Platform)
   WHERE hw.id IN $owned AND (st)-[:ON]->(hw) AND (hw.released IS NULL OR hw.released <= asof)

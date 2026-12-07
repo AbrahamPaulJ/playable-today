@@ -17,7 +17,7 @@
 | releases.csv | 1089 |
 | release_of.csv | 1089 |
 | runs_on.csv | 2936 |
-| sells.csv | 308 |
+| data/checklists/ms-store-bc.csv (store check input) | 684 |
 
 Skipped (no row written):
 
@@ -36,15 +36,17 @@ Skipped (no row written):
 
 Kept, with a note:
 
-- 74 × 360: Disc Only: bc row kept, no sells row
-- 62 × 360: XBLA (Delisted): bc row kept, no sells row
-- 232 × 360: format blank: bc row kept, no sells row (digital availability not stated)
+- 74 × 360: list format 'Disc Only' -> ms-store-bc checklist (store listing checked by msstore_bc.py)
+- 62 × 360: list format 'XBLA (Delisted)' -> ms-store-bc checklist (store listing checked by msstore_bc.py)
+- 255 × 360: list format 'XBLA' -> ms-store-bc checklist (store listing checked by msstore_bc.py)
+- 232 × 360: list format 'blank' -> ms-store-bc checklist (store listing checked by msstore_bc.py)
 - 2 × OG Xbox on 360: region-limited (J), kept
 - 6 × OG Xbox on 360: region-limited (NA PAL), kept
 - 30 × OG Xbox on 360: region-limited (NA), kept
 - 2 × OG Xbox on 360: region-limited (PAL), kept
 - 25 × OG Xbox: 'Available on PC' (digital copy, Play Anywhere) -> runs_on pc bc
-- 8 × OG Xbox: 'Removed from store': bc row kept (disc), no sells row
+- 8 × OG Xbox: list format 'Removed from store' -> ms-store-bc checklist (store listing checked by msstore_bc.py)
+- 53 × OG Xbox: list format 'blank' -> ms-store-bc checklist (store listing checked by msstore_bc.py)
 - 2 × Original Xbox titles on Xbox 360: PAL edition not compatible (other editions are), kept
 - 48 × display title differs from the linked article (edition/remaster row)
 - 35 × section link / no item -> wp: key
@@ -92,4 +94,3 @@ Diff against the previous offers.csv: 0 added, 0 removed.
   - The original Xbox release of Fable is not on the enwiki Xbox One/Series list (original Xbox table), so it has no xboxone/xboxseries row. The work is playable on xboxone/xboxseries through the Xbox 360 release Fable Anniversary (bc), and the original Xbox release runs on an Xbox 360 (bc). PASS here means the work, not the original Xbox disc.
 - Red Dead Redemption (Xbox 360) on xboxone/xboxseries: PASS
   - `Q548203@xbox360` "Red Dead Redemption": bc on xboxone from 2016-07-08, xboxseries from 2020-11-10
-

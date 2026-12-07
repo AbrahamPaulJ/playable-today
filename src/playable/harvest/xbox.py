@@ -4,14 +4,17 @@ Part 1 (BC) parses two enwiki list pages:
   * "List of backward-compatible games for Xbox One and Series X/S": Xbox 360 and original Xbox titles that run on
     Xbox One and Series X/S, with the date each was added;
   * "List of Xbox games compatible with Xbox 360": original Xbox titles that run on an Xbox 360.
-It writes one release per (work, original console) plus its native and bc `runs_on` rows, and `sells` rows for the
-Microsoft Store where the list says the title is sold digitally (XBLA, or an original Xbox title not removed).
+It writes one release per (work, original console) plus its native and bc `runs_on` rows. It writes no `sells` rows:
+being on the backward-compatibility list does not mean being on sale (Skullgirls stayed on the list after its store
+listing was removed in 2023). Every title that runs on Xbox One / Series goes to data/checklists/ms-store-bc.csv,
+with what the list says about its format, and harvest/msstore_bc.py checks each one on the Microsoft Store.
 
 Part 2 (Game Pass) reads the catalogue lists that xbox.com/xbox-game-pass/games itself loads (catalog.gamepass.com
 sigls v3, one list per tier and per console/PC), looks the products up on displaycatalog.mp.microsoft.com, maps
 them to Wikidata through P5885 (Microsoft Store product ID) and writes dated `offers` rows.
 
 Run:  python -I src/playable/harvest/xbox.py                 (both parts; outputs in data/sources/xbox/)
+      python -I src/playable/harvest/xbox.py --bc-only        (part 1 only; keeps the report's Game Pass section)
       python -I src/playable/harvest/xbox.py --gamepass-only  (nightly: refresh Game Pass, print the diff)
 """
 from __future__ import annotations
@@ -36,6 +39,8 @@ from playable.harvest.common import RAW, SOURCES, write_csv
 
 H = "xbox"
 OUT = SOURCES / H
+BC_CHECKLIST = common.ROOT / "data" / "checklists" / "ms-store-bc.csv"
+BC_CHECKLIST_HEADER = ["release", "title", "year", "platform", "work", "bc_from", "list_format", "source"]
 CACHE = RAW / H
 
 BC_PAGE = "List of backward-compatible games for Xbox One and Series X/S"
@@ -363,7 +368,7 @@ def harvest_bc(report: list[str]) -> dict:
     qids = sorted({r["qid"] for r in res.values() if r["qid"]})
     ents = entities(qids, props="labels|claims")
 
-    works, releases, release_of, runs_on, sells = {}, {}, [], [], []
+    works, releases, release_of, runs_on, checklist = {}, {}, [], [], []
     seen_rel: dict[tuple, str] = {}
     for e in entries:
         tlabel, plat, src = e["table"], e["platform"], e["source"]
@@ -437,21 +442,24 @@ def harvest_bc(report: list[str]) -> dict:
                 runs_on.append({"release": rel, "platform": "pc", "mode": "bc", "from": "", "until": "",
                                 "source": src})
                 stats["OG Xbox: 'Available on PC' (digital copy, Play Anywhere) -> runs_on pc bc"] += 1
+            # What the list says about digital sale is only a hint for the store check (msstore_bc.py).
             fmt = e.get("format", "")
             if plat == "xbox360":
                 if "delisted" in fmt.lower():
-                    stats["360: XBLA (Delisted): bc row kept, no sells row"] += 1
+                    lf = "XBLA (Delisted)"
                 elif fmt.strip().upper() == "XBLA":
-                    sells.append({"store": "ms-store", "release": rel, "from": d, "until": "", "source": src})
+                    lf = "XBLA"
                 elif "disc only" in fmt.lower():
-                    stats["360: Disc Only: bc row kept, no sells row"] += 1
+                    lf = "Disc Only"
                 else:
-                    stats["360: format blank: bc row kept, no sells row (digital availability not stated)"] += 1
+                    lf = ""
             else:
-                if re.search(r"removed from store", e.get("notes", ""), re.I):
-                    stats["OG Xbox: 'Removed from store': bc row kept (disc), no sells row"] += 1
-                else:
-                    sells.append({"store": "ms-store", "release": rel, "from": d, "until": "", "source": src})
+                lf = "Removed from store" if re.search(r"removed from store", e.get("notes", ""), re.I) else ""
+            stats[f"{'360' if plat == 'xbox360' else 'OG Xbox'}: list format '{lf or 'blank'}' -> ms-store-bc "
+                  "checklist (store listing checked by msstore_bc.py)"] += 1
+            checklist.append({"release": rel, "title": e["display"], "year": releases[rel]["year"] if rel in releases
+                              else "", "platform": plat, "work": key, "bc_from": d, "list_format": lf,
+                              "source": src})
 
     # works.orig_platforms: every list platform a non-variant row named for that work.
     plats_by_work = defaultdict(set)
@@ -466,8 +474,20 @@ def harvest_bc(report: list[str]) -> dict:
         "releases.csv": merge_write("releases.csv", list(releases.values()), "bc"),
         "release_of.csv": merge_write("release_of.csv", release_of, "bc"),
         "runs_on.csv": merge_write("runs_on.csv", runs_on, "bc"),
-        "sells.csv": merge_write("sells.csv", sells, "bc"),
     }
+    seen_c, uniq_c = set(), []
+    for r in checklist:
+        if r["release"] not in seen_c:
+            seen_c.add(r["release"])
+            uniq_c.append(r)
+    BC_CHECKLIST.parent.mkdir(parents=True, exist_ok=True)
+    with BC_CHECKLIST.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=BC_CHECKLIST_HEADER, lineterminator="\n")
+        w.writeheader()
+        w.writerows(uniq_c)
+    n["data/checklists/ms-store-bc.csv (store check input)"] = len(uniq_c)
+    if (OUT / "sells.csv").exists():  # older runs wrote list-inferred listings here
+        (OUT / "sells.csv").unlink()
     report += ["## Backward compatibility (enwiki)", "",
                f"- `{BC_PAGE}` revision {bc_rev}: {bc_src}",
                f"- `{OG360_PAGE}` revision {og_rev}: {og_src}", "",
@@ -758,11 +778,26 @@ def checks(report: list[str]) -> None:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--gamepass-only", action="store_true", help="refresh Game Pass offers only and print the diff")
+    ap.add_argument("--bc-only", action="store_true", help="part 1 only (backward compatibility); keeps the Game Pass "
+                    "section of report.md")
     ap.add_argument("--today", default=date.today().isoformat(), help="date used as `from` for newly seen offers")
     a = ap.parse_args(argv)
     report = [f"# Xbox harvester report ({a.today})", ""]
+    works_before = read_csv("works.csv") if a.bc_only else []
     if not a.gamepass_only:
         harvest_bc(report)
+    if a.bc_only:
+        # Game Pass works carry a QID source, so part 1's merge drops them; a full run writes them back in part 2.
+        have = {tuple(r.values()) for r in read_csv("works.csv")}
+        lost = [r for r in works_before if tuple(r.values()) not in have]
+        if lost:
+            write_csv(H, "works.csv", HEADERS["works.csv"], read_csv("works.csv") + lost)
+        old = (OUT / "report.md").read_text(encoding="utf-8") if (OUT / "report.md").exists() else ""
+        gp_part = old[old.find("## Game Pass"):] if "## Game Pass" in old else ""
+        text = "\n".join(report) + ("\n" + gp_part.rstrip("\n") if gp_part else "")
+        (OUT / "report.md").write_text(text + "\n", encoding="utf-8")
+        print("\n".join(report))
+        return 0
     gp = harvest_gamepass(report, a.today)
     checks(report)
     text = "\n".join(report)
