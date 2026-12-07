@@ -60,6 +60,18 @@ def test_f_zero_gx_on_switch_1_suggests_a_switch_2(conn):
     assert "switch2" in sugg
 
 
+def test_purchase_advice_keeps_pairs_beside_singles(conn):
+    """Tuff E Nuff on a PC: Antstream alone opens a route, and so does a Switch with Nintendo Switch Online (the
+    NSO SNES library). Both are shown, singles first; a pair whose half alone opens a route (PS5 + Antstream) is not."""
+    sugg = unlocks(conn, "Q5968677", ["pc"], dt.date(2026, 12, 7))
+    keys = [k for k, _ in sugg]
+    assert keys[0] == "antstream"
+    assert "switch+nso" in keys and "switch2+nso" in keys
+    assert not any("antstream" in k for k in keys if "+" in k)
+    assert keys.index("switch+nso") < keys.index("switch+nso-expansion"), "the lower tier first"
+    assert all("+" not in a or "+" in b for a, b in zip(keys, keys[1:])), "singles before pairs"
+
+
 def test_every_route_cites_its_hops(conn):
     for case in CASES:
         for r in routes(conn, case["work"], case["owned"], dt.date.fromisoformat(case["asof"])):

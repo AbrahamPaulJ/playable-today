@@ -157,6 +157,13 @@ try {
   await page.locator('#graph-view').screenshot({ path: `${SCREENS}desktop-graph-dark-turtles.png` });
   await page.context().close();
 
+  // 2c. Tuff E Nuff on a PC: Antstream alone opens a route, and so does a Switch with Nintendo Switch Online: both shown.
+  page = await open('g=Q5968677&own=pc');
+  n = await routesAt(page, await page.evaluate(() => window.playable.state.asof));
+  check(n === 0 && await page.isVisible('#would li[data-buy="antstream"]') && await page.isVisible('#would li[data-buy="switch+nso"]'),
+    'Tuff E Nuff, PC: suggests Antstream and also a Switch + Nintendo Switch Online');
+  await page.context().close();
+
   // 3. Dark mode, and a streaming route.
   page = await open('g=Q1153708&own=ps5,psplus-premium', { scheme: 'dark' });
   n = await routesAt(page, await page.evaluate(() => window.playable.state.asof));

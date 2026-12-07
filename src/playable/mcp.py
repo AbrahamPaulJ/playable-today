@@ -6,7 +6,7 @@ Read-only by construction: it opens the Relate store and only ever runs the proj
 
 - find_game(title)                     -> candidate games (Wikidata QIDs) for a title, fuzzy
 - ways_to_play(game, own, asof?)       -> every route on what you own, each a path through the graph with sources
-- what_to_buy(game, own, asof?)        -> when nothing you own works: the single purchases that would open a route
+- what_to_buy(game, own, asof?)        -> when nothing you own works: the purchases (singles, then pairs) that would open a route
 - what_opens_my_list(games, own, asof?) -> which games you can already play, and which one purchase opens most of the rest
 - list_ids()                           -> the platform and service ids `own` accepts
 
@@ -44,8 +44,9 @@ TOOLS = [
      "inputSchema": {"type": "object", "properties": {"game": GAME, "own": OWN, "asof": ASOF}, "required": ["game", "own"]},
      "annotations": {"readOnlyHint": True}},
     {"name": "what_to_buy",
-     "description": "When nothing you own plays a game: each single purchase (a console or a subscription tier), then "
-                    "console + subscription pairs, that would open at least one route, with the number of routes.",
+     "description": "When nothing you own plays a game: each single purchase (a console or a subscription tier), and "
+                    "each console + subscription pair where neither half alone opens a route, that would open at least "
+                    "one route, with the number of routes. Singles first, then most routes, then the lower tier.",
      "inputSchema": {"type": "object", "properties": {"game": GAME, "own": OWN, "asof": ASOF}, "required": ["game", "own"]},
      "annotations": {"readOnlyHint": True}},
     {"name": "what_opens_my_list",

@@ -5,7 +5,8 @@
     playable "Turtles in Time" --own ps5 --json
     playable ids                                   # the platform, service and store ids you can pass to --own
 
-When nothing you own works, it tries each single purchase (a console or a subscription) and says which ones would.
+When nothing you own works, it says which single purchases (a console or a subscription tier) would open a route, and
+which console + subscription pairs would where neither half alone does.
 """
 from __future__ import annotations
 
@@ -135,14 +136,27 @@ def purchases(conn, works: list[str], owned: list[str], asof: dt.date) -> dict[s
     return out
 
 
+def tier_depth(svcs: dict, k: str) -> int:
+    """How many lower tiers a subscription includes (Game Pass Ultimate 2, Premium 1, Essential 0): the cheaper of two
+    tiers that open the same routes is listed first."""
+    lower = (svcs.get(k) or {}).get("includes") or []
+    return sum(1 + tier_depth(svcs, x) for x in lower)
+
+
+def rank_purchases(counts: dict[str, int], svcs: dict) -> list[tuple[str, int]]:
+    """Singles before pairs (one purchase, not two); then most routes; then the lower tier; then by id."""
+    return sorted(counts.items(), key=lambda x: (x[0].count("+"), -x[1],
+                                                 sum(tier_depth(svcs, k) for k in x[0].split("+")), x[0]))
+
+
 def unlocks(conn, work: str, owned: list[str], asof: dt.date) -> list[tuple[str, int]]:
-    """The purchases that would open a route: single purchases (a console or a subscription tier) if any, else pairs."""
+    """The purchases that would open a route: each single purchase (a console or a subscription tier), then each
+    console + tier pair where neither half alone opens one (purchases.cypher drops the others), singles first."""
     counts: Counter = Counter()
     for need, n in purchases(conn, [work], owned, asof)[work]:
         if need:
             counts[need] += n
-    singles = [(k, n) for k, n in counts.items() if "+" not in k]
-    return sorted(singles or counts.items(), key=lambda x: (-x[1], x[0]))
+    return rank_purchases(counts, ids()[1])
 
 
 def my_list(conn, works: list[str], owned: list[str], asof: dt.date) -> dict:
@@ -236,9 +250,14 @@ def main(argv: list[str] | None = None) -> int:
     if not rows:
         print("No legal route on what you own.")
         print_related(rel)
-        if extra:
-            print("Purchases that would open a route:")
-            for k, n in extra[:6]:
+        singles = [x for x in extra if "+" not in x[0]]
+        pairs = [x for x in extra if "+" in x[0]]
+        for head, group, cap in (("Purchases that would open a route:", singles, 6),
+                                 ("Or a console and a subscription together:" if singles else
+                                  "A console and a subscription together would open a route:", pairs, 4)):
+            if group:
+                print(head)
+            for k, n in group[:cap]:
                 label = " + ".join(names.get(x, x) for x in k.split("+"))
                 print(f"  + {label}  ({n} route{'s' if n > 1 else ''})")
         return 0

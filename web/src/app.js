@@ -426,8 +426,10 @@ function renderResult(q, m) {
     h('h3', {}, svg(ICON.none), 'No legal route on what you own'),
     h('p', {}, `Nothing you ticked plays ${w.title} as of ${fmtDate(q.asof)}.`));
   if (would.length) {
+    // Single purchases first, then console + subscription pairs where neither half alone opens a route.
+    const shown = [...would.filter((x) => x.buy.length === 1).slice(0, 6), ...would.filter((x) => x.buy.length > 1).slice(0, 4)];
     empty.append(h('div', { class: 'would' }, h('h4', {}, 'What would open a route'),
-      h('ul', { id: 'would' }, would.slice(0, 6).map((x) => h('li', { 'data-buy': x.buy.join('+') },
+      h('ul', { id: 'would' }, shown.map((x) => h('li', { 'data-buy': x.buy.join('+') },
         h('span', {}, h('span', { class: 'what' }, x.buy.map((id) => n[id] || id).join(' + ')), h('span', { class: 'n' }, plural(x.routes, 'route'))),
         h('button', { type: 'button', class: 'btn', onclick: () => setOwned(x.buy[0], true, ...x.buy.slice(1)) }, 'I have this'))))));
   } else {

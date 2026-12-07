@@ -237,7 +237,12 @@ function purchases(works, owned, asof, log) {
 }
 const svcFirst = (a, b) => (a in ids.services) - (b in ids.services) || a.localeCompare(b);
 
-// The purchases that would open a route for one game: single purchases if any, else console + subscription pairs.
+// How many lower tiers a subscription includes (cli.py `tier_depth`): the cheaper of two equal tiers is listed first.
+const tierDepth = (k) => ((ids.services[k] || {}).includes || []).reduce((n, x) => n + 1 + tierDepth(x), 0);
+
+// The purchases that would open a route for one game (cli.py `unlocks`): each single purchase, then each console +
+// subscription pair where neither half alone opens one (purchases.cypher drops the others). Singles first, then most
+// routes, then the lower tier, then by id.
 function unlocks(work, owned, asof, log) {
   const counts = new Map();
   for (const { need, routes: n } of purchases([work], owned, asof, log).get(work)) {
@@ -245,9 +250,10 @@ function unlocks(work, owned, asof, log) {
     const k = need.join('+');
     counts.set(k, (counts.get(k) || 0) + n);
   }
-  let out = [...counts].map(([k, n]) => ({ buy: k.split('+'), routes: n }));
-  if (out.some((x) => x.buy.length === 1)) out = out.filter((x) => x.buy.length === 1);
-  return out.sort((a, b) => b.routes - a.routes || a.buy.join().localeCompare(b.buy.join()));
+  const depth = (buy) => buy.reduce((n, k) => n + tierDepth(k), 0);
+  return [...counts].map(([k, n]) => ({ buy: k.split('+'), routes: n })).sort((a, b) =>
+    a.buy.length - b.buy.length || b.routes - a.routes || depth(a.buy) - depth(b.buy)
+    || (a.buy.join('+') < b.buy.join('+') ? -1 : a.buy.join('+') > b.buy.join('+') ? 1 : 0));
 }
 
 // "Which one purchase opens the most of my list?" (cli.py `my_list`): one statement for the whole list.
