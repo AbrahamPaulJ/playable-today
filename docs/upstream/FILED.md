@@ -1,3 +1,5 @@
 - #1339 (filed 2026-12-07): quantified pattern expanded from the unbound end. https://github.com/relatedb/relate/issues/1339
 - #1343 (filed 2026-12-07): MCP read_cypher refuses read-only CALL { } subqueries; a --read-only server cannot run them. https://github.com/relatedb/relate/issues/1343 (repro: repro_mcp_call_subquery.py)
 - #1343 follow-up comment (2026-12-07): reframed as a design question; text in COMMENT-1343.md
+- (filed 2026-12-08, Abraham OK'd): read_only connection accepts writes inside an explicit transaction; only COMMIT refuses. https://github.com/relatedb/relate/issues/1389 (repro: repro_readonly_txn_write.py; text ISSUE-readonly-txn-write.md)
+- (filed 2026-12-08, Abraham OK'd): writable open + close rewrites a .rl with nothing committed. https://github.com/relatedb/relate/issues/1390 (repro: repro_writable_close_rewrites.py; text ISSUE-writable-close-rewrites.md)
