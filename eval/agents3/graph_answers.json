@@ -1,0 +1,2512 @@
+{
+ "t01": {
+  "work": "Q6296501",
+  "title": "Journey to the Planets",
+  "set": "switch2-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.10379839991219342,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t02": {
+  "work": "Q5472711",
+  "title": "Fortress",
+  "set": "switch-nso",
+  "asof": "2026-12-09",
+  "seconds": 0.09454840002581477,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t03": {
+  "work": "Q3811378",
+  "title": "Jurassic Park III: Danger Zone!",
+  "set": "xsx-ultimate",
+  "asof": "2026-12-09",
+  "seconds": 0.09363589994609356,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t04": {
+  "work": "Q9195542",
+  "title": "Combat: Task Force 121",
+  "set": "ps5-premium",
+  "asof": "2026-12-09",
+  "seconds": 0.0934666998218745,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t05": {
+  "work": "Q7600994",
+  "title": "Star Trek: Shattered Universe",
+  "set": "ps5",
+  "asof": "2026-12-09",
+  "seconds": 0.09509980003349483,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t06": {
+  "work": "Q7314360",
+  "title": "Repton",
+  "set": "xsx-ultimate",
+  "asof": "2026-12-09",
+  "seconds": 0.09327219985425472,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t07": {
+  "work": "Q925269",
+  "title": "Mortal Kombat 4",
+  "set": "pc-gamepass",
+  "asof": "2026-12-09",
+  "seconds": 0.010955100180581212,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "GOG",
+    "via_id": "gog",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Mortal Kombat 4",
+    "release_key": "Q925269@pc",
+    "release_kind": "original",
+    "chain": [
+     "Mortal Kombat 4"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q925269",
+     "https://www.gog.com/en/game/mortal_kombat_4",
+     "Q925269"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Mortal Kombat: Legacy Kollection",
+    "release_key": "Q134707692",
+    "release_kind": "compilation",
+    "chain": [
+     "Mortal Kombat 4",
+     "Mortal Kombat: Legacy Kollection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q134707692",
+     "Q134707692",
+     "https://store.steampowered.com/app/3454980/",
+     "Q134707692"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t08": {
+  "work": "Q2081774",
+  "title": "Super Baseball 2020",
+  "set": "pc-gamepass",
+  "asof": "2026-12-09",
+  "seconds": 0.09733649995177984,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "ps4",
+    "routes": 1
+   },
+   {
+    "buy": "ps5",
+    "routes": 1
+   },
+   {
+    "buy": "switch",
+    "routes": 1
+   },
+   {
+    "buy": "switch2",
+    "routes": 1
+   },
+   {
+    "buy": "xboxone",
+    "routes": 1
+   },
+   {
+    "buy": "xboxseries",
+    "routes": 1
+   }
+  ]
+ },
+ "t09": {
+  "work": "Q1195267",
+  "title": "WarioWare, Inc.: Mega Microgames!",
+  "set": "switch2-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.019081200007349253,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "Nintendo Switch Online + Expansion Pack",
+    "via_id": "nso-expansion",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "WarioWare, Inc.: Mega Microgames!",
+    "release_key": "emu:nso-expansion:Q1195267",
+    "release_kind": "emulated",
+    "chain": [
+     "WarioWare, Inc.: Mega Microgames!"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t10": {
+  "work": "Q3213206",
+  "title": "WarJetz",
+  "set": "ps5-premium",
+  "asof": "2026-12-09",
+  "seconds": 0.09738310007378459,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t11": {
+  "work": "Q5154312",
+  "title": "Communist Mutants from Space",
+  "set": "switch-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.09199590003117919,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t12": {
+  "work": "Q100320013",
+  "title": "Zig Zag",
+  "set": "switch2-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.2423405998852104,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "linux+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "mac+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "pc+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "ps4+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "ps5+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "xboxone+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "xboxseries+antstream",
+    "routes": 1
+   }
+  ]
+ },
+ "t13": {
+  "work": "Q1837699",
+  "title": "Mega Man 4",
+  "set": "switch-nso",
+  "asof": "2026-12-09",
+  "seconds": 0.01909960014745593,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Mega Man Legacy Collection",
+    "release_key": "Q24866529",
+    "release_kind": "compilation",
+    "chain": [
+     "Mega Man 4",
+     "Mega Man Legacy Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q24866529",
+     "Q24866529",
+     "https://www.nintendo.com/us/store/products/mega-man-legacy-collection-switch/",
+     "Q24866529"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t14": {
+  "work": "Q1422943",
+  "title": "Jurassic Park: Operation Genesis",
+  "set": "pc",
+  "asof": "2026-12-09",
+  "seconds": 0.17441440001130104,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t15": {
+  "work": "Q2628345",
+  "title": "Shining in the Darkness",
+  "set": "switch-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.18621640000492334,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t16": {
+  "work": "Q3417475",
+  "title": "Rage of Mages",
+  "set": "switch-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.17332329996861517,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "pc",
+    "routes": 1
+   }
+  ]
+ },
+ "t17": {
+  "work": "Q2360769",
+  "title": "Fantastic Four",
+  "set": "switch-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.18696719990111887,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t18": {
+  "work": "Q55229",
+  "title": "Star Wars: Jedi Starfighter",
+  "set": "ps5",
+  "asof": "2026-12-09",
+  "seconds": 0.02036050008609891,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Star Wars: Jedi Starfighter",
+    "release_key": "Q55229@ps4",
+    "release_kind": "port",
+    "chain": [
+     "Star Wars: Jedi Starfighter"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q55229",
+     "https://store.playstation.com/en-us/product/UP1082-CUSA03473_00-SLUS202930000001",
+     "Q55229"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Star Wars: Jedi Starfighter (PS2 Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q55229",
+    "release_kind": "emulated",
+    "chain": [
+     "Star Wars: Jedi Starfighter"
+    ],
+    "chain_kinds": [],
+    "hop": "emulated re-release",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t19": {
+  "work": "Q29919381",
+  "title": "Warship",
+  "set": "switch-nso",
+  "asof": "2026-12-09",
+  "seconds": 0.17800959991291165,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t20": {
+  "work": "Q3905849",
+  "title": "Pitstop II",
+  "set": "pc",
+  "asof": "2026-12-09",
+  "seconds": 0.38636710005812347,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "antstream",
+    "routes": 1
+   }
+  ]
+ },
+ "t21": {
+  "work": "Q7121059",
+  "title": "PT Boats: Knights of the Sea",
+  "set": "ps5-premium",
+  "asof": "2026-12-09",
+  "seconds": 0.17861510021612048,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "pc",
+    "routes": 1
+   }
+  ]
+ },
+ "t22": {
+  "work": "Q1343411",
+  "title": "Teenage Mutant Ninja Turtles: Fall of the Foot Clan",
+  "set": "ps5",
+  "asof": "2026-12-09",
+  "seconds": 0.01190640009008348,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+    "release_key": "Q111186763",
+    "release_kind": "compilation",
+    "chain": [
+     "Teenage Mutant Ninja Turtles:  Fall of the Foot Clan",
+     "Teenage Mutant Ninja Turtles: The Cowabunga Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q111186763",
+     "Q111186763",
+     "https://store.playstation.com/en-us/product/UP0101-PPSA04489_00-TMNTCOWABUNGAXXX",
+     "Q111186763"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t23": {
+  "work": "Q596392",
+  "title": "Super Mario Land 2: 6 Golden Coins",
+  "set": "switch2-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.03215679991990328,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "Nintendo Switch Online + Expansion Pack > Nintendo Switch Online",
+    "via_id": "nso-expansion",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Super Mario Land 2: 6 Golden Coins",
+    "release_key": "emu:nso:Q596392",
+    "release_kind": "emulated",
+    "chain": [
+     "Super Mario Land 2: 6 Golden Coins"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t24": {
+  "work": "Q3042524",
+  "title": "Mega Man Zero 3",
+  "set": "pc-gamepass",
+  "asof": "2026-12-09",
+  "seconds": 0.014356799889355898,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Mega Man Zero/ZX Legacy Collection",
+    "release_key": "Q104583509",
+    "release_kind": "compilation",
+    "chain": [
+     "Mega Man Zero 3",
+     "Mega Man Zero/ZX Legacy Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q104583509",
+     "Q104583509",
+     "https://store.steampowered.com/app/999020/",
+     "Q104583509"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t25": {
+  "work": "Q7279973",
+  "title": "Radar Mission",
+  "set": "switch-nso",
+  "asof": "2026-12-09",
+  "seconds": 0.1813122001476586,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t26": {
+  "work": "Q1457450",
+  "title": "Grandia II",
+  "set": "xsx-ultimate",
+  "asof": "2026-12-09",
+  "seconds": 0.016391299897804856,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Microsoft Store (Xbox)",
+    "via_id": "ms-store",
+    "device": "Xbox Series X/S",
+    "device_id": "xboxseries",
+    "release": "Grandia HD Collection",
+    "release_key": "Q126097988",
+    "release_kind": "remaster",
+    "chain": [
+     "Grandia II",
+     "Grandia HD Collection"
+    ],
+    "chain_kinds": [
+     "remaster"
+    ],
+    "hop": "remaster/port",
+    "sources": [
+     "Q126097988",
+     "Q126097988",
+     "https://www.xbox.com/en-US/games/store/x/9N4NLQHX6J18",
+     "Q126097988"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t27": {
+  "work": "Q936657",
+  "title": "Star Trek: Starfleet Command",
+  "set": "xsx-ultimate",
+  "asof": "2026-12-09",
+  "seconds": 0.1732133999466896,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "pc",
+    "routes": 2
+   }
+  ]
+ },
+ "t28": {
+  "work": "Q2526009",
+  "title": "Arthur and the Invisibles",
+  "set": "ps5",
+  "asof": "2026-12-09",
+  "seconds": 0.18229719996452332,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t29": {
+  "work": "Q67988590",
+  "title": "Xtreme Sports",
+  "set": "ps5-premium",
+  "asof": "2026-12-09",
+  "seconds": 0.1907717001158744,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t30": {
+  "work": "Q239889",
+  "title": "Hitman: Blood Money",
+  "set": "pc",
+  "asof": "2026-12-09",
+  "seconds": 0.01955590001307428,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "GOG",
+    "via_id": "gog",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Hitman: Blood Money",
+    "release_key": "Q239889@pc",
+    "release_kind": "original",
+    "chain": [
+     "Hitman: Blood Money"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q239889",
+     "https://www.gog.com/en/game/hitman_blood_money",
+     "Q239889"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Hitman: Blood Money",
+    "release_key": "Q239889@pc",
+    "release_kind": "original",
+    "chain": [
+     "Hitman: Blood Money"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q239889",
+     "https://store.steampowered.com/app/6860/",
+     "Q239889"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d01": {
+  "work": "Q575505",
+  "title": "Alan Wake",
+  "set": "pc",
+  "asof": "2017-04-12",
+  "seconds": 0.012425600085407495,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "GOG",
+    "via_id": "gog",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Alan Wake",
+    "release_key": "Q575505@pc",
+    "release_kind": "port",
+    "chain": [
+     "Alan Wake"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q575505",
+     "https://www.gog.com/en/game/alan_wake",
+     "Q575505"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Alan Wake",
+    "release_key": "Q575505@pc",
+    "release_kind": "port",
+    "chain": [
+     "Alan Wake"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q575505",
+     "https://store.steampowered.com/app/108710/",
+     "Q575505"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d02": {
+  "work": "Q575505",
+  "title": "Alan Wake",
+  "set": "pc",
+  "asof": "2018-09-05",
+  "seconds": 0.013861400075256824,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "GOG",
+    "via_id": "gog",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Alan Wake",
+    "release_key": "Q575505@pc",
+    "release_kind": "port",
+    "chain": [
+     "Alan Wake"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q575505",
+     "https://www.gog.com/en/game/alan_wake",
+     "Q575505"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Alan Wake",
+    "release_key": "Q575505@pc",
+    "release_kind": "port",
+    "chain": [
+     "Alan Wake"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q575505",
+     "https://store.steampowered.com/app/108710/",
+     "Q575505"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d03": {
+  "work": "Q575505",
+  "title": "Alan Wake",
+  "set": "pc",
+  "asof": "2018-12-05",
+  "seconds": 0.013340800069272518,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "GOG",
+    "via_id": "gog",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Alan Wake",
+    "release_key": "Q575505@pc",
+    "release_kind": "port",
+    "chain": [
+     "Alan Wake"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q575505",
+     "https://www.gog.com/en/game/alan_wake",
+     "Q575505"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Alan Wake",
+    "release_key": "Q575505@pc",
+    "release_kind": "port",
+    "chain": [
+     "Alan Wake"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q575505",
+     "https://store.steampowered.com/app/108710/",
+     "Q575505"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d04": {
+  "work": "Q629055",
+  "title": "Crimson Skies: High Road to Revenge",
+  "set": "xboxone",
+  "asof": "2017-09-13",
+  "seconds": 0.180329600116238,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d05": {
+  "work": "Q629055",
+  "title": "Crimson Skies: High Road to Revenge",
+  "set": "xboxone",
+  "asof": "2017-12-06",
+  "seconds": 0.013936900068074465,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Microsoft Store (Xbox)",
+    "via_id": "ms-store",
+    "device": "Xbox One",
+    "device_id": "xboxone",
+    "release": "Crimson Skies: High Road to Revenge",
+    "release_key": "Q629055@xbox",
+    "release_kind": "original",
+    "chain": [
+     "Crimson Skies: High Road to Revenge"
+    ],
+    "chain_kinds": [],
+    "hop": "backward compat",
+    "sources": [
+     "Q629055",
+     "https://www.xbox.com/en-US/games/store/x/C4B8XR1LCXR5",
+     "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d06": {
+  "work": "Q25991446",
+  "title": "Pokémon Gold",
+  "set": "3ds",
+  "asof": "2017-08-09",
+  "seconds": 0.17629880015738308,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d07": {
+  "work": "Q25991446",
+  "title": "Pokémon Gold",
+  "set": "3ds",
+  "asof": "2017-11-08",
+  "seconds": 0.010570300044491887,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (3DS)",
+    "via_id": "eshop-3ds",
+    "device": "Nintendo 3DS",
+    "device_id": "3ds",
+    "release": "Pokémon Gold (Virtual Console, Game Boy Color, 3DS)",
+    "release_key": "emu:eshop-3ds:Q25991446",
+    "release_kind": "emulated",
+    "chain": [
+     "Pokémon Gold"
+    ],
+    "chain_kinds": [],
+    "hop": "emulated re-release",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_Virtual_Console_games_for_Nintendo_3DS&oldid=1389996911",
+     "https://en.wikipedia.org/w/index.php?title=List_of_Virtual_Console_games_for_Nintendo_3DS&oldid=1389996911 (North American date; listing ends at the store's closure 2023-03-27)",
+     "https://en.wikipedia.org/w/index.php?title=List_of_Virtual_Console_games_for_Nintendo_3DS&oldid=1389996911"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d08": {
+  "work": "Q220960",
+  "title": "Diablo",
+  "set": "pc",
+  "asof": "2019-01-23",
+  "seconds": 0.18359829997643828,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d09": {
+  "work": "Q220960",
+  "title": "Diablo",
+  "set": "pc",
+  "asof": "2019-04-17",
+  "seconds": 0.17465330008417368,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d10": {
+  "work": "Q284064",
+  "title": "Stunt Race FX",
+  "set": "switch-nso",
+  "asof": "2019-08-07",
+  "seconds": 0.1784363999031484,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d11": {
+  "work": "Q284064",
+  "title": "Stunt Race FX",
+  "set": "switch-nso",
+  "asof": "2019-10-16",
+  "seconds": 0.028793999925255775,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "Nintendo Switch Online",
+    "via_id": "nso",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Stunt Race FX",
+    "release_key": "emu:nso:Q284064",
+    "release_kind": "emulated",
+    "chain": [
+     "Stunt Race FX"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d12": {
+  "work": "Q225912",
+  "title": "Kingdom Hearts",
+  "set": "pc",
+  "asof": "2021-02-10",
+  "seconds": 0.191451899940148,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "xboxone",
+    "routes": 1
+   },
+   {
+    "buy": "xboxseries",
+    "routes": 1
+   }
+  ]
+ },
+ "d13": {
+  "work": "Q225912",
+  "title": "Kingdom Hearts",
+  "set": "pc",
+  "asof": "2021-05-12",
+  "seconds": 0.19204630004242063,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "xboxone",
+    "routes": 1
+   },
+   {
+    "buy": "xboxseries",
+    "routes": 1
+   }
+  ]
+ },
+ "d14": {
+  "work": "Q129000",
+  "title": "Banjo-Kazooie",
+  "set": "switch-exp",
+  "asof": "2021-12-08",
+  "seconds": 0.28013410000130534,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "xboxone",
+    "routes": 3
+   },
+   {
+    "buy": "xboxseries",
+    "routes": 3
+   }
+  ]
+ },
+ "d15": {
+  "work": "Q129000",
+  "title": "Banjo-Kazooie",
+  "set": "switch-exp",
+  "asof": "2022-03-02",
+  "seconds": 0.03883099998347461,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "Nintendo Switch Online + Expansion Pack",
+    "via_id": "nso-expansion",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Banjo-Kazooie",
+    "release_key": "emu:nso-expansion:Q129000",
+    "release_kind": "emulated",
+    "chain": [
+     "Banjo-Kazooie"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d16": {
+  "work": "Q1765733",
+  "title": "Metroid Prime",
+  "set": "wiiu",
+  "asof": "2023-02-15",
+  "seconds": 0.014980699867010117,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Wii U)",
+    "via_id": "eshop-wiiu",
+    "device": "Wii U",
+    "device_id": "wiiu",
+    "release": "Metroid Prime: Trilogy (Wii, Wii U eShop download)",
+    "release_key": "emu:eshop-wiiu:Q2539933",
+    "release_kind": "re-release",
+    "chain": [
+     "Metroid Prime",
+     "Metroid Prime: Trilogy"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q2539933",
+     "https://en.wikipedia.org/w/index.php?title=List_of_Wii_games_on_Wii_U_eShop&oldid=1386172081",
+     "https://en.wikipedia.org/w/index.php?title=List_of_Wii_games_on_Wii_U_eShop&oldid=1386172081 (North American date; listing ends at the store's closure 2023-03-27)",
+     "https://en.wikipedia.org/w/index.php?title=List_of_Wii_games_on_Wii_U_eShop&oldid=1386172081"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d17": {
+  "work": "Q1765733",
+  "title": "Metroid Prime",
+  "set": "wiiu",
+  "asof": "2023-05-10",
+  "seconds": 0.18876040005125105,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "switch",
+    "routes": 2
+   }
+  ]
+ },
+ "d18": {
+  "work": "Q317620",
+  "title": "Tomb Raider",
+  "set": "ps5",
+  "asof": "2024-01-03",
+  "seconds": 0.020655799889937043,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Tomb Raider",
+    "release_key": "Q317620@ps4",
+    "release_kind": "port",
+    "chain": [
+     "Tomb Raider"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q317620",
+     "https://store.playstation.com/en-us/product/UP0082-CUSA00107_00-000000TOMBRAIDER",
+     "Q317620"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d19": {
+  "work": "Q317620",
+  "title": "Tomb Raider",
+  "set": "ps5",
+  "asof": "2024-03-27",
+  "seconds": 0.021160899894312024,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Tomb Raider",
+    "release_key": "Q317620@ps4",
+    "release_kind": "port",
+    "chain": [
+     "Tomb Raider"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q317620",
+     "https://store.playstation.com/en-us/product/UP0082-CUSA00107_00-000000TOMBRAIDER",
+     "Q317620"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Tomb Raider I–III Remastered",
+    "release_key": "Q123272433",
+    "release_kind": "compilation",
+    "chain": [
+     "Tomb Raider",
+     "Tomb Raider I–III Remastered"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Tomb_Raider_I%E2%80%93III_Remastered&oldid=1359418266",
+     "Q123272433",
+     "https://store.playstation.com/en-us/product/UP1032-PPSA16901_00-TOMBRAIDER123224",
+     "Q123272433"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d20": {
+  "work": "Q2154888",
+  "title": "Ristar",
+  "set": "pc",
+  "asof": "2024-11-06",
+  "seconds": 0.020245000021532178,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Ristar",
+    "release_key": "Q2154888@pc",
+    "release_kind": "original",
+    "chain": [
+     "Ristar"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q2154888",
+     "https://store.steampowered.com/app/34312/ (delisted: no price, package or free flag on 2026-12-07, US store)",
+     "Q2154888"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Sega Mega Drive Classic Collection",
+    "release_key": "Q7446152",
+    "release_kind": "compilation",
+    "chain": [
+     "Ristar",
+     "Sega Mega Drive Classic Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Sega_Genesis_Classics&oldid=1368867530",
+     "Q7446152",
+     "https://store.steampowered.com/app/34270/ (delisted: no price, package or free flag on 2026-12-07, US store)",
+     "Q7446152"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d21": {
+  "work": "Q2154888",
+  "title": "Ristar",
+  "set": "pc",
+  "asof": "2025-01-15",
+  "seconds": 0.01863280008547008,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Ristar",
+    "release_key": "Q2154888@pc",
+    "release_kind": "original",
+    "chain": [
+     "Ristar"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q2154888",
+     "https://store.steampowered.com/app/34312/ (delisted: no price, package or free flag on 2026-12-07, US store)",
+     "Q2154888"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Sega Mega Drive Classic Collection",
+    "release_key": "Q7446152",
+    "release_kind": "compilation",
+    "chain": [
+     "Ristar",
+     "Sega Mega Drive Classic Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Sega_Genesis_Classics&oldid=1368867530",
+     "Q7446152",
+     "https://store.steampowered.com/app/34270/ (delisted: no price, package or free flag on 2026-12-07, US store)",
+     "Q7446152"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d22": {
+  "work": "Q54839",
+  "title": "Star Wars Episode I: Jedi Power Battles",
+  "set": "xsx",
+  "asof": "2024-12-11",
+  "seconds": 0.18692919984459877,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d23": {
+  "work": "Q54839",
+  "title": "Star Wars Episode I: Jedi Power Battles",
+  "set": "xsx",
+  "asof": "2025-03-05",
+  "seconds": 0.016588600119575858,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Microsoft Store (Xbox)",
+    "via_id": "ms-store",
+    "device": "Xbox Series X/S",
+    "device_id": "xboxseries",
+    "release": "Star Wars Episode I: Jedi Power Battles",
+    "release_key": "Q54839@xboxseries",
+    "release_kind": "port",
+    "chain": [
+     "Star Wars Episode I: Jedi Power Battles"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Star_Wars_Episode_I%3A_Jedi_Power_Battles&oldid=1350517013",
+     "https://www.xbox.com/en-US/games/store/x/9P40XP05761G",
+     "https://en.wikipedia.org/w/index.php?title=Star_Wars_Episode_I%3A_Jedi_Power_Battles&oldid=1350517013"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d24": {
+  "work": "Q1467263",
+  "title": "Dino Crisis 2",
+  "set": "ps5-premium",
+  "asof": "2026-09-09",
+  "seconds": 0.18275399995036423,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "pc",
+    "routes": 2
+   }
+  ]
+ },
+ "d25": {
+  "work": "Q1467263",
+  "title": "Dino Crisis 2",
+  "set": "ps5-premium",
+  "asof": "2026-11-25",
+  "seconds": 0.03832469996996224,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "PlayStation Plus Premium",
+    "via_id": "psplus-premium",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "DINO CRISIS 2",
+    "release_key": "Q1467263@ps5",
+    "release_kind": "",
+    "chain": [
+     "Dino Crisis 2"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://www.playstation.com/en-us/ps-plus/games/",
+     "https://web.archive.org/web/20261124161705/https://www.playstation.com/bin/imagic/gameslist?locale=en-us&categoryList=plus-classics-list"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "l01": {
+  "set": "ps5-premium",
+  "asof": "2026-12-09",
+  "seconds": 0.42311979993246496,
+  "games": [
+   {
+    "work": "Q11167437",
+    "title": "Looney Tunes",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q108813099",
+    "title": "Snood 2: On Vacation",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q141733672",
+    "title": "Littlest Pet Shop: Garden",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q3091529",
+    "title": "Mega Man Battle Network 2",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q2562228",
+    "title": "Castlevania: Circle of the Moon",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "PlayStation Store",
+      "via_id": "ps-store",
+      "device": "PlayStation 5",
+      "device_id": "ps5",
+      "release": "Castlevania Advance Collection",
+      "release_key": "Q127869206",
+      "release_kind": "compilation",
+      "chain": [
+       "Castlevania: Circle of the Moon",
+       "Castlevania Advance Collection"
+      ],
+      "chain_kinds": [
+       "compilation"
+      ],
+      "hop": "compilation",
+      "sources": [
+       "Q127869206",
+       "Q127869206",
+       "https://store.playstation.com/en-us/product/UP0101-CUSA28029_00-CASTLEVANIAGAMES",
+       "https://en.wikipedia.org/w/index.php?title=Castlevania_Advance_Collection&oldid=1389949294"
+      ]
+     }
+    ]
+   },
+   {
+    "work": "Q4867758",
+    "title": "Basketbrawl",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "PlayStation Store",
+      "via_id": "ps-store",
+      "device": "PlayStation 5",
+      "device_id": "ps5",
+      "release": "Atari 50: The Anniversary Celebration",
+      "release_key": "Q115932648",
+      "release_kind": "compilation",
+      "chain": [
+       "Basketbrawl",
+       "Atari 50: The Anniversary Celebration"
+      ],
+      "chain_kinds": [
+       "compilation"
+      ],
+      "hop": "compilation",
+      "sources": [
+       "https://en.wikipedia.org/w/index.php?title=Atari_50&oldid=1387752193",
+       "https://www.wikidata.org/wiki/Q115932648",
+       "https://store.playstation.com/en-us/product/UP0182-PPSA08601_00-3457497289089255",
+       "https://www.wikidata.org/wiki/Q115932648"
+      ]
+     }
+    ]
+   },
+   {
+    "work": "Q1144140",
+    "title": "Onimusha: Warlords",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "PlayStation Store",
+      "via_id": "ps-store",
+      "device": "PlayStation 5",
+      "device_id": "ps5",
+      "release": "Onimusha: Warlords",
+      "release_key": "Q1144140@ps4",
+      "release_kind": "port",
+      "chain": [
+       "Onimusha: Warlords"
+      ],
+      "chain_kinds": [],
+      "hop": "direct",
+      "sources": [
+       "Q1144140",
+       "https://store.playstation.com/en-us/product/UP0102-CUSA11300_00-LION000000000001",
+       "Q1144140"
+      ]
+     }
+    ]
+   },
+   {
+    "work": "Q2653167",
+    "title": "Snoopy vs. the Red Baron",
+    "playable_now": false,
+    "routes": []
+   }
+  ],
+  "my_list": {
+   "already": [
+    "Q2562228",
+    "Q4867758",
+    "Q1144140"
+   ],
+   "locked": [
+    "Q11167437",
+    "Q108813099",
+    "Q141733672",
+    "Q3091529",
+    "Q2653167"
+   ],
+   "ranked": []
+  },
+  "best_purchase": null
+ },
+ "l02": {
+  "set": "pc",
+  "asof": "2026-12-09",
+  "seconds": 0.23133510001935065,
+  "games": [
+   {
+    "work": "Q2014577",
+    "title": "Odin Sphere",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q5075219",
+    "title": "Alone in the Dark",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "Steam",
+      "via_id": "steam",
+      "device": "Windows PC",
+      "device_id": "pc",
+      "release": "Alone in the Dark",
+      "release_key": "Q5075219@pc",
+      "release_kind": "original",
+      "chain": [
+       "Alone in the Dark"
+      ],
+      "chain_kinds": [],
+      "hop": "direct",
+      "sources": [
+       "Q5075219",
+       "https://store.steampowered.com/app/548090/",
+       "Q5075219"
+      ]
+     }
+    ]
+   },
+   {
+    "work": "Q25396610",
+    "title": "xXx",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1959943",
+    "title": "NBA Jam",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1974230",
+    "title": "The Warriors",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q2472816",
+    "title": "Alfred Chicken",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q822849",
+    "title": "Bully",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "Steam",
+      "via_id": "steam",
+      "device": "Windows PC",
+      "device_id": "pc",
+      "release": "Bully",
+      "release_key": "Q822849@pc",
+      "release_kind": "port",
+      "chain": [
+       "Bully"
+      ],
+      "chain_kinds": [],
+      "hop": "direct",
+      "sources": [
+       "Q822849",
+       "https://store.steampowered.com/app/12200/",
+       "Q822849"
+      ]
+     }
+    ]
+   }
+  ],
+  "my_list": {
+   "already": [
+    "Q5075219",
+    "Q822849"
+   ],
+   "locked": [
+    "Q2014577",
+    "Q25396610",
+    "Q1959943",
+    "Q1974230",
+    "Q2472816"
+   ],
+   "ranked": [
+    {
+     "buy": "ps4",
+     "opens": [
+      "Q1974230"
+     ]
+    },
+    {
+     "buy": "ps5",
+     "opens": [
+      "Q1974230"
+     ]
+    }
+   ]
+  },
+  "best_purchase": {
+   "buy": "ps4",
+   "opens": [
+    "Q1974230"
+   ]
+  }
+ },
+ "l03": {
+  "set": "xsx-ultimate",
+  "asof": "2026-12-09",
+  "seconds": 0.34038179996423423,
+  "games": [
+   {
+    "work": "Q1201014",
+    "title": "Balloon Fight",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q63120677",
+    "title": ".hack//G.U. Vol. 2//Reminisce",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q19702948",
+    "title": "The Flash",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q7705666",
+    "title": "Tesserae",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q7757155",
+    "title": "The Pinball of the Dead",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1071721",
+    "title": "The King of Fighters '95",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "Microsoft Store (Xbox)",
+      "via_id": "ms-store",
+      "device": "Xbox Series X/S",
+      "device_id": "xboxseries",
+      "release": "ACA NEOGEO THE KING OF FIGHTERS '95",
+      "release_key": "Q1071721@xboxone",
+      "release_kind": "re-release",
+      "chain": [
+       "The King of Fighters '95"
+      ],
+      "chain_kinds": [],
+      "hop": "direct",
+      "sources": [
+       "https://en.wikipedia.org/w/index.php?title=Arcade_Archives&oldid=1389242703",
+       "https://www.xbox.com/en-US/games/store/x/BTMGB93WP7QS",
+       "https://en.wikipedia.org/w/index.php?title=Arcade_Archives&oldid=1389242703"
+      ]
+     }
+    ]
+   },
+   {
+    "work": "Q3046150",
+    "title": "Excitebike 64",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q3504318",
+    "title": "Super Volleyball",
+    "playable_now": false,
+    "routes": []
+   }
+  ],
+  "my_list": {
+   "already": [
+    "Q1071721"
+   ],
+   "locked": [
+    "Q1201014",
+    "Q63120677",
+    "Q19702948",
+    "Q7705666",
+    "Q7757155",
+    "Q3046150",
+    "Q3504318"
+   ],
+   "ranked": [
+    {
+     "buy": "switch",
+     "opens": [
+      "Q1201014",
+      "Q63120677",
+      "Q3504318"
+     ]
+    },
+    {
+     "buy": "switch2",
+     "opens": [
+      "Q1201014",
+      "Q63120677",
+      "Q3504318"
+     ]
+    },
+    {
+     "buy": "ps4",
+     "opens": [
+      "Q63120677",
+      "Q3504318"
+     ]
+    },
+    {
+     "buy": "ps5",
+     "opens": [
+      "Q63120677",
+      "Q3504318"
+     ]
+    },
+    {
+     "buy": "pc",
+     "opens": [
+      "Q63120677"
+     ]
+    }
+   ]
+  },
+  "best_purchase": {
+   "buy": "switch",
+   "opens": [
+    "Q1201014",
+    "Q63120677",
+    "Q3504318"
+   ]
+  }
+ },
+ "l04": {
+  "set": "xsx-ultimate",
+  "asof": "2026-12-09",
+  "seconds": 0.4867728999815881,
+  "games": [
+   {
+    "work": "Q1182594",
+    "title": "Defender of the Crown",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "Microsoft Store (Xbox)",
+      "via_id": "ms-store",
+      "device": "Xbox Series X/S",
+      "device_id": "xboxseries",
+      "release": "Defender of the Crown: The Legend Returns",
+      "release_key": "Q138664971",
+      "release_kind": "remaster",
+      "chain": [
+       "Defender of the Crown",
+       "Defender of the Crown: The Legend Returns"
+      ],
+      "chain_kinds": [
+       "remaster"
+      ],
+      "hop": "remaster/port",
+      "sources": [
+       "Q138664971",
+       "Q138664971",
+       "https://www.xbox.com/en-US/games/store/x/9N4W35GX7MP6",
+       "Q138664971"
+      ]
+     }
+    ]
+   },
+   {
+    "work": "Q7353400",
+    "title": "Robotech: The Macross Saga",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q275122",
+    "title": "Super Ghouls 'n Ghosts",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q3336143",
+    "title": "Naruto: Clash of Ninja Revolution",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q141761052",
+    "title": "Cyraid",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1197566",
+    "title": "Lode Runner",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "Microsoft Store (Xbox)",
+      "via_id": "ms-store",
+      "device": "Xbox Series X/S",
+      "device_id": "xboxseries",
+      "release": "Lode Runner",
+      "release_key": "Q1197566@xbox360",
+      "release_kind": "original",
+      "chain": [
+       "Super Lode Runner"
+      ],
+      "chain_kinds": [],
+      "hop": "backward compat",
+      "sources": [
+       "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471",
+       "https://www.xbox.com/en-US/games/store/x/C3MBTRVX085R",
+       "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471"
+      ]
+     }
+    ]
+   }
+  ],
+  "my_list": {
+   "already": [
+    "Q1182594",
+    "Q1197566"
+   ],
+   "locked": [
+    "Q7353400",
+    "Q275122",
+    "Q3336143",
+    "Q141761052"
+   ],
+   "ranked": []
+  },
+  "best_purchase": null
+ },
+ "l05": {
+  "set": "pc-gamepass",
+  "asof": "2026-12-09",
+  "seconds": 0.17612299998290837,
+  "games": [
+   {
+    "work": "Q2547041",
+    "title": "Silent Hunter II",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "GOG",
+      "via_id": "gog",
+      "device": "Windows PC",
+      "device_id": "pc",
+      "release": "Silent Hunter II",
+      "release_key": "Q2547041@pc",
+      "release_kind": "original",
+      "chain": [
+       "Silent Hunter II"
+      ],
+      "chain_kinds": [],
+      "hop": "direct",
+      "sources": [
+       "Q2547041",
+       "https://www.gog.com/en/game/silent_hunter_2",
+       "Q2547041"
+      ]
+     }
+    ]
+   },
+   {
+    "work": "Q7179453",
+    "title": "Petz Sports",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q7911563",
+    "title": "Valhalla",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q3840579",
+    "title": "Lula: The Sexy Empire",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "GOG",
+      "via_id": "gog",
+      "device": "Windows PC",
+      "device_id": "pc",
+      "release": "Lula: The Sexy Empire",
+      "release_key": "Q3840579@pc",
+      "release_kind": "original",
+      "chain": [
+       "Lula: The Sexy Empire"
+      ],
+      "chain_kinds": [],
+      "hop": "direct",
+      "sources": [
+       "Q3840579",
+       "https://www.gog.com/en/game/lula_the_sexy_empire",
+       "Q3840579"
+      ]
+     }
+    ]
+   },
+   {
+    "work": "Q16267227",
+    "title": "Thrash Rally",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q5451412",
+    "title": "Fire Pro Wrestling 2",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q582642",
+    "title": "Marble Madness",
+    "playable_now": false,
+    "routes": []
+   }
+  ],
+  "my_list": {
+   "already": [
+    "Q2547041",
+    "Q3840579"
+   ],
+   "locked": [
+    "Q7179453",
+    "Q7911563",
+    "Q16267227",
+    "Q5451412",
+    "Q582642"
+   ],
+   "ranked": [
+    {
+     "buy": "ps4",
+     "opens": [
+      "Q16267227"
+     ]
+    },
+    {
+     "buy": "ps5",
+     "opens": [
+      "Q16267227"
+     ]
+    },
+    {
+     "buy": "switch",
+     "opens": [
+      "Q16267227"
+     ]
+    },
+    {
+     "buy": "switch2",
+     "opens": [
+      "Q16267227"
+     ]
+    },
+    {
+     "buy": "xboxone",
+     "opens": [
+      "Q16267227"
+     ]
+    },
+    {
+     "buy": "xboxseries",
+     "opens": [
+      "Q16267227"
+     ]
+    }
+   ]
+  },
+  "best_purchase": {
+   "buy": "ps4",
+   "opens": [
+    "Q16267227"
+   ]
+  }
+ },
+ "l06": {
+  "set": "switch-nso",
+  "asof": "2026-12-09",
+  "seconds": 0.5536575000733137,
+  "games": [
+   {
+    "work": "Q2168378",
+    "title": "Codename: ICEMAN",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q8059011",
+    "title": "Yourself!Fitness",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q6199858",
+    "title": "Jimmy Connors Tennis",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q4770861",
+    "title": "Ant Nation",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1477686",
+    "title": "Lock On: Modern Air Combat",
+    "playable_now": false,
+    "routes": []
+   }
+  ],
+  "my_list": {
+   "already": [],
+   "locked": [
+    "Q2168378",
+    "Q8059011",
+    "Q6199858",
+    "Q4770861",
+    "Q1477686"
+   ],
+   "ranked": []
+  },
+  "best_purchase": null
+ },
+ "l07": {
+  "set": "switch-nso",
+  "asof": "2026-12-09",
+  "seconds": 0.1492570999544114,
+  "games": [
+   {
+    "work": "Q54846",
+    "title": "Star Wars: Episode III – Revenge of the Sith",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1487484",
+    "title": "Gun",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q16267513",
+    "title": "Top Gun: Guts and Glory",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q765359",
+    "title": "Sherlock Holmes Versus Jack the Ripper",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q6455660",
+    "title": "L'Empereur",
+    "playable_now": false,
+    "routes": []
+   }
+  ],
+  "my_list": {
+   "already": [],
+   "locked": [
+    "Q54846",
+    "Q1487484",
+    "Q16267513",
+    "Q765359",
+    "Q6455660"
+   ],
+   "ranked": [
+    {
+     "buy": "pc",
+     "opens": [
+      "Q1487484",
+      "Q765359"
+     ]
+    },
+    {
+     "buy": "xboxone",
+     "opens": [
+      "Q54846"
+     ]
+    },
+    {
+     "buy": "xboxseries",
+     "opens": [
+      "Q54846"
+     ]
+    }
+   ]
+  },
+  "best_purchase": {
+   "buy": "pc",
+   "opens": [
+    "Q1487484",
+    "Q765359"
+   ]
+  }
+ },
+ "l08": {
+  "set": "switch-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.25125930015929043,
+  "games": [
+   {
+    "work": "Q644793",
+    "title": "Deus Ex",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q3005559",
+    "title": "Cruis'n Exotica",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q3986142",
+    "title": "The Bugs Bunny Crazy Castle 2",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q7852557",
+    "title": "Tumblebugs",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1409043",
+    "title": "Final Fantasy Legend III",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "Nintendo eShop (Switch)",
+      "via_id": "eshop-switch",
+      "device": "Nintendo Switch",
+      "device_id": "switch",
+      "release": "Collection of SaGa: Final Fantasy Legend",
+      "release_key": "Q108305084",
+      "release_kind": "compilation",
+      "chain": [
+       "Final Fantasy Legend III",
+       "Collection of SaGa: Final Fantasy Legend"
+      ],
+      "chain_kinds": [
+       "compilation"
+      ],
+      "hop": "compilation",
+      "sources": [
+       "Q108305084",
+       "Q108305084",
+       "https://www.nintendo.com/us/store/products/collection-of-saga-final-fantasy-legend-switch/",
+       "Q108305084"
+      ]
+     },
+     {
+      "how": "buy (listing not checked)",
+      "via": "Nintendo eShop (Switch)",
+      "via_id": "eshop-switch",
+      "device": "Nintendo Switch",
+      "device_id": "switch",
+      "release": "Final Fantasy Legend III",
+      "release_key": "Q1409043@switch",
+      "release_kind": "port",
+      "chain": [
+       "Final Fantasy Legend III"
+      ],
+      "chain_kinds": [],
+      "hop": "direct",
+      "sources": [
+       "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Legend_III&oldid=1386312679",
+       "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Legend_III&oldid=1386312679"
+      ]
+     }
+    ]
+   },
+   {
+    "work": "Q843015",
+    "title": "Ys VI: The Ark of Napishtim",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q2515386",
+    "title": "Super Mario Advance 2: Super Mario World",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q2530638",
+    "title": "Warriors Orochi 2",
+    "playable_now": false,
+    "routes": []
+   }
+  ],
+  "my_list": {
+   "already": [
+    "Q1409043"
+   ],
+   "locked": [
+    "Q644793",
+    "Q3005559",
+    "Q3986142",
+    "Q7852557",
+    "Q843015",
+    "Q2515386",
+    "Q2530638"
+   ],
+   "ranked": [
+    {
+     "buy": "pc",
+     "opens": [
+      "Q644793",
+      "Q7852557",
+      "Q843015"
+     ]
+    },
+    {
+     "buy": "ps4",
+     "opens": [
+      "Q644793"
+     ]
+    },
+    {
+     "buy": "ps5",
+     "opens": [
+      "Q644793"
+     ]
+    }
+   ]
+  },
+  "best_purchase": {
+   "buy": "pc",
+   "opens": [
+    "Q644793",
+    "Q7852557",
+    "Q843015"
+   ]
+  }
+ },
+ "l09": {
+  "set": "ps5",
+  "asof": "2026-12-09",
+  "seconds": 0.28990250010974705,
+  "games": [
+   {
+    "work": "Q18215885",
+    "title": "Frogger's Journey: The Forgotten Relic",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q55739280",
+    "title": "SingStar Rocks!",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q2272080",
+    "title": "Galaga: Destination Earth",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q3029522",
+    "title": "Otogi 2: Immortal Warriors",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q840167",
+    "title": "Star Wars: The Force Unleashed",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q2454468",
+    "title": "Castlevania Legends",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q684690",
+    "title": "Neighbors from Hell: On Vacation",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q2563041",
+    "title": "Castlevania: The Adventure",
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "via": "PlayStation Store",
+      "via_id": "ps-store",
+      "device": "PlayStation 5",
+      "device_id": "ps5",
+      "release": "Castlevania Anniversary Collection",
+      "release_key": "Q111660808",
+      "release_kind": "compilation",
+      "chain": [
+       "Castlevania: The Adventure",
+       "Castlevania Anniversary Collection"
+      ],
+      "chain_kinds": [
+       "compilation"
+      ],
+      "hop": "compilation",
+      "sources": [
+       "Q111660808",
+       "Q111660808",
+       "https://store.playstation.com/en-us/product/UP0101-CUSA15109_00-CASTLEVANIAGAMES",
+       "Q111660808"
+      ]
+     }
+    ]
+   }
+  ],
+  "my_list": {
+   "already": [
+    "Q2563041"
+   ],
+   "locked": [
+    "Q18215885",
+    "Q55739280",
+    "Q2272080",
+    "Q3029522",
+    "Q840167",
+    "Q2454468",
+    "Q684690"
+   ],
+   "ranked": [
+    {
+     "buy": "xboxone",
+     "opens": [
+      "Q3029522",
+      "Q840167"
+     ]
+    },
+    {
+     "buy": "xboxseries",
+     "opens": [
+      "Q3029522",
+      "Q840167"
+     ]
+    },
+    {
+     "buy": "mac",
+     "opens": [
+      "Q840167"
+     ]
+    },
+    {
+     "buy": "pc",
+     "opens": [
+      "Q840167"
+     ]
+    },
+    {
+     "buy": "switch",
+     "opens": [
+      "Q840167"
+     ]
+    },
+    {
+     "buy": "switch2",
+     "opens": [
+      "Q840167"
+     ]
+    }
+   ]
+  },
+  "best_purchase": {
+   "buy": "xboxone",
+   "opens": [
+    "Q3029522",
+    "Q840167"
+   ]
+  }
+ },
+ "l10": {
+  "set": "switch2-exp",
+  "asof": "2026-12-09",
+  "seconds": 0.6125567001290619,
+  "games": [
+   {
+    "work": "Q2254026",
+    "title": "Jet-Boot Jack",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q105592203",
+    "title": "Webmaster",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1619246",
+    "title": "Hind: The Russian Combat Helicopter Simulation",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1721167",
+    "title": "The Pawn",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q1117741",
+    "title": "Medal of Honor: Vanguard",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q5190179",
+    "title": "Crush, Crumble and Chomp!",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q2558242",
+    "title": "Crystal Defenders",
+    "playable_now": false,
+    "routes": []
+   },
+   {
+    "work": "Q109413037",
+    "title": "Bugs Bunny in Crazy Castle 4",
+    "playable_now": false,
+    "routes": []
+   }
+  ],
+  "my_list": {
+   "already": [],
+   "locked": [
+    "Q2254026",
+    "Q105592203",
+    "Q1619246",
+    "Q1721167",
+    "Q1117741",
+    "Q5190179",
+    "Q2558242",
+    "Q109413037"
+   ],
+   "ranked": [
+    {
+     "buy": "pc",
+     "opens": [
+      "Q1619246"
+     ]
+    },
+    {
+     "buy": "xboxone",
+     "opens": [
+      "Q2558242"
+     ]
+    },
+    {
+     "buy": "xboxseries",
+     "opens": [
+      "Q2558242"
+     ]
+    }
+   ]
+  },
+  "best_purchase": {
+   "buy": "pc",
+   "opens": [
+    "Q1619246"
+   ]
+  }
+ }
+}
