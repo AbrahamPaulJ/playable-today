@@ -98,6 +98,25 @@
         </div>
         <div id="ml-out" class="ml-out"></div>
       </section>
+
+      <details class="cypher panel" id="console">
+        <summary><span class="cy-icon" aria-hidden="true">&gt;_</span> Query the graph yourself <span class="cy-ms" id="cx-ms"></span></summary>
+        <div class="cypher-body">
+          <p class="hint">The store is open read-only, so any Cypher is safe to try: a write is refused by Relate. Start from a saved query (the same files are in <code>queries/saved/</code> for the CLI) or write your own.</p>
+          <div class="cx-row">
+            <label for="cx-saved">Saved query</label>
+            <select id="cx-saved"><option value="">Loading…</option></select>
+          </div>
+          <textarea id="cx-text" class="cx-text" spellcheck="false" rows="10" aria-label="Cypher"></textarea>
+          <div class="cx-row">
+            <label for="cx-params">Parameters (JSON)</label>
+            <input id="cx-params" class="cx-params" spellcheck="false" value="{}">
+            <button type="button" class="btn" id="cx-run">Run</button>
+          </div>
+          <p class="hint" id="cx-desc"></p>
+          <div id="cx-out" class="cx-out"></div>
+        </div>
+      </details>
     </div>
   </main>
 

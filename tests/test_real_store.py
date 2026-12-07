@@ -80,3 +80,12 @@ def test_my_list_one_statement(conn):
     assert "Q2297364" in res["already"]  # the Cowabunga Collection is on Switch
     top = res["ranked"][0]
     assert top["buy"] == "switch2" and set(top["opens"]) == {"Q639955", "Q1940315"}
+
+
+@pytest.mark.parametrize("path", sorted((ROOT / "queries" / "saved").glob("*.cypher")), ids=lambda p: p.stem)
+def test_saved_query_runs(conn, path):
+    import re
+    text = path.read_text(encoding="utf-8")
+    params = json.loads(re.search(r"// params: (\{.*\})", text).group(1))
+    assert re.search(r"// title: .+", text)
+    conn.execute(text, params).fetchall()

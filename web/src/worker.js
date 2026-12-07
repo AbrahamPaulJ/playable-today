@@ -281,6 +281,10 @@ self.onmessage = (ev) => {
       let would = [];
       if (!rows.length) would = unlocks(work, owned, asof, log);
       result = { rows, would, related: q(RELATED, { work }, log, 'related.cypher (not the same game)') };
+    } else if (type === 'cypher') {
+      // Your own query, on the store opened read-only (RelateDb.open(..., true)): Relate refuses writes.
+      const rows = q(ev.data.cypher, ev.data.params || {}, log, 'your query');
+      result = { rows: rows.slice(0, 500), total: rows.length };
     } else if (type === 'mylist') {
       result = myList(ev.data.works, ev.data.owned, ev.data.asof, log);
     } else {

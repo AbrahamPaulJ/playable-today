@@ -93,6 +93,18 @@ try {
   check(bars.length > 0, `my list ranks ${bars.length} purchase(s)`);
   await page.locator('#mylist').scrollIntoViewIfNeeded();
   await page.locator('#mylist').screenshot({ path: `${SCREENS}desktop-mylist.png` });
+  // Query the graph yourself: a saved query returns rows; a write is refused on the read-only store.
+  await page.click('#console summary');
+  await page.waitForFunction(() => document.querySelector('#cx-saved').options.length > 1 && document.querySelector('#cx-text').value.includes('MATCH'), null, { timeout: 15000 });
+  await page.click('#cx-run');
+  await page.waitForSelector('#cx-out[data-ready="true"]', { timeout: 30000 });
+  const cxRows = await page.$$('#cx-out tbody tr');
+  check(cxRows.length > 0, `saved query "${await page.$eval('#cx-saved', (s) => s.selectedOptions[0].text)}": ${cxRows.length} row(s)`);
+  await page.locator('#console').screenshot({ path: `${SCREENS}desktop-console.png` });
+  await page.fill('#cx-text', "CREATE (:Work {key: 'smoke-test'}) RETURN 1 AS x");
+  await page.click('#cx-run');
+  await page.waitForSelector('#cx-out[data-ready="true"]', { timeout: 30000 });
+  check(await page.isVisible('#cx-out .cx-err'), `a write is refused: ${(await page.textContent('#cx-out')).slice(0, 90)}`);
   await page.context().close();
 
   // 3. Dark mode, and a streaming route.

@@ -24,6 +24,20 @@ def main() -> int:
     for q in (ROOT / "queries").glob("*.cypher"):
         shutil.copyfile(q, PUB / "queries" / q.name)
         print(f"copied {q.relative_to(ROOT).as_posix()}")
+    saved = PUB / "queries" / "saved"
+    saved.mkdir(parents=True, exist_ok=True)
+    index = []
+    for q in sorted((ROOT / "queries" / "saved").glob("*.cypher")):
+        shutil.copyfile(q, saved / q.name)
+        lines = [l[3:] for l in q.read_text(encoding="utf-8").splitlines() if l.startswith("// ")]
+        params = next((json.loads(l[len("params: "):]) for l in lines if l.startswith("params: ")), {})
+        title = next((l[len("title: "):] for l in lines if l.startswith("title: ")), q.stem)
+        desc = " ".join(l for l in lines if not l.startswith(("params: ", "title: ")))
+        index.append({"file": q.name, "title": title, "description": desc, "params": params})
+    first = ["only-inside-a-compilation.cypher", "tiers-by-catalogue.cypher", "joined-a-subscription.cypher"]
+    index.sort(key=lambda x: (first.index(x["file"]) if x["file"] in first else len(first), x["file"]))
+    (saved / "index.json").write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"wrote web/public/queries/saved/index.json: {len(index)} saved queries")
     cur = ROOT / "data" / "curated"
     plats = yaml.safe_load((cur / "platforms.yaml").read_text(encoding="utf-8"))["platforms"]
     svcs = yaml.safe_load((cur / "services.yaml").read_text(encoding="utf-8"))["services"]

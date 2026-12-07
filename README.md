@@ -71,6 +71,13 @@ The relationships that matter:
   - **Same game vs related game is an edge property:** remasters, ports, compilations and edition re-releases are
     `DERIVED_FROM {same: true}` and the walk follows them; remakes and games merely based on it are listed beside
     the answer as related ([`queries/related.cypher`](queries/related.cypher)), never as a way to play the original.
+  - **Saved queries and your own Cypher:** [`queries/saved/`](queries/saved/) holds questions about the catalogue
+    itself (games sold today only inside a compilation; games per subscription tier; what joined or left a
+    subscription since a date; store delistings; the nightly feed runs). The page lists them in **Query the graph
+    yourself**, with an editable Cypher box on the read-only store (Relate refuses writes), and Relate's CLI runs the
+    same files: `relate query --database data/playable.rl --read-only --param since='"2024-01-01"' <
+    queries/saved/joined-a-subscription.cypher`. Dates from our first harvest day (when we first saw or missed a game,
+    not when it happened) are flagged on the edge and left out of the joined/left/delisted queries.
   - **The same statement, byte for byte, runs in four places:** Python (`relate-db`), Relate's own CLI, the browser
     (Relate WASM in a Web Worker, opening the store from OPFS), and an MCP server for agents. CI checks the browser
     gives exactly the Python answers.

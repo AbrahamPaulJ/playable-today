@@ -1,0 +1,48 @@
+[
+ {
+  "file": "only-inside-a-compilation.cypher",
+  "title": "Games sold today only inside a compilation",
+  "description": "Games you can buy today only inside a compilation: no release of the game itself is on sale, but a compilation that includes it is. A direct lookup says these games are gone; the graph walk finds them.",
+  "params": {
+   "asof": "2026-12-07"
+  }
+ },
+ {
+  "file": "tiers-by-catalogue.cypher",
+  "title": "Games per subscription tier",
+  "description": "How many games each subscription tier carries on $asof, counting the lower tiers it includes (Game Pass Ultimate includes Premium includes Essential).",
+  "params": {
+   "asof": "2026-12-07"
+  }
+ },
+ {
+  "file": "joined-a-subscription.cypher",
+  "title": "Joined a subscription since a date",
+  "description": "Games that joined a subscription tier since $since, newest first. The nightly job adds these from the live feed.",
+  "params": {
+   "since": "2024-01-01"
+  }
+ },
+ {
+  "file": "delisted.cypher",
+  "title": "Delisted from a store since a date",
+  "description": "Store listings that ended since $since: games you could buy and then could not.",
+  "params": {
+   "since": "2020-01-01"
+  }
+ },
+ {
+  "file": "feed-runs.cypher",
+  "title": "Nightly live updates written to the store",
+  "description": "The nightly live updates written into this store: one (:FeedRun) node per run that changed something.",
+  "params": {}
+ },
+ {
+  "file": "left-a-subscription.cypher",
+  "title": "Left a subscription since a date",
+  "description": "Games that left a subscription tier since $since (Game Pass, PlayStation Plus, Nintendo Switch Online): the OFFERS edge is kept and closed (`until`), never deleted, so the graph remembers what used to be included. Antstream dates come from archived catalogue lists: the first list a game is missing from.",
+  "params": {
+   "since": "2024-01-01"
+  }
+ }
+]

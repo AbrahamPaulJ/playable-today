@@ -496,6 +496,49 @@ function refreshList() {
   }, 250);
 }
 
+// ---------- Query the graph yourself ----------
+const SAVED = new URL('../public/queries/saved/', import.meta.url);
+let savedList = null;
+async function loadSaved() {
+  if (savedList) return;
+  savedList = await fetch(new URL('index.json', SAVED)).then((r) => r.json());
+  $('#cx-saved').replaceChildren(h('option', { value: '' }, 'Write your own…'),
+    ...savedList.map((x) => h('option', { value: x.file }, x.title)));
+  $('#cx-saved').value = savedList[0]?.file || '';
+  await pickSaved();
+}
+async function pickSaved() {
+  const f = $('#cx-saved').value;
+  const x = savedList.find((s) => s.file === f);
+  if (!x) { $('#cx-desc').textContent = ''; return; }
+  $('#cx-text').value = await fetch(new URL(x.file, SAVED)).then((r) => r.text());
+  // A saved query's `asof` follows the page's date slider.
+  $('#cx-params').value = JSON.stringify('asof' in x.params ? { ...x.params, asof: state.asof } : x.params);
+  $('#cx-desc').textContent = x.description;
+}
+const cell = (v) => (v == null ? '' : Array.isArray(v) && v.every((x) => typeof x !== 'object') ? v.join('; ') : typeof v === 'object' ? JSON.stringify(v) : String(v));
+async function runConsole() {
+  const out = $('#cx-out');
+  let params;
+  try { params = JSON.parse($('#cx-params').value || '{}'); } catch { out.replaceChildren(h('p', { class: 'cx-err' }, 'Parameters must be JSON, like {"since": "2024-01-01"}.')); return; }
+  out.dataset.ready = 'false';
+  const m = await ask('cypher', { cypher: $('#cx-text').value, params });
+  $('#cx-ms').textContent = ms(m.ms);
+  if (!m.ok) { out.replaceChildren(h('p', { class: 'cx-err' }, m.error)); out.dataset.ready = 'true'; return; }
+  const { rows, total } = m.result;
+  const cols = [...new Set(rows.flatMap((r) => Object.keys(r)))];
+  out.replaceChildren(
+    h('p', { class: 'hint' }, `${plural(total, 'row')} in ${ms(m.ms)}${total > rows.length ? ` (first ${rows.length} shown)` : ''}.`),
+    rows.length ? h('div', { class: 'cx-scroll' }, h('table', { class: 'cx-table' },
+      h('thead', {}, h('tr', {}, cols.map((c) => h('th', {}, c)))),
+      h('tbody', {}, rows.map((r) => h('tr', {}, cols.map((c) => h('td', {}, cell(r[c])))))))) : null);
+  out.dataset.ready = 'true';
+}
+$('#console').addEventListener('toggle', () => { if ($('#console').open) loadSaved().catch((e) => { $('#cx-out').textContent = String(e); }); });
+$('#cx-saved').addEventListener('change', () => pickSaved());
+$('#cx-run').addEventListener('click', () => runConsole());
+$('#cx-text').addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); runConsole(); } });
+
 // ---------- Start ----------
 async function onReady(meta) {
   state.meta = meta;

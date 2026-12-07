@@ -307,3 +307,19 @@ pre.code .pa { color: var(--accent-strong); }
   .tog input:checked + span, .chip[aria-pressed="true"] { outline: 2px solid CanvasText; }
   .bars .fill { background: Highlight; }
 }
+
+/* Query the graph yourself */
+#console { margin-top: 16px; }
+.cx-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 10px 0; }
+.cx-row label { font-size: 13px; font-weight: 600; color: var(--text-2); }
+.cx-row select, .cx-params { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); min-width: 0; }
+.cx-row select { flex: 1 1 260px; }
+.cx-params { flex: 1 1 200px; font-family: var(--mono); font-size: 13px; }
+.cx-text { width: 100%; box-sizing: border-box; font-family: var(--mono); font-size: 13px; line-height: 1.5; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-2, var(--surface)); color: var(--text); resize: vertical; }
+.cx-err { color: #b42318; font-family: var(--mono); font-size: 13px; white-space: pre-wrap; }
+@media (prefers-color-scheme: dark) { .cx-err { color: #f97066; } }
+.cx-scroll { overflow: auto; max-height: 420px; border: 1px solid var(--border); border-radius: 8px; }
+.cx-table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.cx-table th, .cx-table td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.cx-table th { position: sticky; top: 0; background: var(--surface); font-weight: 600; }
+.cx-table td { font-variant-numeric: tabular-nums; max-width: 420px; overflow-wrap: break-word; }

@@ -64,6 +64,17 @@ def _norm_title(t: str) -> str:
     return " ".join(re.sub(r"[^a-z0-9']+", " ", t).split())
 
 
+# The day the live feeds and stores were first harvested. A `from` or `until` on that day means "first seen" or "gone
+# when we first checked", not the day it happened, so those edges say so (`from_is_harvest_day`,
+# `until_is_harvest_day`); the "joined" / "left" / "delisted" saved queries leave them out. Dates the nightly job
+# writes afterwards are accurate to the day, because the feed is checked daily.
+FIRST_HARVEST = "2026-12-07"
+
+
+def harvest_day(r: dict) -> dict:
+    return {"fh": (r.get("from") or "") == FIRST_HARVEST, "uh": (r.get("until") or "") == FIRST_HARVEST}
+
+
 def same_game(kind: str, new: dict, old: dict) -> bool:
     """Is the derived work a way to play the original itself, or a different game?
 
@@ -219,17 +230,19 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
         if r["service"] not in svc_ids:
             bad[f"offers unknown service {r['service']}"] += 1
             continue
-        of.append({**r, "from": date(r.get("from")), "until": date(r.get("until"))})
+        of.append({**r, "from": date(r.get("from")), "until": date(r.get("until")), **harvest_day(r)})
     run(conn, """UNWIND $rows AS r MATCH (s:Service {id: r.service}), (a:Release {key: r.release})
-                 CREATE (s)-[:OFFERS {from: r.from, until: r.until, source: r.source}]->(a)""", of)
+                 CREATE (s)-[:OFFERS {from: r.from, until: r.until, source: r.source,
+                                      from_is_harvest_day: r.fh, until_is_harvest_day: r.uh}]->(a)""", of)
     se = []
     for r in sells:
         if r["store"] not in store_ids:
             bad[f"sells unknown store {r['store']}"] += 1
             continue
-        se.append({**r, "from": date(r.get("from")), "until": date(r.get("until"))})
+        se.append({**r, "from": date(r.get("from")), "until": date(r.get("until")), **harvest_day(r)})
     run(conn, """UNWIND $rows AS r MATCH (s:Store {id: r.store}), (a:Release {key: r.release})
-                 CREATE (s)-[:SELLS {from: r.from, until: r.until, source: r.source}]->(a)""", se)
+                 CREATE (s)-[:SELLS {from: r.from, until: r.until, source: r.source,
+                                     from_is_harvest_day: r.fh, until_is_harvest_day: r.uh}]->(a)""", se)
     nl = [{**r, "checked": date(r.get("checked"))} for r in dedupe(not_listed, ("store", "release"))
           if r["store"] in store_ids and r["release"] in releases]
     run(conn, """UNWIND $rows AS r MATCH (s:Store {id: r.store}), (a:Release {key: r.release})
