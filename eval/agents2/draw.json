@@ -1,0 +1,331 @@
+{
+ "seed": 20261208,
+ "pool": {
+  "Commodore 64/N": 192,
+  "Commodore 64/Y": 12,
+  "Game Boy/N": 338,
+  "Game Boy/Y": 28,
+  "Game Boy Advance/N": 506,
+  "Game Boy Advance/Y": 49,
+  "Game Boy Color/N": 271,
+  "Game Boy Color/Y": 9,
+  "Historical games/N": 636,
+  "Historical games/Y": 176,
+  "PlayStation 2/N": 260,
+  "PlayStation 2/Y": 43
+ },
+ "excluded_run1_works": [
+  "Q1050284",
+  "Q1071278",
+  "Q1109914",
+  "Q1166314",
+  "Q1300499",
+  "Q1300673",
+  "Q15733047",
+  "Q1742194",
+  "Q214232",
+  "Q2360194",
+  "Q2366086",
+  "Q2450676",
+  "Q2467868",
+  "Q247935",
+  "Q25377021",
+  "Q2635263",
+  "Q2737135",
+  "Q2746704",
+  "Q275950",
+  "Q2964474",
+  "Q3023029",
+  "Q3283936",
+  "Q4049891",
+  "Q5308495",
+  "Q5332836",
+  "Q548203",
+  "Q5575485",
+  "Q569822",
+  "Q5968677",
+  "Q6296588",
+  "Q6552947",
+  "Q692715",
+  "Q7460445",
+  "Q766633",
+  "Q7707744",
+  "Q7800668",
+  "Q7877787",
+  "Q795360",
+  "Q804850",
+  "Q97171201"
+ ],
+ "draw": [
+  {
+   "work": "Q65040612",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1491,
+   "vghf_title": "Barrage",
+   "vghf_year": "1998",
+   "vghf_2023": "N",
+   "set": "pc"
+  },
+  {
+   "work": "Q111802605",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 313,
+   "vghf_title": "Bowling",
+   "vghf_year": "1999",
+   "vghf_2023": "N",
+   "set": "pc-gamepass"
+  },
+  {
+   "work": "Q2273753",
+   "vghf_sheet": "Game Boy",
+   "vghf_row": 205,
+   "vghf_title": "Kirby's Dream Land 2",
+   "vghf_year": "1995",
+   "vghf_2023": "Y",
+   "set": "switch2-exp"
+  },
+  {
+   "work": "Q5505253",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1447,
+   "vghf_title": "Frogger: Ancient Shadow",
+   "vghf_year": "2005",
+   "vghf_2023": "N",
+   "set": "xsx-ultimate"
+  },
+  {
+   "work": "Q3026640",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1094,
+   "vghf_title": "Dick Vitale's \"Awesome, Baby!\" College Hoops",
+   "vghf_year": "1994",
+   "vghf_2023": "N",
+   "set": "xsx-ultimate"
+  },
+  {
+   "work": "Q796916",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 361,
+   "vghf_title": "Brothers in Arms: Road to Hill 30",
+   "vghf_year": "2005",
+   "vghf_2023": "Y",
+   "set": "switch2-exp"
+  },
+  {
+   "work": "Q116179311",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 42,
+   "vghf_title": "Baldur's Gate: Dark Alliance",
+   "vghf_year": "2004",
+   "vghf_2023": "N",
+   "set": "ps5"
+  },
+  {
+   "work": "Q2291309",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 100,
+   "vghf_title": "Castlevania: Aria of Sorrow",
+   "vghf_year": "2003",
+   "vghf_2023": "Y",
+   "set": "switch-exp"
+  },
+  {
+   "work": "Q63120678",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 321,
+   "vghf_title": ".hack//G.U. Vol. 3//Redemption",
+   "vghf_year": "2007",
+   "vghf_2023": "Y",
+   "set": "pc-gamepass"
+  },
+  {
+   "work": "Q1970781",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 89,
+   "vghf_title": "Jagged Alliance",
+   "vghf_year": "1995",
+   "vghf_2023": "Y",
+   "set": "pc"
+  },
+  {
+   "work": "Q11313808",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 312,
+   "vghf_title": "Super Bust-A-Move 2",
+   "vghf_year": "2002",
+   "vghf_2023": "N",
+   "set": "ps5-premium"
+  },
+  {
+   "work": "Q943546",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 350,
+   "vghf_title": "Spyro: A Hero's Tail",
+   "vghf_year": "2004",
+   "vghf_2023": "N",
+   "set": "ps5-premium"
+  },
+  {
+   "work": "Q2078596",
+   "vghf_sheet": "Game Boy Color",
+   "vghf_row": 330,
+   "vghf_title": "The Legend of Zelda: Oracle of Ages",
+   "vghf_year": "2001",
+   "vghf_2023": "Y",
+   "set": "switch-exp"
+  },
+  {
+   "work": "Q953855",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 212,
+   "vghf_title": "Def Jam: Vendetta",
+   "vghf_year": "2003",
+   "vghf_2023": "N",
+   "set": "switch-exp"
+  },
+  {
+   "work": "Q693311",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 341,
+   "vghf_title": "Rez",
+   "vghf_year": "2001",
+   "vghf_2023": "Y",
+   "set": "switch-nso"
+  },
+  {
+   "work": "Q3985728",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1488,
+   "vghf_title": "Astyanax",
+   "vghf_year": "1989",
+   "vghf_2023": "Y",
+   "set": "ps5"
+  },
+  {
+   "work": "Q2191592",
+   "vghf_sheet": "Commodore 64",
+   "vghf_row": 391,
+   "vghf_title": "Championship Wrestling",
+   "vghf_year": "1986",
+   "vghf_2023": "Y",
+   "set": "xsx-ultimate"
+  },
+  {
+   "work": "Q134695270",
+   "vghf_sheet": "Commodore 64",
+   "vghf_row": 252,
+   "vghf_title": "Mr. TNT",
+   "vghf_year": "1983",
+   "vghf_2023": "N",
+   "set": "xsx-ultimate"
+  },
+  {
+   "work": "Q7353296",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 776,
+   "vghf_title": "Robopon Sun Version",
+   "vghf_year": "1998",
+   "vghf_2023": "N",
+   "set": "switch-nso"
+  },
+  {
+   "work": "Q457957",
+   "vghf_sheet": "Commodore 64",
+   "vghf_row": 76,
+   "vghf_title": "Impossible Mission",
+   "vghf_year": "1984",
+   "vghf_2023": "Y",
+   "set": "pc"
+  },
+  {
+   "work": "Q5229396",
+   "vghf_sheet": "Game Boy Color",
+   "vghf_row": 72,
+   "vghf_title": "Dave Mirra Freestyle BMX",
+   "vghf_year": "2000",
+   "vghf_2023": "N",
+   "set": "ps5-premium"
+  },
+  {
+   "work": "Q1264434",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1159,
+   "vghf_title": "Duke Nukem II",
+   "vghf_year": "1993",
+   "vghf_2023": "Y",
+   "set": "switch-nso"
+  },
+  {
+   "work": "Q588710",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 817,
+   "vghf_title": "Theme Hospital",
+   "vghf_year": "1997",
+   "vghf_2023": "Y",
+   "set": "switch2-exp"
+  },
+  {
+   "work": "Q2431467",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 406,
+   "vghf_title": "Turok: Dinosaur Hunter",
+   "vghf_year": "1997",
+   "vghf_2023": "Y",
+   "set": "ps5-premium"
+  },
+  {
+   "work": "Q4675292",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1205,
+   "vghf_title": "Acrobatic Dog-Fight",
+   "vghf_year": "1985",
+   "vghf_2023": "Y",
+   "set": "switch-exp"
+  },
+  {
+   "work": "Q3282014",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 439,
+   "vghf_title": "Ms. Pac-Man Maze Madness",
+   "vghf_year": "2004",
+   "vghf_2023": "N",
+   "set": "switch-nso"
+  },
+  {
+   "work": "Q1974580",
+   "vghf_sheet": "Game Boy",
+   "vghf_row": 107,
+   "vghf_title": "Disney's The Jungle Book",
+   "vghf_year": "1994",
+   "vghf_2023": "Y",
+   "set": "pc-gamepass"
+  },
+  {
+   "work": "Q610968",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 378,
+   "vghf_title": "Mario Bros.",
+   "vghf_year": "2002",
+   "vghf_2023": "Y",
+   "set": "switch2-exp"
+  },
+  {
+   "work": "Q1970425",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 583,
+   "vghf_title": "Virtua Cop",
+   "vghf_year": "1994",
+   "vghf_2023": "N",
+   "set": "ps5"
+  },
+  {
+   "work": "Q5259105",
+   "vghf_sheet": "Game Boy",
+   "vghf_row": 93,
+   "vghf_title": "Dennis the Menace",
+   "vghf_year": "1993",
+   "vghf_2023": "N",
+   "set": "ps5"
+  }
+ ]
+}

@@ -1,0 +1,742 @@
+{
+ "fetched_utc": "2026-12-07T12:40:52.833346+00:00",
+ "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels|claims&languages=en&ids=Q65040612|Q111802605|Q2273753|Q5505253|Q3026640|Q796916|Q116179311|Q2291309|Q63120678|Q1970781|Q11313808|Q943546|Q2078596|Q953855|Q693311|Q3985728|Q2191592|Q134695270|Q7353296|Q457957|Q5229396|Q1264434|Q588710|Q2431467|Q4675292|Q3282014|Q1974580|Q610968|Q1970425|Q5259105",
+ "items": {
+  "Q65040612": {
+   "label": "Barrage",
+   "P577": [
+    {
+     "time": "+1998-09-30T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows"
+   ]
+  },
+  "Q111802605": {
+   "label": "Bowling",
+   "P577": [
+    {
+     "time": "+1999-11-18T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q17"
+     ]
+    }
+   ],
+   "P400": [
+    "Q10677"
+   ]
+  },
+  "Q2273753": {
+   "label": "Kirby's Dream Land 2",
+   "P577": [
+    {
+     "time": "+1995-03-21T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy",
+    "Game Boy Color",
+    "Nintendo 3DS"
+   ]
+  },
+  "Q5505253": {
+   "label": "Frogger: Ancient Shadow",
+   "P577": [
+    {
+     "time": "+2005-09-27T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Q132020",
+    "Q10680",
+    "Nintendo GameCube"
+   ]
+  },
+  "Q3026640": {
+   "label": "Dick Vitale's \"Awesome Baby\" College Hoops",
+   "P577": [
+    {
+     "time": "+1994-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Q10676"
+   ]
+  },
+  "Q796916": {
+   "label": "Brothers in Arms: Road to Hill 30",
+   "P577": [
+    {
+     "time": "+2005-03-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2008-09-23T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2008-09-26T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Wii",
+    "Q132020",
+    "Q10680",
+    "Microsoft Windows",
+    "macOS"
+   ]
+  },
+  "Q116179311": {
+   "label": "Baldur's Gate: Dark Alliance",
+   "P577": [
+    {
+     "time": "+2004-01-13T00:00:00Z",
+     "platforms": [
+      "Q188642"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2004-02-05T00:00:00Z",
+     "platforms": [
+      "Q188642"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Q188642"
+   ]
+  },
+  "Q2291309": {
+   "label": "Castlevania: Aria of Sorrow",
+   "P577": [
+    {
+     "time": "+2003-05-06T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Q188642",
+    "Wii U"
+   ]
+  },
+  "Q63120678": {
+   "label": ".hack//G.U. Vol. 3//Redemption",
+   "P577": [
+    {
+     "time": "+2007-01-18T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+2007-09-10T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q30"
+     ]
+    }
+   ],
+   "P400": [
+    "Q10680"
+   ]
+  },
+  "Q1970781": {
+   "label": "Jagged Alliance",
+   "P577": [
+    {
+     "time": "+1995-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2008-03-26T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Nintendo DS",
+    "DOS",
+    "Microsoft Windows",
+    "macOS",
+    "Linux"
+   ]
+  },
+  "Q11313808": {
+   "label": "Super Puzzle Bobble 2",
+   "P577": [
+    {
+     "time": "+2002-09-19T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+2002-09-20T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q2729044"
+     ]
+    },
+    {
+     "time": "+2002-09-24T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Q10680"
+   ]
+  },
+  "Q943546": {
+   "label": "Spyro: A Hero's Tail",
+   "P577": [
+    {
+     "time": "+2004-11-02T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2004-11-03T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2004-11-26T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Q132020",
+    "Q10680",
+    "Nintendo GameCube"
+   ]
+  },
+  "Q2078596": {
+   "label": "The Legend of Zelda: Oracle of Ages",
+   "P577": [
+    {
+     "time": "+2001-02-27T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2001-05-13T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2001-05-14T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Color",
+    "Nintendo 3DS"
+   ]
+  },
+  "Q953855": {
+   "label": "Def Jam Vendetta",
+   "P577": [
+    {
+     "time": "+2003-03-31T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2003-04-01T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2003-05-23T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Q10680",
+    "Nintendo GameCube"
+   ]
+  },
+  "Q693311": {
+   "label": "Rez",
+   "P577": [
+    {
+     "time": "+2001-11-22T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Q10680",
+    "Q184198",
+    "Q5014725",
+    "Android"
+   ]
+  },
+  "Q3985728": {
+   "label": "The Astyanax",
+   "P577": [
+    {
+     "time": "+1989-11-00T00:00:00Z",
+     "platforms": [
+      "arcade video game machine"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1989-12-21T00:00:00Z",
+     "platforms": [
+      "Family Computer"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1990-00-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "arcade video game machine",
+    "Nintendo Entertainment System"
+   ]
+  },
+  "Q2191592": {
+   "label": "Championship Wrestling",
+   "P577": [
+    {
+     "time": "+1986-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Apple IIGS",
+    "Commodore 64",
+    "Atari ST"
+   ]
+  },
+  "Q134695270": {
+   "label": "Mr. TNT",
+   "P577": [],
+   "P400": [
+    "arcade video game machine",
+    "Commodore 64",
+    "Atari 8-bit family"
+   ]
+  },
+  "Q7353296": {
+   "label": "Robopon Sun, Star, and Moon Versions",
+   "P577": [
+    {
+     "time": "+1998-12-04T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2000-02-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Color"
+   ]
+  },
+  "Q457957": {
+   "label": null,
+   "P577": [
+    {
+     "time": "+1984-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Atari 7800",
+    "ZX Spectrum",
+    "Amstrad CPC",
+    "Commodore 64",
+    "Q209868",
+    "Oric Atmos"
+   ]
+  },
+  "Q5229396": {
+   "label": "Dave Mirra Freestyle BMX",
+   "P577": [
+    {
+     "time": "+2000-09-26T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows",
+    "Q184198"
+   ]
+  },
+  "Q1264434": {
+   "label": "Duke Nukem II",
+   "P577": [
+    {
+     "time": "+1993-12-03T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows",
+    "DOS",
+    "macOS",
+    "Q48493"
+   ]
+  },
+  "Q588710": {
+   "label": null,
+   "P577": [
+    {
+     "time": "+1997-03-31T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 3",
+    "Microsoft Windows",
+    "DOS",
+    "Q10677"
+   ]
+  },
+  "Q2431467": {
+   "label": "Turok: Dinosaur Hunter",
+   "P577": [
+    {
+     "time": "+1997-02-28T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1997-03-04T00:00:00Z",
+     "platforms": [
+      "Nintendo 64"
+     ],
+     "places": [
+      "Q49",
+      "Q2729044"
+     ]
+    },
+    {
+     "time": "+1997-05-30T00:00:00Z",
+     "platforms": [
+      "Nintendo 64"
+     ],
+     "places": [
+      "Q17"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo 64",
+    "Microsoft Windows",
+    "macOS",
+    "Linux",
+    "Q19610114"
+   ]
+  },
+  "Q4675292": {
+   "label": "Acrobatic Dog-Fight",
+   "P577": [
+    {
+     "time": "+1984-01-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "arcade video game machine"
+   ]
+  },
+  "Q3282014": {
+   "label": "Ms. Pac-Man Maze Madness",
+   "P577": [
+    {
+     "time": "+2000-09-08T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2000-11-13T00:00:00Z",
+     "platforms": [
+      "Nintendo 64"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo 64",
+    "Q188642",
+    "Q10677",
+    "Q184198"
+   ]
+  },
+  "Q1974580": {
+   "label": "The Jungle Book",
+   "P577": [
+    {
+     "time": "+1993-01-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1994-07-15T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1994-08-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System",
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1994-08-25T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q34",
+      "Q46"
+     ]
+    },
+    {
+     "time": "+1994-09-29T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Q209868",
+    "Super Nintendo Entertainment System",
+    "Q10676",
+    "Q751719",
+    "Nintendo Entertainment System",
+    "macOS",
+    "Microsoft Windows",
+    "Linux"
+   ]
+  },
+  "Q610968": {
+   "label": "Mario Bros.",
+   "P577": [
+    {
+     "time": "+1984-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1986-06-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1986-09-01T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q34",
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Q188642",
+    "Atari 2600",
+    "Atari 520 ST",
+    "Atari 7800",
+    "ZX Spectrum",
+    "Nintendo Entertainment System",
+    "Commodore 64",
+    "Amstrad CPC",
+    "Atari 8-bit family",
+    "arcade video game machine",
+    "NEC PC-8800 series",
+    "FM-7"
+   ]
+  },
+  "Q1970425": {
+   "label": "Virtua Cop",
+   "P577": [
+    {
+     "time": "+1994-09-00T00:00:00Z",
+     "platforms": [
+      "arcade video game machine"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1995-00-00T00:00:00Z",
+     "platforms": [
+      "Q200912"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+1995-11-24T00:00:00Z",
+     "platforms": [
+      "Q200912"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1995-12-00T00:00:00Z",
+     "platforms": [
+      "Q200912"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1996-08-00T00:00:00Z",
+     "platforms": [
+      "Q200912"
+     ],
+     "places": [
+      "Q155"
+     ]
+    },
+    {
+     "time": "+1997-01-00T00:00:00Z",
+     "platforms": [
+      "Microsoft Windows"
+     ],
+     "places": [
+      "Q30"
+     ]
+    }
+   ],
+   "P400": [
+    "Q4386178",
+    "Q200912",
+    "Microsoft Windows"
+   ]
+  },
+  "Q5259105": {
+   "label": "Dennis the Menace",
+   "P577": [
+    {
+     "time": "+1993-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1993-11-00T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1994-00-00T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Super Nintendo Entertainment System"
+   ]
+  }
+ }
+}
