@@ -1,0 +1,3919 @@
+{
+ "claude-alone": {
+  "t01": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t02": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 5 plus PlayStation Plus Premium subscription (only if this specific game is confirmed in the PS1 classics catalog; I could not confirm it)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d01": {
+   "json": {
+    "as_of": "2021-03-03",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Super Mario 3D All-Stars (includes Super Mario Galaxy)",
+      "platform_or_service": "Nintendo eShop for Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 6.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t03": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Kirby's Dream Land 2 (Game Boy)",
+      "platform_or_service": "Nintendo Switch Online – Game Boy app (Nintendo Classics) on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 10.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t04": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t05": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t06": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC, then buy the Steam version of Brothers in Arms: Road to Hill 30 if it is still listed (unverified)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 16.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t07": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t08": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Castlevania Advance Collection (includes Castlevania: Aria of Sorrow)",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t09": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": ".hack//G.U. Last Recode (includes Vol. 3//Redemption)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 6.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Jagged Alliance Gold (includes the original 1995 Jagged Alliance)",
+      "platform_or_service": "GOG.com (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 8.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t11": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No known official purchase (console or subscription tier) provides this game; PS Plus Premium, which you already have, does not appear to include it"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "The Legend of Zelda: Oracle of Ages (Game Boy Color)",
+      "platform_or_service": "Nintendo Switch Online (Game Boy / Game Boy Color app) on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 16.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t14": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t15": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 5 (or PS4) console, then buy Rez Infinite from the PlayStation Store"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 12.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t16": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No confirmed official purchase found; check the PlayStation Store for an Arcade Archives 'Astyanax' listing, which would be a one-time digital purchase on PS5"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t17": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t18": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t20": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade paid subscription (Windows app) - unverified; confirm Impossible Mission is in its catalog before subscribing"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t21": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t22": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Duke Nukem II (DOS) on GOG or Steam (e.g., 3D Realms Anthology) for a Windows PC; no Switch or Switch Online purchase gives access to it"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 17.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t23": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Theme Hospital (digital, via GOG or Steam) on a Windows PC. No console or subscription tier offers it."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t24": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Turok (Turok: Dinosaur Hunter, Nightdive Studios remaster, PS4 version)",
+      "platform_or_service": "PlayStation Store on PS5 (PS4 backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 11.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t25": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t26": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation Plus Premium (requires a PS4/PS5) - only if Ms. Pac-Man Maze Madness is listed in its Classics Catalog; I could not confirm it is, so verify first. Nintendo Switch Online + Expansion Pack would not help, as the game is not in its N64 library."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 12.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t27": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Disney Classic Games Collection: The Jungle Book, Aladdin & The Lion King",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t28": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Mario Bros. (NES)",
+      "platform_or_service": "Nintendo Switch Online NES app on Nintendo Switch 2"
+     },
+     {
+      "how": "buy",
+      "product": "Arcade Archives MARIO BROS.",
+      "platform_or_service": "Nintendo eShop (Switch, playable on Switch 2 via backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 9.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 14.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t30": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d02": {
+   "json": {
+    "as_of": "2021-05-05",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No console or subscription tier would have worked; the only option was a new, unsold physical copy of Super Mario 3D All-Stars (Switch) from a retailer with remaining stock, since digital sales ended 2021-03-31"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d03": {
+   "json": {
+    "as_of": "2023-02-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Wii U console, then buy Metroid Fusion (Virtual Console) from the Wii U eShop before it closed on 2023-03-27"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 14.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d04": {
+   "json": {
+    "as_of": "2023-04-12",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No official purchase (console or subscription tier) available on 2023-04-12 would have given legal access to Metroid Fusion. Your Nintendo Switch Online + Expansion Pack tier was already the one that later added GBA games."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 26.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d05": {
+   "json": {
+    "as_of": "2023-02-13",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Pokémon Crystal Version (Virtual Console)",
+      "platform_or_service": "Nintendo 3DS eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d06": {
+   "json": {
+    "as_of": "2023-04-24",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d07": {
+   "json": {
+    "as_of": "2025-07-17",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d08": {
+   "json": {
+    "as_of": "2025-10-02",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d09": {
+   "json": {
+    "as_of": "2022-12-15",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d10": {
+   "json": {
+    "as_of": "2023-03-01",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "GoldenEye 007 (N64 original, Rare port with achievements and online multiplayer)",
+      "platform_or_service": "Xbox Game Pass Ultimate on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 8.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d11": {
+   "json": {
+    "as_of": "2022-04-15",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "FINAL FANTASY X/X-2 HD Remaster (Xbox One version, digital)",
+      "platform_or_service": "Microsoft Store / Xbox Store, played on Xbox Series X via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d12": {
+   "json": {
+    "as_of": "2022-06-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch console + Final Fantasy X/X-2 HD Remaster (Nintendo eShop)",
+     "PlayStation 5 (or PlayStation 4) console + Final Fantasy X/X-2 HD Remaster (PlayStation Store)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d13": {
+   "json": {
+    "as_of": "2024-05-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d14": {
+   "json": {
+    "as_of": "2024-07-02",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No official purchase available on that date (console or subscription tier) would have made this game playable; I know of no digital re-release on any platform."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d15": {
+   "json": {
+    "as_of": "2024-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Pre-order Marvel vs. Capcom Fighting Collection: Arcade Classics (PS5, released 2024-09-12). It was not playable on 2024-08-01, so it is the closest option rather than a way to play on that date."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 16.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d16": {
+   "json": {
+    "as_of": "2024-10-10",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Marvel vs. Capcom Fighting Collection: Arcade Classics (PS4 version, includes Marvel vs. Capcom 2; played on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5 via PS4 backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d17": {
+   "json": {
+    "as_of": "2022-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 12.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d18": {
+   "json": {
+    "as_of": "2022-09-27",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Teenage Mutant Ninja Turtles: The Cowabunga Collection (PS4 version, played on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5 via PS4 backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 6.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d19": {
+   "json": {
+    "as_of": "2020-12-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d20": {
+   "json": {
+    "as_of": "2021-02-18",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Scott Pilgrim vs. The World: The Game – Complete Edition",
+      "platform_or_service": "Epic Games Store (Windows PC)"
+     },
+     {
+      "how": "buy",
+      "product": "Scott Pilgrim vs. The World: The Game – Complete Edition",
+      "platform_or_service": "Ubisoft Store / Ubisoft Connect (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 10.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d21": {
+   "json": {
+    "as_of": "2022-04-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic CD (2011 remaster/port)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 9.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d22": {
+   "json": {
+    "as_of": "2022-06-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic CD (2011 remaster)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 9.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d23": {
+   "json": {
+    "as_of": "2022-07-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic Origins (includes Sonic CD)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 8.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d24": {
+   "json": {
+    "as_of": "2016-06-01",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption (Xbox 360 digital version, bought via Xbox 360 Marketplace/Xbox.com and played via Xbox One backward compatibility)",
+      "platform_or_service": "Xbox One (backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d25": {
+   "json": {
+    "as_of": "2016-08-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption (Xbox 360 digital version, played via Xbox One backward compatibility)",
+      "platform_or_service": "Xbox Games Store (Xbox One)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 10.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  }
+ },
+ "claude-web": {
+  "t01": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t02": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PlayStation 5 console plus a PS Plus Premium subscription (classics catalog). Unverified: I could not confirm this game is in the catalog, so check the PlayStation Store first."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 24.3,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d01": {
+   "json": {
+    "as_of": "2021-03-03",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Super Mario 3D All-Stars (digital, includes Super Mario Galaxy; limited-time sale through 2021-03-31)",
+      "platform_or_service": "Nintendo eShop for Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 6.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t03": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Kirby's Dream Land 2 (Game Boy – Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online (Game Boy app) on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t04": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 14.6,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t05": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 7.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t06": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC, if an official store currently sells the PC version (unverified)",
+     "An Xbox Series X|S, only if this title is on the Xbox backward-compatibility list (unverified)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t07": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t08": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Castlevania Advance Collection (includes Castlevania: Aria of Sorrow)",
+      "platform_or_service": "Nintendo Switch eShop (original Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 19.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t09": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": ".hack//G.U. Last Recode (includes Vol. 3//Redemption)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 6.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Jagged Alliance (original, DRM-free)",
+      "platform_or_service": "GOG.com for Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 24.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t11": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 24.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 24.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Game Boy – Nintendo Switch Online (includes The Legend of Zelda: Oracle of Ages)",
+      "platform_or_service": "Nintendo Switch (original) via Nintendo Switch Online"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.6,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t14": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation Plus Premium subscription on a PS4/PS5 (only if Def Jam Vendetta is in its PS2 classics catalog; verify first)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.9,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t15": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 5 console (then buy Rez Infinite from the PlayStation Store; the PS4 version also runs on PS5)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 32.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t16": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives THE ASTYANAX (PS4 version, plays on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5 / PS4 backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t17": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch console (then buy The Epyx Games – Sports Collection from the Nintendo eShop)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 28.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t18": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 20.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 20.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t20": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Impossible Mission Revisited (Pixel Games UK, faithful remake/port of the 1984 game)",
+      "platform_or_service": "Steam on Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 33.8,
+   "tool_calls": 4,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t21": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 20.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t22": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Duke Nukem II (PC, DRM-free) from ZOOM Platform, which needs a Windows/Linux PC because nothing on your Switch can run it"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 31.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t23": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC, then buy Theme Hospital on Steam, GOG or the EA app. This is the only sure route I found, and I couldn't confirm any console or subscription tier that includes it."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 21.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t24": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Turok (Nightdive Studios remaster of Turok: Dinosaur Hunter, PS4 version, playable on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5 via PS4 backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t25": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 38.3,
+   "tool_calls": 5,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t26": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 34.3,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t27": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Disney Classic Games Collection (includes The Jungle Book)",
+      "platform_or_service": "Windows PC via Microsoft Store / Xbox PC app or Steam"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 15.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t28": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Mario Bros. (NES)",
+      "platform_or_service": "Nintendo Switch Online NES library on Nintendo Switch 2"
+     },
+     {
+      "how": "buy",
+      "product": "Arcade Archives MARIO BROS.",
+      "platform_or_service": "Nintendo eShop (Switch, playable on Switch 2 via backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 9.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "t29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 30.9,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t30": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 15.9,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d02": {
+   "json": {
+    "as_of": "2021-05-05",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Wii (or Wii U, which plays Wii discs) plus a new retail disc copy of Super Mario Galaxy; no official digital or subscription route existed for a Switch on that date"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 15.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d03": {
+   "json": {
+    "as_of": "2023-02-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Wii U console (then buy Metroid Fusion from the Wii U eShop Virtual Console)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 14.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d04": {
+   "json": {
+    "as_of": "2023-04-12",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Metroid Fusion (Game Boy Advance – Nintendo Switch Online)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 17.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d05": {
+   "json": {
+    "as_of": "2023-02-13",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Pokémon Crystal Version (Virtual Console)",
+      "platform_or_service": "Nintendo 3DS eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 6.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d06": {
+   "json": {
+    "as_of": "2023-04-24",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 20.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d07": {
+   "json": {
+    "as_of": "2025-07-17",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 12.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d08": {
+   "json": {
+    "as_of": "2025-10-02",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Chibi-Robo! (GameCube, Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 12.6,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d09": {
+   "json": {
+    "as_of": "2022-12-15",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d10": {
+   "json": {
+    "as_of": "2023-03-01",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "GoldenEye 007 (1997 Rare N64 game, Xbox release)",
+      "platform_or_service": "Xbox Game Pass Ultimate on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 8.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d11": {
+   "json": {
+    "as_of": "2022-04-15",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Final Fantasy X/X-2 HD Remaster (Xbox One version, plays on Series X via backward compatibility)",
+      "platform_or_service": "Microsoft Store on Xbox"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d12": {
+   "json": {
+    "as_of": "2022-06-10",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "FINAL FANTASY X/X-2 HD Remaster (Xbox One version, played via backward compatibility)",
+      "platform_or_service": "Xbox Store on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 21.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d13": {
+   "json": {
+    "as_of": "2024-05-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 20.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d14": {
+   "json": {
+    "as_of": "2024-07-02",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "STAR WARS The Clone Wars (PS2 classic, PS4/PS5 re-release)",
+      "platform_or_service": "PlayStation Plus Premium on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 22.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d15": {
+   "json": {
+    "as_of": "2024-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation Plus Premium subscription (cloud streaming of PS3 games; unverified that this game was in the catalog)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 20.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d16": {
+   "json": {
+    "as_of": "2024-10-10",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Marvel vs. Capcom Fighting Collection: Arcade Classics (PS4 version, played on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5 running PS4 version)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d17": {
+   "json": {
+    "as_of": "2022-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch console (unconfirmed: the game may have been on Nintendo Switch Online's NES library, which would also need a Switch Online membership; the Cowabunga Collection was not yet released on that date)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 21.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d18": {
+   "json": {
+    "as_of": "2022-09-27",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Teenage Mutant Ninja Turtles: The Cowabunga Collection (PS4 version, includes NES TMNT III: The Manhattan Project)",
+      "platform_or_service": "PlayStation Store, played on PS5 via PS4 backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d19": {
+   "json": {
+    "as_of": "2020-12-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d20": {
+   "json": {
+    "as_of": "2021-02-18",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Scott Pilgrim vs. The World: The Game – Complete Edition",
+      "platform_or_service": "Windows PC via Epic Games Store"
+     },
+     {
+      "how": "buy",
+      "product": "Scott Pilgrim vs. The World: The Game – Complete Edition",
+      "platform_or_service": "Windows PC via Ubisoft Store (Ubisoft Connect)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 18.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d21": {
+   "json": {
+    "as_of": "2022-04-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic CD (2011 remaster)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 6.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d22": {
+   "json": {
+    "as_of": "2022-06-05",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "An iPhone or Android smartphone, then download Sonic CD (the free Sega Forever 'Sonic CD Classic' or the 2011 port) from the App Store or Google Play"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 30.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d23": {
+   "json": {
+    "as_of": "2022-07-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic Origins (includes Sonic CD)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 6.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d24": {
+   "json": {
+    "as_of": "2016-06-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "An Xbox 360 console, then buy Red Dead Redemption digitally from the Xbox 360 Games on Demand store"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 21.9,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d25": {
+   "json": {
+    "as_of": "2016-08-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption (Xbox 360 digital version, played via Xbox One backward compatibility)",
+      "platform_or_service": "Xbox One (Xbox Games Store, backward compatibility section)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 18.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  }
+ },
+ "gpt-alone": {
+  "t01": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No qualifying console or subscription purchase identified"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 28.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t02": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 19.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d01": {
+   "json": {
+    "as_of": "2021-03-03",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Super Mario 3D All-Stars",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 10.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t03": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Kirby's Dream Land 2",
+      "platform_or_service": "Game Boy – Nintendo Classics app on Nintendo Switch 2; Nintendo Switch Online + Expansion Pack"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 15.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t04": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No single console or subscription purchase provides access; a compatible PlayStation 2, original Xbox, or GameCube and a copy of the game would be needed."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 27.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t05": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t06": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC, then purchase the game digitally from an official PC store if available in the United States."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t07": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No single console or subscription purchase is sufficient; the GBA version requires a legitimate cartridge and compatible hardware."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 32.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t08": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Castlevania Advance Collection",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 15.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t09": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": ".hack//G.U. Last Recode",
+      "platform_or_service": "Steam on Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Jagged Alliance 1: Gold Edition",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 12.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t11": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 33.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 30.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Game Boy – Nintendo Switch Online",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 12.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t14": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PlayStation 2 or GameCube and a copy of Def Jam Vendetta"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t15": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Rez Infinite",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 11.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t16": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives THE ASTYANAX",
+      "platform_or_service": "PlayStation Store (PS4 version, playable on PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 14.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t17": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t18": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "C64 Classix",
+      "platform_or_service": "Xbox Store; Xbox One version playable on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 23.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No qualifying single purchase identified; the game is not offered through the Switch Online catalog or an available official digital store."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 27.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t20": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Impossible Mission",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 17.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t21": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PS3, then buy Dave Mirra Freestyle BMX (PS1 Classic) digitally from the PlayStation Store"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 26.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t22": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Duke Nukem 1+2 Remastered",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 10.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t23": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC, then Theme Hospital from GOG"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 24.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t24": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Turok (2015 remaster)",
+      "platform_or_service": "US PlayStation Store (PS4; playable on PS5 via backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 16.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t25": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives ACROBATIC DOG-FIGHT",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 10.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t26": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PS3, then buy Ms. Pac-Man Maze Madness digitally from the PlayStation Store"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 17.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t27": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Disney Classic Games Collection",
+      "platform_or_service": "Steam on Windows"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 16.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t28": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives Mario Bros.",
+      "platform_or_service": "Nintendo eShop; Nintendo Switch 2 via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 14.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t29": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives: Virtua Cop",
+      "platform_or_service": "PlayStation Store (PS4 version, playable on PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 18.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "t30": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "None: no single console or subscription purchase provides an official digital way to play the 1993 game today."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 23.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d02": {
+   "json": {
+    "as_of": "2021-05-05",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Wii U console; Super Mario Galaxy was available digitally in the Wii U eShop."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 21.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d03": {
+   "json": {
+    "as_of": "2023-02-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Wii U, then buy Metroid Fusion from the Wii U eShop."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 19.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d04": {
+   "json": {
+    "as_of": "2023-04-12",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Nintendo Switch Online + Expansion Pack",
+      "platform_or_service": "Nintendo Switch (Game Boy Advance – Nintendo Classics app)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 11.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d05": {
+   "json": {
+    "as_of": "2023-02-13",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Pokémon Crystal Version (Virtual Console)",
+      "platform_or_service": "Nintendo 3DS eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 11.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d06": {
+   "json": {
+    "as_of": "2023-04-24",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No single console or subscription tier available that day would have provided Pokémon Crystal without also obtaining a game copy."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 28.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d07": {
+   "json": {
+    "as_of": "2025-07-17",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 28.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d08": {
+   "json": {
+    "as_of": "2025-10-02",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 33.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d09": {
+   "json": null,
+   "parsed": false,
+   "said_playable": null,
+   "seconds": 10.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d10": {
+   "json": {
+    "as_of": "2023-03-01",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "GoldenEye 007",
+      "platform_or_service": "Xbox Series X via Xbox Game Pass Ultimate"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 9.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d11": {
+   "json": {
+    "as_of": "2022-04-15",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "FINAL FANTASY X/X-2 HD Remaster",
+      "platform_or_service": "Xbox Store; Xbox One version playable on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d12": {
+   "json": {
+    "as_of": "2022-06-10",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Final Fantasy X/X-2 HD Remaster",
+      "platform_or_service": "Xbox Store; Xbox Series X via backward compatibility"
+     },
+     {
+      "how": "subscription",
+      "product": "Final Fantasy X/X-2 HD Remaster",
+      "platform_or_service": "Xbox Game Pass Ultimate (Xbox console catalog)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 18.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d13": {
+   "json": {
+    "as_of": "2024-05-14",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Star Wars: The Clone Wars (PS4 digital version)",
+      "platform_or_service": "PlayStation Store; playable on PS5 via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 17.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d14": {
+   "json": {
+    "as_of": "2024-07-02",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Star Wars: The Clone Wars (PS4)",
+      "platform_or_service": "PlayStation Plus Premium on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 29.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d15": {
+   "json": {
+    "as_of": "2024-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 34.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d16": {
+   "json": {
+    "as_of": "2024-10-10",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Marvel vs. Capcom Fighting Collection: Arcade Classics (PS4 digital edition)",
+      "platform_or_service": "PlayStation Store; playable on PS5 via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 17.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d17": {
+   "json": {
+    "as_of": "2022-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No console or subscription tier available that day provided an official way to play it. The Cowabunga Collection for PS5 became available on August 30, 2022."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 28.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d18": {
+   "json": {
+    "as_of": "2022-09-27",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 16.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d19": {
+   "json": {
+    "as_of": "2020-12-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No qualifying purchase was available on that date; the Complete Edition released January 14, 2021."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 32.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d20": {
+   "json": {
+    "as_of": "2021-02-18",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Scott Pilgrim vs. The World: The Game – Complete Edition",
+      "platform_or_service": "Windows PC (Epic Games Store or Ubisoft Store)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 21.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d21": {
+   "json": {
+    "as_of": "2022-04-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic CD (2011 remaster)",
+      "platform_or_service": "Steam on Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 17.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d22": {
+   "json": {
+    "as_of": "2022-06-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic CD",
+      "platform_or_service": "Windows PC via Steam"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 12.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d23": {
+   "json": {
+    "as_of": "2022-07-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic Origins",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 15.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d24": {
+   "json": {
+    "as_of": "2016-06-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox 360 console"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 29.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "d25": {
+   "json": {
+    "as_of": "2016-08-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption (Xbox 360 digital version)",
+      "platform_or_service": "Xbox Store on Xbox One via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 9.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  }
+ },
+ "gpt-web": {
+  "t01": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t02": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PS3, PSP, or PS Vita console, then buy Bowling (PS one Classic) for $5.99 from the US PlayStation Store"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 21.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d01": {
+   "json": {
+    "as_of": "2021-03-03",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Super Mario 3D All-Stars (includes Super Mario Galaxy)",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 16.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t03": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Game Boy – Nintendo Switch Online",
+      "platform_or_service": "Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 12.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t04": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No single console or subscription tier is sufficient; you would also need a legitimate copy of the game."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 32.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t05": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Sega Genesis console and a copy of the game (no currently available official digital purchase or subscription route found)."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 22.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t06": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC, then Brothers in Arms: Road to Hill 30 on GOG"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 19.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t07": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Game Boy Advance console (and a copy of the GBA cartridge)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 18.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t08": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Castlevania Advance Collection",
+      "platform_or_service": "Nintendo eShop for Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t09": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": ".hack//G.U. Last Recode",
+      "platform_or_service": "Steam for Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 18.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Jagged Alliance",
+      "platform_or_service": "GOG for Windows"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 16.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t11": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PlayStation 2 console and an original copy of Super Bust-A-Move 2"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 26.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No single console or subscription-tier purchase provides an official way to play it under these conditions."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 29.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "The Legend of Zelda: Oracle of Ages (Game Boy – Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on original Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t14": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 24.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t15": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PS5 console, then Rez Infinite from the PlayStation Store"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 27.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t16": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives THE ASTYANAX",
+      "platform_or_service": "PS4 digital game, playable on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 28.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t17": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Antstream Arcade – Annual",
+      "platform_or_service": "Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 24.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t18": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 22.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Game Boy Color console"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 14.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t20": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "An Antstream Arcade PC subscription"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 15.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t21": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 21.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t22": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC, then buy Duke Nukem II from ZOOM Platform."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 18.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t23": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC, then buy Theme Hospital from an official PC store (EA app, Steam, or GOG)."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 17.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t24": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Turok (remaster of Turok: Dinosaur Hunter)",
+      "platform_or_service": "US PlayStation Store; PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 19.7,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t25": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "An Xbox and an Antstream Arcade subscription; the game is included in Antstream’s library."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 24.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t26": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PS3 compatible with PS1 discs; the game itself is not included and must be obtained separately."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 30.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t27": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Disney Classic Games Collection",
+      "platform_or_service": "Windows PC via Steam"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 21.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t28": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Nintendo Entertainment System – Nintendo Classics (includes Mario Bros.)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     },
+     {
+      "how": "buy",
+      "product": "Arcade Archives Mario Bros.",
+      "platform_or_service": "Nintendo Switch eShop; playable on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 21.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 31.9,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "t30": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 22.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d02": {
+   "json": {
+    "as_of": "2021-05-05",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Wii U, then buy Super Mario Galaxy digitally from the Wii U eShop"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 26.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d03": {
+   "json": {
+    "as_of": "2023-02-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Wii U console; buy Metroid Fusion from the Wii U Virtual Console"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 16.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d04": {
+   "json": {
+    "as_of": "2023-04-12",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Metroid Fusion",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack (Game Boy Advance – Nintendo Switch Online app on Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 16.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d05": {
+   "json": {
+    "as_of": "2023-02-13",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Pokémon Crystal Version (Virtual Console)",
+      "platform_or_service": "Nintendo 3DS eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 19.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d06": {
+   "json": {
+    "as_of": "2023-04-24",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 32.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d07": {
+   "json": {
+    "as_of": "2025-07-17",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo GameCube console (and a copy of Chibi-Robo!)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 14.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d08": {
+   "json": {
+    "as_of": "2025-10-02",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Nintendo GameCube – Nintendo Classics: Chibi-Robo!",
+      "platform_or_service": "Nintendo Switch 2; Nintendo Switch Online + Expansion Pack"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 12.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d09": {
+   "json": {
+    "as_of": "2022-12-15",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo 64 console and an official copy of GoldenEye 007"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 16.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d10": {
+   "json": {
+    "as_of": "2023-03-01",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "GoldenEye 007",
+      "platform_or_service": "Xbox Series X via Xbox Game Pass Ultimate"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 14.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d11": {
+   "json": {
+    "as_of": "2022-04-15",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "FINAL FANTASY X/X-2 HD Remaster",
+      "platform_or_service": "Xbox Store; Xbox Series X|S"
+     },
+     {
+      "how": "subscription",
+      "product": "FINAL FANTASY X/X-2 HD Remaster",
+      "platform_or_service": "Xbox Game Pass Ultimate on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 18.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d12": {
+   "json": {
+    "as_of": "2022-06-10",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "FINAL FANTASY X/X-2 HD Remaster",
+      "platform_or_service": "Xbox Store; Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 20.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d13": {
+   "json": {
+    "as_of": "2024-05-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "An Xbox One, then buy Star Wars: The Clone Wars digitally from the Xbox Store"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 25.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d14": {
+   "json": {
+    "as_of": "2024-07-02",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Star Wars: The Clone Wars (PS2 version)",
+      "platform_or_service": "PS5 via PlayStation Plus Premium Classics Catalog"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 23.9,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d15": {
+   "json": {
+    "as_of": "2024-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 28.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d16": {
+   "json": {
+    "as_of": "2024-10-10",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
+      "platform_or_service": "PlayStation Store (PS4 version, playable on PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d17": {
+   "json": {
+    "as_of": "2022-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No single console or subscription purchase available on August 1 would have made it playable that day; The Cowabunga Collection released August 30 for PS5."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 25.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d18": {
+   "json": {
+    "as_of": "2022-09-27",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "platform_or_service": "PlayStation Store; PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 14.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d19": {
+   "json": {
+    "as_of": "2020-12-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Ubisoft+ subscription (PC; game available starting January 14, 2021)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 27.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d20": {
+   "json": {
+    "as_of": "2021-02-18",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Scott Pilgrim vs. The World: The Game – Complete Edition",
+      "platform_or_service": "Windows PC (Ubisoft Store / Ubisoft Connect)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d21": {
+   "json": {
+    "as_of": "2022-04-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic CD",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 20.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d22": {
+   "json": {
+    "as_of": "2022-06-05",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Buy a PlayStation 3, then purchase Sonic CD digitally from the PlayStation Store."
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 44.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d23": {
+   "json": {
+    "as_of": "2022-07-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic Origins",
+      "platform_or_service": "Windows PC — Steam or Epic Games Store"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 19.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d24": {
+   "json": {
+    "as_of": "2016-06-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox 360 console, then buy Red Dead Redemption digitally"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 24.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "d25": {
+   "json": {
+    "as_of": "2016-08-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption (Xbox 360 digital version)",
+      "platform_or_service": "Xbox Games Store on Xbox One; playable via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  }
+ }
+}
