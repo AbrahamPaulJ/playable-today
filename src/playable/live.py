@@ -54,6 +54,7 @@ def apply(store: Path, today: dt.date, max_change: float = 0.25, dry_run: bool =
     if dry_run or not (joins or leaves):
         return out
     conn = relate.connect(str(store))
+    conn.autocommit = False  # relate-db connections autocommit each statement unless told otherwise
     try:
         new_keys = {j["release"] for j in joins}
         known = {r["k"] for r in conn.execute("MATCH (r:Release) WHERE r.key IN $ks RETURN r.key AS k",

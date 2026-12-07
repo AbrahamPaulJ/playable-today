@@ -103,3 +103,44 @@ def test_a_release_the_store_has_never_seen_passes_the_graph_type(tmp_path):
         assert w == [{"t": "New Game"}]
     finally:
         c.close()
+
+
+def test_a_failure_mid_update_rolls_everything_back(tmp_path, monkeypatch):
+    """The joins and leaves are one transaction: if the last statement fails, the earlier ones are not kept."""
+    import playable.live as live
+    store, xbox = copy(tmp_path)
+    rows = offers(xbox)
+    rows.append({"service": "gamepass-ultimate", "release": "Q111186763", "from": DAY.isoformat(), "until": "",
+                 "source": "test"})
+    write(xbox, rows)
+    real = relate.connect
+
+    class FailsAtFeedRun:
+        def __init__(self, *a, **k):
+            self.c = real(*a, **k)
+
+        def __getattr__(self, name):
+            return getattr(self.c, name)
+
+        def __setattr__(self, name, value):
+            if name == "c":
+                object.__setattr__(self, name, value)
+            else:
+                setattr(self.c, name, value)
+
+        def execute(self, q, *a):
+            if "FeedRun" in q:
+                raise RuntimeError("simulated failure on the last statement")
+            return self.c.execute(q, *a)
+
+    monkeypatch.setattr(live.relate, "connect", FailsAtFeedRun)
+    with pytest.raises(RuntimeError, match="simulated"):
+        apply(store, DAY, xbox=xbox)
+    monkeypatch.setattr(live.relate, "connect", real)
+    c = relate.connect(str(store), read_only=True)
+    try:
+        n = c.execute("MATCH (:Service {id: 'gamepass-ultimate'})-[o:OFFERS]->(:Release {key: 'Q111186763'}) "
+                      "RETURN count(o) AS n").fetchall()
+        assert n == [{"n": 0}], "the join written before the failure was rolled back"
+    finally:
+        c.close()
