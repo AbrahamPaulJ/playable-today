@@ -49,10 +49,11 @@ The relationships that matter:
   read-only (several readers at once). For the browser the same graph is built as a **directory** store and packed
   into Relate's OPFS layout, so the page opens a ready-made store read-only instead of replaying inserts (see
   [`tools/opfs_pack.py`](tools/opfs_pack.py)): one graph, three storage forms, each where it fits.
-- **What the graph models:** about 8k games and compilations (Wikidata items), 17k releases, 36 platforms, 11 subscription
-  tiers and 6 stores, joined by about 48k relationships (14k of them carry the dates a listing, offer or port started
-  or ended); console store listings checked by hand-audited
-  harvesters for 2,300 releases (counts in [Where the data lives](#where-the-data-lives)).
+- **What the graph models:** about 8.3k games and compilations (Wikidata items), 18.5k releases (Hamster's Arcade
+  Archives line among them), 36 platforms, 11 subscription tiers and 6 stores, joined by about 52k relationships (17k
+  of them carry the dates a listing, offer or port started or ended); console store listings checked by hand-audited
+  harvesters for 4,200 releases, Xbox 360 backward-compatible titles included (counts in
+  [Where the data lives](#where-the-data-lives)).
 - **Where Relate does the work:**
   - **One Cypher statement answers the question** ([`queries/routes.cypher`](queries/routes.cypher)): a quantified
     path `(w)<-[:DERIVED_FROM {same: true}]-{0,3}(v)` from the game to everything it lives on in, then a
@@ -184,6 +185,8 @@ On the whole-game sheets (Historical games + PlayStation 2, 1,200 games that map
 - Wikidata is the backbone, so a game missing there is missing here, and Wikidata keeps one item for every version of
   a game (the SNES and GBA *Donkey Kong Country* are one item).
 - Some console store listings could not be checked; those routes say "listing not checked" instead of pretending.
+  Being on Microsoft's backward-compatibility list is not taken as being on sale: each Xbox 360 / original Xbox title
+  is looked up in the Microsoft Store, and delistings are dated from delistedgames.com where it has the date.
 - A store listing whose start date no source gives is treated as on sale since the release; a delisting no source dates
   is only known from the day we checked.
 

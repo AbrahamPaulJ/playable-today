@@ -1,6 +1,6 @@
 {
  "survey_date": "2023-04-15",
- "today": "2026-12-07",
+ "today": "2026-12-08",
  "labelled_rows": 4173,
  "evaluated": 2764,
  "skipped": {
@@ -9,71 +9,71 @@
  },
  "overall": {
   "direct": {
-   "tp": 157,
-   "fp": 82,
-   "fn": 168,
-   "tn": 2357,
-   "precision": 0.6569037656903766,
-   "recall": 0.48307692307692307
+   "tp": 179,
+   "fp": 93,
+   "fn": 146,
+   "tn": 2346,
+   "precision": 0.6580882352941176,
+   "recall": 0.5507692307692308
   },
   "graph": {
-   "tp": 244,
-   "fp": 136,
-   "fn": 81,
-   "tn": 2303,
-   "precision": 0.6421052631578947,
-   "recall": 0.7507692307692307
+   "tp": 252,
+   "fp": 140,
+   "fn": 73,
+   "tn": 2299,
+   "precision": 0.6428571428571429,
+   "recall": 0.7753846153846153
   },
   "graph_all": {
-   "tp": 244,
-   "fp": 138,
-   "fn": 81,
-   "tn": 2301,
-   "precision": 0.6387434554973822,
-   "recall": 0.7507692307692307
+   "tp": 253,
+   "fp": 148,
+   "fn": 72,
+   "tn": 2291,
+   "precision": 0.6309226932668329,
+   "recall": 0.7784615384615384
   },
   "graph_dated": {
-   "tp": 230,
-   "fp": 119,
-   "fn": 95,
-   "tn": 2320,
-   "precision": 0.6590257879656161,
-   "recall": 0.7076923076923077
+   "tp": 239,
+   "fp": 123,
+   "fn": 86,
+   "tn": 2316,
+   "precision": 0.6602209944751382,
+   "recall": 0.7353846153846154
   }
  },
  "core": {
   "n": 1200,
   "direct": {
-   "tp": 137,
-   "fp": 20,
-   "fn": 87,
-   "tn": 956,
-   "precision": 0.8726114649681529,
-   "recall": 0.6116071428571429
+   "tp": 145,
+   "fp": 19,
+   "fn": 79,
+   "tn": 957,
+   "precision": 0.8841463414634146,
+   "recall": 0.6473214285714286
   },
   "graph": {
-   "tp": 170,
-   "fp": 25,
-   "fn": 54,
-   "tn": 951,
-   "precision": 0.8717948717948718,
-   "recall": 0.7589285714285714
+   "tp": 176,
+   "fp": 24,
+   "fn": 48,
+   "tn": 952,
+   "precision": 0.88,
+   "recall": 0.7857142857142857
   },
   "graph_all": {
-   "tp": 170,
-   "fp": 27,
-   "fn": 54,
-   "tn": 949,
-   "precision": 0.8629441624365483,
-   "recall": 0.7589285714285714
+   "tp": 177,
+   "fp": 28,
+   "fn": 47,
+   "tn": 948,
+   "precision": 0.8634146341463415,
+   "recall": 0.7901785714285714
   },
   "graph_dated": {
-   "tp": 160,
-   "fp": 16,
-   "fn": 64,
-   "tn": 960,
-   "precision": 0.9090909090909091,
-   "recall": 0.7142857142857143
+   "tp": 166,
+   "fp": 15,
+   "fn": 58,
+   "tn": 961,
+   "precision": 0.9171270718232044,
+   "recall": 0.7410714285714286
   }
  },
  "by_sheet": {
@@ -81,18 +81,18 @@
    "n": 227,
    "direct": {
     "tp": 3,
-    "fp": 9,
+    "fp": 13,
     "fn": 11,
-    "tn": 204,
-    "precision": 0.25,
+    "tn": 200,
+    "precision": 0.1875,
     "recall": 0.21428571428571427
    },
    "graph": {
     "tp": 8,
-    "fp": 15,
+    "fp": 17,
     "fn": 6,
-    "tn": 198,
-    "precision": 0.34782608695652173,
+    "tn": 196,
+    "precision": 0.32,
     "recall": 0.5714285714285714
    }
   },
@@ -100,102 +100,103 @@
    "n": 399,
    "direct": {
     "tp": 3,
-    "fp": 25,
+    "fp": 33,
     "fn": 19,
-    "tn": 352,
-    "precision": 0.10714285714285714,
+    "tn": 344,
+    "precision": 0.08333333333333333,
     "recall": 0.13636363636363635
    },
    "graph": {
     "tp": 15,
-    "fp": 50,
+    "fp": 53,
     "fn": 7,
-    "tn": 327,
-    "precision": 0.23076923076923078,
+    "tn": 324,
+    "precision": 0.22058823529411764,
     "recall": 0.6818181818181818
    }
   },
   "Game Boy Advance": {
    "n": 623,
    "direct": {
-    "tp": 11,
-    "fp": 15,
-    "fn": 44,
-    "tn": 553,
-    "precision": 0.4230769230769231,
-    "recall": 0.2
+    "tp": 25,
+    "fp": 16,
+    "fn": 30,
+    "tn": 552,
+    "precision": 0.6097560975609756,
+    "recall": 0.45454545454545453
    },
    "graph": {
-    "tp": 44,
-    "fp": 27,
-    "fn": 11,
-    "tn": 541,
-    "precision": 0.6197183098591549,
-    "recall": 0.8
+    "tp": 46,
+    "fp": 28,
+    "fn": 9,
+    "tn": 540,
+    "precision": 0.6216216216216216,
+    "recall": 0.8363636363636363
    }
   },
   "Game Boy Color": {
    "n": 315,
    "direct": {
     "tp": 3,
-    "fp": 13,
+    "fp": 12,
     "fn": 7,
-    "tn": 292,
-    "precision": 0.1875,
+    "tn": 293,
+    "precision": 0.2,
     "recall": 0.3
    },
    "graph": {
     "tp": 7,
-    "fp": 19,
+    "fp": 18,
     "fn": 3,
-    "tn": 286,
-    "precision": 0.2692307692307692,
+    "tn": 287,
+    "precision": 0.28,
     "recall": 0.7
    }
   },
   "Historical games": {
    "n": 834,
    "direct": {
-    "tp": 108,
+    "tp": 116,
     "fp": 13,
-    "fn": 70,
+    "fn": 62,
     "tn": 643,
-    "precision": 0.8925619834710744,
-    "recall": 0.6067415730337079
+    "precision": 0.8992248062015504,
+    "recall": 0.651685393258427
    },
    "graph": {
-    "tp": 135,
+    "tp": 140,
     "fp": 18,
-    "fn": 43,
+    "fn": 38,
     "tn": 638,
-    "precision": 0.8823529411764706,
-    "recall": 0.7584269662921348
+    "precision": 0.8860759493670886,
+    "recall": 0.7865168539325843
    }
   },
   "PlayStation 2": {
    "n": 366,
    "direct": {
     "tp": 29,
-    "fp": 7,
+    "fp": 6,
     "fn": 17,
-    "tn": 313,
-    "precision": 0.8055555555555556,
+    "tn": 314,
+    "precision": 0.8285714285714286,
     "recall": 0.6304347826086957
    },
    "graph": {
-    "tp": 35,
-    "fp": 7,
-    "fn": 11,
-    "tn": 313,
-    "precision": 0.8333333333333334,
-    "recall": 0.7608695652173914
+    "tp": 36,
+    "fp": 6,
+    "fn": 10,
+    "tn": 314,
+    "precision": 0.8571428571428571,
+    "recall": 0.782608695652174
    }
   }
  },
  "found_only_by_a_hop": {
-  "subscription": 56,
-  "compilation": 27,
+  "subscription": 45,
+  "derived:remake": 1,
   "derived:remaster": 4,
+  "compilation": 24,
   "emulated re-release": 1
  },
  "came_back_since_survey": [
@@ -214,6 +215,14 @@
    "via": [
     "emulated re-release",
     "subscription"
+   ]
+  },
+  {
+   "title": "Lady Bug",
+   "work": "Q1800074",
+   "sheet": "Historical games",
+   "via": [
+    "direct"
    ]
   },
   {
@@ -281,8 +290,16 @@
    ]
   },
   {
-   "title": "Paper Airplane Chase",
-   "work": "Q3362873",
+   "title": "Ninja Emaki",
+   "work": "Q11446828",
+   "sheet": "Historical games",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Roc 'N Rope",
+   "work": "Q7353649",
    "sheet": "Historical games",
    "via": [
     "direct"
@@ -372,6 +389,14 @@
   {
    "title": "Medieval Lords: Soldier Kings of Europe",
    "work": "Q29907226",
+   "sheet": "Commodore 64",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Pole Position",
+   "work": "Q1337036",
    "sheet": "Commodore 64",
    "via": [
     "direct"
@@ -515,14 +540,6 @@
    ]
   },
   {
-   "title": "Golf",
-   "work": "Q2731595",
-   "sheet": "Game Boy",
-   "via": [
-    "subscription"
-   ]
-  },
-  {
    "title": "Gradius: The Interstellar Assault",
    "work": "Q4390180",
    "sheet": "Game Boy",
@@ -624,6 +641,14 @@
    "sheet": "Game Boy",
    "via": [
     "compilation"
+   ]
+  },
+  {
+   "title": "Mr. Do!",
+   "work": "Q1557589",
+   "sheet": "Game Boy",
+   "via": [
+    "direct"
    ]
   },
   {
@@ -821,22 +846,6 @@
    ]
   },
   {
-   "title": "Advance Wars",
-   "work": "Q953229",
-   "sheet": "Game Boy Advance",
-   "via": [
-    "compilation"
-   ]
-  },
-  {
-   "title": "Advance Wars 2: Black Hole Rising",
-   "work": "Q2569478",
-   "sheet": "Game Boy Advance",
-   "via": [
-    "compilation"
-   ]
-  },
-  {
    "title": "Aero the Acro-Bat",
    "work": "Q2708224",
    "sheet": "Game Boy Advance",
@@ -921,15 +930,6 @@
    "work": "Q868057",
    "sheet": "Game Boy Advance",
    "via": [
-    "subscription"
-   ]
-  },
-  {
-   "title": "LEGO Star Wars II: The Original Trilogy",
-   "work": "Q55239",
-   "sheet": "Game Boy Advance",
-   "via": [
-    "emulated re-release",
     "subscription"
    ]
   },
@@ -1047,14 +1047,6 @@
    ]
   },
   {
-   "title": "Pac-Man World 2",
-   "work": "Q2737135",
-   "sheet": "Game Boy Advance",
-   "via": [
-    "derived:remaster"
-   ]
-  },
-  {
    "title": "Jak and Daxter: The Lost Frontier",
    "work": "Q1547059",
    "sheet": "PlayStation 2",
@@ -1076,14 +1068,6 @@
    "sheet": "PlayStation 2",
    "via": [
     "direct"
-   ]
-  },
-  {
-   "title": "Pac-Man World 2",
-   "work": "Q2737135",
-   "sheet": "PlayStation 2",
-   "via": [
-    "derived:remaster"
    ]
   },
   {
@@ -1261,6 +1245,13 @@
    ]
   },
   {
+   "title": "Moon Patrol",
+   "work": "Q1665781",
+   "via": [
+    "direct"
+   ]
+  },
+  {
    "title": "Montezuma's Revenge",
    "work": "Q1946230",
    "via": [
@@ -1310,6 +1301,13 @@
    ]
   },
   {
+   "title": "Galaxian",
+   "work": "Q1192514",
+   "via": [
+    "direct"
+   ]
+  },
+  {
    "title": "Wasteland",
    "work": "Q737653",
    "via": [
@@ -1335,13 +1333,15 @@
    "title": "QIX",
    "work": "Q1953575",
    "via": [
-    "compilation"
+    "compilation",
+    "direct"
    ]
   },
   {
    "title": "Xevious",
    "work": "Q1327963",
    "via": [
+    "direct",
     "subscription"
    ]
   },
@@ -1363,6 +1363,7 @@
    "title": "Baseball",
    "work": "Q1041292",
    "via": [
+    "direct",
     "subscription"
    ]
   },
@@ -1420,8 +1421,7 @@
    "title": "Disney's DuckTales",
    "work": "Q933328",
    "via": [
-    "compilation",
-    "derived:remaster"
+    "compilation"
    ]
   },
   {
@@ -1463,6 +1463,13 @@
   {
    "title": "Frogger",
    "work": "Q524267",
+   "via": [
+    "direct"
+   ]
+  },
+  {
+   "title": "Golf",
+   "work": "Q2731595",
    "via": [
     "direct"
    ]
@@ -1518,6 +1525,13 @@
    ]
   },
   {
+   "title": "Penguin-Kun Wars",
+   "work": "Q7162804",
+   "via": [
+    "direct"
+   ]
+  },
+  {
    "title": "Pinball Dreams",
    "work": "Q683630",
    "via": [
@@ -1525,15 +1539,15 @@
    ]
   },
   {
-   "title": "Prehistorik Man",
-   "work": "Q1093995",
+   "title": "Plotting",
+   "work": "Q2557573",
    "via": [
     "direct"
    ]
   },
   {
-   "title": "Prince of Persia",
-   "work": "Q4047361",
+   "title": "Prehistorik Man",
+   "work": "Q1093995",
    "via": [
     "direct"
    ]
@@ -1549,7 +1563,8 @@
    "title": "QIX",
    "work": "Q1953575",
    "via": [
-    "compilation"
+    "compilation",
+    "direct"
    ]
   },
   {
@@ -1570,7 +1585,8 @@
    "title": "Samurai Shodown",
    "work": "Q1209867",
    "via": [
-    "compilation"
+    "compilation",
+    "direct"
    ]
   },
   {
@@ -1626,6 +1642,7 @@
    "title": "Tecmo Bowl",
    "work": "Q3516981",
    "via": [
+    "direct",
     "subscription"
    ]
   },
@@ -1633,6 +1650,7 @@
    "title": "Tennis",
    "work": "Q2700588",
    "via": [
+    "direct",
     "subscription"
    ]
   },
@@ -1662,6 +1680,13 @@
    "work": "Q1973612",
    "via": [
     "subscription"
+   ]
+  },
+  {
+   "title": "Track & Field",
+   "work": "Q1630875",
+   "via": [
+    "direct"
    ]
   },
   {
@@ -1769,13 +1794,6 @@
    "via": [
     "emulated re-release",
     "subscription"
-   ]
-  },
-  {
-   "title": "Prince of Persia",
-   "work": "Q4047361",
-   "via": [
-    "direct"
    ]
   },
   {
@@ -1924,6 +1942,13 @@
    ]
   },
   {
+   "title": "LEGO Star Wars II: The Original Trilogy",
+   "work": "Q55239",
+   "via": [
+    "direct"
+   ]
+  },
+  {
    "title": "Marvel Ultimate Alliance",
    "work": "Q2337304",
    "via": [
@@ -2030,13 +2055,6 @@
    ]
   },
   {
-   "title": "Dead to Rights",
-   "work": "Q4116562",
-   "via": [
-    "direct"
-   ]
-  },
-  {
    "title": "Mojo!",
    "work": "Q6895088",
    "via": [
@@ -2116,11 +2134,6 @@
    "sheet": "Historical games"
   },
   {
-   "title": "LEGO Star Wars II: The Original Trilogy",
-   "work": "Q55239",
-   "sheet": "Historical games"
-  },
-  {
    "title": "Wizard's Crown",
    "work": "Q14942715",
    "sheet": "Historical games"
@@ -2151,13 +2164,8 @@
    "sheet": "Historical games"
   },
   {
-   "title": "SUPER Volley ball",
-   "work": "Q3504318",
-   "sheet": "Historical games"
-  },
-  {
-   "title": "MotoRace USA",
-   "work": "Q2079413",
+   "title": "Marathon 2: Durandal",
+   "work": "Q2641836",
    "sheet": "Historical games"
   },
   {
@@ -2246,11 +2254,6 @@
    "sheet": "Historical games"
   },
   {
-   "title": "MX vs. ATV: Untamed",
-   "work": "Q6720312",
-   "sheet": "Historical games"
-  },
-  {
    "title": "Exile II: Crystal Souls",
    "work": "Q72118522",
    "sheet": "Historical games"
@@ -2278,16 +2281,6 @@
   {
    "title": "Shackled",
    "work": "Q65673166",
-   "sheet": "Historical games"
-  },
-  {
-   "title": "Sid Meier's Civilization: Revolution",
-   "work": "Q1200940",
-   "sheet": "Historical games"
-  },
-  {
-   "title": "Astyanax",
-   "work": "Q3985728",
    "sheet": "Historical games"
   },
   {
@@ -2401,11 +2394,6 @@
    "sheet": "Game Boy Advance"
   },
   {
-   "title": "Golf",
-   "work": "Q2731595",
-   "sheet": "Game Boy Advance"
-  },
-  {
    "title": "James Pond 2: Codename: RoboCod",
    "work": "Q44346",
    "sheet": "Game Boy Advance"
@@ -2426,11 +2414,6 @@
    "sheet": "Game Boy Advance"
   },
   {
-   "title": "Urban Champion",
-   "work": "Q668757",
-   "sheet": "Game Boy Advance"
-  },
-  {
    "title": "Final Fantasy X",
    "work": "Q223381",
    "sheet": "PlayStation 2"
@@ -2438,11 +2421,6 @@
   {
    "title": "Kingdom Hearts",
    "work": "Q225912",
-   "sheet": "PlayStation 2"
-  },
-  {
-   "title": "Silent Hill 2",
-   "work": "Q752835",
    "sheet": "PlayStation 2"
   },
   {
