@@ -101,7 +101,7 @@ def export(out: Path, sources: Path | None = None) -> dict:
             data = whole.read_bytes()
             f["parts"] = []
             for i in range(0, len(data), PART_BYTES):
-                name = f"{x['served']}.part{i // PART_BYTES}"
+                name = f"{x['served'].rsplit('.', 1)[0]}.part{i // PART_BYTES}.json"  # .json: hosts compress it
                 (out / "store" / name).write_bytes(data[i:i + PART_BYTES])
                 f["parts"].append(name)
             whole.unlink()
