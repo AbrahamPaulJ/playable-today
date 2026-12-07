@@ -92,9 +92,18 @@ async function installStore(store, onProgress, dirName = store.name) {
   const total = store.files.reduce((n, f) => n + f.bytes, 0);
   let got = 0;
   for (const f of store.files) {
-    const bytes = await fetchBytes(new URL(`data/store/${f.served}`, PUBLIC), (n) => { got += n; onProgress(got, total); });
     const handle = await (await dir.getFileHandle(f.opfs, { create: true })).createSyncAccessHandle();
-    try { handle.truncate(0); handle.write(bytes, { at: 0 }); handle.flush(); } finally { handle.close(); }
+    try {
+      handle.truncate(0);
+      let at = 0;
+      for (const part of f.parts || [f.served]) {  // big files are served in parts (static hosts cap file size)
+        const bytes = await fetchBytes(new URL(`data/store/${part}`, PUBLIC), (n) => { got += n; onProgress(got, total); });
+        handle.write(bytes, { at });
+        at += bytes.byteLength;
+      }
+      if (at !== f.bytes) throw new Error(`${f.opfs}: got ${at} bytes, expected ${f.bytes}`);
+      handle.flush();
+    } finally { handle.close(); }
   }
   await dir.getFileHandle('.complete', { create: true });
   return true;

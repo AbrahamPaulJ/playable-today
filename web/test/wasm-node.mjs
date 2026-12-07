@@ -2,7 +2,7 @@
 // Browsers keep `opfs://` stores in the origin-private file system; Node has none, so this copies the package to
 // test/.relate-wasm-node/ with its OPFS functions swapped for test/opfs-node-shim.js (same functions, backed by
 // files), and lays the store's files out under a temporary directory exactly as the page writes them into OPFS.
-import { cpSync, mkdirSync, readFileSync, rmSync, mkdtempSync, copyFileSync, readdirSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, rmSync, mkdtempSync, copyFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
@@ -22,7 +22,9 @@ export async function openPackedStore() {
   process.env.OPFS_DIR = mkdtempSync(path.join(tmpdir(), 'playable-opfs-'));
   const dir = path.join(process.env.OPFS_DIR, 'relate', meta.store.name);
   mkdirSync(dir, { recursive: true });
-  for (const f of meta.store.files) copyFileSync(path.join(here, '..', 'public', 'data', 'store', f.served), path.join(dir, f.opfs));
+  for (const f of meta.store.files) {  // big files are served in parts: join them
+    writeFileSync(path.join(dir, f.opfs), Buffer.concat((f.parts || [f.served]).map((p) => readFileSync(path.join(here, '..', 'public', 'data', 'store', p)))));
+  }
   const { initSync, RelateDb } = await import(pathToFileURL(path.join(copy, 'relate.js')).href);
   initSync({ module: readFileSync(path.join(copy, 'relate_bg.wasm')) });
   const t = performance.now();

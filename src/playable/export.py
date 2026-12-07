@@ -9,9 +9,11 @@ codec the WASM build reads), pack it with tools/opfs_pack.py, and the page copie
 minutes for this graph; opening the packed store takes seconds.
 
 The browser store leaves out releases no route can use: a release with no store listing (live, delisted or searched
-for), no subscription offer, no backward compatibility and no current console to run on (a GameCube disc of a game
-that lives on elsewhere, say). Every route branch in queries/routes.cypher needs at least one of those, so the
-answers are the same (CI checks it), and the store opens about 4x faster. Every game is kept, so a search still
+for), no subscription offer, no backward compatibility, and no console whose own store we check (a GameCube disc of a game
+that lives on elsewhere, or a PC release that neither Steam nor GOG lists). Every buy and subscription branch in
+queries/routes.cypher needs at least one of those, so those answers are the same (CI checks it), and the store opens
+several times faster. The one difference: "your copy (on its own console)" is only shown on the page for a retired
+console's release that a store listed; the CLI and MCP also show it for an unlisted cartridge or disc. Every game is kept, so a search still
 finds a game with no route. The CLI store (data/playable.rl) keeps everything.
 
 meta.json carries what the page shows before its first query: counts, platforms, services and their tiers.
@@ -29,6 +31,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+PART_BYTES = 16 * 1024 * 1024
 sys.path.insert(0, str(ROOT / "tools"))
 
 
@@ -59,7 +62,7 @@ def meta(conn) -> dict:
 UNUSABLE = """MATCH (r:Release)
 WHERE NOT EXISTS { (r)<-[:SELLS|OFFERS|NOT_LISTED]-() }
   AND NOT EXISTS { (r)-[:RUNS_ON {mode: 'bc'}]->() }
-  AND NOT EXISTS { (r)-[:RUNS_ON]->(p:Platform) WHERE p.current }
+  AND NOT EXISTS { (r)-[:RUNS_ON]->(:Platform)<-[:SHOP_FOR]-(:Store) }
 DETACH DELETE r
 RETURN count(*) AS n"""
 
@@ -90,8 +93,21 @@ def export(out: Path, sources: Path | None = None) -> dict:
     for x in sorted((out / "store").iterdir()):
         h.update(x.name.encode())
         h.update(x.read_bytes())
-    m["store"] = {"name": f"playable-{h.hexdigest()[:10]}", "files": [{"served": x["served"], "opfs": x["opfs"],
-                  "bytes": x["bytes"]} for x in listing], "bytes": sum(x["bytes"] for x in listing), "build": counts}
+    files = []
+    for x in listing:
+        f = {"served": x["served"], "opfs": x["opfs"], "bytes": x["bytes"]}
+        if x["bytes"] > PART_BYTES:  # static hosts cap file size (Cloudflare: 25 MiB), so serve it in parts
+            whole = out / "store" / x["served"]
+            data = whole.read_bytes()
+            f["parts"] = []
+            for i in range(0, len(data), PART_BYTES):
+                name = f"{x['served']}.part{i // PART_BYTES}"
+                (out / "store" / name).write_bytes(data[i:i + PART_BYTES])
+                f["parts"].append(name)
+            whole.unlink()
+        files.append(f)
+    m["store"] = {"name": f"playable-{h.hexdigest()[:10]}", "files": files,
+                  "bytes": sum(x["bytes"] for x in listing), "build": counts}
     (out / "meta.json").write_text(json.dumps(m, indent=1, ensure_ascii=False), encoding="utf-8")
     return m
 
