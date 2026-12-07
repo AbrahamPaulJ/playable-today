@@ -205,8 +205,10 @@ def candidates(pmap: dict[str, str], stats: Counter) -> tuple[list[str], set[str
     return list(found), linked
 
 
-def resolve_articles(comps: list[str], ents: dict, stats: Counter) -> dict[str, tuple[str, str | None]]:
-    """compilation -> (enwiki page, volume or None).
+def resolve_articles(comps: list[str], ents: dict, stats: Counter,
+                     landing: dict[str, str] | None = None) -> dict[str, tuple[str, str | None]]:
+    """compilation -> (enwiki page, volume or None). `landing`, if given, is filled with compilation -> the page its
+    sitelink or label lands on after redirects, for every compilation (also those whose article is not read).
 
     The page is the item's enwiki sitelink, else a page titled exactly like its label. Many sitelinks point at
     redirects to broader pages (a series article, a list of games); those, and labels that redirect, are used only in
@@ -239,6 +241,8 @@ def resolve_articles(comps: list[str], ents: dict, stats: Counter) -> dict[str, 
             stats["article: none"] += 1
             continue
         title, redirected, item = found[t]
+        if landing is not None:
+            landing[c] = title
         vol = volume_of(label(ents[c]))
         if redirected:
             if vol:
@@ -254,6 +258,35 @@ def resolve_articles(comps: list[str], ents: dict, stats: Counter) -> dict[str, 
         else:
             out[c] = (title, None)
             stats["article: exact label (no sitelink)"] += 1
+    return out
+
+
+_VOL_TAIL = re.compile(r"[\s:]*(?:vol(?:ume)?\.?\s*)?(?:\d+|ii|iii|iv|two|three)$", re.I)
+
+
+def series_name(t: str) -> str:
+    """A compilation's title without its volume number: "Mega Man X: Legacy Collection 2" -> "mega man x legacy
+    collection"."""
+    t = re.sub(r"[^a-z0-9 ]+", " ", (t or "").lower())
+    return " ".join(_VOL_TAIL.sub("", " ".join(t.split())).split())
+
+
+def siblings_of(comps: list[str], ents: dict, landing: dict[str, str]) -> dict[str, set[str]]:
+    """Other compilations that share a compilation's enwiki article (one article about Collection 1 and 2) or its
+    title up to a volume number. An article about several volumes lists every volume's games, so a game that
+    Wikidata places in a sibling is not taken from that article for this one."""
+    by_page: dict[str, set[str]] = {}
+    by_name: dict[str, set[str]] = {}
+    for c in comps:
+        if c in landing:
+            by_page.setdefault(landing[c], set()).add(c)
+        n = series_name(label(ents[c]))
+        if n:
+            by_name.setdefault(n, set()).add(c)
+    out = {}
+    for c in comps:
+        sib = (by_page.get(landing.get(c), set()) if c in landing else set()) | by_name.get(series_name(label(ents[c])), set())
+        out[c] = sib - {c}
     return out
 
 
@@ -286,7 +319,9 @@ def harvest() -> dict:
         wd_parts[c] = list(dict.fromkeys(claim_ids(ents[c], "P527") + inverse.get(c, [])))
     entities(sorted({p for ps in wd_parts.values() for p in ps}))
 
-    articles = resolve_articles(comps, ents, stats)
+    landing: dict[str, str] = {}
+    articles = resolve_articles(comps, ents, stats, landing)
+    siblings = siblings_of(comps, ents, landing)
     wp_parse: dict[str, tuple[str, int, list[list[str]], list[list[str]]]] = {}
     for i, c in enumerate(comps):
         if c not in articles:
@@ -326,6 +361,7 @@ def harvest() -> dict:
         return True
 
     skip_wd, skip_wp = Counter(), Counter()
+    sibling_drops: list[tuple[str, str, list[str]]] = []
     for c in comps:
         e = ents[c]
         title = label(e) or (enwiki_title(e) or "")
@@ -360,9 +396,27 @@ def harvest() -> dict:
                         skip_wp["prose sentence with fewer than 2 games"] += 1
                 method = "prose" if wp_ok else "none found"
             src = oldid_url(t, rev)
+            # Siblings whose Wikidata parts do not overlap this volume's: the volumes split the games between them.
+            split = [s2 for s2 in siblings[c] if wd_parts[s2] and not set(wd_parts[s2]) & set(wd_ok)]
+            sib_parts = {q for s2 in split for q in wd_parts[s2]}
+            plain_c = " ".join(re.sub(r"[^a-z0-9 ]+", " ", label(ents[c]).lower()).split())
+            head = bool(wd_ok) and plain_c == series_name(label(ents[c])) and any(
+                series_name(label(ents[s2])) == plain_c and label(ents[s2]).lower() != label(ents[c]).lower()
+                for s2 in siblings[c])
             for p in wp_ok:
-                if p not in wd_ok:
-                    release_of.append({"release": c, "work": p, "via": "includes", "source": src})
+                if p in wd_ok:
+                    continue
+                if p in sib_parts or head:
+                    # The article is shared with other volumes and lists their games too: the Mega Man X Legacy
+                    # Collection article covers Collection 2, and X5 is on it. An article game that Wikidata places in
+                    # a sibling volume (whose games do not overlap this one's) is left out; and an unnumbered
+                    # compilation whose article is the series' ("Namco Museum" next to "Namco Museum Vol. 2") keeps
+                    # only its own Wikidata parts.
+                    why = "Wikidata puts it in a sibling volume" if p in sib_parts else                         "series article, not in this compilation's Wikidata parts"
+                    stats[f"article part skipped: shared article, {why}"] += 1
+                    sibling_drops.append((c, p, sorted(s2 for s2 in split if p in wd_parts[s2])))
+                    continue
+                release_of.append({"release": c, "work": p, "via": "includes", "source": src})
         stats[f"parse method: {method or 'no enwiki article'}"] += 1
         gaps.append({"compilation": c, "title": title, "n_parts_in_wikidata": len(wd_ok),
                      "n_parts_from_wikipedia": len(wp_ok) if c in wp_parse else ""})
@@ -375,7 +429,9 @@ def harvest() -> dict:
     counts = {"releases.csv": len(releases), "release_of.csv": len(release_of), "runs_on.csv": len(runs_on),
               "wikidata_gaps.csv": len(gaps)}
     checks = must_pass(release_of, gaps)
-    write_report(stats, counts, skip_wd, skip_wp, gaps, release_of, checks)
+    write_report(stats, counts, skip_wd, skip_wp, gaps, release_of, checks,
+                 [(label(ents[c]), c, label(_ENT[p]) if p in _ENT else p, p, [label(ents[x]) for x in sib])
+                  for c, p, sib in sibling_drops])
     return {"counts": counts, "checks": checks}
 
 
@@ -413,11 +469,14 @@ def must_pass(release_of, gaps) -> list[tuple[str, bool, str]]:
     mm2 = _qid("Mega Man 2")
     out.append(("Mega Man 2 -> Legacy Collection includes edge", (mm, mm2) in inc,
                 f"source {inc.get((mm, mm2), 'none')}"))
+    mmx, x5, x4 = _qid("Mega Man X Legacy Collection"), _qid("Mega Man X5"), _qid("Mega Man X4")
+    out.append(("Mega Man X Legacy Collection has X4 and not X5 (X5 is in Collection 2)",
+                (mmx, x4) in inc and (mmx, x5) not in inc, f"X4 {inc.get((mmx, x4), 'none')}; X5 {inc.get((mmx, x5), 'none')}"))
     out.append(("at least 100 compilations", len(gaps) >= 100, f"{len(gaps)}"))
     return out
 
 
-def write_report(stats, counts, skip_wd, skip_wp, gaps, release_of, checks):
+def write_report(stats, counts, skip_wd, skip_wp, gaps, release_of, checks, drops=()):
     with_parts = sum(1 for g in gaps if g["n_parts_in_wikidata"] or g["n_parts_from_wikipedia"])
     no_wd = sum(1 for g in gaps if g["n_parts_in_wikidata"] == 0 and g["n_parts_from_wikipedia"])
     wd_edges = sum(1 for r in release_of if not r["source"].startswith("http"))
@@ -437,6 +496,14 @@ def write_report(stats, counts, skip_wd, skip_wp, gaps, release_of, checks):
               (", ".join(f"{k} {v}" for k, v in skip_wp.items()) or "none"), "",
               "## Must-pass checks", ""]
     lines += [f"- [{'PASS' if ok else 'FAIL'}] {name}: {detail}" for name, ok, detail in checks]
+    lines += ["", "## Article parts left out: the article is shared with other volumes", "",
+              "An enwiki article shared with other compilation items (their sitelinks redirect to it, or their title is "
+              "this one plus a volume number) lists every volume's games. An article game that Wikidata places in a "
+              "sibling volume, whose Wikidata games do not overlap this one's, is left out; an unnumbered compilation "
+              "whose article is the series' keeps only its own Wikidata parts.",
+              "", "| compilation | game left out | Wikidata puts it in |", "|---|---|---|"]
+    lines += [f"| {ct} ({c}) | {pt} ({p}) | {'; '.join(sib) or '(series article; not a Wikidata part of this one)'} |"
+              for ct, c, pt, p, sib in drops]
     lines += ["", "## Method", "",
               "- Structured parse: `{{Timeline of release years}}` entries, wikitable rows and bullet lines outside "
               "reception/development/sales/reference sections; per row the first link that resolves to a single "
