@@ -71,3 +71,35 @@ def test_a_broken_feed_is_refused_and_nothing_changes(tmp_path):
     out = apply(store, DAY, xbox=xbox)
     assert "refused" in out
     assert store.read_bytes() == before
+
+
+def append(path, row):
+    with path.open(encoding="utf-8", newline="") as f:
+        fields = next(csv.reader(f))
+    with path.open("a", encoding="utf-8", newline="") as f:
+        csv.DictWriter(f, fieldnames=fields).writerow(row)
+
+
+def test_a_release_the_store_has_never_seen_passes_the_graph_type(tmp_path):
+    """A join for a new release writes Work, Release, RELEASE_OF and RUNS_ON too: all of it under the graph type."""
+    store, xbox = copy(tmp_path)
+    rel, work = "Qnew@xboxseries", "Qnew"
+    append(xbox / "releases.csv", {"release": rel, "title": "New Game", "kind": "original", "year": "2026", "source": "test"})
+    append(xbox / "release_of.csv", {"release": rel, "work": work, "via": "direct", "source": "test"})
+    append(xbox / "runs_on.csv", {"release": rel, "platform": "xboxseries", "mode": "native", "from": "", "until": "",
+                                  "source": "test"})
+    append(xbox / "works.csv", {"work": work, "title": "New Game", "year": "2026", "orig_platforms": "xboxseries",
+                                "mobygames_id": "", "source": "test"})
+    rows = offers(xbox) + [{"service": "gamepass-ultimate", "release": rel, "from": DAY.isoformat(), "until": "",
+                            "source": "test"}]
+    write(xbox, rows)
+    out = apply(store, DAY, xbox=xbox)
+    assert out["joined"] == 1 and out["new_releases"] == 1
+    c = relate.connect(str(store), read_only=True)
+    try:
+        r = routes(c, work, ["xboxseries", "gamepass-ultimate"], DAY)
+        assert "subscription" in [x["how"] for x in r]
+        w = c.execute("MATCH (w:Work {key: $k}) RETURN w.title AS t", {"k": work}).fetchall()
+        assert w == [{"t": "New Game"}]
+    finally:
+        c.close()

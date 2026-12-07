@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SOURCES = ROOT / "data" / "sources"
 CURATED = ROOT / "data" / "curated"
 DEFAULT_OUT = ROOT / "data" / "playable.rl"
+SCHEMA = ROOT / "queries" / "schema.cypher"
 BATCH = 2000
 
 
@@ -152,6 +153,8 @@ def build(out: Path, sources: Path = SOURCES) -> dict:
     if not out.suffix:  # a path without an extension is a directory store (what tools/opfs_pack.py packs)
         out.mkdir(parents=True)
     conn = relate.connect(str(out))
+    # The graph type first (queries/schema.cypher): from here on the engine refuses any write that breaks it.
+    conn.execute(SCHEMA.read_text(encoding="utf-8")).fetchall()
     for stmt in (
         "CREATE INDEX work_key IF NOT EXISTS FOR (n:Work) ON (n.key)",
         "CREATE INDEX release_key IF NOT EXISTS FOR (n:Release) ON (n.key)",

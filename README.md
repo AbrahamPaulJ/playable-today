@@ -41,6 +41,12 @@ The relationships that matter:
 (Store)-[:NOT_LISTED {checked}]->(Release)                                   we searched the store; it is not there
 ```
 
+This schema is enforced by the engine: the build sets it as a Relate graph type
+([`queries/schema.cypher`](queries/schema.cypher), `ALTER CURRENT GRAPH TYPE SET { (:Work => {key :: STRING IS KEY, …}), … }`)
+before loading anything, so a write with a missing key, a wrongly typed date or the wrong labels at an edge's ends is
+refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
+[`graph-type.cypher`](queries/saved/graph-type.cypher)).
+
 ## How it uses Relate
 
 - **Mode: single file** (`data/playable.rl`, about 2 MB, compacted with `relate clone`).

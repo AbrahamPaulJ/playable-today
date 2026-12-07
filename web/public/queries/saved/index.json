@@ -38,6 +38,12 @@
   "params": {}
  },
  {
+  "file": "graph-type.cypher",
+  "title": "The schema the engine enforces (graph type)",
+  "description": "The store's graph type, as Relate reports it: every label with its typed properties (IS KEY = present and unique) and every relationship type with the labels at its ends. The build sets it before loading anything (queries/schema.cypher), so a write that breaks it is refused by the engine, not by our code.",
+  "params": {}
+ },
+ {
   "file": "left-a-subscription.cypher",
   "title": "Left a subscription since a date",
   "description": "Games that left a subscription tier since $since (Game Pass, PlayStation Plus, Nintendo Switch Online): the OFFERS edge is kept and closed (`until`), never deleted, so the graph remembers what used to be included. Antstream dates come from archived catalogue lists: the first list a game is missing from.",
