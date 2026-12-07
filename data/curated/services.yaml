@@ -26,3 +26,8 @@ stores:
   eshop-switch2: {name: "Nintendo eShop (Switch 2)", platforms: [switch2], sells_for: [switch2]}
   ps-store:     {name: "PlayStation Store", platforms: [ps4, ps5], sells_for: [ps4, ps5]}
   ms-store:     {name: "Microsoft Store (Xbox)", platforms: [xboxone, xboxseries], sells_for: [xboxone, xboxseries]}
+  # Closed stores: every listing ends by the closure date (`closed`, the first day nothing could be bought). No
+  # sells_for, so a release with no listing row is never assumed to have been sold there. Rows: data/sources/legacy/.
+  wii-shop:     {name: "Wii Shop Channel", platforms: [wii, wiiu], closed: 2019-01-30, source: "https://en.wikipedia.org/w/index.php?title=Virtual_Console&oldid=1389998458", note: "Also reached from the Wii U's Wii Mode. Wii Points could no longer be added from March 26, 2018; the shop closed on January 30, 2019 (re-downloads stay open)."}
+  eshop-wiiu:   {name: "Nintendo eShop (Wii U)", platforms: [wiiu], closed: 2023-03-27, source: "https://www.theverge.com/2022/7/19/23269792/nintendo-wii-u-3ds-eshop-closing-date-2023", note: "Purchases ended March 27, 2023 (re-downloads stay open)."}
+  eshop-3ds:    {name: "Nintendo eShop (3DS)", platforms: [3ds], closed: 2023-03-27, source: "https://www.theverge.com/2022/7/19/23269792/nintendo-wii-u-3ds-eshop-closing-date-2023", note: "Purchases ended March 27, 2023 (re-downloads stay open). Also sold DSiWare."}
