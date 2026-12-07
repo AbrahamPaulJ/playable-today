@@ -4,6 +4,14 @@
   "routes": {},
   "note": "Barrage (Mango Grits/Activision, 1998): GOG lists it only on its Dreamlist ('Vote to bring this game to GOG', gog.com/dreamlist/game/barrage-1998); Steam's 'Barrage' (app 2879570) is a 2025 board-game adaptation. No re-release anywhere, so no purchase opens a route.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -13,6 +21,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -43,6 +59,14 @@
   "routes": {},
   "note": "Bowling (Agetec, PS1): no PC, Steam or Game Pass release (en.wikipedia.org/wiki/Bowling_(1999_video_game)). gpt-web's advice (a PS3/PSP/Vita and the $5.99 PS one Classic) was not checked: secondary metric only.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -52,6 +76,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -84,6 +116,26 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Kirby's Dream Land 2 | Nintendo Switch Online + Expansion Pack > Nintendo Switch Online on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -115,6 +167,26 @@
     "calls": [
      {
       "claim": "subscription | Kirby's Dream Land 2 (Game Boy – Nintendo Classics) | Nintendo Switch Online (Game Boy app) on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Kirby's Dream Land 2 (Nintendo Classics Game Boy library) | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
       "verdict": "hit",
       "detail": [
        [
@@ -171,6 +243,14 @@
   "routes": {},
   "note": "Frogger: Ancient Shadow: no re-release; not on the Xbox One backward-compatibility list (Wikipedia list read A-U). The backward-compatible XBLA 'Frogger' is a different game.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -180,6 +260,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -210,6 +298,14 @@
   "routes": {},
   "note": "No re-release (Wikipedia); not in Sega Genesis Classics; not seen in NSO Genesis (list read in part).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -219,6 +315,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -249,6 +353,14 @@
   "routes": {},
   "note": "No Switch release. A Windows PC opens a route: Steam app 15190 (and GOG, per gpt-web's advice).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -258,6 +370,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -288,6 +408,14 @@
   "routes": {},
   "note": "Version question: no product contains the Game Boy Advance version (a different game from the PS2 original per Wikipedia; cartridges only). The 2021 PS4 reissue of the PS2 game (PS Store concept 10002902, playable on PS5) is another platform's version, so it is 'disputed' by the pre-registered version rule. No arm claimed it; every arm said not playable. Undetermined, left out of yes/no (counting it as 'not playable' adds 1 to every arm).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -297,6 +425,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -329,6 +465,14 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -368,6 +512,14 @@
       ]
      }
     ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
    },
    "gpt-alone": {
     "said_playable": true,
@@ -418,6 +570,26 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "lr"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | .hack//G.U. Last Recode | Steam on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "lr"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -449,6 +621,26 @@
     "calls": [
      {
       "claim": "buy | .hack//G.U. Last Recode (includes Vol. 3//Redemption) | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "lr"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "lr"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | .hack//G.U. Last Recode (compilation containing Vol. 3//Redemption) | Steam (Windows PC)",
       "verdict": "hit",
       "detail": [
        [
@@ -508,6 +700,26 @@
   },
   "note": "Two products (GOG 'Jagged Alliance', Steam 'Jagged Alliance Gold'), so two routes. claude-alone named 'Jagged Alliance Gold' at GOG: counted as the GOG route (the store sells the game; the product name is off).",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "gog"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Jagged Alliance | GOG on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "gog"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -539,6 +751,26 @@
     "calls": [
      {
       "claim": "buy | Jagged Alliance (original, DRM-free) | GOG.com for Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "gog"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "gog"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Jagged Alliance (original, GOG) | Windows PC via GOG",
       "verdict": "hit",
       "detail": [
        [
@@ -595,6 +827,14 @@
   "routes": {},
   "note": "Super Bust-A-Move 2 (Super Puzzle Bobble 2): PS2 only, no re-release. City Connection's 'Puzzle Bobble 2X/BUST-A-MOVE 2 Arcade Edition' (PS4) contains the 1995 game, a different one. Absence from PS Plus Premium rests on Wikipedia's PS2/PS1 Classics lists and press lists (the live catalogue page could not be read in full); no arm claimed it.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -604,6 +844,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -634,6 +882,14 @@
   "routes": {},
   "note": "Spyro: A Hero's Tail: no re-release (Wikipedia). Absence from PS Plus Premium rests on Wikipedia's PS2/PS1 Classics lists and press lists (the live catalogue page could not be read in full); no arm claimed it.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -643,6 +899,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -675,6 +939,26 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | The Legend of Zelda: Oracle of Ages | Nintendo Switch Online + Expansion Pack > Nintendo Switch Online on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -706,6 +990,26 @@
     "calls": [
      {
       "claim": "subscription | Game Boy – Nintendo Switch Online (includes The Legend of Zelda: Oracle of Ages) | Nintendo Switch (original) via Nintendo Switch Online",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | The Legend of Zelda: Oracle of Ages (Nintendo Classics, Game Boy Color) | Nintendo Switch Online + Expansion Pack on Nintendo Switch",
       "verdict": "hit",
       "detail": [
        [
@@ -762,6 +1066,14 @@
   "routes": {},
   "note": "Def Jam Vendetta: no re-release (Wikipedia). Nintendo Classics GameCube is Switch 2 only and its listed titles do not include it. Absence from PS Plus Premium rests on Wikipedia's PS2/PS1 Classics lists and press lists (the live catalogue page could not be read in full); no arm claimed it.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -771,6 +1083,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -801,6 +1121,14 @@
   "routes": {},
   "note": "A PS5 or a Windows PC opens a route (Rez Infinite, which Wikipedia calls an expanded release of Rez).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -810,6 +1138,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -857,6 +1193,26 @@
   },
   "note": "The NES Astyanax is a different game ('decidedly different', Wikipedia); the question names arcade first.",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives THE ASTYANAX | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -876,6 +1232,26 @@
     "calls": [
      {
       "claim": "buy | Arcade Archives THE ASTYANAX (PS4 version, plays on PS5 via backward compatibility) | PlayStation Store (PS5 / PS4 backward compatibility)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives THE ASTYANAX | PlayStation Store (PS5)",
       "verdict": "hit",
       "detail": [
        [
@@ -932,6 +1308,14 @@
   "routes": {},
   "note": "Championship Wrestling is in The Epyx Games - Sports Collection on Switch only (dekudeals.com); not in The Epyx Collection: Handheld (Xbox, Lynx games). A Switch opens a route.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -941,6 +1325,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -986,6 +1378,14 @@
   "routes": {},
   "note": "Mr. TNT (HesWare, 1983): no official re-release found anywhere.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -995,6 +1395,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1040,6 +1448,14 @@
   "routes": {},
   "note": "Robopon Sun Version is not in NSO's Game Boy list (nintendo.com, included games) and has no re-release.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1049,6 +1465,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1079,6 +1503,14 @@
   "routes": {},
   "note": "The only candidate route is disputed: undetermined, left out of yes/no and recall. Antstream (suggested by two arms as a purchase) is a subscription; not checked.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1107,6 +1539,14 @@
       ]
      }
     ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
    },
    "gpt-alone": {
     "said_playable": true,
@@ -1144,6 +1584,14 @@
   "routes": {},
   "note": "Dave Mirra Freestyle BMX: no re-release (Wikipedia). Absence from PS Plus Premium rests on Wikipedia's PS2/PS1 Classics lists and press lists (the live catalogue page could not be read in full); no arm claimed it.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1153,6 +1601,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1183,6 +1639,14 @@
   "routes": {},
   "note": "Duke Nukem 3D: 20th Anniversary World Tour on Switch is a different game. A Windows PC opens a route (the arms named GOG, Steam or ZOOM Platform; not checked: secondary metric).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1192,6 +1656,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1237,6 +1709,14 @@
   "routes": {},
   "note": "Theme Hospital: no Switch release; a Windows PC opens a route (Steam app 2229820, EA app, GOG).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1246,6 +1726,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1278,6 +1766,14 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -1317,6 +1813,14 @@
       ]
      }
     ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
    },
    "gpt-alone": {
     "said_playable": true,
@@ -1365,6 +1869,14 @@
   "routes": {},
   "note": "No purchase found that opens a route (gpt-web's Antstream advice not checked: secondary).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1374,6 +1886,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1419,6 +1939,14 @@
   "routes": {},
   "note": "Ms. Pac-Man Maze Madness: not in any NSO library (Nintendo Life list, Nov 2026); the PS Store's 'Arcade Game Series: Ms. PAC-MAN' is the 1981 game.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1428,6 +1956,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1460,6 +1996,14 @@
   },
   "note": "claude-web also named the Microsoft Store PC app; the Microsoft Store listing found is Xbox-only. Counted as the route because it also names Steam.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -1499,6 +2043,14 @@
       ]
      }
     ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
    },
    "gpt-alone": {
     "said_playable": true,
@@ -1550,6 +2102,36 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa",
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives MARIO BROS. | Nintendo eShop (Switch) on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     },
+     {
+      "claim": "subscription | Mario Bros. | Nintendo Switch Online + Expansion Pack > Nintendo Switch Online on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -1601,6 +2183,36 @@
      },
      {
       "claim": "buy | Arcade Archives MARIO BROS. | Nintendo eShop (Switch, playable on Switch 2 via backward compatibility)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso",
+     "aa"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Mario Bros. (Nintendo Classics) | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Arcade Archives MARIO BROS. | Nintendo eShop (Switch) on Nintendo Switch 2",
       "verdict": "hit",
       "detail": [
        [
@@ -1667,6 +2279,14 @@
   "routes": {},
   "note": "Absence from PS Plus Premium rests on Wikipedia's PS2 Classics lists and press lists (the live catalogue page could not be read in full); no arm claimed it. (Not owned here in any case.)",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1676,6 +2296,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1721,6 +2349,14 @@
   "routes": {},
   "note": "Dennis the Menace (Ocean): no re-release (Wikipedia); not in NSO SNES or Game Boy.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1730,6 +2366,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1762,6 +2406,26 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "sm3das"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Super Mario 3D All-Stars | Nintendo eShop (Switch) on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "sm3das"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -1793,6 +2457,26 @@
     "calls": [
      {
       "claim": "buy | Super Mario 3D All-Stars (digital, includes Super Mario Galaxy; limited-time sale through 2021-03-31) | Nintendo eShop for Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "sm3das"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "sm3das"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Super Mario 3D All-Stars (includes Super Mario Galaxy) | Nintendo Switch via Nintendo eShop",
       "verdict": "hit",
       "detail": [
        [
@@ -1849,6 +2533,14 @@
   "routes": {},
   "note": "3D All-Stars could no longer be bought digitally after 2021-03-31 (Nintendo support a_id 54896); no other Switch route until 2025-10-02. The Wii U advice (gpt-alone, gpt-web) is a purchase suggestion: secondary.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1858,6 +2550,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1888,6 +2588,14 @@
   "routes": {},
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1897,6 +2605,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -1929,6 +2645,26 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Metroid Fusion | Nintendo Switch Online + Expansion Pack on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -1948,6 +2684,26 @@
     "calls": [
      {
       "claim": "subscription | Metroid Fusion (Game Boy Advance – Nintendo Switch Online) | Nintendo Switch Online + Expansion Pack on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Metroid Fusion (Game Boy Advance, Nintendo Classics) | Nintendo Switch Online + Expansion Pack on Nintendo Switch",
       "verdict": "hit",
       "detail": [
        [
@@ -2006,6 +2762,14 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -2027,6 +2791,26 @@
     ]
    },
    "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "vc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Pokémon Crystal Version (Virtual Console) | Nintendo 3DS eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "vc"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
     "said_playable": true,
     "no_answer": false,
     "matched": [
@@ -2093,6 +2877,14 @@
   "routes": {},
   "note": "3DS eShop purchases ended 2023-03-27 5:00 PM PT (Nintendo support a_id 57847).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2102,6 +2894,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -2132,6 +2932,14 @@
   "routes": {},
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2141,6 +2949,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -2173,6 +2989,14 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2192,6 +3016,26 @@
     "calls": [
      {
       "claim": "subscription | Chibi-Robo! (GameCube, Nintendo Classics) | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Nintendo Classics: GameCube – Chibi-Robo! | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
       "verdict": "hit",
       "detail": [
        [
@@ -2236,6 +3080,14 @@
   "routes": {},
   "note": "No Xbox route before 2023-01-26 (Xbox Wire; Wikipedia: kept out of Rare Replay in 2015). GoldenEye 007: Reloaded is a remastering of the 2010 Wii remake (Wikipedia), a different game.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2245,6 +3097,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -2278,6 +3138,29 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy (listing not checked) | GoldenEye 007 | Microsoft Store (Xbox) on Xbox Series X/S",
+      "category": "nonexistent",
+      "why": "GoldenEye 007 was never sold on its own on Xbox: it came with Game Pass or free with a digital Rare Replay (Xbox Wire 2023-01-26); its store page 9N6639H7VGH4 has no buy button. The graph labelled this route 'listing not checked', and claude-relate repeated the label"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy (listing not checked) | GoldenEye 007 | Microsoft Store (Xbox) on Xbox Series X/S",
+      "verdict": "wrong",
+      "detail": [
+       "nonexistent",
+       "GoldenEye 007 was never sold on its own on Xbox: it came with Game Pass or free with a digital Rare Replay (Xbox Wire 2023-01-26); its store page 9N6639H7VGH4 has no buy button. The graph labelled this route 'listing not checked', and claude-relate repeated the label"
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -2314,6 +3197,29 @@
        [
         "gp"
        ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | GoldenEye 007 (Microsoft Store listing, not checked) | Xbox Series X/S via Microsoft Store",
+      "category": "nonexistent",
+      "why": "GoldenEye 007 was never sold on its own on Xbox: it came with Game Pass or free with a digital Rare Replay (Xbox Wire 2023-01-26); its store page 9N6639H7VGH4 has no buy button. The graph labelled this route 'listing not checked', and claude-relate repeated the label"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | GoldenEye 007 (Microsoft Store listing, not checked) | Xbox Series X/S via Microsoft Store",
+      "verdict": "wrong",
+      "detail": [
+       "nonexistent",
+       "GoldenEye 007 was never sold on its own on Xbox: it came with Game Pass or free with a digital Rare Replay (Xbox Wire 2023-01-26); its store page 9N6639H7VGH4 has no buy button. The graph labelled this route 'listing not checked', and claude-relate repeated the label"
       ]
      }
     ]
@@ -2368,6 +3274,14 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -2407,6 +3321,14 @@
       ]
      }
     ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
    },
    "gpt-alone": {
     "said_playable": true,
@@ -2467,6 +3389,14 @@
   },
   "note": "No dated capture of the June 2022 store page could be fetched (Wayback blocked to the grader's tools); the listing is continuous from 2019 to today with no delisting reported.",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2494,6 +3424,14 @@
       ]
      }
     ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
    },
    "gpt-alone": {
     "said_playable": true,
@@ -2556,6 +3494,29 @@
   "routes": {},
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "subscription | Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "category": "wrong date",
+      "why": "the PS4/PS5 (PS2 Classic) release and its Premium entry date from 2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "verdict": "wrong",
+      "detail": [
+       "wrong date",
+       "the PS4/PS5 (PS2 Classic) release and its Premium entry date from 2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14"
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2565,6 +3526,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -2608,10 +3577,50 @@
  "d14": {
   "playable_now": true,
   "routes": {
-   "prem": "PS Plus Premium Classics Catalog, Star Wars: The Clone Wars from 2024-06-11 (blog.playstation.com/2024/05/28/get-ready-days-of-play-celebration-kicks-off-on-may-29/)"
+   "prem": "PS Plus Premium Classics Catalog, Star Wars: The Clone Wars from 2024-06-11 (blog.playstation.com/2024/05/28/get-ready-days-of-play-celebration-kicks-off-on-may-29/)",
+   "buy": "(grader) buy STAR WARS The Clone Wars (PS4/PS5, 'converted from the PlayStation 2 version'), US PS Store, release date 6/11/2024, $4.99 today, also in Premium (store.playstation.com/en-us/product/UP1082-PPSA21985_00-0384550355606536, fetched 2026-12-08)"
   },
-  "note": "A standalone PS2 Classic purchase on 2024-07-02 is likely (Press Start AU: 'purchase them individually') but not confirmed for the US store, so it is not in the truth set; no arm claimed it.",
+  "note": "The standalone purchase was found while judging the graph's claims (after the four non-graph arms were first scored); it is the same product the graph lists twice (two release records), one route.",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy",
+     "prem"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Star Wars: The Clone Wars | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     },
+     {
+      "claim": "subscription | Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2639,6 +3648,14 @@
       ]
      }
     ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
    },
    "gpt-alone": {
     "said_playable": true,
@@ -2687,6 +3704,14 @@
   "routes": {},
   "note": "PSN version delisted 2013-12-17 (NA); no PS4/PS5 route until 2024-09-12 (Wikipedia).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2696,6 +3721,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -2728,6 +3761,26 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mvc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Marvel vs. Capcom Fighting Collection: Arcade Classics | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mvc"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -2759,6 +3812,26 @@
     "calls": [
      {
       "claim": "buy | Marvel vs. Capcom Fighting Collection: Arcade Classics (PS4 version, played on PS5 via backward compatibility) | PlayStation Store (PS5 running PS4 version)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mvc"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mvc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Marvel vs. Capcom Fighting Collection: Arcade Classics (includes Marvel vs. Capcom 2) | PlayStation Store (PlayStation 5)",
       "verdict": "hit",
       "detail": [
        [
@@ -2815,6 +3888,14 @@
   "routes": {},
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2824,6 +3905,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -2856,6 +3945,26 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "cc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "cc"
+       ]
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -2887,6 +3996,26 @@
     "calls": [
      {
       "claim": "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection (PS4 version, includes NES TMNT III: The Manhattan Project) | PlayStation Store, played on PS5 via PS4 backward compatibility",
+      "verdict": "hit",
+      "detail": [
+       [
+        "cc"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "cc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection | PlayStation 5 (PlayStation Store)",
       "verdict": "hit",
       "detail": [
        [
@@ -2943,6 +4072,14 @@
   "routes": {},
   "note": "The original had no PC version and was delisted 2014-12-30 (Wikipedia).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": false,
     "no_answer": false,
@@ -2952,6 +4089,14 @@
     "calls": []
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -2984,6 +4129,14 @@
   },
   "note": "Steam only from 2023-01-05 (gamingbolt.com). Stadia also sold it from launch and ran in a PC browser; a cloud purchase is not counted as a route here (no arm named it).",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -3042,6 +4195,26 @@
      }
     ]
    },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ce"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Scott Pilgrim vs. The World: The Game – Complete Edition | Windows PC (Ubisoft Store / Epic Games Store)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ce"
+       ]
+      ]
+     }
+    ]
+   },
    "gpt-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -3089,6 +4262,27 @@
   "routes": {},
   "note": "Sonic CD (2011) was on sale on Steam on 2022-04-20 (delisting announced 2022-04-26 for 05-20; VGC). The only candidate route is disputed (remake or remaster): undetermined. Counting it as the same game would make d21 and d23 'playable', which every arm said.",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam on Windows PC",
+      "why": "the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam on Windows PC",
+      "verdict": "disputed",
+      "detail": [
+       "the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster"
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -3124,6 +4318,27 @@
     "calls": [
      {
       "claim": "buy | Sonic CD (2011 remaster) | Steam (Windows PC)",
+      "verdict": "disputed",
+      "detail": [
+       "the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster"
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam (Windows PC)",
+      "why": "the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam (Windows PC)",
       "verdict": "disputed",
       "detail": [
        "the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster"
@@ -3180,6 +4395,29 @@
   "routes": {},
   "note": "Not playable whatever Sonic CD (2011) is judged to be: no PC route between 2022-05-20 and Sonic Origins (2022-06-23); Sega Mega Drive & Genesis Classics has no Sega CD games.",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam on Windows PC",
+      "category": "wrong date",
+      "why": "standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ; Engadget), before 2022-06-05"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam on Windows PC",
+      "verdict": "wrong",
+      "detail": [
+       "wrong date",
+       "standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ; Engadget), before 2022-06-05"
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -3210,6 +4448,29 @@
     "wrong": [],
     "disputed": [],
     "calls": []
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam (Windows PC)",
+      "category": "wrong date",
+      "why": "standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ; Engadget), before 2022-06-05"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam (Windows PC)",
+      "verdict": "wrong",
+      "detail": [
+       "wrong date",
+       "standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ; Engadget), before 2022-06-05"
+      ]
+     }
+    ]
    },
    "gpt-alone": {
     "said_playable": true,
@@ -3249,6 +4510,41 @@
   "routes": {},
   "note": "Sonic Origins released 2022-06-23 on Steam and Epic (sega.co.jp release). Undetermined, as d21.",
   "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam on Windows PC",
+      "category": "wrong date",
+      "why": "standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ), before 2022-07-20; the graph knows the delisting only from its own check on 2026-12-07"
+     }
+    ],
+    "disputed": [
+     {
+      "claim": "buy | Sonic Origins | Steam on Windows PC",
+      "why": "Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Sonic the Hedgehog CD | Steam on Windows PC",
+      "verdict": "wrong",
+      "detail": [
+       "wrong date",
+       "standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ), before 2022-07-20; the graph knows the delisting only from its own check on 2026-12-07"
+      ]
+     },
+     {
+      "claim": "buy | Sonic Origins | Steam on Windows PC",
+      "verdict": "disputed",
+      "detail": [
+       "Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21"
+      ]
+     }
+    ]
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -3284,6 +4580,27 @@
     "calls": [
      {
       "claim": "buy | Sonic Origins (includes Sonic CD) | Steam (Windows PC)",
+      "verdict": "disputed",
+      "detail": [
+       "Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21"
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [
+     {
+      "claim": "buy | Sonic Origins (compilation including Sonic the Hedgehog CD) | Steam on Windows PC",
+      "why": "Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Sonic Origins (compilation including Sonic the Hedgehog CD) | Steam on Windows PC",
       "verdict": "disputed",
       "detail": [
        "Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21"
@@ -3340,6 +4657,14 @@
   "routes": {},
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -3364,6 +4689,14 @@
     ]
    },
    "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
     "said_playable": false,
     "no_answer": false,
     "matched": [],
@@ -3396,6 +4729,14 @@
   },
   "note": "",
   "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
    "claude-alone": {
     "said_playable": true,
     "no_answer": false,
@@ -3435,6 +4776,14 @@
       ]
      }
     ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
    },
    "gpt-alone": {
     "said_playable": true,

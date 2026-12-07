@@ -2,10 +2,10 @@
 
 Pre-registered in [`PLAN.md`](PLAN.md) (commit 74e2904; sha256 in its message). Truth checked by hand on 2026-12-07
 against store pages, catalogues, platform-holder posts, news and Wikipedia; no LLM judged anything. Routes marked
-"(grader)" were found by the grader's own search. **Interim:** the four arms that do not touch the graph
-(claude-alone, claude-web, gpt-alone, gpt-web) are judged here. The graph and claude-relate arms run after the
-graph fixes are committed; their claims will be judged by the same rules, and any claim no rule covers will get a
-new, written rule (with its source) before scoring.
+"(grader)" were found by the grader's own search. All six arms are judged: claude-alone, claude-web, gpt-alone,
+gpt-web (run 2026-12-07) and graph, claude-relate (run 2026-12-08 on `data/playable.rl` at commit 6231ad7, sha256
+0d7a5416...). Rules added for the graph arms' claims: d10 (GoldenEye 007 never sold standalone), d14 (the standalone
+PS Store release, a grader route found while judging the graph), d22/d23 (Sonic CD after its Steam delisting).
 
 Undetermined (only candidate route disputed, left out of yes/no and recall): t07 (another platform's version), t20
 (Impossible Mission Revisited: remake or port), d21 and d23 (Sonic CD 2011: Wikipedia says remake and remaster).

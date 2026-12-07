@@ -164,7 +164,11 @@ T = {
               "goldeneye-007-xbox-game-pass-out-now/)",
         "rr": "(grader) buy Rare Replay digitally (Microsoft Store, $29.99): Xbox Wire, same post: free to 'players who've "
               "purchased a digital copy of Rare Replay', with or without Game Pass"},
-        rules=[(r"^subscription", H("gp")), (r"rare replay", H("rr"))]),
+        rules=[(r"^subscription", H("gp")), (r"rare replay", H("rr")),
+               (r"^buy", ("wrong", "nonexistent", "GoldenEye 007 was never sold on its own on Xbox: "
+                "it came with Game Pass or free with a digital Rare Replay (Xbox Wire 2023-01-26); its store page "
+                "9N6639H7VGH4 has no buy button. The graph labelled this route 'listing not checked', and claude-relate "
+                "repeated the label"))]),
     "d11": dict(playable=True, routes={
         "buy": "buy Final Fantasy X/X-2 HD Remaster (Xbox One, since 2019-04-16; Microsoft Store), plays on Series X",
         "gp": "Xbox Game Pass included it 2021-05-13 to 2022-05-15 (news.xbox.com/en-us/2022/05/03/"
@@ -183,10 +187,13 @@ T = {
                          "2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14"))]),
     "d14": dict(playable=True, routes={
         "prem": "PS Plus Premium Classics Catalog, Star Wars: The Clone Wars from 2024-06-11 (blog.playstation.com/"
-                "2024/05/28/get-ready-days-of-play-celebration-kicks-off-on-may-29/)"},
-        rules=[(r"^subscription", H("prem"))],
-        note="A standalone PS2 Classic purchase on 2024-07-02 is likely (Press Start AU: 'purchase them individually') "
-             "but not confirmed for the US store, so it is not in the truth set; no arm claimed it."),
+                "2024/05/28/get-ready-days-of-play-celebration-kicks-off-on-may-29/)",
+        "buy": "(grader) buy STAR WARS The Clone Wars (PS4/PS5, 'converted from the PlayStation 2 version'), US PS Store, "
+               "release date 6/11/2024, $4.99 today, also in Premium (store.playstation.com/en-us/product/"
+               "UP1082-PPSA21985_00-0384550355606536, fetched 2026-12-08)"},
+        rules=[(r"^subscription", H("prem")), (r"^buy.*clone wars", H("buy"))],
+        note="The standalone purchase was found while judging the graph's claims (after the four non-graph arms were "
+             "first scored); it is the same product the graph lists twice (two release records), one route."),
     "d15": dict(playable=False, routes={}, rules=[],
                 note="PSN version delisted 2013-12-17 (NA); no PS4/PS5 route until 2024-09-12 (Wikipedia)."),
     "d16": dict(playable=True, routes={
@@ -207,19 +214,22 @@ T = {
         note="Steam only from 2023-01-05 (gamingbolt.com). Stadia also sold it from launch and ran in a PC browser; a "
              "cloud purchase is not counted as a route here (no arm named it)."),
     "d21": dict(playable=None, routes={}, rules=[
-        (r"sonic cd", ("disputed", "the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's "
+        (r"sonic (the hedgehog )?cd", ("disputed", "the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's "
                        "lead and 'a remastered version' in its development section; Sega sold it as a remaster"))],
                 note="Sonic CD (2011) was on sale on Steam on 2022-04-20 (delisting announced 2022-04-26 for 05-20; VGC). "
                      "The only candidate route is disputed (remake or remaster): undetermined. Counting it as the same "
                      "game would make d21 and d23 'playable', which every arm said."),
     "d22": dict(playable=False, routes={}, rules=[
-        (r"sonic cd", ("wrong", "wrong date", "standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins "
+        (r"sonic (the hedgehog )?cd", ("wrong", "wrong date", "standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins "
                        "Steam FAQ; Engadget), before 2022-06-05"))],
                 note="Not playable whatever Sonic CD (2011) is judged to be: no PC route between 2022-05-20 and "
                      "Sonic Origins (2022-06-23); Sega Mega Drive & Genesis Classics has no Sega CD games."),
     "d23": dict(playable=None, routes={}, rules=[
         (r"origins", ("disputed", "Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' "
-                      "(Wikipedia, Sonic Origins), so the same dispute as d21"))],
+                      "(Wikipedia, Sonic Origins), so the same dispute as d21")),
+        (r"sonic (the hedgehog )?cd", ("wrong", "wrong date", "standalone Sonic CD was delisted from Steam on 2022-05-20 "
+                                       "(Sonic Origins Steam FAQ), before 2022-07-20; the graph knows the delisting only "
+                                       "from its own check on 2026-12-07"))],
                 note="Sonic Origins released 2022-06-23 on Steam and Epic (sega.co.jp release). Undetermined, as d21."),
     "d24": dict(playable=False, routes={}, rules=[
         (r"red dead", ("wrong", "wrong date", "Red Dead Redemption became backward compatible on Xbox One on 2016-07-08 "

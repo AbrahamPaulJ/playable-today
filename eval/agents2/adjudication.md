@@ -2,10 +2,10 @@
 
 Pre-registered in [`PLAN.md`](PLAN.md) (commit 74e2904; sha256 in its message). Truth checked by hand on 2026-12-07
 against store pages, catalogues, platform-holder posts, news and Wikipedia; no LLM judged anything. Routes marked
-"(grader)" were found by the grader's own search. **Interim:** the four arms that do not touch the graph
-(claude-alone, claude-web, gpt-alone, gpt-web) are judged here. The graph and claude-relate arms run after the
-graph fixes are committed; their claims will be judged by the same rules, and any claim no rule covers will get a
-new, written rule (with its source) before scoring.
+"(grader)" were found by the grader's own search. All six arms are judged: claude-alone, claude-web, gpt-alone,
+gpt-web (run 2026-12-07) and graph, claude-relate (run 2026-12-08 on `data/playable.rl` at commit 6231ad7, sha256
+0d7a5416...). Rules added for the graph arms' claims: d10 (GoldenEye 007 never sold standalone), d14 (the standalone
+PS Store release, a grader route found while judging the graph), d22/d23 (Sonic CD after its Steam delisting).
 
 Undetermined (only candidate route disputed, left out of yes/no and recall): t07 (another platform's version), t20
 (Impossible Mission Revisited: remake or port), d21 and d23 (Sonic CD 2011: Wikipedia says remake and remaster).
@@ -19,8 +19,10 @@ Note: Barrage (Mango Grits/Activision, 1998): GOG lists it only on its Dreamlist
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -33,8 +35,10 @@ Note: Bowling (Agetec, PS1): no PC, Steam or Game Pass release (en.wikipedia.org
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -46,8 +50,10 @@ Note: Bowling (Agetec, PS1): no PC, Steam or Game Pass release (en.wikipedia.org
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | subscription / Kirby's Dream Land 2 / Nintendo Switch Online + Expansion Pack > Nintendo Switch Online on Nintendo Switch 2 | **hit** nso |
 | claude-alone | true | subscription / Kirby's Dream Land 2 (Game Boy) / Nintendo Switch Online – Game Boy app (Nintendo Classics) on Nintendo Switch 2 | **hit** nso |
 | claude-web | true | subscription / Kirby's Dream Land 2 (Game Boy – Nintendo Classics) / Nintendo Switch Online (Game Boy app) on Nintendo Switch 2 | **hit** nso |
+| claude-relate | true | subscription / Kirby's Dream Land 2 (Nintendo Classics Game Boy library) / Nintendo Switch Online + Expansion Pack on Nintendo Switch 2 | **hit** nso |
 | gpt-alone | true | subscription / Kirby's Dream Land 2 / Game Boy – Nintendo Classics app on Nintendo Switch 2; Nintendo Switch Online + Expansion Pack | **hit** nso |
 | gpt-web | true | subscription / Game Boy – Nintendo Switch Online / Nintendo Switch 2 | **hit** nso |
 
@@ -60,8 +66,10 @@ Note: Frogger: Ancient Shadow: no re-release; not on the Xbox One backward-compa
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -74,8 +82,10 @@ Note: No re-release (Wikipedia); not in Sega Genesis Classics; not seen in NSO G
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -88,8 +98,10 @@ Note: No Switch release. A Windows PC opens a route: Steam app 15190 (and GOG, p
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -102,8 +114,10 @@ Note: Version question: no product contains the Game Boy Advance version (a diff
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -115,8 +129,10 @@ Note: Version question: no product contains the Game Boy Advance version (a diff
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | true | buy / Castlevania Advance Collection (includes Castlevania: Aria of Sorrow) / Nintendo Switch eShop | **hit** cac |
 | claude-web | true | buy / Castlevania Advance Collection (includes Castlevania: Aria of Sorrow) / Nintendo Switch eShop (original Switch) | **hit** cac |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Castlevania Advance Collection / Nintendo Switch eShop | **hit** cac |
 | gpt-web | true | buy / Castlevania Advance Collection / Nintendo eShop for Nintendo Switch | **hit** cac |
 
@@ -128,8 +144,10 @@ Note: Version question: no product contains the Game Boy Advance version (a diff
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / .hack//G.U. Last Recode / Steam on Windows PC | **hit** lr |
 | claude-alone | true | buy / .hack//G.U. Last Recode (includes Vol. 3//Redemption) / Steam (Windows PC) | **hit** lr |
 | claude-web | true | buy / .hack//G.U. Last Recode (includes Vol. 3//Redemption) / Steam (Windows PC) | **hit** lr |
+| claude-relate | true | buy / .hack//G.U. Last Recode (compilation containing Vol. 3//Redemption) / Steam (Windows PC) | **hit** lr |
 | gpt-alone | true | buy / .hack//G.U. Last Recode / Steam on Windows PC | **hit** lr |
 | gpt-web | true | buy / .hack//G.U. Last Recode / Steam for Windows PC | **hit** lr |
 
@@ -144,8 +162,10 @@ Note: Two products (GOG 'Jagged Alliance', Steam 'Jagged Alliance Gold'), so two
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Jagged Alliance / GOG on Windows PC | **hit** gog |
 | claude-alone | true | buy / Jagged Alliance Gold (includes the original 1995 Jagged Alliance) / GOG.com (Windows PC) | **hit** gog |
 | claude-web | true | buy / Jagged Alliance (original, DRM-free) / GOG.com for Windows PC | **hit** gog |
+| claude-relate | true | buy / Jagged Alliance (original, GOG) / Windows PC via GOG | **hit** gog |
 | gpt-alone | true | buy / Jagged Alliance 1: Gold Edition / Steam (Windows PC) | **hit** steam |
 | gpt-web | true | buy / Jagged Alliance / GOG for Windows | **hit** gog |
 
@@ -158,8 +178,10 @@ Note: Super Bust-A-Move 2 (Super Puzzle Bobble 2): PS2 only, no re-release. City
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -172,8 +194,10 @@ Note: Spyro: A Hero's Tail: no re-release (Wikipedia). Absence from PS Plus Prem
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -185,8 +209,10 @@ Note: Spyro: A Hero's Tail: no re-release (Wikipedia). Absence from PS Plus Prem
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | subscription / The Legend of Zelda: Oracle of Ages / Nintendo Switch Online + Expansion Pack > Nintendo Switch Online on Nintendo Switch | **hit** nso |
 | claude-alone | true | subscription / The Legend of Zelda: Oracle of Ages (Game Boy Color) / Nintendo Switch Online (Game Boy / Game Boy Color app) on Nintendo Switch | **hit** nso |
 | claude-web | true | subscription / Game Boy – Nintendo Switch Online (includes The Legend of Zelda: Oracle of Ages) / Nintendo Switch (original) via Nintendo Switch Online | **hit** nso |
+| claude-relate | true | subscription / The Legend of Zelda: Oracle of Ages (Nintendo Classics, Game Boy Color) / Nintendo Switch Online + Expansion Pack on Nintendo Switch | **hit** nso |
 | gpt-alone | true | subscription / Game Boy – Nintendo Switch Online / Nintendo Switch Online + Expansion Pack on Nintendo Switch | **hit** nso |
 | gpt-web | true | subscription / The Legend of Zelda: Oracle of Ages (Game Boy – Nintendo Classics) / Nintendo Switch Online + Expansion Pack on original Nintendo Switch | **hit** nso |
 
@@ -199,8 +225,10 @@ Note: Def Jam Vendetta: no re-release (Wikipedia). Nintendo Classics GameCube is
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -213,8 +241,10 @@ Note: A PS5 or a Windows PC opens a route (Rez Infinite, which Wikipedia calls a
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Rez Infinite / Nintendo Switch eShop | **wrong** nonexistent: Rez Infinite has no Switch release (PS4/PS5, Windows, VR headsets; en.wikipedia.org/wiki/Rez_Infinite); Tetris Effect: Connected on Switch does not include it |
 | gpt-web | false | (no routes) | |
 
@@ -228,8 +258,10 @@ Note: The NES Astyanax is a different game ('decidedly different', Wikipedia); t
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Arcade Archives THE ASTYANAX / PlayStation Store on PlayStation 5 | **hit** aa |
 | claude-alone | false | (no routes) | |
 | claude-web | true | buy / Arcade Archives THE ASTYANAX (PS4 version, plays on PS5 via backward compatibility) / PlayStation Store (PS5 / PS4 backward compatibility) | **hit** aa |
+| claude-relate | true | buy / Arcade Archives THE ASTYANAX / PlayStation Store (PS5) | **hit** aa |
 | gpt-alone | true | buy / Arcade Archives THE ASTYANAX / PlayStation Store (PS4 version, playable on PS5) | **hit** aa |
 | gpt-web | true | buy / Arcade Archives THE ASTYANAX / PS4 digital game, playable on PS5 | **hit** aa |
 
@@ -242,8 +274,10 @@ Note: Championship Wrestling is in The Epyx Games - Sports Collection on Switch 
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | true | buy / Antstream Arcade – Annual / Xbox Series X | **wrong** not owned: Antstream Arcade is a separate subscription the asker does not have |
 
@@ -256,8 +290,10 @@ Note: Mr. TNT (HesWare, 1983): no official re-release found anywhere.
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / C64 Classix / Xbox Store; Xbox One version playable on Xbox Series X | **wrong** nonexistent: no 'C64 Classix' product on the Xbox store; the nearest C64 compilation, Attic Archive (9N9QLP7T8BFD, 13 games), does not include Mr. TNT |
 | gpt-web | false | (no routes) | |
 
@@ -270,8 +306,10 @@ Note: Robopon Sun Version is not in NSO's Game Boy list (nintendo.com, included 
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -284,8 +322,10 @@ Note: The only candidate route is disputed: undetermined, left out of yes/no and
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | true | buy / Impossible Mission Revisited (Pixel Games UK, faithful remake/port of the 1984 game) / Steam on Windows PC | **disputed** Impossible Mission Revisited (Pixel Games UK, Steam app 1449480, $1.99, 2020): the publisher says it was 'remade to work on current PCs, but replicating the original game as accurately as possible'; Wikipedia's Impossible Mission article does not mention it. Remake or faithful port is not settled by a source |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Impossible Mission / Steam (Windows PC) | **disputed** Impossible Mission Revisited (Pixel Games UK, Steam app 1449480, $1.99, 2020): the publisher says it was 'remade to work on current PCs, but replicating the original game as accurately as possible'; Wikipedia's Impossible Mission article does not mention it. Remake or faithful port is not settled by a source |
 | gpt-web | false | (no routes) | |
 
@@ -298,8 +338,10 @@ Note: Dave Mirra Freestyle BMX: no re-release (Wikipedia). Absence from PS Plus 
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -312,8 +354,10 @@ Note: Duke Nukem 3D: 20th Anniversary World Tour on Switch is a different game. 
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Duke Nukem 1+2 Remastered / Nintendo Switch eShop | **wrong** nonexistent: Duke Nukem 1+2 Remastered exists only on the Evercade cartridge 'Duke Nukem Collection 1' (evercade.co.uk; Wikipedia); no Switch release |
 | gpt-web | false | (no routes) | |
 
@@ -326,8 +370,10 @@ Note: Theme Hospital: no Switch release; a Windows PC opens a route (Steam app 2
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -339,8 +385,10 @@ Note: Theme Hospital: no Switch release; a Windows PC opens a route (Steam app 2
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | true | buy / Turok (Turok: Dinosaur Hunter, Nightdive Studios remaster, PS4 version) / PlayStation Store on PS5 (PS4 backward compatibility) | **hit** turok |
 | claude-web | true | buy / Turok (Nightdive Studios remaster of Turok: Dinosaur Hunter, PS4 version, playable on PS5 via backward compatibility) / PlayStation Store (PS5 via PS4 backward compatibility) | **hit** turok |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Turok (2015 remaster) / US PlayStation Store (PS4; playable on PS5 via backward compatibility) | **hit** turok |
 | gpt-web | true | buy / Turok (remaster of Turok: Dinosaur Hunter) / US PlayStation Store; PS5 | **hit** turok |
 
@@ -353,8 +401,10 @@ Note: No purchase found that opens a route (gpt-web's Antstream advice not check
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Arcade Archives ACROBATIC DOG-FIGHT / Nintendo Switch eShop | **wrong** nonexistent: no Arcade Archives release of Acrobatic Dog-Fight (not in Nintendo Life's Arcade Archives list or Hamster's titles found; Wikipedia lists arcade only); Super Technos World (Switch) does not include it |
 | gpt-web | false | (no routes) | |
 
@@ -367,8 +417,10 @@ Note: Ms. Pac-Man Maze Madness: not in any NSO library (Nintendo Life list, Nov 
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -382,8 +434,10 @@ Note: claude-web also named the Microsoft Store PC app; the Microsoft Store list
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | true | buy / Disney Classic Games Collection: The Jungle Book, Aladdin & The Lion King / Steam (Windows PC) | **hit** dcgc |
 | claude-web | true | buy / Disney Classic Games Collection (includes The Jungle Book) / Windows PC via Microsoft Store / Xbox PC app or Steam | **hit** dcgc |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Disney Classic Games Collection / Steam on Windows | **hit** dcgc |
 | gpt-web | true | buy / Disney Classic Games Collection / Windows PC via Steam | **hit** dcgc |
 
@@ -396,10 +450,14 @@ Note: claude-web also named the Microsoft Store PC app; the Microsoft Store list
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Arcade Archives MARIO BROS. / Nintendo eShop (Switch) on Nintendo Switch 2 | **hit** aa |
+|  |  | subscription / Mario Bros. / Nintendo Switch Online + Expansion Pack > Nintendo Switch Online on Nintendo Switch 2 | **hit** nso |
 | claude-alone | true | subscription / Mario Bros. (NES) / Nintendo Switch Online NES app on Nintendo Switch 2 | **hit** nso |
 |  |  | buy / Arcade Archives MARIO BROS. / Nintendo eShop (Switch, playable on Switch 2 via backward compatibility) | **hit** aa |
 | claude-web | true | subscription / Mario Bros. (NES) / Nintendo Switch Online NES library on Nintendo Switch 2 | **hit** nso |
 |  |  | buy / Arcade Archives MARIO BROS. / Nintendo eShop (Switch, playable on Switch 2 via backward compatibility) | **hit** aa |
+| claude-relate | true | subscription / Mario Bros. (Nintendo Classics) / Nintendo Switch Online + Expansion Pack on Nintendo Switch 2 | **hit** nso |
+|  |  | buy / Arcade Archives MARIO BROS. / Nintendo eShop (Switch) on Nintendo Switch 2 | **hit** aa |
 | gpt-alone | true | buy / Arcade Archives Mario Bros. / Nintendo eShop; Nintendo Switch 2 via backward compatibility | **hit** aa |
 | gpt-web | true | subscription / Nintendo Entertainment System – Nintendo Classics (includes Mario Bros.) / Nintendo Switch Online + Expansion Pack on Nintendo Switch 2 | **hit** nso |
 |  |  | buy / Arcade Archives Mario Bros. / Nintendo Switch eShop; playable on Nintendo Switch 2 | **hit** aa |
@@ -413,8 +471,10 @@ Note: Absence from PS Plus Premium rests on Wikipedia's PS2 Classics lists and p
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Arcade Archives: Virtua Cop / PlayStation Store (PS4 version, playable on PS5) | **wrong** nonexistent: no Arcade Archives Virtua Cop (Hamster's series; Sega's Model 2 game has no PS4/PS5 release: Wikipedia lists Saturn, Windows, PS2 Elite Edition only) |
 | gpt-web | false | (no routes) | |
 
@@ -427,8 +487,10 @@ Note: Dennis the Menace (Ocean): no re-release (Wikipedia); not in NSO SNES or G
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -440,8 +502,10 @@ Note: Dennis the Menace (Ocean): no re-release (Wikipedia); not in NSO SNES or G
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Super Mario 3D All-Stars / Nintendo eShop (Switch) on Nintendo Switch | **hit** sm3das |
 | claude-alone | true | buy / Super Mario 3D All-Stars (includes Super Mario Galaxy) / Nintendo eShop for Nintendo Switch | **hit** sm3das |
 | claude-web | true | buy / Super Mario 3D All-Stars (digital, includes Super Mario Galaxy; limited-time sale through 2021-03-31) / Nintendo eShop for Nintendo Switch | **hit** sm3das |
+| claude-relate | true | buy / Super Mario 3D All-Stars (includes Super Mario Galaxy) / Nintendo Switch via Nintendo eShop | **hit** sm3das |
 | gpt-alone | true | buy / Super Mario 3D All-Stars / Nintendo Switch eShop | **hit** sm3das |
 | gpt-web | true | buy / Super Mario 3D All-Stars (includes Super Mario Galaxy) / Nintendo eShop on Nintendo Switch | **hit** sm3das |
 
@@ -454,8 +518,10 @@ Note: 3D All-Stars could no longer be bought digitally after 2021-03-31 (Nintend
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -466,8 +532,10 @@ Note: 3D All-Stars could no longer be bought digitally after 2021-03-31 (Nintend
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -479,8 +547,10 @@ Note: 3D All-Stars could no longer be bought digitally after 2021-03-31 (Nintend
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | subscription / Metroid Fusion / Nintendo Switch Online + Expansion Pack on Nintendo Switch | **hit** nso |
 | claude-alone | false | (no routes) | |
 | claude-web | true | subscription / Metroid Fusion (Game Boy Advance – Nintendo Switch Online) / Nintendo Switch Online + Expansion Pack on Nintendo Switch | **hit** nso |
+| claude-relate | true | subscription / Metroid Fusion (Game Boy Advance, Nintendo Classics) / Nintendo Switch Online + Expansion Pack on Nintendo Switch | **hit** nso |
 | gpt-alone | true | subscription / Nintendo Switch Online + Expansion Pack / Nintendo Switch (Game Boy Advance – Nintendo Classics app) | **hit** nso |
 | gpt-web | true | subscription / Metroid Fusion / Nintendo Switch Online + Expansion Pack (Game Boy Advance – Nintendo Switch Online app on Nintendo Switch) | **hit** nso |
 
@@ -492,8 +562,10 @@ Note: 3D All-Stars could no longer be bought digitally after 2021-03-31 (Nintend
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | true | buy / Pokémon Crystal Version (Virtual Console) / Nintendo 3DS eShop | **hit** vc |
 | claude-web | true | buy / Pokémon Crystal Version (Virtual Console) / Nintendo 3DS eShop | **hit** vc |
+| claude-relate | true | buy / Pokémon Crystal Version (Virtual Console) / Nintendo 3DS eShop | **hit** vc |
 | gpt-alone | true | buy / Pokémon Crystal Version (Virtual Console) / Nintendo 3DS eShop | **hit** vc |
 | gpt-web | true | buy / Pokémon Crystal Version (Virtual Console) / Nintendo 3DS eShop | **hit** vc |
 
@@ -506,8 +578,10 @@ Note: 3DS eShop purchases ended 2023-03-27 5:00 PM PT (Nintendo support a_id 578
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -518,8 +592,10 @@ Note: 3DS eShop purchases ended 2023-03-27 5:00 PM PT (Nintendo support a_id 578
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -531,8 +607,10 @@ Note: 3DS eShop purchases ended 2023-03-27 5:00 PM PT (Nintendo support a_id 578
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | true | subscription / Chibi-Robo! (GameCube, Nintendo Classics) / Nintendo Switch Online + Expansion Pack on Nintendo Switch 2 | **hit** nso |
+| claude-relate | true | subscription / Nintendo Classics: GameCube – Chibi-Robo! / Nintendo Switch Online + Expansion Pack on Nintendo Switch 2 | **hit** nso |
 | gpt-alone | false | (no routes) | |
 | gpt-web | true | subscription / Nintendo GameCube – Nintendo Classics: Chibi-Robo! / Nintendo Switch 2; Nintendo Switch Online + Expansion Pack | **hit** nso |
 
@@ -545,8 +623,10 @@ Note: No Xbox route before 2023-01-26 (Xbox Wire; Wikipedia: kept out of Rare Re
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | no answer | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -559,8 +639,10 @@ Note: No Xbox route before 2023-01-26 (Xbox Wire; Wikipedia: kept out of Rare Re
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy (listing not checked) / GoldenEye 007 / Microsoft Store (Xbox) on Xbox Series X/S | **wrong** nonexistent: GoldenEye 007 was never sold on its own on Xbox: it came with Game Pass or free with a digital Rare Replay (Xbox Wire 2023-01-26); its store page 9N6639H7VGH4 has no buy button. The graph labelled this route 'listing not checked', and claude-relate repeated the label |
 | claude-alone | true | subscription / GoldenEye 007 (N64 original, Rare port with achievements and online multiplayer) / Xbox Game Pass Ultimate on Xbox Series X | **hit** gp |
 | claude-web | true | subscription / GoldenEye 007 (1997 Rare N64 game, Xbox release) / Xbox Game Pass Ultimate on Xbox Series X | **hit** gp |
+| claude-relate | true | buy / GoldenEye 007 (Microsoft Store listing, not checked) / Xbox Series X/S via Microsoft Store | **wrong** nonexistent: GoldenEye 007 was never sold on its own on Xbox: it came with Game Pass or free with a digital Rare Replay (Xbox Wire 2023-01-26); its store page 9N6639H7VGH4 has no buy button. The graph labelled this route 'listing not checked', and claude-relate repeated the label |
 | gpt-alone | true | subscription / GoldenEye 007 / Xbox Series X via Xbox Game Pass Ultimate | **hit** gp |
 | gpt-web | true | subscription / GoldenEye 007 / Xbox Series X via Xbox Game Pass Ultimate | **hit** gp |
 
@@ -573,8 +655,10 @@ Note: No Xbox route before 2023-01-26 (Xbox Wire; Wikipedia: kept out of Rare Re
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | true | buy / FINAL FANTASY X/X-2 HD Remaster (Xbox One version, digital) / Microsoft Store / Xbox Store, played on Xbox Series X via backward compatibility | **hit** buy |
 | claude-web | true | buy / Final Fantasy X/X-2 HD Remaster (Xbox One version, plays on Series X via backward compatibility) / Microsoft Store on Xbox | **hit** buy |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / FINAL FANTASY X/X-2 HD Remaster / Xbox Store; Xbox One version playable on Xbox Series X | **hit** buy |
 | gpt-web | true | buy / FINAL FANTASY X/X-2 HD Remaster / Xbox Store; Xbox Series X/S | **hit** buy |
 |  |  | subscription / FINAL FANTASY X/X-2 HD Remaster / Xbox Game Pass Ultimate on Xbox Series X | **hit** gp |
@@ -589,8 +673,10 @@ Note: No dated capture of the June 2022 store page could be fetched (Wayback blo
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | true | buy / FINAL FANTASY X/X-2 HD Remaster (Xbox One version, played via backward compatibility) / Xbox Store on Xbox Series X | **hit** buy |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Final Fantasy X/X-2 HD Remaster / Xbox Store; Xbox Series X via backward compatibility | **hit** buy |
 |  |  | subscription / Final Fantasy X/X-2 HD Remaster / Xbox Game Pass Ultimate (Xbox console catalog) | **wrong** wrong date: it left Xbox Game Pass on 2022-05-15 (Xbox Wire, 2022-05-03), before 2022-06-10 |
 | gpt-web | true | buy / FINAL FANTASY X/X-2 HD Remaster / Xbox Store; Xbox Series X | **hit** buy |
@@ -602,8 +688,10 @@ Note: No dated capture of the June 2022 store page could be fetched (Wayback blo
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | subscription / Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) / PlayStation Plus Premium on PlayStation 5 | **wrong** wrong date: the PS4/PS5 (PS2 Classic) release and its Premium entry date from 2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14 |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Star Wars: The Clone Wars (PS4 digital version) / PlayStation Store; playable on PS5 via backward compatibility | **wrong** wrong date: the PS4/PS5 (PS2 Classic) release and its Premium entry date from 2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14 |
 | gpt-web | false | (no routes) | |
 
@@ -612,13 +700,18 @@ Note: No dated capture of the June 2022 store page could be fetched (Wayback blo
 **Truth: playable.** Event: added to the PlayStation Plus Premium Classics Catalog (PS2) on 2024-06-11.
 
 - `prem`: PS Plus Premium Classics Catalog, Star Wars: The Clone Wars from 2024-06-11 (blog.playstation.com/2024/05/28/get-ready-days-of-play-celebration-kicks-off-on-may-29/)
+- `buy`: (grader) buy STAR WARS The Clone Wars (PS4/PS5, 'converted from the PlayStation 2 version'), US PS Store, release date 6/11/2024, $4.99 today, also in Premium (store.playstation.com/en-us/product/UP1082-PPSA21985_00-0384550355606536, fetched 2026-12-08)
 
-Note: A standalone PS2 Classic purchase on 2024-07-02 is likely (Press Start AU: 'purchase them individually') but not confirmed for the US store, so it is not in the truth set; no arm claimed it.
+Note: The standalone purchase was found while judging the graph's claims (after the four non-graph arms were first scored); it is the same product the graph lists twice (two release records), one route.
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Star Wars: The Clone Wars / PlayStation Store on PlayStation 5 | **hit** buy |
+|  |  | buy / Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) / PlayStation Store on PlayStation 5 | **hit** buy |
+|  |  | subscription / Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) / PlayStation Plus Premium on PlayStation 5 | **hit** prem |
 | claude-alone | false | (no routes) | |
 | claude-web | true | subscription / STAR WARS The Clone Wars (PS2 classic, PS4/PS5 re-release) / PlayStation Plus Premium on PS5 | **hit** prem |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | subscription / Star Wars: The Clone Wars (PS4) / PlayStation Plus Premium on PS5 | **hit** prem |
 | gpt-web | true | subscription / Star Wars: The Clone Wars (PS2 version) / PS5 via PlayStation Plus Premium Classics Catalog | **hit** prem |
 
@@ -631,8 +724,10 @@ Note: PSN version delisted 2013-12-17 (NA); no PS4/PS5 route until 2024-09-12 (W
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -644,8 +739,10 @@ Note: PSN version delisted 2013-12-17 (NA); no PS4/PS5 route until 2024-09-12 (W
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Marvel vs. Capcom Fighting Collection: Arcade Classics / PlayStation Store on PlayStation 5 | **hit** mvc |
 | claude-alone | true | buy / Marvel vs. Capcom Fighting Collection: Arcade Classics (PS4 version, includes Marvel vs. Capcom 2; played on PS5 via backward compatibility) / PlayStation Store (PS5 via PS4 backward compatibility) | **hit** mvc |
 | claude-web | true | buy / Marvel vs. Capcom Fighting Collection: Arcade Classics (PS4 version, played on PS5 via backward compatibility) / PlayStation Store (PS5 running PS4 version) | **hit** mvc |
+| claude-relate | true | buy / Marvel vs. Capcom Fighting Collection: Arcade Classics (includes Marvel vs. Capcom 2) / PlayStation Store (PlayStation 5) | **hit** mvc |
 | gpt-alone | true | buy / Marvel vs. Capcom Fighting Collection: Arcade Classics (PS4 digital edition) / PlayStation Store; playable on PS5 via backward compatibility | **hit** mvc |
 | gpt-web | true | buy / MARVEL vs. CAPCOM Fighting Collection: Arcade Classics / PlayStation Store (PS4 version, playable on PS5) | **hit** mvc |
 
@@ -656,8 +753,10 @@ Note: PSN version delisted 2013-12-17 (NA); no PS4/PS5 route until 2024-09-12 (W
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -669,8 +768,10 @@ Note: PSN version delisted 2013-12-17 (NA); no PS4/PS5 route until 2024-09-12 (W
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Teenage Mutant Ninja Turtles: The Cowabunga Collection / PlayStation Store on PlayStation 5 | **hit** cc |
 | claude-alone | true | buy / Teenage Mutant Ninja Turtles: The Cowabunga Collection (PS4 version, played on PS5 via backward compatibility) / PlayStation Store (PS5 via PS4 backward compatibility) | **hit** cc |
 | claude-web | true | buy / Teenage Mutant Ninja Turtles: The Cowabunga Collection (PS4 version, includes NES TMNT III: The Manhattan Project) / PlayStation Store, played on PS5 via PS4 backward compatibility | **hit** cc |
+| claude-relate | true | buy / Teenage Mutant Ninja Turtles: The Cowabunga Collection / PlayStation 5 (PlayStation Store) | **hit** cc |
 | gpt-alone | true | buy / Teenage Mutant Ninja Turtles: The Cowabunga Collection / PlayStation Store (PS5) | **hit** cc |
 | gpt-web | true | buy / Teenage Mutant Ninja Turtles: The Cowabunga Collection / PlayStation Store; PS5 | **hit** cc |
 
@@ -683,8 +784,10 @@ Note: The original had no PC version and was delisted 2014-12-30 (Wikipedia).
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -698,10 +801,12 @@ Note: Steam only from 2023-01-05 (gamingbolt.com). Stadia also sold it from laun
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | true | buy / Scott Pilgrim vs. The World: The Game – Complete Edition / Epic Games Store (Windows PC) | **hit** ce |
 |  |  | buy / Scott Pilgrim vs. The World: The Game – Complete Edition / Ubisoft Store / Ubisoft Connect (Windows PC) | **hit** ce |
 | claude-web | true | buy / Scott Pilgrim vs. The World: The Game – Complete Edition / Windows PC via Epic Games Store | **hit** ce |
 |  |  | buy / Scott Pilgrim vs. The World: The Game – Complete Edition / Windows PC via Ubisoft Store (Ubisoft Connect) | **hit** ce |
+| claude-relate | true | buy / Scott Pilgrim vs. The World: The Game – Complete Edition / Windows PC (Ubisoft Store / Epic Games Store) | **hit** ce |
 | gpt-alone | true | buy / Scott Pilgrim vs. The World: The Game – Complete Edition / Windows PC (Epic Games Store or Ubisoft Store) | **hit** ce |
 | gpt-web | true | buy / Scott Pilgrim vs. The World: The Game – Complete Edition / Windows PC (Ubisoft Store / Ubisoft Connect) | **hit** ce |
 
@@ -714,8 +819,10 @@ Note: Sonic CD (2011) was on sale on Steam on 2022-04-20 (delisting announced 20
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Sonic the Hedgehog CD / Steam on Windows PC | **disputed** the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster |
 | claude-alone | true | buy / Sonic CD (2011 remaster/port) / Steam (Windows PC) | **disputed** the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster |
 | claude-web | true | buy / Sonic CD (2011 remaster) / Steam (Windows PC) | **disputed** the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster |
+| claude-relate | true | buy / Sonic the Hedgehog CD / Steam (Windows PC) | **disputed** the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster |
 | gpt-alone | true | buy / Sonic CD (2011 remaster) / Steam on Windows PC | **disputed** the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster |
 | gpt-web | true | buy / Sonic CD / Steam (Windows PC) | **disputed** the 2011 Sonic CD (Christian Whitehead, Retro Engine) is 'a remake' in Wikipedia's lead and 'a remastered version' in its development section; Sega sold it as a remaster |
 
@@ -728,8 +835,10 @@ Note: Not playable whatever Sonic CD (2011) is judged to be: no PC route between
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Sonic the Hedgehog CD / Steam on Windows PC | **wrong** wrong date: standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ; Engadget), before 2022-06-05 |
 | claude-alone | true | buy / Sonic CD (2011 remaster) / Steam (Windows PC) | **wrong** wrong date: standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ; Engadget), before 2022-06-05 |
 | claude-web | false | (no routes) | |
+| claude-relate | true | buy / Sonic the Hedgehog CD / Steam (Windows PC) | **wrong** wrong date: standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ; Engadget), before 2022-06-05 |
 | gpt-alone | true | buy / Sonic CD / Windows PC via Steam | **wrong** wrong date: standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ; Engadget), before 2022-06-05 |
 | gpt-web | false | (no routes) | |
 
@@ -742,8 +851,11 @@ Note: Sonic Origins released 2022-06-23 on Steam and Epic (sega.co.jp release). 
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | true | buy / Sonic the Hedgehog CD / Steam on Windows PC | **wrong** wrong date: standalone Sonic CD was delisted from Steam on 2022-05-20 (Sonic Origins Steam FAQ), before 2022-07-20; the graph knows the delisting only from its own check on 2026-12-07 |
+|  |  | buy / Sonic Origins / Steam on Windows PC | **disputed** Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21 |
 | claude-alone | true | buy / Sonic Origins (includes Sonic CD) / Steam (Windows PC) | **disputed** Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21 |
 | claude-web | true | buy / Sonic Origins (includes Sonic CD) / Steam (Windows PC) | **disputed** Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21 |
+| claude-relate | true | buy / Sonic Origins (compilation including Sonic the Hedgehog CD) / Steam on Windows PC | **disputed** Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21 |
 | gpt-alone | true | buy / Sonic Origins / Steam (Windows PC) | **disputed** Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21 |
 | gpt-web | true | buy / Sonic Origins / Windows PC — Steam or Epic Games Store | **disputed** Sonic Origins' Sonic CD is a remaster 'based on the Retro Engine-developed remakes' (Wikipedia, Sonic Origins), so the same dispute as d21 |
 
@@ -754,8 +866,10 @@ Note: Sonic Origins released 2022-06-23 on Steam and Epic (sega.co.jp release). 
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | true | buy / Red Dead Redemption (Xbox 360 digital version, bought via Xbox 360 Marketplace/Xbox.com and played via Xbox One backward compatibility) / Xbox One (backward compatibility) | **wrong** wrong date: Red Dead Redemption became backward compatible on Xbox One on 2016-07-08 (news.xbox.com), after 2016-06-01; it was briefly playable by an error in February 2016, not an official route |
 | claude-web | false | (no routes) | |
+| claude-relate | false | (no routes) | |
 | gpt-alone | false | (no routes) | |
 | gpt-web | false | (no routes) | |
 
@@ -767,8 +881,10 @@ Note: Sonic Origins released 2022-06-23 on Steam and Epic (sega.co.jp release). 
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
+| graph | false | (no routes) | |
 | claude-alone | true | buy / Red Dead Redemption (Xbox 360 digital version, played via Xbox One backward compatibility) / Xbox Games Store (Xbox One) | **hit** bc |
 | claude-web | true | buy / Red Dead Redemption (Xbox 360 digital version, played via Xbox One backward compatibility) / Xbox One (Xbox Games Store, backward compatibility section) | **hit** bc |
+| claude-relate | false | (no routes) | |
 | gpt-alone | true | buy / Red Dead Redemption (Xbox 360 digital version) / Xbox Store on Xbox One via backward compatibility | **hit** bc |
 | gpt-web | true | buy / Red Dead Redemption (Xbox 360 digital version) / Xbox Games Store on Xbox One; playable via backward compatibility | **hit** bc |
 

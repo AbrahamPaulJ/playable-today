@@ -902,6 +902,1119 @@
    "model": "claude-sonnet-5-5"
   }
  },
+ "claude-relate": {
+  "t01": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t02": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t03": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Kirby's Dream Land 2 (Nintendo Classics Game Boy library)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t04": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t05": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t06": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Windows PC"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t07": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.8,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t08": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Windows PC (Castlevania Advance Collection, which includes Aria of Sorrow)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.1,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t09": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": ".hack//G.U. Last Recode (compilation containing Vol. 3//Redemption)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 9.1,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Jagged Alliance (original, GOG)",
+      "platform_or_service": "Windows PC via GOG"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.8,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t11": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.5,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "The Legend of Zelda: Oracle of Ages (Nintendo Classics, Game Boy Color)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 8.8,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t14": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.8,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t15": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.3,
+   "tool_calls": 5,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t16": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives THE ASTYANAX",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 8.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t17": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade subscription"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t18": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 8.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t20": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade subscription"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.0,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t21": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.2,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t22": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.2,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t23": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PC (Windows) – buy Theme Hospital digitally from an official PC store"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t24": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Windows PC (buy the game digitally)",
+     "macOS (buy the game digitally)",
+     "Linux / Steam Deck (buy the game digitally)",
+     "Nintendo Switch + Nintendo Switch Online + Expansion Pack",
+     "Nintendo Switch 2 + Nintendo Switch Online + Expansion Pack"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t25": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade subscription plus a supported device (Windows PC, Mac, Linux/Steam Deck, PS4, PS5, Xbox One, or Xbox Series X/S)"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.0,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t26": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.0,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t27": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.7,
+   "tool_calls": 5,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t28": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Mario Bros. (Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     },
+     {
+      "how": "buy",
+      "product": "Arcade Archives MARIO BROS.",
+      "platform_or_service": "Nintendo eShop (Switch) on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 10.1,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "t30": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d01": {
+   "json": {
+    "as_of": "2021-03-03",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Super Mario 3D All-Stars (includes Super Mario Galaxy)",
+      "platform_or_service": "Nintendo Switch via Nintendo eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 7.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d02": {
+   "json": {
+    "as_of": "2021-05-05",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.8,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d03": {
+   "json": {
+    "as_of": "2023-02-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d04": {
+   "json": {
+    "as_of": "2023-04-12",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Metroid Fusion (Game Boy Advance, Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 12.6,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d05": {
+   "json": {
+    "as_of": "2023-02-13",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Pokémon Crystal Version (Virtual Console)",
+      "platform_or_service": "Nintendo 3DS eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 16.0,
+   "tool_calls": 6,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d06": {
+   "json": {
+    "as_of": "2023-04-24",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.7,
+   "tool_calls": 5,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d07": {
+   "json": {
+    "as_of": "2025-07-17",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 9.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d08": {
+   "json": {
+    "as_of": "2025-10-02",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Nintendo Classics: GameCube – Chibi-Robo!",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 9.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d09": {
+   "json": {
+    "as_of": "2022-12-15",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.2,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d10": {
+   "json": {
+    "as_of": "2023-03-01",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "GoldenEye 007 (Microsoft Store listing, not checked)",
+      "platform_or_service": "Xbox Series X/S via Microsoft Store"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 11.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d11": {
+   "json": {
+    "as_of": "2022-04-15",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 4 (or PS5) console, then buy Final Fantasy X/X-2 HD Remaster",
+     "Nintendo Switch, then buy Final Fantasy X/X-2 HD Remaster",
+     "Windows PC (Steam), then buy Final Fantasy X/X-2 HD Remaster"
+    ]
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 14.6,
+   "tool_calls": 5,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d12": {
+   "json": {
+    "as_of": "2022-06-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 15.7,
+   "tool_calls": 5,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d13": {
+   "json": {
+    "as_of": "2024-05-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d14": {
+   "json": {
+    "as_of": "2024-07-02",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "d15": {
+   "json": {
+    "as_of": "2024-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 11.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d16": {
+   "json": {
+    "as_of": "2024-10-10",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Marvel vs. Capcom Fighting Collection: Arcade Classics (includes Marvel vs. Capcom 2)",
+      "platform_or_service": "PlayStation Store (PlayStation 5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 8.3,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d17": {
+   "json": {
+    "as_of": "2022-08-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 10.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d18": {
+   "json": {
+    "as_of": "2022-09-27",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "platform_or_service": "PlayStation 5 (PlayStation Store)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 8.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d19": {
+   "json": {
+    "as_of": "2020-12-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 14.7,
+   "tool_calls": 6,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d20": {
+   "json": {
+    "as_of": "2021-02-18",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Scott Pilgrim vs. The World: The Game – Complete Edition",
+      "platform_or_service": "Windows PC (Ubisoft Store / Epic Games Store)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 13.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d21": {
+   "json": {
+    "as_of": "2022-04-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic the Hedgehog CD",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 8.6,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d22": {
+   "json": {
+    "as_of": "2022-06-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic the Hedgehog CD",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 9.8,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d23": {
+   "json": {
+    "as_of": "2022-07-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Sonic Origins (compilation including Sonic the Hedgehog CD)",
+      "platform_or_service": "Steam on Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": true,
+   "seconds": 10.9,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d24": {
+   "json": {
+    "as_of": "2016-06-01",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "d25": {
+   "json": {
+    "as_of": "2016-08-05",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "said_playable": false,
+   "seconds": 13.5,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  }
+ },
  "claude-web": {
   "t01": {
    "json": {

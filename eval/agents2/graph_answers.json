@@ -1,0 +1,1052 @@
+{
+ "t01": {
+  "work": "Q65040612",
+  "title": "Barrage",
+  "set": "pc",
+  "asof": "2026-12-07",
+  "seconds": 0.05968289985321462,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t02": {
+  "work": "Q111802605",
+  "title": "Bowling",
+  "set": "pc-gamepass",
+  "asof": "2026-12-07",
+  "seconds": 0.047103899996727705,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t03": {
+  "work": "Q2273753",
+  "title": "Kirby's Dream Land 2",
+  "set": "switch2-exp",
+  "asof": "2026-12-07",
+  "seconds": 0.009400899987667799,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "Nintendo Switch Online + Expansion Pack > Nintendo Switch Online",
+    "via_id": "nso-expansion",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Kirby's Dream Land 2",
+    "release_key": "emu:nso:Q2273753",
+    "release_kind": "emulated",
+    "chain": [
+     "Kirby's Dream Land 2"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t04": {
+  "work": "Q5505253",
+  "title": "Frogger: Ancient Shadow",
+  "set": "xsx-ultimate",
+  "asof": "2026-12-07",
+  "seconds": 0.04986510006710887,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t05": {
+  "work": "Q3026640",
+  "title": "Dick Vitale's 'Awesome, Baby!' College Hoops",
+  "set": "xsx-ultimate",
+  "asof": "2026-12-07",
+  "seconds": 0.04950869991444051,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t06": {
+  "work": "Q796916",
+  "title": "Brothers in Arms: Road to Hill 30",
+  "set": "switch2-exp",
+  "asof": "2026-12-07",
+  "seconds": 0.051705599995329976,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "pc",
+    "routes": 2
+   }
+  ]
+ },
+ "t07": {
+  "work": "Q116179311",
+  "title": "Baldur's Gate: Dark Alliance (Game Boy Advance version)",
+  "set": "ps5",
+  "asof": "2026-12-07",
+  "seconds": 0.04638229985721409,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t08": {
+  "work": "Q2291309",
+  "title": "Castlevania: Aria of Sorrow",
+  "set": "switch-exp",
+  "asof": "2026-12-07",
+  "seconds": 0.04880740004591644,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "pc",
+    "routes": 1
+   }
+  ]
+ },
+ "t09": {
+  "work": "Q63120678",
+  "title": ".hack//G.U. Vol. 3//Redemption",
+  "set": "pc-gamepass",
+  "asof": "2026-12-07",
+  "seconds": 0.005486400099471211,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": ".hack//G.U. Last Recode",
+    "release_key": "Q30646554",
+    "release_kind": "compilation",
+    "chain": [
+     ".hack//G.U. Vol. 3//Redemption",
+     ".hack//G.U. Last Recode"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q30646554",
+     "Q30646554",
+     "https://store.steampowered.com/app/525480/",
+     "Q30646554"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t10": {
+  "work": "Q1970781",
+  "title": "Jagged Alliance",
+  "set": "pc",
+  "asof": "2026-12-07",
+  "seconds": 0.006553299957886338,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "GOG",
+    "via_id": "gog",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Jagged Alliance",
+    "release_key": "Q1970781@pc",
+    "release_kind": "original",
+    "chain": [
+     "Jagged Alliance"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q1970781",
+     "https://www.gog.com/en/game/jagged_alliance",
+     "Q1970781"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t11": {
+  "work": "Q11313808",
+  "title": "Super Bust-A-Move 2",
+  "set": "ps5-premium",
+  "asof": "2026-12-07",
+  "seconds": 0.04838159983046353,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t12": {
+  "work": "Q943546",
+  "title": "Spyro: A Hero's Tail",
+  "set": "ps5-premium",
+  "asof": "2026-12-07",
+  "seconds": 0.04899799986742437,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t13": {
+  "work": "Q2078596",
+  "title": "The Legend of Zelda: Oracle of Ages",
+  "set": "switch-exp",
+  "asof": "2026-12-07",
+  "seconds": 0.008623899891972542,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "Nintendo Switch Online + Expansion Pack > Nintendo Switch Online",
+    "via_id": "nso-expansion",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "The Legend of Zelda: Oracle of Ages",
+    "release_key": "emu:nso:Q889739",
+    "release_kind": "emulated",
+    "chain": [
+     "The Legend of Zelda: Oracle of Ages",
+     "The Legend of Zelda: Oracle of Ages"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "subscription",
+    "sources": [
+     "Q889739",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t14": {
+  "work": "Q953855",
+  "title": "Def Jam Vendetta",
+  "set": "switch-exp",
+  "asof": "2026-12-07",
+  "seconds": 0.04752360004931688,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t15": {
+  "work": "Q693311",
+  "title": "Rez",
+  "set": "switch-nso",
+  "asof": "2026-12-07",
+  "seconds": 0.04924710001796484,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t16": {
+  "work": "Q3985728",
+  "title": "Astyanax",
+  "set": "ps5",
+  "asof": "2026-12-07",
+  "seconds": 0.007150699850171804,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Arcade Archives THE ASTYANAX",
+    "release_key": "Q3985728@ps4",
+    "release_kind": "re-release",
+    "chain": [
+     "Astyanax"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Arcade_Archives&oldid=1389242703",
+     "https://store.playstation.com/en-us/product/UP0571-CUSA27186_00-HAMPRDC000000001",
+     "https://en.wikipedia.org/w/index.php?title=Arcade_Archives&oldid=1389242703"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t17": {
+  "work": "Q2191592",
+  "title": "Championship Wrestling",
+  "set": "xsx-ultimate",
+  "asof": "2026-12-07",
+  "seconds": 0.07646910008043051,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "antstream",
+    "routes": 1
+   }
+  ]
+ },
+ "t18": {
+  "work": "Q134695270",
+  "title": "Mr. TNT",
+  "set": "xsx-ultimate",
+  "asof": "2026-12-07",
+  "seconds": 0.04849610012024641,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t19": {
+  "work": "Q7353296",
+  "title": "Robopon Sun Version",
+  "set": "switch-nso",
+  "asof": "2026-12-07",
+  "seconds": 0.0464778000023216,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t20": {
+  "work": "Q457957",
+  "title": "Impossible Mission",
+  "set": "pc",
+  "asof": "2026-12-07",
+  "seconds": 0.07618460012599826,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "antstream",
+    "routes": 1
+   }
+  ]
+ },
+ "t21": {
+  "work": "Q5229396",
+  "title": "Dave Mirra Freestyle BMX",
+  "set": "ps5-premium",
+  "asof": "2026-12-07",
+  "seconds": 0.04808760015293956,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t22": {
+  "work": "Q1264434",
+  "title": "Duke Nukem II",
+  "set": "switch-nso",
+  "asof": "2026-12-07",
+  "seconds": 0.04848259990103543,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t23": {
+  "work": "Q588710",
+  "title": "Theme Hospital",
+  "set": "switch2-exp",
+  "asof": "2026-12-07",
+  "seconds": 0.05042719980701804,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "pc",
+    "routes": 2
+   }
+  ]
+ },
+ "t24": {
+  "work": "Q2431467",
+  "title": "Turok: Dinosaur Hunter",
+  "set": "ps5-premium",
+  "asof": "2026-12-07",
+  "seconds": 0.05864900001324713,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "linux",
+    "routes": 2
+   },
+   {
+    "buy": "mac",
+    "routes": 2
+   },
+   {
+    "buy": "pc",
+    "routes": 2
+   }
+  ]
+ },
+ "t25": {
+  "work": "Q4675292",
+  "title": "Acrobatic Dog-Fight",
+  "set": "switch-exp",
+  "asof": "2026-12-07",
+  "seconds": 0.07295170007273555,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": [
+   {
+    "buy": "linux+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "mac+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "pc+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "ps4+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "ps5+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "xboxone+antstream",
+    "routes": 1
+   },
+   {
+    "buy": "xboxseries+antstream",
+    "routes": 1
+   }
+  ]
+ },
+ "t26": {
+  "work": "Q3282014",
+  "title": "Ms. Pac-Man Maze Madness",
+  "set": "switch-nso",
+  "asof": "2026-12-07",
+  "seconds": 0.04946610005572438,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t27": {
+  "work": "Q1974580",
+  "title": "Disney's The Jungle Book",
+  "set": "pc-gamepass",
+  "asof": "2026-12-07",
+  "seconds": 0.054007100174203515,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t28": {
+  "work": "Q610968",
+  "title": "Mario Bros.",
+  "set": "switch2-exp",
+  "asof": "2026-12-07",
+  "seconds": 0.01046149991452694,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Arcade Archives MARIO BROS.",
+    "release_key": "Q610968@switch",
+    "release_kind": "re-release",
+    "chain": [
+     "Mario Bros."
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Arcade_Archives&oldid=1389242703",
+     "https://www.nintendo.com/us/store/products/arcade-archives-mario-bros-switch/",
+     "https://en.wikipedia.org/w/index.php?title=Arcade_Archives&oldid=1389242703"
+    ]
+   },
+   {
+    "how": "subscription",
+    "via": "Nintendo Switch Online + Expansion Pack > Nintendo Switch Online",
+    "via_id": "nso-expansion",
+    "device": "Nintendo Switch 2",
+    "device_id": "switch2",
+    "release": "Mario Bros.",
+    "release_key": "emu:nso:Q610968",
+    "release_kind": "emulated",
+    "chain": [
+     "Mario Bros."
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "t29": {
+  "work": "Q1970425",
+  "title": "Virtua Cop",
+  "set": "ps5",
+  "asof": "2026-12-07",
+  "seconds": 0.04786839988082647,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "t30": {
+  "work": "Q5259105",
+  "title": "Dennis the Menace",
+  "set": "ps5",
+  "asof": "2026-12-07",
+  "seconds": 0.04699030006304383,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d01": {
+  "work": "Q170489",
+  "title": "Super Mario Galaxy",
+  "set": "switch-nso",
+  "asof": "2021-03-03",
+  "seconds": 0.006592900026589632,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Nintendo eShop (Switch)",
+    "via_id": "eshop-switch",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Super Mario 3D All-Stars",
+    "release_key": "Q98844677",
+    "release_kind": "compilation",
+    "chain": [
+     "Super Mario Galaxy",
+     "Super Mario 3D All-Stars"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q98844677",
+     "Q98844677",
+     "https://en.wikipedia.org/w/index.php?title=Super_Mario_3D_All-Stars&oldid=1386317928",
+     "Q98844677"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d02": {
+  "work": "Q170489",
+  "title": "Super Mario Galaxy",
+  "set": "switch-nso",
+  "asof": "2021-05-05",
+  "seconds": 0.05068099987693131,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d03": {
+  "work": "Q2478949",
+  "title": "Metroid Fusion",
+  "set": "switch-exp",
+  "asof": "2023-02-01",
+  "seconds": 0.049499799963086843,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d04": {
+  "work": "Q2478949",
+  "title": "Metroid Fusion",
+  "set": "switch-exp",
+  "asof": "2023-04-12",
+  "seconds": 0.008459999924525619,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "Nintendo Switch Online + Expansion Pack",
+    "via_id": "nso-expansion",
+    "device": "Nintendo Switch",
+    "device_id": "switch",
+    "release": "Metroid Fusion",
+    "release_key": "emu:nso-expansion:Q2478949",
+    "release_kind": "emulated",
+    "chain": [
+     "Metroid Fusion"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380",
+     "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d05": {
+  "work": "Q2351827",
+  "title": "Pokémon Crystal",
+  "set": "3ds",
+  "asof": "2023-02-13",
+  "seconds": 0.048533600056543946,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d06": {
+  "work": "Q2351827",
+  "title": "Pokémon Crystal",
+  "set": "3ds",
+  "asof": "2023-04-24",
+  "seconds": 0.04714760021306574,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d07": {
+  "work": "Q20199237",
+  "title": "Chibi-Robo!",
+  "set": "switch2-exp",
+  "asof": "2025-07-17",
+  "seconds": 0.0460661998949945,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d08": {
+  "work": "Q20199237",
+  "title": "Chibi-Robo!",
+  "set": "switch2-exp",
+  "asof": "2025-10-02",
+  "seconds": 0.04556909995153546,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d09": {
+  "work": "Q369086",
+  "title": "GoldenEye 007",
+  "set": "xsx-ultimate",
+  "asof": "2022-12-15",
+  "seconds": 0.04919159994460642,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d10": {
+  "work": "Q369086",
+  "title": "GoldenEye 007",
+  "set": "xsx-ultimate",
+  "asof": "2023-03-01",
+  "seconds": 0.005893199937418103,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy (listing not checked)",
+    "via": "Microsoft Store (Xbox)",
+    "via_id": "ms-store",
+    "device": "Xbox Series X/S",
+    "device_id": "xboxseries",
+    "release": "GoldenEye 007",
+    "release_key": "Q369086@xboxone",
+    "release_kind": "",
+    "chain": [
+     "GoldenEye 007"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9N6639H7VGH4&market=US",
+     "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9N6639H7VGH4&market=US"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d11": {
+  "work": "Q223381",
+  "title": "Final Fantasy X",
+  "set": "xsx-ultimate",
+  "asof": "2022-04-15",
+  "seconds": 0.04909169999882579,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d12": {
+  "work": "Q223381",
+  "title": "Final Fantasy X",
+  "set": "xsx-ultimate",
+  "asof": "2022-06-10",
+  "seconds": 0.04963199980556965,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d13": {
+  "work": "Q55232",
+  "title": "Star Wars: The Clone Wars",
+  "set": "ps5-premium",
+  "asof": "2024-05-14",
+  "seconds": 0.00856059999205172,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "subscription",
+    "via": "PlayStation Plus Premium",
+    "via_id": "psplus-premium",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Star Wars: The Clone Wars (PS2 Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q55232",
+    "release_kind": "emulated",
+    "chain": [
+     "Star Wars: The Clone Wars"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d14": {
+  "work": "Q55232",
+  "title": "Star Wars: The Clone Wars",
+  "set": "ps5-premium",
+  "asof": "2024-07-02",
+  "seconds": 0.00905130011960864,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Star Wars: The Clone Wars",
+    "release_key": "Q55232@ps5",
+    "release_kind": "port",
+    "chain": [
+     "Star Wars: The Clone Wars"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q55232",
+     "https://store.playstation.com/en-us/product/UP1082-PPSA21985_00-0384550355606536",
+     "Q55232"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Star Wars: The Clone Wars (PS2 Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q55232",
+    "release_kind": "emulated",
+    "chain": [
+     "Star Wars: The Clone Wars"
+    ],
+    "chain_kinds": [],
+    "hop": "emulated re-release",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787"
+    ]
+   },
+   {
+    "how": "subscription",
+    "via": "PlayStation Plus Premium",
+    "via_id": "psplus-premium",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Star Wars: The Clone Wars (PS2 Classic, PS4/PS5)",
+    "release_key": "emu:ps-store:Q55232",
+    "release_kind": "emulated",
+    "chain": [
+     "Star Wars: The Clone Wars"
+    ],
+    "chain_kinds": [],
+    "hop": "subscription",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787",
+     "https://en.wikipedia.org/w/index.php?title=List_of_downloadable_PlayStation_2_games&oldid=1387344787"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d15": {
+  "work": "Q383700",
+  "title": "Marvel vs. Capcom 2: New Age of Heroes",
+  "set": "ps5",
+  "asof": "2024-08-01",
+  "seconds": 0.05402379995211959,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d16": {
+  "work": "Q383700",
+  "title": "Marvel vs. Capcom 2: New Age of Heroes",
+  "set": "ps5",
+  "asof": "2024-10-10",
+  "seconds": 0.008395599899813533,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Marvel vs. Capcom Fighting Collection: Arcade Classics",
+    "release_key": "Q126723314",
+    "release_kind": "compilation",
+    "chain": [
+     "Marvel vs. Capcom 2: New Age of Heroes",
+     "Marvel vs. Capcom Fighting Collection: Arcade Classics"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q126723314",
+     "Q126723314",
+     "https://store.playstation.com/en-us/product/JP0102-CUSA46747_00-CFCMAE0000000000",
+     "Q126723314"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d17": {
+  "work": "Q646691",
+  "title": "Teenage Mutant Ninja Turtles III: The Manhattan Project",
+  "set": "ps5",
+  "asof": "2022-08-01",
+  "seconds": 0.04818450007587671,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d18": {
+  "work": "Q646691",
+  "title": "Teenage Mutant Ninja Turtles III: The Manhattan Project",
+  "set": "ps5",
+  "asof": "2022-09-27",
+  "seconds": 0.006357700098305941,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "PlayStation Store",
+    "via_id": "ps-store",
+    "device": "PlayStation 5",
+    "device_id": "ps5",
+    "release": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+    "release_key": "Q111186763",
+    "release_kind": "compilation",
+    "chain": [
+     "Teenage Mutant Ninja Turtles III: The Manhattan Project",
+     "Teenage Mutant Ninja Turtles: The Cowabunga Collection"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "Q111186763",
+     "Q111186763",
+     "https://store.playstation.com/en-us/product/UP0101-PPSA04489_00-TMNTCOWABUNGAXXX",
+     "Q111186763"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d19": {
+  "work": "Q2080333",
+  "title": "Scott Pilgrim vs. the World: The Game",
+  "set": "pc",
+  "asof": "2020-12-10",
+  "seconds": 0.0451388000510633,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d20": {
+  "work": "Q2080333",
+  "title": "Scott Pilgrim vs. the World: The Game",
+  "set": "pc",
+  "asof": "2021-02-18",
+  "seconds": 0.04691469995304942,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d21": {
+  "work": "Q579708",
+  "title": "Sonic CD",
+  "set": "pc",
+  "asof": "2022-04-20",
+  "seconds": 0.008697699988260865,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Sonic the Hedgehog CD",
+    "release_key": "Q579708@pc",
+    "release_kind": "original",
+    "chain": [
+     "Sonic the Hedgehog CD"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q579708",
+     "https://store.steampowered.com/app/200940/ (delisted: no price, package or free flag on 2026-12-07, US store)",
+     "Q579708"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d22": {
+  "work": "Q579708",
+  "title": "Sonic CD",
+  "set": "pc",
+  "asof": "2022-06-05",
+  "seconds": 0.008386699948459864,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Sonic the Hedgehog CD",
+    "release_key": "Q579708@pc",
+    "release_kind": "original",
+    "chain": [
+     "Sonic the Hedgehog CD"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q579708",
+     "https://store.steampowered.com/app/200940/ (delisted: no price, package or free flag on 2026-12-07, US store)",
+     "Q579708"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d23": {
+  "work": "Q579708",
+  "title": "Sonic CD",
+  "set": "pc",
+  "asof": "2022-07-20",
+  "seconds": 0.009226600173860788,
+  "playable_now": true,
+  "routes": [
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Sonic the Hedgehog CD",
+    "release_key": "Q579708@pc",
+    "release_kind": "original",
+    "chain": [
+     "Sonic the Hedgehog CD"
+    ],
+    "chain_kinds": [],
+    "hop": "direct",
+    "sources": [
+     "Q579708",
+     "https://store.steampowered.com/app/200940/ (delisted: no price, package or free flag on 2026-12-07, US store)",
+     "Q579708"
+    ]
+   },
+   {
+    "how": "buy",
+    "via": "Steam",
+    "via_id": "steam",
+    "device": "Windows PC",
+    "device_id": "pc",
+    "release": "Sonic Origins",
+    "release_key": "Q111667582",
+    "release_kind": "compilation",
+    "chain": [
+     "Sonic the Hedgehog CD",
+     "Sonic Origins"
+    ],
+    "chain_kinds": [
+     "compilation"
+    ],
+    "hop": "compilation",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Sonic_Origins&oldid=1384347583",
+     "Q111667582",
+     "https://store.steampowered.com/app/1794960/",
+     "Q111667582"
+    ]
+   }
+  ],
+  "if_not_what_to_buy": []
+ },
+ "d24": {
+  "work": "Q548203",
+  "title": "Red Dead Redemption",
+  "set": "xboxone",
+  "asof": "2016-06-01",
+  "seconds": 0.05257240007631481,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ },
+ "d25": {
+  "work": "Q548203",
+  "title": "Red Dead Redemption",
+  "set": "xboxone",
+  "asof": "2016-08-05",
+  "seconds": 0.053124000085517764,
+  "playable_now": false,
+  "routes": [],
+  "if_not_what_to_buy": []
+ }
+}
