@@ -59,7 +59,7 @@ def test_mcp_over_stdio():
                        encoding="utf-8", env=ENV, timeout=300, input="\n".join(json.dumps(m) for m in msgs) + "\n")
     out = {d["id"]: d for d in map(json.loads, p.stdout.splitlines())}
     assert out[1]["result"]["serverInfo"]["name"] == "playable-today"
-    assert {t["name"] for t in out[2]["result"]["tools"]} == {"find_game", "ways_to_play", "what_to_buy", "list_ids"}
+    assert {t["name"] for t in out[2]["result"]["tools"]} == {"find_game", "ways_to_play", "what_to_buy", "what_opens_my_list", "list_ids"}
     turtles = json.loads(out[3]["result"]["content"][0]["text"])
     assert turtles["routes"] and all(r["in_compilation"] for r in turtles["routes"])
     assert out[4]["result"]["isError"] and "title" in out[4]["result"]["content"][0]["text"]

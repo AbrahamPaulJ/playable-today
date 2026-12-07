@@ -13,7 +13,7 @@ const FIND = `MATCH (w:Work) SEARCH w IN (FULLTEXT INDEX work_title FOR $q LIMIT
 RETURN w.key AS key, w.title AS title, w.year AS year, s ORDER BY s DESC`;
 const WORK = 'MATCH (w:Work {key: $k}) RETURN w.key AS key, w.title AS title, w.year AS year';
 
-let db, ROUTES, RELATED, ids, streamKeys, meta, titles;
+let db, ROUTES, RELATED, PURCHASES, ids, streamKeys, meta, titles;
 
 const post = (m) => self.postMessage(m);
 
@@ -109,15 +109,17 @@ function inOrder(rows, curated) {
 async function boot() {
   const t0 = performance.now();
   post({ type: 'progress', phase: 'Starting Relate (WebAssembly)', frac: 0.02 });
-  const [, routesText, relatedText, idsText, m] = await Promise.all([
+  const [, routesText, relatedText, purchasesText, idsText, m] = await Promise.all([
     init(),
     fetch(new URL('queries/routes.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`routes.cypher: HTTP ${r.status}`); return r.text(); }),
     fetch(new URL('queries/related.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`related.cypher: HTTP ${r.status}`); return r.text(); }),
+    fetch(new URL('queries/purchases.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`purchases.cypher: HTTP ${r.status}`); return r.text(); }),
     fetch(new URL('ids.json', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`ids.json: HTTP ${r.status}`); return r.json(); }),
     fetch(new URL('data/meta.json', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`meta.json: HTTP ${r.status}`); return r.json(); }),
   ]);
   ROUTES = routesText;
   RELATED = relatedText;
+  PURCHASES = purchasesText;
   ids = idsText;
   const downloaded = await installStore(m.store, (got, total) => post({
     type: 'progress', phase: `Downloading the Relate store (${(got / 1e6).toFixed(1)} of ${(total / 1e6).toFixed(1)} MB)`,
@@ -218,64 +220,49 @@ function routes(work, owned, asof, log, label = 'routes.cypher') {
   return rows;
 }
 
-// The CLI's unlock logic (src/playable/cli.py `unlocks`): each single purchase (a current platform, or a service
-// that is not a sub-catalogue of a tier) that opens at least one route; if none does, console + subscription pairs.
-function candidates() {
+// Purchases, as in the CLI (src/playable/cli.py `purchases`): queries/purchases.cypher (generated from routes.cypher)
+// runs the route walk for a whole list of games with every current console and subscription tier counted as owned,
+// and groups in Cypher, per game, by what each route needs beyond what you own now. One statement per request.
+function purchases(works, owned, asof, log) {
   const plats = Object.entries(ids.platforms).filter(([, v]) => v.current).map(([k]) => k);
   const buyable = Object.entries(ids.services).filter(([, v]) => !(v.included_in || []).length).map(([k]) => k);
-  return { plats, buyable };
-}
-
-// What a route needs you to buy: its device, plus its subscription tier; null for a disc you already own.
-function needs(r, have) {
-  if (r.how.startsWith('your copy')) return null;
-  const need = [r.device_id, ...(r.how === 'subscription' ? [r.via_id] : [])].filter((x) => !have.has(x));
-  return [...new Set(need)];
+  const every = [...new Set([...plats, ...buyable, ...owned])].sort();
+  const out = new Map(works.map((w) => [w, []]));
+  const rows = q(PURCHASES, { works, owned: every, have: owned, asof }, log,
+    `purchases.cypher: routes.cypher for ${works.length === 1 ? 'this game' : `${works.length} games`} with every console and tier owned, grouped by what each route needs`);
+  for (const r of rows) out.get(r.work).push({ need: [...r.need].sort(svcFirst), routes: r.routes });
+  return out;
 }
 const svcFirst = (a, b) => (a in ids.services) - (b in ids.services) || a.localeCompare(b);
 
-// The purchases that would open a route: one run of routes.cypher with every current console and every
-// subscription tier owned; each route says what it needs beyond what you own. Single purchases if any, else pairs.
-function unlocks(work, owned, asof, probe) {
-  const { plats, buyable } = candidates();
-  const have = new Set(owned);
+// The purchases that would open a route for one game: single purchases if any, else console + subscription pairs.
+function unlocks(work, owned, asof, log) {
   const counts = new Map();
-  for (const r of routes(work, [...new Set([...plats, ...buyable, ...owned])], asof, probe)) {
-    const need = needs(r, have);
-    if (!need || !need.length) continue;
-    const k = need.sort(svcFirst).join('+');
-    counts.set(k, (counts.get(k) || 0) + 1);
+  for (const { need, routes: n } of purchases([work], owned, asof, log).get(work)) {
+    if (!need.length) continue;
+    const k = need.join('+');
+    counts.set(k, (counts.get(k) || 0) + n);
   }
   let out = [...counts].map(([k, n]) => ({ buy: k.split('+'), routes: n }));
   if (out.some((x) => x.buy.length === 1)) out = out.filter((x) => x.buy.length === 1);
   return out.sort((a, b) => b.routes - a.routes || a.buy.join().localeCompare(b.buy.join()));
 }
 
-// "Which one purchase unlocks the most?": one route query per game (everything owned), then for each single
-// purchase, how many games in the list go from no route to at least one.
-function myList(works, owned, asof, probe) {
-  const { plats, buyable } = candidates();
-  const have = new Set(owned);
-  const every = [...new Set([...plats, ...buyable, ...owned])];
-  const already = [], locked = [];
-  const opensBy = new Map();
-  for (const w of works) {
-    const sets = routes(w, every, asof, probe).map((r) => needs(r, have)).filter(Boolean);
-    if (sets.some((n) => n.length === 0)) { already.push(w); continue; }
+// "Which one purchase opens the most of my list?" (cli.py `my_list`): one statement for the whole list.
+function myList(works, owned, asof, log) {
+  const already = [], locked = [], opensBy = new Map();
+  for (const [w, opts] of purchases(works, owned, asof, log)) {
+    if (opts.some((o) => !o.need.length)) { already.push(w); continue; }
     locked.push(w);
-    for (const c of new Set(sets.filter((n) => n.length === 1).map((n) => n[0]))) {
-      if (!opensBy.has(c)) opensBy.set(c, []);
-      opensBy.get(c).push(w);
+    for (const o of opts) {
+      if (o.need.length !== 1) continue;
+      if (!opensBy.has(o.need[0])) opensBy.set(o.need[0], []);
+      opensBy.get(o.need[0]).push(w);
     }
   }
-  const ranked = [...opensBy].map(([buy, opens]) => ({ buy, opens })).sort((a, b) => b.opens.length - a.opens.length);
+  const ranked = [...opensBy].map(([buy, opens]) => ({ buy, opens }))
+    .sort((a, b) => b.opens.length - a.opens.length || a.buy.localeCompare(b.buy));
   return { already, locked, ranked };
-}
-
-// Probes (the many reruns of routes.cypher behind unlocks and my list) are summarised in the log, not listed one by one.
-function probeLog() {
-  const p = { label: 'routes.cypher, with every console and tier owned (what each route would need)', count: 0, ms: 0, cypher: null, params: null };
-  return { p, push(e) { p.count++; p.ms += e.ms; if (!p.cypher) { p.cypher = e.cypher; p.params = e.params; } } };
 }
 
 self.onmessage = (ev) => {
@@ -292,16 +279,10 @@ self.onmessage = (ev) => {
       const { work, owned, asof } = ev.data;
       const rows = routes(work, owned, asof, log);
       let would = [];
-      if (!rows.length) {
-        const pl = probeLog();
-        would = unlocks(work, owned, asof, pl);
-        if (pl.p.count) log.push(pl.p);
-      }
+      if (!rows.length) would = unlocks(work, owned, asof, log);
       result = { rows, would, related: q(RELATED, { work }, log, 'related.cypher (not the same game)') };
     } else if (type === 'mylist') {
-      const pl = probeLog();
-      result = myList(ev.data.works, ev.data.owned, ev.data.asof, pl);
-      log.push(pl.p);
+      result = myList(ev.data.works, ev.data.owned, ev.data.asof, log);
     } else {
       throw new Error(`unknown request ${type}`);
     }

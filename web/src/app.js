@@ -490,7 +490,7 @@ function refreshList() {
     } else if (locked.length) {
       parts.push(h('p', { class: 'hint' }, 'No single console or subscription opens any of the rest on this date.'));
     }
-    parts.push(h('p', { class: 'hint' }, `${plural(m.log[0]?.count || 0, 'route query', 'route queries')} in ${ms(m.ms)}.`));
+    parts.push(h('p', { class: 'hint' }, `One Cypher statement for all ${total} games (purchases.cypher, in "Show the Cypher" below) in ${ms(m.ms)}.`));
     out.replaceChildren(...parts);
     out.dataset.ready = 'true';
   }, 250);

@@ -7,6 +7,7 @@ Read-only by construction: it opens the Relate store and only ever runs the proj
 - find_game(title)                     -> candidate games (Wikidata QIDs) for a title, fuzzy
 - ways_to_play(game, own, asof?)       -> every route on what you own, each a path through the graph with sources
 - what_to_buy(game, own, asof?)        -> when nothing you own works: the single purchases that would open a route
+- what_opens_my_list(games, own, asof?) -> which games you can already play, and which one purchase opens most of the rest
 - list_ids()                           -> the platform and service ids `own` accepts
 
 No dependencies beyond the project's own (newline-delimited JSON-RPC 2.0, MCP protocol 2025-06-18). Relate's own
@@ -24,7 +25,7 @@ from pathlib import Path
 
 import relate
 
-from playable.cli import STORE, find, ids, related, routes, unlocks
+from playable.cli import STORE, find, ids, my_list, related, routes, unlocks
 
 PROTOCOL = "2025-06-18"
 OWN = {"type": "array", "items": {"type": "string"},
@@ -46,6 +47,13 @@ TOOLS = [
      "description": "When nothing you own plays a game: each single purchase (a console or a subscription tier), then "
                     "console + subscription pairs, that would open at least one route, with the number of routes.",
      "inputSchema": {"type": "object", "properties": {"game": GAME, "own": OWN, "asof": ASOF}, "required": ["game", "own"]},
+     "annotations": {"readOnlyHint": True}},
+    {"name": "what_opens_my_list",
+     "description": "For a list of games: which are already playable on what you own, and each single purchase (a "
+                    "console or a subscription tier) with the games it would open, most first. One graph query for "
+                    "the whole list.",
+     "inputSchema": {"type": "object", "properties": {"games": {"type": "array", "items": GAME}, "own": OWN, "asof": ASOF},
+                     "required": ["games", "own"]},
      "annotations": {"readOnlyHint": True}},
     {"name": "list_ids", "description": "The platform and service ids accepted in `own`.",
      "inputSchema": {"type": "object", "properties": {}}, "annotations": {"readOnlyHint": True}},
@@ -72,12 +80,15 @@ class Server:
         game = self.resolve(str(a.get("game", "")))
         if not game:
             raise ValueError(f"no game matching {a.get('game')!r}; try find_game")
+        return (game, *self.args_own(a))
+
+    def args_own(self, a: dict) -> tuple[list[str], dt.date]:
         own = [str(x) for x in a.get("own") or []]
         bad = [x for x in own if x not in self.plats and x not in self.svcs]
         if bad:
             raise ValueError(f"unknown id(s) {bad}; see list_ids")
         asof = dt.date.fromisoformat(a["asof"]) if a.get("asof") else dt.date.today()
-        return game, own, asof
+        return own, asof
 
     def call(self, name: str, a: dict):
         if name == "list_ids":
@@ -96,6 +107,22 @@ class Server:
             game, own, asof = self.args(a)
             return {"game": game, "own": own, "asof": asof.isoformat(),
                     "purchases": [{"buy": k.split("+"), "routes": n} for k, n in unlocks(self.conn, game["key"], own, asof)]}
+        if name == "what_opens_my_list":
+            if not a.get("games"):
+                raise ValueError("missing argument: games")
+            own, asof = self.args_own(a)
+            games, skipped = {}, []
+            for g in a["games"]:
+                try:
+                    hit = self.resolve(str(g))
+                except ValueError:
+                    hit = None
+                if hit:
+                    games[hit["key"]] = hit
+                else:
+                    skipped.append(g)
+            res = my_list(self.conn, list(games), own, asof)
+            return {"own": own, "asof": asof.isoformat(), "games": games, "skipped": skipped, **res}
         raise LookupError(name)
 
     def handle(self, m: dict) -> dict | None:

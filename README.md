@@ -64,8 +64,10 @@ The relationships that matter:
     replays April 15, 2023.
   - **Full-text search** (`CREATE FULLTEXT INDEX … ON EACH [n.title]`, `SEARCH … FOR $q`) finds the game from a
     misspelt title.
-  - **"What would unlock it"** runs the same statement once with every console and tier owned; each route says which
-    device and tier it needs (`device_id`, `via_id`), so the cheapest purchases fall out of one query.
+  - **"Which one purchase opens most of my list"** is one statement for the whole list
+    ([`queries/purchases.cypher`](queries/purchases.cypher), generated from `routes.cypher` so the two cannot drift):
+    `UNWIND $works`, the same walk with every console and tier counted as owned, then grouped in Cypher by what each
+    route needs beyond what you own (`device_id`, `via_id`). Seven games take about 0.1 s.
   - **Same game vs related game is an edge property:** remasters, ports, compilations and edition re-releases are
     `DERIVED_FROM {same: true}` and the walk follows them; remakes and games merely based on it are listed beside
     the answer as related ([`queries/related.cypher`](queries/related.cypher)), never as a way to play the original.
@@ -94,6 +96,7 @@ playable "Super Mario Sunshine" --own switch,nso-expansion --asof 2020-12-01
 playable "Turtles in Time" --own ps5
 playable "F-Zero GX" --own switch,nso-expansion      # nothing yet: says which purchase would open a route
 playable "Super Mario 64" --own n64                  # your own copy on its own console counts too
+playable "Super Mario Sunshine" "F-Zero GX" "Halo: Combat Evolved" --own switch   # which one purchase opens most
 playable ids                                          # every platform and subscription id
 ```
 
@@ -110,7 +113,7 @@ relate query --database data/playable.rl --read-only --param work='"Q639955"'   
 {"mcpServers": {"playable-today": {"command": "/path/to/.venv/bin/playable-mcp"}}}
 ```
 
-Tools: `find_game`, `ways_to_play`, `what_to_buy`, `list_ids` (read-only). Relate's own
+Tools: `find_game`, `ways_to_play`, `what_to_buy`, `what_opens_my_list`, `list_ids` (read-only). Relate's own
 `relate serve --database data/playable.rl --mcp stdio --read-only` also works for ad-hoc Cypher (`get_schema`,
 `read_cypher`), except for statements with `CALL { }` until #1343 is resolved.
 

@@ -117,31 +117,48 @@ def related(conn, work: str) -> list[dict]:
     return conn.execute((QUERIES / "related.cypher").read_text(encoding="utf-8"), {"work": work}).fetchall()
 
 
-def needs(r: dict, owned: set[str]) -> frozenset[str] | None:
-    """What you would have to buy for this route: its device, plus its subscription tier. None for a disc you own."""
-    if r["how"].startswith("your copy"):
-        return None
-    need = {r["device_id"]} | ({r["via_id"]} if r["how"] == "subscription" else set())
-    return frozenset(need - owned)
+def purchases(conn, works: list[str], owned: list[str], asof: dt.date) -> dict[str, list[tuple[str, int]]]:
+    """For each game, each set of purchases that would open a route ("" = already playable) and how many it opens.
 
-
-def unlocks(conn, work: str, owned: list[str], asof: dt.date) -> list[tuple[str, int]]:
-    """The purchases that would open a route: single purchases (a console or a subscription tier) if any, else pairs.
-
-    One run of the route query with every current console and every subscription tier owned; each route then says
-    what it needs (its device and, for a subscription, its tier) beyond what you already own.
+    One statement for the whole list (queries/purchases.cypher, generated from routes.cypher): the route walk with
+    every current console and every subscription tier counted as owned, grouped in Cypher by what each route needs
+    beyond what you own now.
     """
     plats, svcs = ids()
     buyable = [k for k, v in svcs.items() if not v.get("included_in")]  # sub-catalogues come with a tier
     every = sorted({k for k, v in plats.items() if v.get("current")} | set(buyable) | set(owned))
-    have = set(owned)
+    out: dict[str, list[tuple[str, int]]] = {w: [] for w in works}
+    rows = conn.execute((QUERIES / "purchases.cypher").read_text(encoding="utf-8"),
+                        {"works": works, "owned": every, "have": owned, "asof": asof}).fetchall()
+    for r in rows:
+        out[r["work"]].append(("+".join(sorted(r["need"], key=lambda k: (k in svcs, k))), r["routes"]))
+    return out
+
+
+def unlocks(conn, work: str, owned: list[str], asof: dt.date) -> list[tuple[str, int]]:
+    """The purchases that would open a route: single purchases (a console or a subscription tier) if any, else pairs."""
     counts: Counter = Counter()
-    for r in routes(conn, work, every, asof):
-        need = needs(r, have)
+    for need, n in purchases(conn, [work], owned, asof)[work]:
         if need:
-            counts["+".join(sorted(need, key=lambda k: (k in svcs, k)))] += 1
+            counts[need] += n
     singles = [(k, n) for k, n in counts.items() if "+" not in k]
     return sorted(singles or counts.items(), key=lambda x: (-x[1], x[0]))
+
+
+def my_list(conn, works: list[str], owned: list[str], asof: dt.date) -> dict:
+    """Which one purchase opens the most of a list of games: already playable, still locked, and each single purchase
+    with the games it would open (most first). One query for the whole list."""
+    already, locked, opens = [], [], {}
+    for work, opts in purchases(conn, works, owned, asof).items():
+        if any(need == "" for need, _ in opts):
+            already.append(work)
+            continue
+        locked.append(work)
+        for need, _ in opts:
+            if need and "+" not in need:
+                opens.setdefault(need, []).append(work)
+    ranked = sorted(({"buy": k, "opens": v} for k, v in opens.items()), key=lambda x: (-len(x["opens"]), x["buy"]))
+    return {"already": already, "locked": locked, "ranked": ranked}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -149,7 +166,8 @@ def main(argv: list[str] | None = None) -> int:
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(prog="playable", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("game", help="a game title (fuzzy), a Wikidata QID, or 'ids'")
+    ap.add_argument("game", nargs="+",
+                    help="a game title or Wikidata QID, or 'ids'; several titles: which one purchase opens most of them")
     ap.add_argument("--own", default="", help="comma-separated platform and service ids (see: playable ids)")
     ap.add_argument("--asof", default=None, help="YYYY-MM-DD; default today")
     ap.add_argument("--store", type=Path, default=STORE)
@@ -157,6 +175,7 @@ def main(argv: list[str] | None = None) -> int:
     a = ap.parse_args(argv)
 
     plats, svcs = ids()
+    titles, a.game = a.game, a.game[0]
     if a.game == "ids":
         print("platforms:", ", ".join(plats))
         print("services: ", ", ".join(svcs))
@@ -176,6 +195,8 @@ def main(argv: list[str] | None = None) -> int:
         return 2
 
     conn = relate.connect(str(a.store), read_only=True)  # reads only: other readers may share the store
+    if len(titles) > 1:
+        return print_list(conn, titles, owned, asof, a.json)
     if a.game.startswith("Q") and a.game[1:].isdigit():
         hits = conn.execute("MATCH (w:Work {key: $k}) RETURN w.key AS key, w.title AS title, w.year AS year",
                             {"k": a.game}).fetchall()
@@ -226,6 +247,44 @@ def main(argv: list[str] | None = None) -> int:
         print(f"     {describe_chain(r)}")
         print("     sources: " + " | ".join(source_url(s) for s in r["sources"] if s))
     print_related(rel)
+    return 0
+
+
+def resolve(conn, title: str) -> dict | None:
+    """A QID or an exact/every-word title match; None (with suggestions on stderr) rather than a guess."""
+    if title.startswith("Q") and title[1:].isdigit():
+        hits = conn.execute("MATCH (w:Work {key: $k}) RETURN w.key AS key, w.title AS title, w.year AS year",
+                            {"k": title}).fetchall()
+    else:
+        hits = find(conn, title)
+    if hits and hits[0].get("how") != "fuzzy":
+        return hits[0]
+    tip = "; ".join(h["title"] for h in hits[:3])
+    print(f"skipped {title!r}: no game with that title" + (f" (did you mean: {tip})" if tip else ""), file=sys.stderr)
+    return None
+
+
+def print_list(conn, titles: list[str], owned: list[str], asof: dt.date, as_json: bool) -> int:
+    """`playable "A" "B" "C" --own ...`: which of these you can play, and which one purchase opens the most."""
+    games = {g["key"]: g for g in (resolve(conn, t) for t in titles) if g}
+    if not games:
+        return 1
+    res = my_list(conn, list(games), owned, asof)
+    if as_json:
+        print(json.dumps({"owned": owned, "asof": asof.isoformat(), "games": games, **res}, default=str, indent=2))
+        return 0
+    plats, svcs = ids()
+    names = {**{k: v["name"] for k, v in plats.items()}, **{k: v["name"] for k, v in svcs.items()}}
+    t = lambda k: games[k]["title"]
+    print(f"{len(res['already'])} of {len(games)} playable on what you own (as of {asof}): "
+          + ("; ".join(t(k) for k in res["already"]) or "none"))
+    if res["ranked"]:
+        print("One more purchase, most of your list first:")
+        for x in res["ranked"][:6]:
+            print(f"  + {names.get(x['buy'], x['buy'])}: opens {len(x['opens'])} ({'; '.join(t(k) for k in x['opens'])})")
+    rest = [k for k in res["locked"] if not any(k in x["opens"] for x in res["ranked"])]
+    if rest:
+        print("No single purchase opens: " + "; ".join(t(k) for k in rest))
     return 0
 
 

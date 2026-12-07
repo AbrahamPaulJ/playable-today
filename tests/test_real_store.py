@@ -64,3 +64,19 @@ def test_every_route_cites_its_hops(conn):
     for case in CASES:
         for r in routes(conn, case["work"], case["owned"], dt.date.fromisoformat(case["asof"])):
             assert r["sources"] and all(r["sources"]), (case["name"], r["how"], r["release"])
+
+
+def test_purchases_query_is_generated_from_routes():
+    import subprocess
+    import sys
+    r = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "gen_queries.py"), "--check"], capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout
+
+
+def test_my_list_one_statement(conn):
+    from playable.cli import my_list
+    games = ["Q639955", "Q1940315", "Q2297364", "Q276217"]  # Sunshine, F-Zero GX, Turtles in Time, Halo CE
+    res = my_list(conn, games, ["switch", "nso-expansion"], dt.date(2026, 12, 7))
+    assert "Q2297364" in res["already"]  # the Cowabunga Collection is on Switch
+    top = res["ranked"][0]
+    assert top["buy"] == "switch2" and set(top["opens"]) == {"Q639955", "Q1940315"}

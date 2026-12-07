@@ -23,7 +23,7 @@ def call(srv, name, **args):
 
 def test_lists_read_only_tools(srv):
     tools = srv.handle({"jsonrpc": "2.0", "id": 1, "method": "tools/list"})["result"]["tools"]
-    assert {t["name"] for t in tools} == {"find_game", "ways_to_play", "what_to_buy", "list_ids"}
+    assert {t["name"] for t in tools} == {"find_game", "ways_to_play", "what_to_buy", "what_opens_my_list", "list_ids"}
     assert all(t["annotations"]["readOnlyHint"] for t in tools)
 
 
