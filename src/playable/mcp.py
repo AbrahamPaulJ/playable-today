@@ -2,12 +2,15 @@
 
     python -m playable.mcp [--store data/playable.rl]
 
-Read-only by construction: it opens the Relate store and only ever runs the project's read queries. Tools:
+Read-only by construction: it opens the Relate store read-only and only runs the project's read queries (the what-if
+writes only inside a rolled-back transaction on a temporary copy). Tools:
 
 - find_game(title)                     -> candidate games (Wikidata QIDs) for a title, fuzzy
 - ways_to_play(game, own, asof?)       -> every route on what you own, each a path through the graph with sources
 - what_to_buy(game, own, asof?)        -> when nothing you own works: the purchases (singles, then pairs) that would open a route
 - what_opens_my_list(games, own, asof?) -> which games you can already play, and which one purchase opens most of the rest
+- what_if_delisted(where, release, asof?) -> which games one delisting would erase (a rolled-back transaction on a
+                                          temporary copy; the store is never written)
 - list_ids()                           -> the platform and service ids `own` accepts
 
 No dependencies beyond the project's own (newline-delimited JSON-RPC 2.0, MCP protocol 2025-06-18). Relate's own
@@ -25,7 +28,7 @@ from pathlib import Path
 
 import relate
 
-from playable.cli import STORE, find, ids, my_list, related, routes, unlocks
+from playable.cli import STORE, find, ids, my_list, related, routes, stores, unlocks
 
 PROTOCOL = "2025-06-18"
 OWN = {"type": "array", "items": {"type": "string"},
@@ -56,13 +59,27 @@ TOOLS = [
      "inputSchema": {"type": "object", "properties": {"games": {"type": "array", "items": GAME}, "own": OWN, "asof": ASOF},
                      "required": ["games", "own"]},
      "annotations": {"readOnlyHint": True}},
-    {"name": "list_ids", "description": "The platform and service ids accepted in `own`.",
+    {"name": "what_if_delisted",
+     "description": "What one delisting would erase: closes one store listing (where = a store id such as steam, "
+                    "eshop-switch, ps-store, ms-store, gog) or one subscription offer (where = a service id such as "
+                    "gamepass-ultimate) as of a date, re-runs the route query for every game that release carries "
+                    "(compilation contents, remasters, ports), and reports which games would lose every legal route and "
+                    "which keep others. Runs in one Relate transaction on a temporary copy of the store and is rolled "
+                    "back: nothing is changed.",
+     "inputSchema": {"type": "object", "properties": {
+         "where": {"type": "string", "description": "a store or service id (see list_ids)"},
+         "release": {"type": "string", "description": "a release key or its title, e.g. 'Super Mario 3D All-Stars'"},
+         "asof": ASOF}, "required": ["where", "release"]},
+     "annotations": {"readOnlyHint": True}},
+    {"name": "list_ids", "description": "The platform and service ids accepted in `own`, and the store ids (for "
+                                       "what_if_delisted).",
      "inputSchema": {"type": "object", "properties": {}}, "annotations": {"readOnlyHint": True}},
 ]
 
 
 class Server:
     def __init__(self, store: Path):
+        self.store = store
         self.conn = relate.connect(str(store), read_only=True)
         self.plats, self.svcs = ids()
 
@@ -94,7 +111,8 @@ class Server:
     def call(self, name: str, a: dict):
         if name == "list_ids":
             return {"platforms": {k: v["name"] for k, v in self.plats.items()},
-                    "services": {k: v["name"] for k, v in self.svcs.items()}}
+                    "services": {k: v["name"] for k, v in self.svcs.items()},
+                    "stores": {k: v["name"] for k, v in stores().items()}}
         if name == "find_game":
             if not a.get("title"):
                 raise ValueError("missing argument: title")
@@ -108,6 +126,12 @@ class Server:
             game, own, asof = self.args(a)
             return {"game": game, "own": own, "asof": asof.isoformat(),
                     "purchases": [{"buy": k.split("+"), "routes": n} for k, n in unlocks(self.conn, game["key"], own, asof)]}
+        if name == "what_if_delisted":
+            from playable.whatif import delist
+            if not a.get("where") or not a.get("release"):
+                raise ValueError("missing argument: where and release are required")
+            asof = dt.date.fromisoformat(a["asof"]) if a.get("asof") else dt.date.today()
+            return delist(self.store, str(a["where"]), str(a["release"]), asof)
         if name == "what_opens_my_list":
             if not a.get("games"):
                 raise ValueError("missing argument: games")

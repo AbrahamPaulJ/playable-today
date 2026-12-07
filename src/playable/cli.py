@@ -4,6 +4,7 @@
     playable "Super Mario Sunshine" --own switch --asof 2020-12-01
     playable "Turtles in Time" --own ps5 --json
     playable ids                                   # the platform, service and store ids you can pass to --own
+    playable what-if --delist eshop-switch "Super Mario 3D All-Stars" --asof 2020-12-01   # what one delisting erases
 
 When nothing you own works, it says which single purchases (a console or a subscription tier) would open a route, and
 which console + subscription pairs would where neither half alone does.
@@ -29,6 +30,11 @@ CURATED = ROOT / "data" / "curated"
 
 FIND = """MATCH (w:Work) SEARCH w IN (FULLTEXT INDEX work_title FOR $q LIMIT 8) SCORE AS s
 RETURN w.key AS key, w.title AS title, w.year AS year, s ORDER BY s DESC"""
+
+
+def stores() -> dict:
+    """The store ids (steam, eshop-switch, ...): where a listing is, for `playable what-if --delist`."""
+    return yaml.safe_load((CURATED / "services.yaml").read_text(encoding="utf-8"))["stores"]
 
 
 def ids() -> tuple[dict, dict]:
@@ -175,10 +181,40 @@ def my_list(conn, works: list[str], owned: list[str], asof: dt.date) -> dict:
     return {"already": already, "locked": locked, "ranked": ranked}
 
 
+def what_if_main(argv: list[str]) -> int:
+    """`playable what-if --delist <store or service> <release key or title> [--asof]`: see playable/whatif.py."""
+    from playable.whatif import delist, describe
+    ap = argparse.ArgumentParser(prog="playable what-if",
+                                 description="What one delisting would erase: close one store listing or subscription "
+                                             "offer in a transaction, re-run the routes of every game it carries, roll back.")
+    ap.add_argument("--delist", nargs=2, required=True, metavar=("WHERE", "RELEASE"),
+                    help="a store id (steam, eshop-switch, ps-store, ...) or a service id (gamepass-ultimate, ...), "
+                         "and a release key or title")
+    ap.add_argument("--asof", default=None, help="YYYY-MM-DD; default today")
+    ap.add_argument("--store", type=Path, default=STORE)
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args(argv)
+    try:
+        asof = dt.date.fromisoformat(a.asof) if a.asof else dt.date.today()
+    except ValueError:
+        print(f"--asof must be a date like 2020-12-01, not {a.asof!r}", file=sys.stderr)
+        return 2
+    try:
+        res = delist(a.store, a.delist[0], a.delist[1], asof)
+    except ValueError as e:
+        print(str(e), file=sys.stderr)
+        return 1
+    print(json.dumps(res, default=str, indent=2) if a.json else describe(res))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     for stream in (sys.stdout, sys.stderr):  # titles are Unicode; a Windows console or pipe may not be
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")
+    argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["what-if"]:
+        return what_if_main(argv[1:])
     ap = argparse.ArgumentParser(prog="playable", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("game", nargs="+",
                     help="a game title or Wikidata QID, or 'ids'; several titles: which one purchase opens most of them")
@@ -193,6 +229,7 @@ def main(argv: list[str] | None = None) -> int:
     if a.game == "ids":
         print("platforms:", ", ".join(plats))
         print("services: ", ", ".join(svcs))
+        print("stores:   ", ", ".join(stores()), " (for what-if --delist)")
         return 0
     owned = [x.strip() for x in a.own.split(",") if x.strip()]
     unknown = [x for x in owned if x not in plats and x not in svcs]

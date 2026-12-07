@@ -85,6 +85,13 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
     same files: `relate query --database data/playable.rl --read-only --param since='"2024-01-01"' <
     queries/saved/joined-a-subscription.cypher`. Dates from our first harvest day (when we first saw or missed a game,
     not when it happened) are flagged on the edge and left out of the joined/left/delisted queries.
+  - **What one delisting would erase** is a write that is never kept
+    ([`src/playable/whatif.py`](src/playable/whatif.py)): in one transaction, close one `SELLS` or `OFFERS` edge as of
+    a date, re-run the route query for every game that release carries, report which games lose every legal route,
+    then roll back. Relate 1.5.0 lets a read-only connection write inside an explicit transaction and refuses only the
+    commit, so it runs on the committed store opened read-only; tests check the file's bytes and mtime are unchanged.
+    Delisting *Super Mario 3D All-Stars* on December 1, 2020 erases Super Mario 64, Sunshine and Galaxy, which is what
+    happened on March 31, 2021.
   - **See the graph:** the page draws the current game's neighbourhood in 3D (three.js, loaded only when the view
     opens) from one more statement, [`queries/graph.cypher`](queries/graph.cypher) (the works the route query walks,
     their releases, platforms, stores and tiers, with every dated edge). Each route on the cards lights up as a path
@@ -115,7 +122,8 @@ playable "Turtles in Time" --own ps5
 playable "F-Zero GX" --own switch,nso-expansion      # nothing yet: says which purchase would open a route
 playable "Super Mario 64" --own n64                  # your own copy on its own console counts too
 playable "Super Mario Sunshine" "F-Zero GX" "Halo: Combat Evolved" --own switch   # which one purchase opens most
-playable ids                                          # every platform and subscription id
+playable ids                                          # every platform, subscription and store id
+playable what-if --delist eshop-switch "Super Mario 3D All-Stars" --asof 2020-12-01   # what one delisting would erase
 ```
 
 **No Python at all:** Relate's own CLI runs the same statement on the same file
@@ -131,7 +139,7 @@ relate query --database data/playable.rl --read-only --param work='"Q639955"'   
 {"mcpServers": {"playable-today": {"command": "/path/to/.venv/bin/playable-mcp"}}}
 ```
 
-Tools: `find_game`, `ways_to_play`, `what_to_buy`, `what_opens_my_list`, `list_ids` (read-only). Relate's own
+Tools: `find_game`, `ways_to_play`, `what_to_buy`, `what_opens_my_list`, `what_if_delisted`, `list_ids` (read-only). Relate's own
 `relate serve --database data/playable.rl --mcp stdio --read-only` also works for ad-hoc Cypher (`get_schema`,
 `read_cypher`), except for statements with `CALL { }` until #1343 is resolved.
 
