@@ -130,3 +130,52 @@
   kind: remake
   source: https://en.wikipedia.org/wiki/Mega_Man:_The_Wily_Wars
   note: 'Mega Man: The Wily Wars (compilation). Wikipedia: "the compilation features remakes of the first three Mega Man games".'
+
+# Remakes among the coverage source's new links (data/sources/coverage), flagged by tools/audit_same_game.py on
+# Dec 8 2026 and read by hand: the title says "Definitive Edition" / "HD" / "Complete", so the title rule would follow
+# them as the same game.
+- work: Q94628102
+  from_work: Q213217
+  kind: remake
+  source: https://en.wikipedia.org/w/index.php?title=Mafia%3A_Definitive_Edition&oldid=1388781702
+  note: 'Mafia: Definitive Edition (2020) -> Mafia (2002). Wikipedia: "It is a remake of the 2002 video game Mafia".'
+- work: Q24204131
+  from_work: Q1049783
+  kind: remake
+  source: https://www.wikidata.org/wiki/Q24204131
+  note: 'Postal Redux (2016) -> Postal (1997). Wikidata: "2016 remake of the 1997 shoot ''em up video game Postal".'
+- work: Q7575928
+  from_work: Q1184959
+  kind: remake
+  source: https://en.wikipedia.org/w/index.php?title=Spelunker_HD&oldid=1386320895
+  note: 'Spelunker HD (2009) -> Spelunker. Wikipedia: "It is a remake of the 1985 NES port of Irem''s arcade version".'
+- work: Q2757933
+  from_work: Q2264782
+  kind: remake
+  source: https://en.wikipedia.org/w/index.php?title=Tony_Hawk%27s_Pro_Skater_HD&oldid=1386322302
+  note: 'Tony Hawk''s Pro Skater HD (2012) -> Tony Hawk''s Pro Skater. Wikipedia: "a high-definition remake of classic levels from Tony Hawk''s Pro Skater, Pro Skater 2, and ... Pro Skater 3".'
+- work: Q126974246
+  from_work: Q1142839
+  kind: remake
+  source: https://www.wikidata.org/wiki/Q126974246
+  note: 'Ys I Complete (2001) -> Ys I. Wikidata: "2002 video game remake".'
+- work: Q126974267
+  from_work: Q5643982
+  kind: remake
+  source: https://www.wikidata.org/wiki/Q126974267
+  note: 'Ys II Complete (2002) -> Ys II. Wikidata: "2002 video game remake".'
+- work: Q5104836
+  from_work: Q1076255
+  kind: remake
+  source: https://en.wikipedia.org/w/index.php?title=Choplifter_HD&oldid=1362378999
+  note: 'Choplifter HD (2012) -> Choplifter! (1982). Wikipedia: "It is a 3D polygonal remake of the 1982 game Choplifter".'
+- work: Q126723044
+  from_work: Q2313869
+  kind: remake
+  source: https://www.wikidata.org/wiki/Q126723044
+  note: 'Dragon Quest I & II HD-2D Remake (2025) -> Dragon Quest. Wikidata: "2025 video game remake compilation".'
+- work: Q134967864
+  from_work: Q21825342
+  kind: remake
+  source: https://www.wikidata.org/wiki/Q134967864
+  note: 'Princess Maker ~Faery Tales Come True~ (HD Remake) -> Princess Maker: Faery Tales Come True. Wikidata calls it a remaster; its own title says "HD Remake".'
