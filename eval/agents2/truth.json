@@ -3534,12 +3534,27 @@
     "calls": []
    },
    "claude-relate": {
-    "said_playable": false,
+    "said_playable": true,
     "no_answer": false,
     "matched": [],
-    "wrong": [],
+    "wrong": [
+     {
+      "claim": "subscription | Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "category": "wrong date",
+      "why": "the PS4/PS5 (PS2 Classic) release and its Premium entry date from 2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14"
+     }
+    ],
     "disputed": [],
-    "calls": []
+    "calls": [
+     {
+      "claim": "subscription | Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "verdict": "wrong",
+      "detail": [
+       "wrong date",
+       "the PS4/PS5 (PS2 Classic) release and its Premium entry date from 2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14"
+      ]
+     }
+    ]
    },
    "gpt-alone": {
     "said_playable": true,
@@ -3650,12 +3665,43 @@
     ]
    },
    "claude-relate": {
-    "said_playable": false,
+    "said_playable": true,
     "no_answer": false,
-    "matched": [],
+    "matched": [
+     "prem",
+     "buy"
+    ],
     "wrong": [],
     "disputed": [],
-    "calls": []
+    "calls": [
+     {
+      "claim": "subscription | Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Star Wars: The Clone Wars | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
    },
    "gpt-alone": {
     "said_playable": true,

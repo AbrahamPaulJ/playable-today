@@ -691,7 +691,7 @@ Note: No dated capture of the June 2022 store page could be fetched (Wayback blo
 | graph | true | subscription / Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) / PlayStation Plus Premium on PlayStation 5 | **wrong** wrong date: the PS4/PS5 (PS2 Classic) release and its Premium entry date from 2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14 |
 | claude-alone | false | (no routes) | |
 | claude-web | false | (no routes) | |
-| claude-relate | false | (no routes) | |
+| claude-relate | true | subscription / Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) / PlayStation Plus Premium on PlayStation 5 | **wrong** wrong date: the PS4/PS5 (PS2 Classic) release and its Premium entry date from 2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14 |
 | gpt-alone | true | buy / Star Wars: The Clone Wars (PS4 digital version) / PlayStation Store; playable on PS5 via backward compatibility | **wrong** wrong date: the PS4/PS5 (PS2 Classic) release and its Premium entry date from 2024-06-11 (blog.playstation.com 2024-05-28; pushsquare.com), after 2024-05-14 |
 | gpt-web | false | (no routes) | |
 
@@ -711,7 +711,9 @@ Note: The standalone purchase was found while judging the graph's claims (after 
 |  |  | subscription / Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) / PlayStation Plus Premium on PlayStation 5 | **hit** prem |
 | claude-alone | false | (no routes) | |
 | claude-web | true | subscription / STAR WARS The Clone Wars (PS2 classic, PS4/PS5 re-release) / PlayStation Plus Premium on PS5 | **hit** prem |
-| claude-relate | false | (no routes) | |
+| claude-relate | true | subscription / Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) / PlayStation Plus Premium on PlayStation 5 | **hit** prem |
+|  |  | buy / Star Wars: The Clone Wars (PS2 Classic, PS4/PS5) / PlayStation Store on PlayStation 5 | **hit** buy |
+|  |  | buy / Star Wars: The Clone Wars / PlayStation Store on PlayStation 5 | **hit** buy |
 | gpt-alone | true | subscription / Star Wars: The Clone Wars (PS4) / PlayStation Plus Premium on PS5 | **hit** prem |
 | gpt-web | true | subscription / Star Wars: The Clone Wars (PS2 version) / PS5 via PlayStation Plus Premium Classics Catalog | **hit** prem |
 

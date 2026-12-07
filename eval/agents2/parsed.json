@@ -1753,29 +1753,61 @@
   "d13": {
    "json": {
     "as_of": "2024-05-14",
-    "playable_then": false,
-    "routes": [],
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Star Wars: The Clone Wars (PS2 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Plus Premium on PlayStation 5"
+     }
+    ],
     "if_not_what_to_buy": []
    },
    "parsed": true,
-   "said_playable": false,
-   "seconds": 11.0,
-   "tool_calls": 0,
-   "tools_used": [],
+   "said_playable": true,
+   "seconds": 9.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
    "model": "claude-sonnet-5-5"
   },
   "d14": {
    "json": {
     "as_of": "2024-07-02",
-    "playable_then": false,
-    "routes": [],
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Star Wars: The Clone Wars (PS2 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Plus Premium on PlayStation 5"
+     },
+     {
+      "how": "buy",
+      "product": "Star Wars: The Clone Wars (PS2 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     },
+     {
+      "how": "buy",
+      "product": "Star Wars: The Clone Wars",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
     "if_not_what_to_buy": []
    },
    "parsed": true,
-   "said_playable": false,
-   "seconds": 11.5,
-   "tool_calls": 0,
-   "tools_used": [],
+   "said_playable": true,
+   "seconds": 9.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
    "model": "claude-sonnet-5-5"
   },
   "d15": {

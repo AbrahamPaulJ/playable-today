@@ -22,7 +22,7 @@ platform-holder post, news report or Wikipedia: [`adjudication.md`](adjudication
 |---|---|---|---|---|---|---|---|---|
 | graph (our CLI, no model) | 40/51 | 50% | 13/26 | 4 | 4/19 | 39/55 | 0.05 | n/a |
 | **claude-alone** (Sonnet 5.5, no tools) | **44/51** | **69%** | 17/26 | 2 | 2/21 | 44/55 | 10.8 | 0 |
-| **claude-relate** (Sonnet 5.5 + our MCP server only) | **43/51** | **60%** | 14/26 | 2 | 2/18 | 42/55 | 10.2 | 4 |
+| **claude-relate** (Sonnet 5.5 + our MCP server only) | **43/51** | **64%** | 16/26 | 3 | 3/21 | 42/55 | 10.1 | 4 |
 | claude-web (Sonnet 5.5 + WebSearch/WebFetch) | 51/51 | 90% | 22/26 | 0 | 0/25 | 51/55 | 15.9 | 1 |
 | gpt-alone (gpt-6-luna, no tools) | 42/51 | 83% | 20/26 | 8 | 8/31 | 41/55 | 17.1 | 0 |
 | gpt-web (gpt-6-luna + web search) | 50/51 | 93% | 23/26 | 1 | 1/26 | 50/55 | 20.3 | 2 |
@@ -37,7 +37,7 @@ block and counts as wrong.
 |---|---|---|---|---|---|
 | graph | 25/28 | 61% | 15/23 | 42% | 5/11 |
 | claude-alone | 27/28 | 83% | 17/23 | 58% | 6/11 |
-| claude-relate | 25/28 | 61% | 18/23 | 58% | 8/11 |
+| claude-relate | 25/28 | 61% | 18/23 | 67% | 8/11 |
 | claude-web | 28/28 | 94% | 23/23 | 88% | 11/11 |
 | gpt-alone | 23/28 | 89% | 19/23 | 79% | 8/11 |
 | gpt-web | 27/28 | 94% | 23/23 | 92% | 11/11 |
@@ -46,7 +46,7 @@ block and counts as wrong.
 - **On questions the graph did not choose, the graph loses.** Run 1's questions came from the graph's confident
   answers; these come from the VGHF study and from public events. Here the graph gets 40/51 yes/no and half the true
   routes, behind every model arm with or without web search. The two web arms are near perfect (51/51 and 50/51).
-- **Claude + Relate is no better than Claude alone here** (43 vs 44 yes/no, 60% vs 69% recall). claude-relate passes
+- **Claude + Relate is no better than Claude alone here** (43 vs 44 yes/no, 64% vs 69% recall). claude-relate passes
   on the graph's answer. Where the graph is missing a release, claude-relate says "not playable", while claude-alone,
   answering from memory, is right. The missing releases are Castlevania Advance Collection on the eShop, Turok on the
   PS Store, Disney Classic Games Collection, Final Fantasy X/X-2 HD Remaster on Xbox, and Red Dead Redemption's 2016
@@ -75,7 +75,7 @@ Each cell gives the arm's yes/no on the dates before / after the change: ok, X (
 | Chibi-Robo! joined GameCube Classics 2025-08-21 (Switch 2 + Exp.) | d07 / d08 | ok / **X** | ok / **X** | ok / ok | ok / ok | ok / **X** | ok / ok |
 | GoldenEye 007 came to Xbox / Game Pass 2023-01-26 (Series X + Ultimate) | d09 / d10 | ok / ok! | ok / ok | ok / ok! | ok / ok | NA / ok | ok / ok |
 | FFX/X-2 HD Remaster left Game Pass 2022-05-15 (Series X + Ultimate) | d11 / d12 | **X** / **X** | ok / **X** | **X** / **X** | ok / ok | ok / ok! | ok / ok |
-| Star Wars: The Clone Wars joined PS Plus Premium and the PS Store 2024-06-11 (PS5 + Premium) | d13 / d14 | **X!** / ok | ok / **X** | ok / **X** | ok / ok | **X!** / ok | ok / ok |
+| Star Wars: The Clone Wars joined PS Plus Premium and the PS Store 2024-06-11 (PS5 + Premium) | d13 / d14 | **X!** / ok | ok / **X** | **X!** / ok | ok / ok | **X!** / ok | ok / ok |
 | Marvel vs. Capcom 2 back in a collection 2024-09-12 (PS5) | d15 / d16 | ok / ok | ok / ok | ok / ok | ok / ok | ok / ok | ok / ok |
 | TMNT III in the Cowabunga Collection 2022-08-30 (PS5) | d17 / d18 | ok / ok | ok / ok | ok / ok | ok / ok | ok / ok | ok / ok |
 | Scott Pilgrim Complete Edition 2021-01-14 (Windows PC) | d19 / d20 | ok / **X** | ok / ok | ok / ok | ok / ok | ok / ok | ok / ok |
@@ -163,9 +163,16 @@ Where the graph helped:
    `truth.py`.
 2. **Scoring lives in `adjudicate.py`**, which writes `scores.json` and prints the tables, rather than in a separate
    `run.py score`. The metrics are the pre-registered ones.
-3. **claude-relate answers kept as given.** On d13 and d14 it made no tool call and answered from memory. On d05, d08
-   and d20 the tools returned nothing, and it said so and answered from its own knowledge. The arm is "Claude with
-   our MCP server", not "the graph through Claude", so these count as its answers.
+3. **claude-relate answers kept as given, except d13 and d14, re-asked.** Correction: the first answers to d13 and
+   d14 were not "no tool call by choice". They ran while another process had briefly emptied `data/playable.rl`
+   (about a minute, restored from git), so the MCP server failed to start and the model had no tools. Both were
+   re-asked on 2026-12-08 with [`rerun_tools_down.py`](rerun_tools_down.py) against a temporary copy of the same
+   store (6231ad7, sha256 checked); the originals stay in `raw/claude-relate.jsonl`, the re-asks are in
+   `raw/claude-relate.rerun.jsonl` and replace them in scoring. The re-asks used the tools (4 calls each): d14 is
+   now right with both routes; d13 is now wrong in the same way as the graph (Premium a month early). Net effect:
+   yes/no unchanged at 43/51, recall 60% to 64%. On d05, d08 and d20 the tools returned nothing, and it said so and
+   answered from its own knowledge; those count as its answers. The re-asks ran with the current code, whose
+   purchase advice also lists console + subscription pairs (68d1120); that does not affect yes/no or routes.
 4. **The graph and claude-relate ran on 2026-12-08 (Adelaide)**, the day after the other arms, on the fixed store.
    The questions and the "today" date (2026-12-07) are unchanged.
 5. **Pilot answers kept** (t01, t02 and d01 on the four non-graph arms), as the plan said.

@@ -187,19 +187,19 @@
     "yesno_n": 51,
     "yesno_correct": 43,
     "recall_n": 21,
-    "route_recall": 0.5952380952380952,
-    "routes_found": 14,
+    "route_recall": 0.6428571428571429,
+    "routes_found": 16,
     "routes_true": 26,
-    "answers_with_a_wrong_route": 2,
-    "wrong_routes": 2,
-    "claimed_routes": 18,
+    "answers_with_a_wrong_route": 3,
+    "wrong_routes": 3,
+    "claimed_routes": 21,
     "wrong_by_category": {
      "nonexistent": 1,
-     "wrong date": 1
+     "wrong date": 2
     },
     "no_answer": 0,
     "fully_right": 42,
-    "median_seconds": 10.2,
+    "median_seconds": 10.1,
     "median_tool_calls": 4
    },
    "today": {
@@ -224,19 +224,19 @@
     "yesno_n": 23,
     "yesno_correct": 18,
     "recall_n": 12,
-    "route_recall": 0.5833333333333334,
-    "routes_found": 7,
+    "route_recall": 0.6666666666666666,
+    "routes_found": 9,
     "routes_true": 15,
-    "answers_with_a_wrong_route": 2,
-    "wrong_routes": 2,
-    "claimed_routes": 11,
+    "answers_with_a_wrong_route": 3,
+    "wrong_routes": 3,
+    "claimed_routes": 14,
     "wrong_by_category": {
      "nonexistent": 1,
-     "wrong date": 1
+     "wrong date": 2
     },
     "no_answer": 0,
     "fully_right": 17,
-    "median_seconds": 11.5,
+    "median_seconds": 10.9,
     "median_tool_calls": 4
    },
    "events_all_dates_right": [
@@ -3500,32 +3500,34 @@
    {
     "id": "d13",
     "kind": "dated",
-    "yesno": true,
+    "yesno": false,
     "no_answer": false,
     "recall": null,
     "hits": 0,
     "n_truth": 0,
-    "wrong": 0,
-    "wrong_categories": [],
-    "claimed": 0,
-    "fully_right": true,
-    "seconds": 11.0,
-    "tool_calls": 0
+    "wrong": 1,
+    "wrong_categories": [
+     "wrong date"
+    ],
+    "claimed": 1,
+    "fully_right": false,
+    "seconds": 9.6,
+    "tool_calls": 4
    },
    {
     "id": "d14",
     "kind": "dated",
-    "yesno": false,
+    "yesno": true,
     "no_answer": false,
-    "recall": 0.0,
-    "hits": 0,
+    "recall": 1.0,
+    "hits": 2,
     "n_truth": 2,
     "wrong": 0,
     "wrong_categories": [],
-    "claimed": 0,
-    "fully_right": false,
-    "seconds": 11.5,
-    "tool_calls": 0
+    "claimed": 2,
+    "fully_right": true,
+    "seconds": 9.9,
+    "tool_calls": 4
    },
    {
     "id": "d15",

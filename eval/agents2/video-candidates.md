@@ -9,9 +9,9 @@ row before using it on screen. Label each clip as shown here, and never show a w
    right (added 2023-03-08). Pair it with d03 (2023-02-01), where every arm correctly says no.
 2. **d24 Red Dead Redemption, 2016-06-01 (Xbox One). WIN.** claude-alone claimed the backward-compatible version a
    month before it existed (wrong date). The graph and claude-relate correctly said no.
-3. **d14 Star Wars: The Clone Wars, 2024-07-02 (PS5 + Premium). WIN for the graph, LOSS for claude-relate.** The
-   graph is the only answer with both routes: Premium and the $4.99 PS Store release dated 6/11/2024. claude-relate
-   made no tool call and said "not playable" from memory. The lesson: the tool only helps if the agent calls it.
+3. **d14 Star Wars: The Clone Wars, 2024-07-02 (PS5 + Premium). WIN.** The graph and claude-relate (re-asked;
+   the first ask ran with its tools down, see report.md) are the only answers with both routes: Premium and the
+   $4.99 PS Store release dated 6/11/2024.
 
 ## Losses (show at least as many)
 4. **d22 Sonic CD, 2022-06-05 (PC). LOSS.** The graph says "buy on Steam", but Sega delisted it on 2022-05-20. The
