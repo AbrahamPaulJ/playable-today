@@ -29,7 +29,7 @@ def test_unknown_id_is_named():
 
 
 def test_no_match_offers_suggestions_instead_of_an_answer():
-    r = cli("Panzer Dragoon Saga", "--own", "pc")
+    r = cli("Panzer Dragoon Saga II", "--own", "pc")  # no such game (Panzer Dragoon Saga itself is in the graph)
     assert r.returncode == 1 and "Did you mean" in r.stderr and "you own" not in r.stdout
 
 

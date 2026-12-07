@@ -39,7 +39,8 @@ def test_search_finds_the_game_meant(conn, typed, want):
     assert hits and hits[0]["how"] in ("exact", "words") and hits[0]["title"] == want
 
 
-@pytest.mark.parametrize("typed", ["Panzer Dragoon Saga", "symphony of the nite"])
+# A sequel that does not exist (every notable game is in the graph since the coverage source), and a misspelling.
+@pytest.mark.parametrize("typed", ["Panzer Dragoon Saga II", "symphony of the nite"])
 def test_search_never_answers_for_a_guess(conn, typed):
     hits = find(conn, typed)
     assert not hits or hits[0]["how"] == "fuzzy"
