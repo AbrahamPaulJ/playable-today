@@ -1,8 +1,132 @@
-# Hand overrides for the same-game rule (src/playable/build.py: same_game). Wikidata links some ports with
-# "based on", which the rule treats as a different game unless the title says it is an edition. Each override names
-# the derived work, the original, what it really is, and the source that says so.
+# Hand overrides for the same-game rule (src/playable/build.py: same_game), in both directions. Wikidata links some
+# ports with "based on", which the rule treats as a different game unless the title says it is an edition; and it
+# calls some remakes remasters or ports, or a compilation of remakes a plain compilation, which the rule follows as
+# the same game. Each override names the derived work (or compilation), the original, what it really is, and the
+# source that says so. tools/audit_same_game.py lists the same-game edges that might be remakes.
 - work: Q108219422          # Teenage Mutant Ninja Turtles IV: Turtles in Time (SNES, 1992)
   from_work: Q2297364       # Teenage Mutant Ninja Turtles: Turtles in Time (arcade, 1991)
   kind: port
   source: https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles:_Turtles_in_Time
   note: The SNES game is the home version of the arcade game (Wikipedia, "Super NES version").
+
+# Remakes that the data followed as the same game (found by tools/audit_same_game.py, Dec 7 2026; each read by hand).
+- work: Q135528850
+  from_work: Q2737135
+  kind: remake
+  source: https://www.bandainamcoent.com/news/pac-man-world-2-re-pac-available-now
+  note: 'Pac-Man World 2 Re-Pac (2025) -> Pac-Man World 2 (2002). Wikidata calls it a remaster; Bandai Namco''s launch release: "PAC-MAN WORLD 2 Re-PAC, a Remake of the Beloved Action-Platformer".'
+- work: Q47474153
+  from_work: Q846051
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Shadow_of_the_Colossus_(2018_video_game)
+  note: 'Shadow of the Colossus (2018) -> the 2005 game. Wikipedia: "It is a remake of the original game developed by Team Ico".'
+- work: Q580667
+  from_work: Q317620
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Tomb_Raider:_Anniversary
+  note: 'Tomb Raider: Anniversary (2007) -> Tomb Raider (1996). Wikipedia: "Anniversary is a remake of the first Tomb Raider game".'
+- work: Q7033926
+  from_work: Q4047361
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Prince_of_Persia_Classic
+  note: 'Prince of Persia Classic (2007) -> Prince of Persia (1989). Wikipedia: "It is a remake of the original Prince of Persia (1989)".'
+- work: Q15260509
+  from_work: Q933328
+  kind: remake
+  source: https://en.wikipedia.org/wiki/DuckTales:_Remastered
+  note: 'DuckTales: Remastered (2013) -> DuckTales (1989). Despite the title, Wikipedia: "It is a high-definition remake of DuckTales (1989)" (rebuilt by WayForward with new content).'
+- work: Q3312351
+  from_work: Q854479
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Super_Mario_Advance_(video_game)
+  note: 'Super Mario Advance (2001) -> Super Mario Bros. 2. Wikidata calls it a port; Wikipedia: "It is an enhanced remake of the NES video game Super Mario Bros. 2".'
+- work: Q51525001
+  from_work: Q858391
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Spyro_Reignited_Trilogy
+  note: 'Spyro Reignited Trilogy (compilation). Wikipedia: "It includes remakes of the original trilogy in the Spyro series".'
+- work: Q51525001
+  from_work: Q942896
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Spyro_Reignited_Trilogy
+  note: 'Spyro Reignited Trilogy (compilation). Wikipedia: "It includes remakes of the original trilogy in the Spyro series".'
+- work: Q51525001
+  from_work: Q943115
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Spyro_Reignited_Trilogy
+  note: 'Spyro Reignited Trilogy (compilation). Wikipedia: "It includes remakes of the original trilogy in the Spyro series".'
+- work: Q108744830
+  from_work: Q953229
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp
+  note: 'Advance Wars 1+2: Re-Boot Camp (compilation). Wikipedia: "It is a remake of the first two titles in the Advance Wars series".'
+- work: Q108744830
+  from_work: Q2569478
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp
+  note: 'Advance Wars 1+2: Re-Boot Camp (compilation). Wikipedia: "It is a remake of the first two titles in the Advance Wars series".'
+- work: Q1058903
+  from_work: Q11168
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+  note: 'Super Mario All-Stars (compilation). Wikipedia: "It contains remakes of four Super Mario games released for the Nintendo Entertainment System".'
+- work: Q1058903
+  from_work: Q631331
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+  note: 'Super Mario All-Stars (compilation). Wikipedia: "It contains remakes of four Super Mario games released for the Nintendo Entertainment System".'
+- work: Q1058903
+  from_work: Q854479
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+  note: 'Super Mario All-Stars (compilation). Wikipedia: "It contains remakes of four Super Mario games released for the Nintendo Entertainment System".'
+- work: Q1058903
+  from_work: Q639619
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+  note: 'Super Mario All-Stars (compilation). Wikipedia: "It contains remakes of four Super Mario games released for the Nintendo Entertainment System".'
+- work: Q104889895
+  from_work: Q11168
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+  note: 'Super Mario All-Stars + Super Mario World: the four NES games are remakes (Wikipedia, as above); Super Mario World (Q853143) is the original and stays the same game.'
+- work: Q104889895
+  from_work: Q631331
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+  note: 'Super Mario All-Stars + Super Mario World: the four NES games are remakes (Wikipedia, as above); Super Mario World (Q853143) is the original and stays the same game.'
+- work: Q104889895
+  from_work: Q854479
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+  note: 'Super Mario All-Stars + Super Mario World: the four NES games are remakes (Wikipedia, as above); Super Mario World (Q853143) is the original and stays the same game.'
+- work: Q104889895
+  from_work: Q639619
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+  note: 'Super Mario All-Stars + Super Mario World: the four NES games are remakes (Wikipedia, as above); Super Mario World (Q853143) is the original and stays the same game.'
+- work: Q3519190
+  from_work: Q67387683
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Tetris_%26_Dr._Mario
+  note: 'Tetris & Dr. Mario (compilation). Wikipedia: "It contains enhanced remakes of Tetris (1989) and Dr. Mario (1990)".'
+- work: Q3519190
+  from_work: Q1198580
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Tetris_%26_Dr._Mario
+  note: 'Tetris & Dr. Mario (compilation). Wikipedia: "It contains enhanced remakes of Tetris (1989) and Dr. Mario (1990)".'
+- work: Q979582
+  from_work: Q6586317
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Mega_Man:_The_Wily_Wars
+  note: 'Mega Man: The Wily Wars (compilation). Wikipedia: "the compilation features remakes of the first three Mega Man games".'
+- work: Q979582
+  from_work: Q2014882
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Mega_Man:_The_Wily_Wars
+  note: 'Mega Man: The Wily Wars (compilation). Wikipedia: "the compilation features remakes of the first three Mega Man games".'
+- work: Q979582
+  from_work: Q2014874
+  kind: remake
+  source: https://en.wikipedia.org/wiki/Mega_Man:_The_Wily_Wars
+  note: 'Mega Man: The Wily Wars (compilation). Wikipedia: "the compilation features remakes of the first three Mega Man games".'
