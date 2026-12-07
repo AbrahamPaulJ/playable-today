@@ -2,10 +2,11 @@
 
     python -I tools/web_assets.py
 
-  queries/routes.cypher            -> web/public/queries/routes.cypher   (byte-for-byte copy; no symlinks, for GitHub Pages)
+  queries/*.cypher                 -> web/public/queries/                (byte-for-byte copies, incl. routes.cypher and
+                                                                          graph.cypher; no symlinks, for GitHub Pages)
   data/curated/{platforms,services}.yaml -> web/public/ids.json           (the ids, names, `current` and `included_in`
                                                                           flags the CLI's unlock logic reads)
-Run it after editing either source; web/test/smoke.mjs fails if the copy of routes.cypher is stale.
+Run it after editing either source; web/test/smoke.mjs fails if the copy of routes.cypher or graph.cypher is stale.
 graph.json itself comes from `python -I -m playable.export`.
 """
 import json

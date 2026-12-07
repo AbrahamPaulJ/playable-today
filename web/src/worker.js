@@ -13,7 +13,7 @@ const FIND = `MATCH (w:Work) SEARCH w IN (FULLTEXT INDEX work_title FOR $q LIMIT
 RETURN w.key AS key, w.title AS title, w.year AS year, s ORDER BY s DESC`;
 const WORK = 'MATCH (w:Work {key: $k}) RETURN w.key AS key, w.title AS title, w.year AS year';
 
-let db, ROUTES, RELATED, PURCHASES, ids, streamKeys, meta, titles;
+let db, ROUTES, RELATED, PURCHASES, GRAPH, ids, streamKeys, meta, titles;
 
 const post = (m) => self.postMessage(m);
 
@@ -109,17 +109,19 @@ function inOrder(rows, curated) {
 async function boot() {
   const t0 = performance.now();
   post({ type: 'progress', phase: 'Starting Relate (WebAssembly)', frac: 0.02 });
-  const [, routesText, relatedText, purchasesText, idsText, m] = await Promise.all([
+  const [, routesText, relatedText, purchasesText, graphText, idsText, m] = await Promise.all([
     init(),
     fetch(new URL('queries/routes.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`routes.cypher: HTTP ${r.status}`); return r.text(); }),
     fetch(new URL('queries/related.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`related.cypher: HTTP ${r.status}`); return r.text(); }),
     fetch(new URL('queries/purchases.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`purchases.cypher: HTTP ${r.status}`); return r.text(); }),
+    fetch(new URL('queries/graph.cypher', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`graph.cypher: HTTP ${r.status}`); return r.text(); }),
     fetch(new URL('ids.json', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`ids.json: HTTP ${r.status}`); return r.json(); }),
     fetch(new URL('data/meta.json', PUBLIC)).then((r) => { if (!r.ok) throw new Error(`meta.json: HTTP ${r.status}`); return r.json(); }),
   ]);
   ROUTES = routesText;
   RELATED = relatedText;
   PURCHASES = purchasesText;
+  GRAPH = graphText;
   ids = idsText;
   const downloaded = await installStore(m.store, (got, total) => post({
     type: 'progress', phase: `Downloading the Relate store (${(got / 1e6).toFixed(1)} of ${(total / 1e6).toFixed(1)} MB)`,
@@ -281,6 +283,10 @@ self.onmessage = (ev) => {
       let would = [];
       if (!rows.length) would = unlocks(work, owned, asof, log);
       result = { rows, would, related: q(RELATED, { work }, log, 'related.cypher (not the same game)') };
+    } else if (type === 'graph') {
+      // The graph view: the game's neighbourhood (queries/graph.cypher) as edge rows, every dated edge with its
+      // from/until. Not filtered by date: the page fades edges as the date moves and lights the routes it already has.
+      result = { rows: q(GRAPH, { work: ev.data.work }, log, 'graph.cypher (the graph view)') };
     } else if (type === 'cypher') {
       // Your own query, on the store opened read-only (RelateDb.open(..., true)): Relate refuses writes.
       const rows = q(ev.data.cypher, ev.data.params || {}, log, 'your query');

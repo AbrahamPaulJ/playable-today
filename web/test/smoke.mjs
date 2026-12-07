@@ -18,6 +18,8 @@ const check = (ok, what) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}`); if
 // The browser must run the same route query as Python.
 const same = readFileSync(new URL('../../queries/routes.cypher', import.meta.url), 'utf8') === readFileSync(new URL('../public/queries/routes.cypher', import.meta.url), 'utf8');
 check(same, 'public/queries/routes.cypher matches queries/routes.cypher (else run: python -I tools/web_assets.py)');
+const sameGraph = readFileSync(new URL('../../queries/graph.cypher', import.meta.url), 'utf8') === readFileSync(new URL('../public/queries/graph.cypher', import.meta.url), 'utf8');
+check(sameGraph, 'public/queries/graph.cypher matches queries/graph.cypher');
 
 const port = await new Promise((res) => { const s = createServer(); s.listen(0, () => { const p = s.address().port; s.close(() => res(p)); }); });
 const server = spawn(process.env.PYTHON || 'python', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { cwd: WEB, stdio: 'ignore' });
@@ -30,8 +32,8 @@ const executablePath = CANDIDATES.find((p) => existsSync(p));
 const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : { channel: 'chrome' }) });
 const timings = {};
 
-async function open(hash, { width = 1440, height = 900, scheme = 'light', mobile = false } = {}) {
-  const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: mobile ? 3 : 1, isMobile: mobile, hasTouch: mobile, colorScheme: scheme, reducedMotion: 'reduce' });
+async function open(hash, { width = 1440, height = 900, scheme = 'light', mobile = false, motion = 'reduce' } = {}) {
+  const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: mobile ? 3 : 1, isMobile: mobile, hasTouch: mobile, colorScheme: scheme, reducedMotion: motion });
   const page = await ctx.newPage();
   page.on('console', (m) => { if (m.type() === 'error') fails.push(`console error (${hash}): ${m.text()}`); });
   page.on('pageerror', (e) => fails.push(`page error (${hash}): ${e.message}`));
@@ -46,6 +48,11 @@ async function routesAt(page, asof) {
   await page.waitForFunction((d) => { const r = document.querySelector('#result'); return r.dataset.asof === d && r.dataset.busy === 'false'; }, asof, { timeout: 20000 });
   return Number(await page.getAttribute('#result', 'data-routes'));
 }
+// The graph view (open by default at this width) has drawn this date: returns its dataset (lit, matched, routes, nodes).
+async function graphAt(page, asof) {
+  await page.waitForFunction((d) => document.querySelector('#graph-view').dataset.state === 'ready' && document.querySelector('#gv-stage').dataset.asof === d, asof, { timeout: 60000 });
+  return page.evaluate(() => ({ ...document.querySelector('#gv-stage').dataset }));
+}
 async function setDate(page, iso) { await page.fill('#asof-date', iso); await page.dispatchEvent('#asof-date', 'change'); }
 const shot = (page, name, full = false) => page.screenshot({ path: `${SCREENS}${name}.png`, fullPage: full });
 
@@ -57,12 +64,29 @@ try {
   check(n >= 1, `Sunshine, Switch + Expansion, Dec 2020: ${n} route(s)`);
   check((await page.textContent('#result')).includes('Super Mario 3D All-Stars'), 'the Dec 2020 route is through Super Mario 3D All-Stars');
   timings.routesMs = await page.evaluate(() => window.playable.logs.routes.log[0].ms);
+  // The graph view opens by default on a wide screen and lights one path per route.
+  let g = await graphAt(page, '2020-12-01');
+  check(Number(g.lit) === n && Number(g.matched) === n, `graph view, Sunshine Dec 2020: ${g.lit} lit path(s) for ${n} route(s) (${g.nodes} nodes, ${g.edges} relationships)`);
+  timings.graph = await page.evaluate(() => ({ openMs: window.playable.graph.openMs, queryMs: window.playable.graph.queryMs }));
+  check((await page.textContent('#gv-desc')).includes('sold by Nintendo eShop (Switch) (SELLS)'), 'graph view text summary names the route hop by hop');
+  // Click the 3D All-Stars release: the info card names it and links its source.
+  await page.locator('#graph-view').scrollIntoViewIfNeeded();
+  const xy = await page.evaluate(() => window.playable.graph.view.screenOf('Release:Q98844677'));
+  await page.mouse.click(xy.x, xy.y);
+  await page.waitForSelector('.gv-info:not([hidden])', { timeout: 5000 });
+  const card = await page.textContent('.gv-info');
+  check(card.includes('Super Mario 3D All-Stars') && card.includes('On route 1') && await page.isVisible('.gv-info .gv-src a'), 'clicking a node shows its label, type, route and source link');
+  await page.keyboard.press('Escape');
+  await page.locator('#graph-view').screenshot({ path: `${SCREENS}desktop-graph-light-sunshine-2020.png` });
   await page.click('#cypher summary');
   check((await page.textContent('#cypher-body')).includes('MATCH (w:Work {key: $work})'), 'Show the Cypher shows routes.cypher');
   await shot(page, 'desktop-sunshine-2020', true);
   await page.click('#moments .chip[data-d="2022-01-01"]');
   n = await routesAt(page, '2022-01-01');
   check(n === 0 && await page.isVisible('#empty'), `Sunshine, Jan 2022: no route (${n}) and the empty state shows`);
+  g = await graphAt(page, '2022-01-01');
+  check(Number(g.lit) === 0, `graph view, Sunshine Jan 2022: ${g.lit} lit paths`);
+  await page.locator('#graph-view').screenshot({ path: `${SCREENS}desktop-graph-light-sunshine-2022.png` });
   await shot(page, 'desktop-sunshine-2022');
   // From Aug 13 2026 it is a GameCube classic on Switch 2: the empty state should offer a Switch 2.
   await setDate(page, '2026-08-13');
@@ -71,6 +95,9 @@ try {
   await page.click('#would li[data-buy="switch2"] button');
   await page.waitForFunction(() => document.querySelector('#result').dataset.busy === 'false' && Number(document.querySelector('#result').dataset.routes) > 0, null, { timeout: 20000 });
   check((await page.textContent('#result')).includes('Nintendo Switch 2'), 'after "I have this": a route on Nintendo Switch 2');
+  n = Number(await page.getAttribute('#result', 'data-routes'));
+  g = await graphAt(page, '2026-08-13');
+  check(Number(g.lit) === n && (await page.textContent('#gv-desc')).includes('Nintendo Classics: GameCube'), `graph view, Sunshine Aug 2026 with a Switch 2: ${g.lit} lit path(s) for ${n} route(s), through GameCube classics`);
   await setDate(page, '2026-08-12');
   n = await routesAt(page, '2026-08-12');
   check(n === 0, `Sunshine, Switch 2 + Expansion, Aug 12 2026 (day before): ${n} routes`);
@@ -107,6 +134,29 @@ try {
   check(await page.isVisible('#cx-out .cx-err'), `a write is refused: ${(await page.textContent('#cx-out')).slice(0, 90)}`);
   await page.context().close();
 
+  // 2b. The graph view in dark mode with motion on: Halo through Game Pass (a compilation inside a subscription), then
+  // Turtles in Time through the Cowabunga Collection. Hide and reopen it from the keyboard.
+  page = await open('g=Q276217&own=xboxseries,gamepass-ultimate,pc', { scheme: 'dark', motion: 'no-preference' });
+  n = await routesAt(page, await page.evaluate(() => window.playable.state.asof));
+  g = await graphAt(page, await page.evaluate(() => window.playable.state.asof));
+  check(n >= 1 && Number(g.lit) === n && (await page.textContent('#gv-desc')).includes('Halo: The Master Chief Collection'), `graph view, Halo with Game Pass Ultimate: ${g.lit} lit path(s) for ${n} route(s), through the Master Chief Collection`);
+  await page.locator('#graph-view').scrollIntoViewIfNeeded();
+  await page.waitForTimeout(2200);  // let the hops grow and a pulse travel
+  await page.locator('#graph-view').screenshot({ path: `${SCREENS}desktop-graph-dark-halo.png` });
+  await page.focus('#result .gv-toggle');
+  await page.keyboard.press('Enter');
+  check(await page.isHidden('#graph-view') && await page.getAttribute('#result .gv-toggle', 'aria-expanded') === 'false', 'the graph toggle hides the view from the keyboard');
+  await page.keyboard.press('Enter');
+  check(await page.isVisible('#graph-view'), 'and opens it again');
+  await page.click('#demo-chips .chip:has-text("Turtles in Time")');
+  n = await page.waitForFunction(() => { const r = document.querySelector('#result'); return r.dataset.work === 'Q2297364' && r.dataset.busy === 'false' && Number(r.dataset.routes); }, null, { timeout: 20000 }).then((x) => x.jsonValue());
+  await page.waitForFunction(() => document.querySelector('#gv-desc').textContent.includes('Turtles in Time'), null, { timeout: 20000 });
+  g = await page.evaluate(() => ({ ...document.querySelector('#gv-stage').dataset }));
+  check(Number(g.lit) === n && (await page.textContent('#gv-desc')).includes('inside Teenage Mutant Ninja Turtles: The Cowabunga Collection'), `graph view, Turtles in Time: ${g.lit} lit path(s) for ${n} route(s), inside the Cowabunga Collection`);
+  await page.waitForTimeout(2200);
+  await page.locator('#graph-view').screenshot({ path: `${SCREENS}desktop-graph-dark-turtles.png` });
+  await page.context().close();
+
   // 3. Dark mode, and a streaming route.
   page = await open('g=Q1153708&own=ps5,psplus-premium', { scheme: 'dark' });
   n = await routesAt(page, await page.evaluate(() => window.playable.state.asof));
@@ -121,6 +171,12 @@ try {
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     check(overflow <= 0, `phone ${scheme}: no horizontal overflow (${overflow}px)`);
     await shot(page, `phone-${scheme}`, true);
+    check(await page.isHidden('#graph-view'), `phone ${scheme}: the graph view is closed until asked for`);
+    await page.click('#result .gv-toggle');
+    const pg = await graphAt(page, '2020-12-01');
+    const over2 = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    check(Number(pg.lit) === 1 && over2 <= 0, `phone ${scheme}: graph view lights ${pg.lit} path, no horizontal overflow (${over2}px)`);
+    await page.locator('#graph-view').screenshot({ path: `${SCREENS}phone-graph-${scheme}.png` });
     await page.context().close();
   }
 } catch (e) {
@@ -130,5 +186,6 @@ try {
   server.kill();
 }
 if (timings.meta) console.log(`page ready ${timings.pageReadyMs} ms (graph download ${Math.round(timings.meta.downloadMs)} ms, load into Relate ${Math.round(timings.meta.loadMs)} ms); routes query ${timings.routesMs?.toFixed(1)} ms`);
+if (timings.graph) console.log(`graph view: three.js + view ready in ${Math.round(timings.graph.openMs)} ms, graph.cypher ${timings.graph.queryMs?.toFixed(1)} ms`);
 console.log(fails.length ? `\n${fails.length} failure(s):\n${fails.join('\n')}` : '\nall checks passed');
 process.exit(fails.length ? 1 : 0);

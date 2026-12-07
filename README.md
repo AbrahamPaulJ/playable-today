@@ -78,6 +78,10 @@ The relationships that matter:
     same files: `relate query --database data/playable.rl --read-only --param since='"2024-01-01"' <
     queries/saved/joined-a-subscription.cypher`. Dates from our first harvest day (when we first saw or missed a game,
     not when it happened) are flagged on the edge and left out of the joined/left/delisted queries.
+  - **See the graph:** the page draws the current game's neighbourhood in 3D (three.js, loaded only when the view
+    opens) from one more statement, [`queries/graph.cypher`](queries/graph.cypher) (the works the route query walks,
+    their releases, platforms, stores and tiers, with every dated edge). Each route on the cards lights up as a path
+    over those edges; moving the date fades out the edges it excludes. Click a node or edge for its source.
   - **The same statement, byte for byte, runs in four places:** Python (`relate-db`), Relate's own CLI, the browser
     (Relate WASM in a Web Worker, opening the store from OPFS), and an MCP server for agents. CI checks the browser
     gives exactly the Python answers.

@@ -46,6 +46,7 @@ const ICON = {
   copy: '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6"/><circle cx="8" cy="8" r="1.6"/></svg>',
   stream: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 12.5h7a3 3 0 0 0 .4-6 4 4 0 0 0-7.7.9A2.6 2.6 0 0 0 4.5 12.5z"/></svg>',
   none: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m6 18 12-12"/></svg>',
+  graph: '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="3.5" cy="8" r="2"/><circle cx="12.5" cy="3.5" r="2"/><circle cx="12.5" cy="12.5" r="2"/><path d="M5.3 7.1 10.7 4.4M5.3 8.9l5.4 2.7"/></svg>',
 };
 
 // ---------- State ----------
@@ -76,7 +77,7 @@ let seq = 0;
 const pending = new Map();
 let resolveReady;
 const ready = new Promise((r) => { resolveReady = r; });
-const logs = { routes: null, search: null, mylist: null };
+const logs = { routes: null, search: null, mylist: null, graph: null };
 window.playable = { state, logs };
 async function ask(type, payload) {
   await ready;
@@ -305,8 +306,9 @@ async function refresh() {
     again = false;
     const ask_ = { work: state.work.key, owned: [...state.owned], asof: state.asof };
     const m = await ask('routes', ask_);
+    m.q = ask_;
     logs.routes = m;
-    if (!again) renderResult(ask_, m);
+    if (!again) { renderResult(ask_, m); updateGraph(); }
     renderCypher();
   } while (again);
   busy = false;
@@ -328,6 +330,13 @@ function node(cls, k, v, src, tag, rel) {
     h('span', { class: 'k' }, k), h('span', { class: 'v' }, v, tag ? h('span', { class: 'tag' }, ` · ${tag}`) : null), sourceLink(src)));
 }
 const KIND = { remake: 'Edition', remaster: 'Remaster', port: 'Port', compilation: 'Included in', derivative: 'Edition' };
+// A route's headline, as on its card (and on its chip in the graph view).
+function routeTitle(r) {
+  if (r.how === 'buy') return `Buy from ${r.via}`;
+  if (r.how === 'subscription') return `${r.streaming ? 'Stream with' : 'Included with'} ${r.via.split(' > ')[0]}`;
+  if (r.how === 'buy (listing not checked)') return `Probably on sale: ${r.via}`;
+  return 'Play the copy you already have';
+}
 function routeCard(r) {
   const k = r.chain.length - 1;
   const S = r.sources;
@@ -336,25 +345,21 @@ function routeCard(r) {
   const tag = ['original', 'compilation'].includes(r.release_kind) ? null : r.release_kind;
   hops.push(node('', 'Released as', r.release, S[k], tag, 'RELEASE_OF'));
   const svcByName = Object.fromEntries(state.meta.services.map((s) => [s.name, s]));
-  let title;
+  const title = routeTitle(r);
   const badges = [];
   if (r.how === 'buy') {
-    title = `Buy from ${r.via}`;
     badges.push(['buy', 'Buy', 'b-buy']);
     hops.push(node('', 'Store', r.via, S[k + 1], null, 'SELLS'));
     hops.push(node('device', 'Your device', r.device, S[k + 2], null, 'ON'));
   } else if (r.how === 'subscription') {
-    title = `${r.streaming ? 'Stream with' : 'Included with'} ${r.via.split(' > ')[0]}`;
     badges.push(['subscription', 'Subscription', 'b-sub']);
     hops.push(node('', 'Subscription', r.via.replace(' > ', ' › '), S[k + 1], null, 'OFFERS'));
     hops.push(node('device', 'Your device', r.device, svcByName[r.via.split(' > ').pop()]?.source, null, 'ON'));
   } else if (r.how === 'buy (listing not checked)') {
-    title = `Probably on sale: ${r.via}`;
     badges.push(['buy', 'Listing not checked', 'b-unchecked']);
     hops.push(node('', 'Store', `${r.via} (we have no listing data for this release)`, null, null, 'SHOP_FOR'));
     hops.push(node('device', 'Your device', r.device, S[k + 1], null, 'ON'));
   } else {
-    title = 'Play the copy you already have';
     badges.push(['copy', 'Your copy (BC)', 'b-copy']);
     hops.push(node('', 'Your copy', 'Disc or earlier purchase'));
     hops.push(node('device', 'Your device', r.device, S[k + 1], null, 'RUNS_ON'));
@@ -376,8 +381,10 @@ function renderResult(q, m) {
       m.ok ? h('p', {}, m.result.rows.length
         ? [h('span', { class: 'count' }, `${plural(m.result.rows.length, 'way')} to play`), ` on what you own, as of ${fmtDate(q.asof)}.`]
         : `As of ${fmtDate(q.asof)}.`) : null),
-    h('button', { type: 'button', class: 'btn ghost', disabled: state.list.some((x) => x.key === w.key), onclick: (e) => { addToList(w); e.target.disabled = true; } },
-      state.list.some((x) => x.key === w.key) ? 'In my list' : '+ My list'));
+    h('div', { class: 'head-actions' },
+      graphToggle(),
+      h('button', { type: 'button', class: 'btn ghost', disabled: state.list.some((x) => x.key === w.key), onclick: (e) => { addToList(w); e.target.disabled = true; } },
+        state.list.some((x) => x.key === w.key) ? 'In my list' : '+ My list')));
   result.dataset.work = q.work;
   result.dataset.asof = q.asof;
   if (!m.ok) {
@@ -443,11 +450,112 @@ function renderCypher() {
     for (const e of rest) parts.push(entry(e, false));
     $('#cypher-ms').textContent = main ? `· last run ${ms(main.ms)}` : '';
   }
-  for (const [label, m] of [['Search', logs.search], ['My list', logs.mylist]]) {
+  for (const [label, m] of [['Graph view', logs.graph], ['Search', logs.search], ['My list', logs.mylist]]) {
     if (m?.log?.length) parts.push(h('h4', { style: 'margin:16px 0 0;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--text-3)' }, label), ...m.log.map((e) => entry(e, false)));
   }
   body.replaceChildren(...parts);
 }
+
+// ---------- Graph view ----------
+// Lazy: src/graph3d.js and three.js load on first open. The nodes come from queries/graph.cypher (one statement per
+// game, run in the worker); the lit paths are the route rows the cards above show, for the same date and owned set.
+const gv = { open: false, view: null, mod: null, work: null, busy: false, again: false };
+const gvSec = $('#graph-view');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+function graphToggle() {
+  return h('button', { type: 'button', class: 'btn ghost gv-toggle', 'aria-expanded': String(gv.open), 'aria-controls': 'graph-view',
+    onclick: () => setGraphOpen(!gv.open, true) }, svg(ICON.graph), h('span', {}, gv.open ? 'Hide the graph' : 'See the graph'));
+}
+function setGraphOpen(on, byUser) {
+  gv.open = on;
+  if (byUser) store.set('graph', on);
+  gvSec.hidden = !on;
+  for (const b of document.querySelectorAll('.gv-toggle')) {
+    b.setAttribute('aria-expanded', String(on));
+    if (b.id !== 'gv-close') b.lastChild.textContent = on ? 'Hide the graph' : 'See the graph';
+  }
+  if (on) {
+    updateGraph();
+    if (byUser) gvSec.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'nearest' });
+  } else {
+    gv.view?.dispose();
+    gv.view = null;
+    gv.work = null;
+    gvSec.dataset.state = 'closed';
+    if (byUser) document.querySelector('#result .gv-toggle')?.focus();
+  }
+}
+async function updateGraph() {
+  if (!gv.open || !state.work || !state.meta) return;
+  if (gv.busy) { gv.again = true; return; }
+  gv.busy = true;
+  try {
+    do { gv.again = false; await graphOnce(); } while (gv.again && gv.open);
+  } finally { gv.busy = false; }
+}
+async function graphOnce() {
+  const stage = $('#gv-stage');
+  try {
+    if (!gv.view) {
+      gvSec.dataset.state = 'loading';
+      $('#gv-meta').textContent = 'Loading three.js…';
+      const t0 = performance.now();
+      gv.mod ||= import('./graph3d.js');
+      const mod = await gv.mod;
+      if (!gv.open) return;
+      const view = await mod.createGraphView(stage, { sourceLink, fmtDate, routeTitle });
+      if (!gv.open) { view.dispose(); return; }
+      gv.view = view;
+      gv.openMs = performance.now() - t0;
+      stage.querySelector('canvas').setAttribute('aria-describedby', 'gv-desc');
+    }
+    const key = state.work.key;
+    if (gv.work !== key) {
+      const m = await ask('graph', { work: key });
+      logs.graph = m;
+      renderCypher();
+      if (!m.ok) throw new Error(m.error);
+      if (!gv.view) return;
+      gv.view.setGraph(m.result.rows, state.work);
+      gv.work = key;
+      gv.queryMs = m.log[0]?.ms ?? m.ms;
+    }
+    const r = logs.routes;
+    if (!r?.ok || r.q.work !== key || !gv.view) return;  // the routes for this game are on their way; refresh() calls again
+    const out = gv.view.setRoutes({ rows: r.result.rows, asof: r.q.asof, owned: r.q.owned });
+    renderGraphChrome(r, out);
+    gvSec.dataset.state = 'ready';
+    Object.assign(window.playable, { graph: { openMs: gv.openMs, queryMs: gv.queryMs, view: gv.view } });
+  } catch (e) {
+    console.warn(`[graph] ${e.message || e}`);
+    gv.view?.dispose();
+    gv.view = null;
+    gv.work = null;
+    gvSec.dataset.state = 'error';
+    $('#gv-meta').textContent = '';
+    stage.replaceChildren(h('p', { class: 'gv-fail' }, `The graph view could not start (${e.message || e}). The route cards above show the same paths, hop by hop.`));
+  }
+}
+function renderGraphChrome(r, out) {
+  const rows = r.result.rows;
+  const st = $('#gv-stage');
+  $('#gv-meta').replaceChildren(
+    `${plural(Number(st.dataset.nodes), 'node')} · ${plural(Number(st.dataset.edges), 'relationship')} from graph.cypher in ${ms(gv.queryMs)} · `,
+    h('strong', {}, rows.length ? `${plural(out.matched, 'route')} lit` : 'no route'), ` on ${fmtDate(r.q.asof)}`,
+    h('span', { class: 'gv-how' }, narrowPhone.matches ? ' · tap a node or line for its source' : ' · drag to turn, click a node or line for its source'));
+  $('#gv-routes').replaceChildren(...rows.map((x, i) => h('li', {}, h('button', { type: 'button', class: 'gv-route', 'aria-pressed': 'false',
+    onclick: (e) => {
+      const s = gv.view?.solo(i);
+      for (const b of document.querySelectorAll('#gv-routes .gv-route')) b.setAttribute('aria-pressed', 'false');
+      if (s === i) e.currentTarget.setAttribute('aria-pressed', 'true');
+    } }, h('span', { class: 'n' }, String(i + 1)), `${routeTitle(x)} on ${x.device}`))));
+  $('#gv-desc').textContent = out.summary;
+}
+const narrowPhone = matchMedia('(max-width: 599px)');
+$('#gv-close').addEventListener('click', () => setGraphOpen(false, true));
+$('#gv-reset').addEventListener('click', () => { gv.view?.reset(); for (const b of document.querySelectorAll('#gv-routes .gv-route')) b.setAttribute('aria-pressed', 'false'); });
+$('#gv-zin').addEventListener('click', () => gv.view?.zoom(0.8));
+$('#gv-zout').addEventListener('click', () => gv.view?.zoom(1.25));
 
 // ---------- My list ----------
 function saveList() { store.set('list', state.list); renderListChips(); refreshList(); }
@@ -563,5 +671,11 @@ async function onReady(meta) {
   refreshList();
   Object.assign(window.playable, { meta, timings: { downloadMs: meta.downloadMs, loadMs: meta.loadMs, totalMs: meta.totalMs } });
   document.body.dataset.state = 'ready';
+  // The graph view opens by default on wide screens (or as last left), once the page is idle, so it never delays
+  // the first answer.
+  if (store.get('graph', null) ?? matchMedia('(min-width: 1100px)').matches) {
+    const go = () => setGraphOpen(true, false);
+    if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 1500 }); else setTimeout(go, 300);
+  }
 }
 renderAsof();

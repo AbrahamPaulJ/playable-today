@@ -80,6 +80,36 @@
         </div>
       </section>
 
+      <section class="graph-view panel" id="graph-view" aria-labelledby="gv-h" hidden>
+        <div class="gv-head">
+          <div class="gv-title">
+            <h2 id="gv-h">The graph behind these answers</h2>
+            <p class="gv-meta" id="gv-meta">Loading three.js…</p>
+          </div>
+          <div class="gv-actions">
+            <button type="button" class="btn ghost sm" id="gv-zin" aria-label="Zoom in">+</button>
+            <button type="button" class="btn ghost sm" id="gv-zout" aria-label="Zoom out">−</button>
+            <button type="button" class="btn ghost sm" id="gv-reset">Reset view</button>
+            <button type="button" class="btn ghost sm gv-toggle" id="gv-close" aria-controls="graph-view" aria-expanded="true">Hide</button>
+          </div>
+        </div>
+        <div class="gv-stage" id="gv-stage"></div>
+        <div class="gv-foot">
+          <ol class="gv-routes" id="gv-routes" aria-label="Routes lit in the graph (press one to show it alone)"></ol>
+          <ul class="gv-legend" aria-label="Legend">
+            <li><span class="sw t-Work"></span>Game</li>
+            <li><span class="sw t-Release"></span>Release</li>
+            <li><span class="sw t-Store"></span>Store</li>
+            <li><span class="sw t-Service"></span>Subscription</li>
+            <li><span class="sw t-Platform"></span>Platform</li>
+            <li><span class="sw own"></span>You own it</li>
+            <li><span class="ln lit"></span>Route on this date</li>
+            <li><span class="ln off"></span>Not in effect on this date</li>
+          </ul>
+        </div>
+        <p class="sr" id="gv-desc"></p>
+      </section>
+
       <details class="cypher panel" id="cypher">
         <summary><span class="cy-icon" aria-hidden="true">{ }</span> Show the Cypher <span class="cy-ms" id="cypher-ms"></span></summary>
         <div class="cypher-body" id="cypher-body"></div>

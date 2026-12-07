@@ -89,3 +89,23 @@ def test_saved_query_runs(conn, path):
     params = json.loads(re.search(r"// params: (\{.*\})", text).group(1))
     assert re.search(r"// title: .+", text)
     conn.execute(text, params).fetchall()
+
+
+def test_graph_query_holds_every_route(conn):
+    """queries/graph.cypher (the page's graph view) returns every node each demo route passes through."""
+    g = (ROOT / "queries" / "graph.cypher").read_text(encoding="utf-8")
+    q = (ROOT / "queries" / "routes.cypher").read_text(encoding="utf-8")
+    for case in CASES:
+        seen = set()
+        for r in conn.execute(g, {"work": case["work"]}).fetchall():
+            for end in ("a", "b"):
+                if r[end] is not None:
+                    p = r[end]
+                    seen.add((r[f"{end}_label"], p.get("title") or p.get("name")))
+                    seen.add((r[f"{end}_label"], p.get("key") or p.get("id")))
+        for row in conn.execute(q, {"work": case["work"], "owned": case["owned"], "asof": case["asof"]}).fetchall():
+            want = [("Work", t) for t in row["chain"]] + [("Release", row["release"]), ("Platform", row["device_id"])]
+            if row["via_id"]:
+                want.append(("Service" if row["how"] == "subscription" else "Store", row["via_id"]))
+            missing = [w for w in want if w not in seen]
+            assert not missing, (case["name"], row["how"], missing)
