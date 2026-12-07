@@ -546,15 +546,18 @@ def dg_date(titles: list[str], platform_rx: str, cache: dict, before: str) -> tu
         for h in dg_search(t, cache):
             if not any(same_title(h["title"], x) for x in titles if x):
                 continue
-            e = dg_entry(h["link"], cache.setdefault("__entries2__", {}))
+            e = dg_entry(h["link"], cache.setdefault("__raw_entries__", {}))
             us = lambda s: not re.search(r"\((?:[A-Z]{2},?\s*)+\)", s) or re.search(r"\bNA\b", s)
             dl = sorted(d for d, s in e["delisted"] if rx.search(s) and us(s) and d <= before)
             rl = sorted(d for d, s in e["relisted"] if rx.search(s) and us(s))
             if dl and not (rl and rl[-1] > dl[-1]):
                 d = dl[-1]
+                note = ""
+                if any(x == d and s.startswith("[no later than]") for x, s in e["delisted"]):
+                    note = ", 'no later than' this date: gone by then"
                 if len(d) == 7:  # month only: its first day, and the source says so
-                    return f"{d}-01", h["link"], h["title"], f", month only ({d}): its first day is used"
-                return d, h["link"], h["title"], ""
+                    return f"{d}-01", h["link"], h["title"], note + f", month only ({d}): its first day is used"
+                return d, h["link"], h["title"], note
     return None
 
 
@@ -583,12 +586,18 @@ def dg_items(seg: str, default: str) -> list[tuple[str, str]]:
             continue
         if not re.sub(r"\((?:[A-Z]{2}(?:,\s*)?)+\)|[^A-Za-z]", "", plats):
             plats = (plats + " " + default).strip()
+        before = seg[max(0, m.start() - 20):m.start()].lower()
+        if "no earlier than" in before or "after" in before:
+            continue  # a lower bound only: the delisting date is not known
+        if "no later than" in before or "by " in before[-4:]:
+            plats = "[no later than] " + plats
         out.append((d, plats))
     return out
 
 
 def dg_entry(link: str, ecache: dict) -> dict:
-    """One delistedgames.com entry, fetched by slug: its dated delistings and relistings (with platforms)."""
+    """One delistedgames.com entry, fetched by slug: its dated delistings and relistings (with platforms). The cache
+    keeps the entry's Digital Release / Delisting / Relisting text, so the parsing can change without new requests."""
     from playable.harvest.msstore_bc import _plain
     slug = link.rstrip("/").rsplit("/", 1)[-1]
     if slug not in ecache:
@@ -600,170 +609,14 @@ def dg_entry(link: str, ecache: dict) -> dict:
             return {"delisted": [], "relisted": []}
         i, j, k = text.find("Digital Release"), text.find("Delisting"), text.find("Developer")
         r = text.find("Relisting")
-        release = text[i + 15:j] if 0 <= i < j else ""
-        # the platforms a one-platform page releases on: the words before the first date of the release block
-        rel_plats = " ".join(re.split(DG_DATE, release)[0::4]) if len(DG_DATE.findall(release)) == 1 else ""
-        dl = text[j + 9:(r if 0 < r < k else k)] if 0 <= j < k else ""
-        rl = text[r + 9:k] if 0 <= r < k else ""
-        ecache[slug] = {"delisted": dg_items(dl, rel_plats), "relisted": dg_items(rl, rel_plats)}
-    return ecache[slug]
-
-
-# ------------------------------------------------------------------------------------------------ Wayback Machine
-CDX = "https://web.archive.org/cdx/search/cdx"
-
-
-def cdx(url: str) -> list[tuple[str, str]] | None:
-    """(timestamp, status) of daily-collapsed captures of a page and the URLs under it (prefix match on the URL with
-    a trailing slash, which also covers ".../app/123/Name/"). None when the CDX server does not answer."""
-    import hashlib
-    import json
-    import time
-    import requests
-    u = url.rstrip("/") + "/"
-    params = {"url": u, "matchType": "prefix", "fl": "timestamp,statuscode", "output": "json",
-              "collapse": "timestamp:8", "limit": "5000"}
-    path = common.RAW / "http" / hashlib.sha1((CDX + json.dumps(params, sort_keys=True)).encode()).hexdigest()
-    if path.exists():
-        d = json.loads(path.read_text(encoding="utf-8"))
-    else:
-        d = None
-        for attempt in range(3):
-            try:
-                time.sleep(1.0)
-                r = requests.get(CDX, params=params, headers={"User-Agent": common.UA}, timeout=(20, 120))
-                if r.status_code == 200:
-                    d = r.json() if r.text.strip() else []
-                    path.parent.mkdir(parents=True, exist_ok=True)
-                    path.write_text(json.dumps(d), encoding="utf-8")
-                    break
-                time.sleep(10 * (attempt + 1))
-            except Exception as e:  # noqa: BLE001
-                print(f"cdx failed ({attempt}): {u}: {e}", file=sys.stderr)
-                time.sleep(60 * (attempt + 1))
-        if d is None:
-            return None
-    return sorted({(r[0], r[1]) for r in (d[1:] if d else [])})
-
-
-def classify(store: str, app: str, url: str, ts: str, cache: dict) -> str:
-    """'sold' | 'gone' | 'unknown' for one capture: Steam/GOG page with a purchase option, or the page redirected
-    away from the game / missing / without any purchase option."""
-    import requests
-    key = f"{url}@{ts}"
-    if key in cache:
-        return cache[key]
-    wb = f"https://web.archive.org/web/{ts}id_/{url}"
-    out = "unknown"
-    try:
-        import time
-        for attempt in range(4):  # the Wayback Machine refuses connections for a while when asked too fast
-            time.sleep(3.0)
-            try:
-                r = requests.get(wb, headers={"User-Agent": common.UA}, allow_redirects=False, timeout=(20, 60),
-                                 stream=True)
-                if r.status_code in (429, 503):
-                    r.close()
-                    time.sleep(60 * (attempt + 1))
-                    continue
-                break
-            except requests.ConnectionError:
-                time.sleep(60 * (attempt + 1))
-        else:
-            return "unknown"
-        if r.status_code in (301, 302, 303, 307, 308):
-            loc = r.headers.get("Location", "")
-            if "agecheck" in loc or (store == "steam" and f"/app/{app}" in loc) or \
-                    (store == "gog" and "/game/" in loc and app in loc):
-                out = "unknown"  # age gate or the same page under another URL
-            else:
-                out = "gone"
-        elif r.status_code == 404:
-            out = "gone"
-        elif r.status_code == 200:
-            body = r.raw.read(3_000_000, decode_content=True).decode("utf-8", "replace")
-            if store == "steam":
-                if re.search(r"btn_addtocart|addToCart\(|game_purchase_price|discount_final_price", body):
-                    out = "sold"
-                elif re.search(r"agegate|agecheck", body) and "game_area_purchase" not in body:
-                    out = "unknown"
-                elif "game_area_purchase" in body or "is no longer available" in body or "not available" in body:
-                    out = "gone"
-                elif f"/app/{app}" not in body:
-                    out = "gone"  # the store front page (old captures of a redirect)
-            else:
-                if re.search(r"buy-now|add-to-cart|addToCart|cart-button|productcard|price", body, re.I) and \
-                        app in body:
-                    out = "sold"
-                else:
-                    out = "gone"
-        r.close()
-    except Exception as e:  # noqa: BLE001
-        print(f"wayback failed: {wb}: {e}", file=sys.stderr)
-        return "unknown"
-    cache[key] = out
-    return out
-
-
-def wayback_bound(store: str, app: str, url: str, cache: dict, max_fetch: int = 10) -> dict | None:
-    """Last capture still on sale and the first capture after it that is not: a bound on the delisting date."""
-    caps = [ts for ts, st in (cdx(url) or []) if st in ("200", "301", "302", "404", "-") and ts[:8] <= "20261207"]
-    if not caps:
-        return None
-    seen: dict[int, str] = {}
-    fetched = 0
-
-    def at(i: int) -> str:
-        nonlocal fetched
-        if i not in seen:
-            fetched += 1
-            seen[i] = classify(store, app, url, caps[i], cache)
-        return seen[i]
-
-    # the newest capture that answers, from the end
-    hi = len(caps) - 1
-    while hi >= 0 and at(hi) == "unknown" and fetched < max_fetch:
-        hi -= 1
-    if hi < 0 or seen.get(hi) != "gone":
-        return None
-    # step back until a capture still on sale
-    step, lo = 1, None
-    i = hi
-    while fetched < max_fetch:
-        i = max(0, i - step)
-        s = at(i)
-        if s == "sold":
-            lo = i
-            break
-        if s == "gone":
-            hi = i
-        if i == 0:
-            break
-        step *= 2
-    if lo is None:
-        return None
-    while hi - lo > 1 and fetched < max_fetch:
-        mid = (lo + hi) // 2
-        s = at(mid)
-        if s == "sold":
-            lo = mid
-        elif s == "gone":
-            hi = mid
-        else:  # an unknown capture: try the neighbours once each
-            for j in (mid + 1, mid - 1):
-                if lo < j < hi and at(j) != "unknown":
-                    if seen[j] == "sold":
-                        lo = j
-                    else:
-                        hi = j
-                    break
-            else:
-                break
-    if hi - lo > 1:
-        # bound not tight (fetch cap): still a true bound, just wider
-        pass
-    t = lambda ts: f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}"
-    return {"sold": t(caps[lo]), "gone": t(caps[hi]), "sold_ts": caps[lo], "gone_ts": caps[hi], "fetched": fetched}
+        ecache[slug] = {"release": text[i + 15:j] if 0 <= i < j else "",
+                        "dl": text[j + 9:(r if 0 < r < k else k)] if 0 <= j < k else "",
+                        "rl": text[r + 9:k] if 0 <= r < k else ""}
+    raw = ecache[slug]
+    release = raw["release"]
+    # the platforms a one-platform page releases on: the words before the first date of the release block
+    rel_plats = " ".join(re.split(DG_DATE, release)[0::4]) if len(DG_DATE.findall(release)) == 1 else ""
+    return {"delisted": dg_items(raw["dl"], rel_plats), "relisted": dg_items(raw["rl"], rel_plats)}
 
 
 # ------------------------------------------------------------------------------------------------ part 2: Steam/GOG
@@ -782,7 +635,7 @@ def pc_delistings(report: list[str]) -> dict[str, list[dict]]:
     wt, rt = titles_by_key()
     rows = [r for r in source_rows("pcstores", "pc") if r["until"] == CHECK_PC]
     steam = json.loads((common.RAW / "pcstores" / "steam_appdetails.json").read_text(encoding="utf-8"))
-    dcache, wcache = _jload("delistedgames.json"), _jload("wayback.json")
+    dcache = _jload("delistedgames.json")
     old = common.RAW / "msstore_bc" / "delistedgames.json"  # msstore_bc.py's searches (same API, same format)
     if old.exists():
         for k, v in json.loads(old.read_text(encoding="utf-8")).items():
@@ -825,43 +678,20 @@ def pc_delistings(report: list[str]) -> dict[str, list[dict]]:
             print(f"pc: delistedgames {n}/{len(rows)} {dict(stats)}", flush=True)
     _jsave("delistedgames.json", dcache)
 
-    from concurrent.futures import ThreadPoolExecutor
-    def bound(t):  # phase B: Wayback Machine, a few pages at a time
-        r, store, app, url, frm, rec = t
-        return t, (wayback_bound(store, app, url, wcache) if app else None)
-    with ThreadPoolExecutor(max_workers=1) as ex:
-        for k, (t, b) in enumerate(ex.map(bound, todo), 1):
-            r, store, app, url, frm, rec = t
-            if b and (not frm or b["gone"] > frm):
-                out.append({"store": store, "release": r["release"], "from": frm, "until": b["gone"],
-                            "source": f"https://web.archive.org/web/{b['gone_ts']}/{url} (first Wayback capture "
-                                      f"without a purchase option after the last capture with one, "
-                                      f"https://web.archive.org/web/{b['sold_ts']}/{url}: delisted between "
-                                      f"{b['sold']} and {b['gone']}; the first-gone date is used"
-                                      + ("; from = the store's own release date" if frm else "") + ")"})
-                replaced.append(r)
-                stats["bounded by Wayback Machine captures"] += 1
-                log.append({**rec, "how": "wayback", "until": b["gone"],
-                            "evidence": f"on sale {b['sold']}, gone {b['gone']}"})
-            else:
-                stats["no date found (pcstores row kept: until = its check day, flagged as harvest day)"] += 1
-                log.append({**rec, "how": "none", "until": "", "evidence": ""})
-            if k % 10 == 0:
-                _jsave("wayback.json", wcache)
-                print(f"pc: wayback {k}/{len(todo)} {dict(stats)}", flush=True)
-    _jsave("delistedgames.json", dcache)
-    _jsave("wayback.json", wcache)
+    for r, store, app, url, frm, rec in todo:
+        stats["no date found (pcstores row kept: until = its check day, flagged as harvest day)"] += 1
+        log.append({**rec, "how": "none", "until": "", "evidence": ""})
     (CACHE / "pc_log.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
     report += ["## Part 2: dated Steam / GOG delistings", "",
                f"Input: `data/sources/pcstores/sells.csv` rows whose `until` is the pcstores check day ({CHECK_PC}): "
                f"{len(rows)}.", "",
                "- delistedgames.com (WordPress REST search; the entry title must equal the release, work or Steam "
                "store name; the latest dated delisting that names Steam / GOG, with no later relisting there).",
-               "- else the Wayback Machine (CDX list of daily captures of the store page; captures classified by "
-               "whether the page offers a purchase: Steam `btn_addtocart` / price markup; a redirect to the store "
-               "front or a 404 counts as gone; age-gate redirects are skipped). `until` = the first capture "
-               "without a purchase after the last capture with one, which is a bound (the delisting happened "
-               "between the two dates, both in the source column).",
+               "- No Wayback Machine bound: tried and dropped. Captures of a Steam page keep a purchase block "
+               "after the game is delisted (packages and bundles that include it): the Sonic CD page (app 200940, "
+               "delisted 2022-05-20) shows one in captures from February-March 2026, so 'price on the page' would "
+               "date its delisting four years late. Rows with no delistedgames.com date keep pcstores.py's check day "
+               "(flagged as a harvest day by build.py), i.e. 'gone by 2026-12-07'.",
                "- `from` = the Steam store's own release date (appdetails, as pcstores.py) when known.", "",
                "| count | what |", "|---|---|"] + [f"| {v} | {k} |" for k, v in sorted(stats.items())] + [""]
     report += ["| store | release | title | how | until | evidence |", "|---|---|---|---|---|---|"]
@@ -1064,7 +894,7 @@ def main(argv: list[str] | None = None) -> int:
             report: list[str] = []
             rows = fn(report)
             save_part(part, rows)
-            (STATE / f"{part}.report.md").write_text("\n".join(report) + "\n", encoding="utf-8")
+            (STATE / f"{part}.report.md").write_text("\n".join(report) + "\n", encoding="utf-8", newline="\n")
             print("\n".join(report))
     n = merge_parts()
     print(n)
