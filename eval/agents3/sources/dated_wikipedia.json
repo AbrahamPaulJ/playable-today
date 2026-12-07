@@ -1,0 +1,95 @@
+{
+ "fetched_utc": "2026-12-07T17:42:43.615109+00:00",
+ "note": "enwiki current revision (permalink) and Wikidata item of each article the dated questions cite, read 2026-12-08 from the en.wikipedia.org API (prop=revisions|pageprops) through a web-fetch tool, because direct API calls from this machine were rate-limited (HTTP 429); Wikidata items cross-checked against wbgetentities sitelinks",
+ "pages": {
+  "Alan Wake": {
+   "qid": "Q575505",
+   "revid": 1387623807,
+   "rev_ts": "2026-11-24T21:49:54Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1387623807"
+  },
+  "Banjo-Kazooie (video game)": {
+   "qid": "Q129000",
+   "revid": 1384396732,
+   "rev_ts": "2026-11-08T01:43:10Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384396732"
+  },
+  "Crimson Skies: High Road to Revenge": {
+   "qid": "Q629055",
+   "revid": 1371369409,
+   "rev_ts": "2026-08-26T03:10:40Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1371369409"
+  },
+  "Diablo (video game)": {
+   "qid": "Q220960",
+   "revid": 1389024151,
+   "rev_ts": "2026-12-01T10:30:23Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1389024151"
+  },
+  "Dino Crisis 2": {
+   "qid": "Q1467263",
+   "revid": 1382397155,
+   "rev_ts": "2026-10-28T14:08:06Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1382397155"
+  },
+  "Kingdom Hearts (video game)": {
+   "qid": "Q225912",
+   "revid": 1386963560,
+   "rev_ts": "2026-11-21T19:01:33Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1386963560"
+  },
+  "Metroid Prime": {
+   "qid": "Q1765733",
+   "revid": 1383239812,
+   "rev_ts": "2026-11-01T18:25:03Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1383239812"
+  },
+  "Metroid Prime: Trilogy": {
+   "qid": "Q2539933",
+   "revid": 1386531276,
+   "rev_ts": "2026-11-19T01:32:19Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1386531276"
+  },
+  "Pokémon Gold": {
+   "qid": "Q25991446",
+   "revid": 1389181492,
+   "rev_ts": "2026-12-02T06:12:50Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1389181492"
+  },
+  "Ristar": {
+   "qid": "Q2154888",
+   "revid": 1385713930,
+   "rev_ts": "2026-11-14T22:04:25Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1385713930"
+  },
+  "Sega Genesis Classics": {
+   "qid": "Q7446152",
+   "revid": 1368867530,
+   "rev_ts": "2026-08-11T14:42:53Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1368867530"
+  },
+  "Star Wars Episode I: Jedi Power Battles": {
+   "qid": "Q54839",
+   "revid": 1350517013,
+   "rev_ts": "2026-04-22T10:46:16Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1350517013"
+  },
+  "Stunt Race FX": {
+   "qid": "Q284064",
+   "revid": 1373663447,
+   "rev_ts": "2026-09-07T04:45:19Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1373663447"
+  },
+  "Tomb Raider (1996 video game)": {
+   "qid": "Q317620",
+   "revid": 1384352469,
+   "rev_ts": "2026-11-07T21:26:06Z",
+   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384352469"
+  },
+  "Tomb Raider I–III Remastered": {
+   "qid": "Q123272433",
+   "revid": null,
+   "note": "QID from Wikidata (enwiki sitelink); revision not fetched (API rate limit)"
+  }
+ }
+}
