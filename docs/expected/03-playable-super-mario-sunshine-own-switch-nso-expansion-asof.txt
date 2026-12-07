@@ -1,0 +1,7 @@
+$ playable "Super Mario Sunshine" --own switch,nso-expansion --asof 2020-12-01
+Super Mario Sunshine (2002)  [Q639955]
+you own: Nintendo Switch, Nintendo Switch Online + Expansion Pack   as of 2020-12-01
+
+1. buy: Nintendo eShop (Switch)  on Nintendo Switch
+     Super Mario Sunshine -> included in Super Mario 3D All-Stars -> released as Super Mario 3D All-Stars
+     sources: https://www.wikidata.org/wiki/Q98844677 | https://www.wikidata.org/wiki/Q98844677 | https://en.wikipedia.org/w/index.php?title=Super_Mario_3D_All-Stars&oldid=1386317928 | https://www.wikidata.org/wiki/Q98844677

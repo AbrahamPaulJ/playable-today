@@ -1,0 +1,4 @@
+$ playable ids
+platforms: nes, snes, n64, gamecube, wii, wiiu, switch, switch2, gb, gbc, gba, ds, 3ds, virtualboy, ps1, ps2, ps3, ps4, ps5, psp, vita, xbox, xbox360, xboxone, xboxseries, pc, mac, linux, genesis, mastersystem, saturn, dreamcast, gamegear, arcade, c64, dos
+services:  nso, nso-expansion, nso-gamecube, psplus-essential, psplus-extra, psplus-premium, gamepass-essential, gamepass-premium, gamepass-ultimate, pc-gamepass, antstream
+stores:    steam, gog, eshop-switch, eshop-switch2, ps-store, ms-store  (for what-if --delist)

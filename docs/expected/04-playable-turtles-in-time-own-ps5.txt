@@ -1,0 +1,9 @@
+$ playable "Turtles in Time" --own ps5
+Teenage Mutant Ninja Turtles: Turtles in Time (1991)  [Q2297364]
+you own: PlayStation 5   as of 2026-12-07
+  (also matched: Teenage Mutant Ninja Turtles IV: Turtles in Time; Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled)
+
+1. buy: PlayStation Store  on PlayStation 5
+     Teenage Mutant Ninja Turtles: Turtles in Time -> included in Teenage Mutant Ninja Turtles: The Cowabunga Collection -> released as Teenage Mutant Ninja Turtles: The Cowabunga Collection
+     sources: https://www.wikidata.org/wiki/Q111186763 | https://www.wikidata.org/wiki/Q111186763 | https://store.playstation.com/en-us/product/UP0101-PPSA04489_00-TMNTCOWABUNGAXXX | https://www.wikidata.org/wiki/Q111186763
+Not the same game, but related: Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled (derivative, 2009)

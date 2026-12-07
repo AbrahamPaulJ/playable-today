@@ -8,8 +8,8 @@ a Relate graph with a source on every hop.
 
 ```
 $ playable "Super Mario Sunshine" --own switch2,nso-expansion
-1. subscription: Nintendo Switch Online + Expansion Pack > Nintendo Classics: GameCube  on Nintendo Switch 2
-     Super Mario Sunshine -> released as Super Mario Sunshine (Nintendo Classics)
+1. subscription: Nintendo Switch Online + Expansion Pack > Nintendo Classics: GameCube (Expansion Pack, Switch 2 only)  on Nintendo Switch 2
+     Super Mario Sunshine -> released as Super Mario Sunshine
 ```
 The same game on a Switch 1 in December 2020 was a purchase (inside *Super Mario 3D All-Stars*), in 2022 it was
 nothing at all (the collection was delisted on March 31, 2021), and today it is a subscription that only a Switch 2
@@ -80,10 +80,10 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
     the answer as related ([`queries/related.cypher`](queries/related.cypher)), never as a way to play the original.
   - **Saved queries and your own Cypher:** [`queries/saved/`](queries/saved/) holds questions about the catalogue
     itself (games sold today only inside a compilation; games per subscription tier; what joined or left a
-    subscription since a date; store delistings; the nightly feed runs). The page lists them in **Query the graph
+    subscription since a date; store delistings; the nightly feed runs; the graph type). The page lists them in **Query the graph
     yourself**, with an editable Cypher box on the read-only store (Relate refuses writes), and Relate's CLI runs the
-    same files: `relate query --database data/playable.rl --read-only --param since='"2024-01-01"' <
-    queries/saved/joined-a-subscription.cypher`. Dates from our first harvest day (when we first saw or missed a game,
+    same files: `relate query --database data/playable.rl --read-only --param asof='"2026-12-07"' <
+    queries/saved/tiers-by-catalogue.cypher`. Dates from our first harvest day (when we first saw or missed a game,
     not when it happened) are flagged on the edge and left out of the joined/left/delisted queries.
   - **What one delisting would erase** is a write that is never kept
     ([`src/playable/whatif.py`](src/playable/whatif.py)): in one transaction, close one `SELLS` or `OFFERS` edge as of
@@ -121,10 +121,13 @@ playable "Super Mario Sunshine" --own switch,nso-expansion --asof 2020-12-01
 playable "Turtles in Time" --own ps5
 playable "F-Zero GX" --own switch,nso-expansion      # nothing yet: says which purchase would open a route
 playable "Super Mario 64" --own n64                  # your own copy on its own console counts too
-playable "Super Mario Sunshine" "F-Zero GX" "Halo: Combat Evolved" --own switch   # which one purchase opens most
+playable "Super Mario Sunshine" "F-Zero GX" "Halo: Combat Evolved" --own switch,nso-expansion   # which one purchase opens most
 playable ids                                          # every platform, subscription and store id
 playable what-if --delist eshop-switch "Super Mario 3D All-Stars" --asof 2020-12-01   # what one delisting would erase
 ```
+
+The output of each command in this README is in [`docs/expected/`](docs/expected/) (as of December 7, 2026; a test
+runs every command and compares, so these docs cannot drift from the code).
 
 **No Python at all:** Relate's own CLI runs the same statement on the same file
 ([install](https://relatedb.ai/docs/get-started/install/)):

@@ -1,0 +1,7 @@
+$ playable "Super Mario Sunshine" --own switch2,nso-expansion
+Super Mario Sunshine (2002)  [Q639955]
+you own: Nintendo Switch 2, Nintendo Switch Online + Expansion Pack   as of 2026-12-07
+
+1. subscription: Nintendo Switch Online + Expansion Pack > Nintendo Classics: GameCube (Expansion Pack, Switch 2 only)  on Nintendo Switch 2
+     Super Mario Sunshine -> released as Super Mario Sunshine
+     sources: https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380 | https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380

@@ -1,0 +1,9 @@
+$ playable what-if --delist eshop-switch "Super Mario 3D All-Stars" --asof 2020-12-01
+What if Super Mario 3D All-Stars [Q98844677] lost its listing on eshop-switch on 2020-12-01?
+(one transaction on the read-only store: 1 SELLS edge(s) closed, routes re-run, rolled back; the store is unchanged)
+Games that would lose every legal route (4):
+  - Super Mario 3D All-Stars (2020)
+  - Super Mario 64 (1996)
+  - Super Mario Galaxy (2007)
+  - Super Mario Sunshine (2002)
+Games that keep other routes (0):

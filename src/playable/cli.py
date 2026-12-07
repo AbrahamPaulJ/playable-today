@@ -17,6 +17,7 @@ import unicodedata
 from collections import Counter
 import datetime as dt
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -190,7 +191,8 @@ def what_if_main(argv: list[str]) -> int:
     ap.add_argument("--delist", nargs=2, required=True, metavar=("WHERE", "RELEASE"),
                     help="a store id (steam, eshop-switch, ps-store, ...) or a service id (gamepass-ultimate, ...), "
                          "and a release key or title")
-    ap.add_argument("--asof", default=None, help="YYYY-MM-DD; default today")
+    ap.add_argument("--asof", default=os.environ.get("PLAYABLE_ASOF"),
+                    help="YYYY-MM-DD; default today ($PLAYABLE_ASOF pins it: docs/expected/ is as of 2026-12-07)")
     ap.add_argument("--store", type=Path, default=STORE)
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
@@ -219,7 +221,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("game", nargs="+",
                     help="a game title or Wikidata QID, or 'ids'; several titles: which one purchase opens most of them")
     ap.add_argument("--own", default="", help="comma-separated platform and service ids (see: playable ids)")
-    ap.add_argument("--asof", default=None, help="YYYY-MM-DD; default today")
+    ap.add_argument("--asof", default=os.environ.get("PLAYABLE_ASOF"),
+                    help="YYYY-MM-DD; default today ($PLAYABLE_ASOF pins it: docs/expected/ is as of 2026-12-07)")
     ap.add_argument("--store", type=Path, default=STORE)
     ap.add_argument("--json", action="store_true", help="machine-readable output")
     a = ap.parse_args(argv)

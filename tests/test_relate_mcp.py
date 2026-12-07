@@ -68,4 +68,9 @@ def test_a_known_answer(session):
 
 @pytest.mark.skipif(STORE != ROOT / "data" / "playable.rl", reason="the transcript is of the committed store")
 def test_the_transcript_matches_a_fresh_run(session):
-    assert DOC.read_text(encoding="utf-8") == transcript(session), "rerun: python tools/relate_mcp_session.py --write"
+    """Every step but get_schema, whose node counts the nightly live update changes (its labels are checked above);
+    the saved queries in the session are all as of a fixed date, which later joins and leaves do not change."""
+    def steps(text):
+        return [part for part in text.split("\n## ") if '"name": "get_schema"' not in part]
+    assert steps(DOC.read_text(encoding="utf-8")) == steps(transcript(session)), \
+        "rerun: python tools/relate_mcp_session.py --write"

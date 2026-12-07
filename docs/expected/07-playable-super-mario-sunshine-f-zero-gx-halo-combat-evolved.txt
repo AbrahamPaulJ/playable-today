@@ -1,0 +1,7 @@
+$ playable "Super Mario Sunshine" "F-Zero GX" "Halo: Combat Evolved" --own switch,nso-expansion
+0 of 3 playable on what you own (as of 2026-12-07): none
+One more purchase, most of your list first:
+  + Nintendo Switch 2: opens 2 (Super Mario Sunshine; F-Zero GX)
+  + Windows PC: opens 1 (Halo: Combat Evolved)
+  + Xbox One: opens 1 (Halo: Combat Evolved)
+  + Xbox Series X/S: opens 1 (Halo: Combat Evolved)
