@@ -1,0 +1,3835 @@
+{
+ "claude-alone": {
+  "q01": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Pokémon Puzzle League (Nintendo 64 – Nintendo Switch Online)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q02": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No Switch or Nintendo Switch Online tier is known to offer Sorcerian. The only official route I know of is the PC-8801 version from Project EGG (Japanese Windows storefront), if it's still sold and available to US customers; verify this before buying."
+    ]
+   },
+   "parsed": true,
+   "seconds": 12.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q03": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 11.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q04": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption (PS4 port, includes Undead Nightmare), played on PS5 via backward compatibility",
+      "platform_or_service": "PlayStation Store (PS5 console)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q05": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Dokapon Kingdom: Connect",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q06": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Street Fighter 30th Anniversary Collection (includes Street Fighter II: Champion Edition)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q07": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q08": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear, MSX2 version)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q09": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Rare Replay (includes Slalom)",
+      "platform_or_service": "Xbox Series X (Xbox One backward compatible), Microsoft/Xbox Store"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q11": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Darksiders II Deathinitive Edition",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 6.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear Solid 3: Snake Eater)",
+      "platform_or_service": "Nintendo eShop, Switch version played on Nintendo Switch 2 via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q14": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PS Vita (or a PSP/PS3) to buy and play the original PSP digital release from PlayStation Store, if the listing is still available"
+    ]
+   },
+   "parsed": true,
+   "seconds": 14.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q15": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "SNK 40th Anniversary Collection (includes Chopper I)",
+      "platform_or_service": "Nintendo Switch (Nintendo eShop)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 16.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q16": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "King's Quest 1+2+3 / King's Quest Collection (includes King's Quest I: Quest for the Crown; confirm the listing includes the original AGI version)",
+      "platform_or_service": "GOG.com or Steam on Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q17": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Crash Bandicoot N. Sane Trilogy (includes Crash Bandicoot 2: Cortex Strikes Back)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q18": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 10.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q20": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Thief: Deadly Shadows",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": [
+     "A Windows PC, if you don't own one (then buy the game on Steam)"
+    ]
+   },
+   "parsed": true,
+   "seconds": 12.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q21": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Toy Soldiers: HD (PS4 version, runs on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q22": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation Vita (used/refurbished hardware, then buy Echoshift from its PS Store, if still listed). No higher PS Plus tier exists, since you already have Premium."
+    ]
+   },
+   "parsed": true,
+   "seconds": 16.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q23": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mortal Kombat Legacy Kollection (includes Mortal Kombat Trilogy)",
+      "platform_or_service": "Nintendo eShop (Switch, playable on Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q24": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Marvel vs. Capcom Fighting Collection: Arcade Classics (includes X-Men: Children of the Atom; PS4 version runs on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5 via PS4 backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q25": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Final Fantasy VII (PS4 digital port, played on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q26": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Nancy Drew: Curse of Blackmoor Manor",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q27": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Space Invaders Invincible Collection (includes Space Invaders Part II)",
+      "platform_or_service": "Nintendo Switch (Nintendo eShop)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q28": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ticket to Ride (Days of Wonder, Switch version)",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch 2 (runs as a Switch 1 game)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No officially confirmed purchase found. Do not buy a console or subscription until you verify that Pac-Man World 2 is listed in the PlayStation Plus Premium classics catalog or as a digitally purchasable Xbox backward-compatible title."
+    ]
+   },
+   "parsed": true,
+   "seconds": 12.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q30": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 3 console, then buy Resident Evil Code: Veronica X HD from the PS3 PlayStation Store (verify the listing is still available)"
+    ]
+   },
+   "parsed": true,
+   "seconds": 12.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q31": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q32": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Resident Evil 4 (2019 Switch port of the original game)",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch 2 (via Switch backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q33": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 10.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q34": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives ELEVATOR ACTION RETURNS (Hamster)",
+      "platform_or_service": "Nintendo Switch (Nintendo eShop)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q35": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Doom 64 (2020 official re-release)",
+      "platform_or_service": "Nintendo Switch (Nintendo eShop)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 6.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q36": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q37": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 11.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q38": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Skullgirls 2nd Encore (Xbox One version, plays on Series X via backward compatibility)",
+      "platform_or_service": "Microsoft Store / Xbox Store on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q39": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man Legacy Collection (includes Mega Man 5), or the Mega Man Legacy Collection 1+2 bundle",
+      "platform_or_service": "Nintendo Switch (Nintendo eShop)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q40": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man X Legacy Collection 2 (includes Mega Man X5)",
+      "platform_or_service": "PlayStation Store (PS4 version, played on PS5 via backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  }
+ },
+ "claude-relate": {
+  "q01": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Pokémon Puzzle League (Nintendo 64 – Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.6,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q02": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "EGGCONSOLE Sorcerian PC-8801mkIISR (Sorcerian)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q03": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Baldur's Gate: Dark Alliance II (Xbox port)",
+      "platform_or_service": "Microsoft Store on Xbox Series X/S"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q04": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption (PS4/PS5 port)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q05": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Dokapon Kingdom (PC port)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.5,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q06": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Street Fighter 30th Anniversary Collection",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.7,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q07": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection (includes Mortal Kombat Mythologies: Sub-Zero)",
+      "platform_or_service": "Nintendo eShop for Nintendo Switch 2"
+     },
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection (Switch version, includes Mortal Kombat Mythologies: Sub-Zero)",
+      "platform_or_service": "Nintendo eShop for Nintendo Switch, runs on Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 10.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q08": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q09": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox One (console, plays it via Xbox 360 backward compatibility)",
+     "Xbox Series X/S (console, plays it via Xbox 360 backward compatibility)"
+    ]
+   },
+   "parsed": true,
+   "seconds": 10.0,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Rare Replay (includes Slalom)",
+      "platform_or_service": "Xbox Game Pass Ultimate on Xbox Series X"
+     },
+     {
+      "how": "buy",
+      "product": "Rare Replay (includes Slalom)",
+      "platform_or_service": "Microsoft Store (Xbox Series X/S)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q11": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Darksiders II: Deathinitive Edition",
+      "platform_or_service": "Steam (Windows PC)"
+     },
+     {
+      "how": "buy",
+      "product": "Darksiders II: Deathinitive Edition",
+      "platform_or_service": "GOG (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.1,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q12": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Texas Hold 'em (Xbox 360 original, backward compatible)",
+      "platform_or_service": "Microsoft Store on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.5,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear Solid 3: Snake Eater)",
+      "platform_or_service": "Nintendo eShop (Switch) on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q14": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Soulcalibur: Broken Destiny (PSP Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q15": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "SNK 40th Anniversary Collection (includes Chopper I)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.9,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q16": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "King's Quest Collection (includes King's Quest I: Quest for the Crown)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q17": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Crash Bandicoot N. Sane Trilogy (includes Crash Bandicoot 2: Cortex Strikes Back)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.1,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q18": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Armored Core: Project Phantasma (PS1 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Plus Premium on PlayStation 5"
+     },
+     {
+      "how": "buy",
+      "product": "Armored Core: Project Phantasma (PS1 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.6,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade subscription",
+     "Nintendo Switch",
+     "Nintendo Switch 2"
+    ]
+   },
+   "parsed": true,
+   "seconds": 10.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q20": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Windows PC (buy the game digitally from an official PC store)"
+    ]
+   },
+   "parsed": true,
+   "seconds": 8.8,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q21": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Toy Soldiers HD (remaster of Toy Soldiers)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q22": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "echoshift (PSP Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Plus Premium on PlayStation 5"
+     },
+     {
+      "how": "buy",
+      "product": "echoshift (PSP Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.5,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q23": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection (includes Mortal Kombat Trilogy)",
+      "platform_or_service": "Nintendo Switch 2 via Nintendo eShop (Switch 2 listing)"
+     },
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection (includes Mortal Kombat Trilogy)",
+      "platform_or_service": "Nintendo Switch 2 via Nintendo eShop (Switch listing, runs on Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.1,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q24": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Marvel vs. Capcom Fighting Collection: Arcade Classics (includes X-Men: Children of the Atom)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.0,
+   "tool_calls": 2,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q25": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Final Fantasy VII (PS4 port, runs on PS5)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.3,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q26": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Nancy Drew: Curse of Blackmoor Manor",
+      "platform_or_service": "GOG (Windows PC)"
+     },
+     {
+      "how": "buy",
+      "product": "Nancy Drew: Curse of Blackmoor Manor",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q27": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Space Invaders Invincible Collection (contains Space Invaders Part II)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q28": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox Series X/S (plays the Xbox 360 game via backward compatibility)",
+     "Xbox One (plays the Xbox 360 game via backward compatibility)"
+    ]
+   },
+   "parsed": true,
+   "seconds": 10.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q29": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Pac-Man World 2 Re-Pac (remaster of Pac-Man World 2)",
+      "platform_or_service": "Steam on Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.6,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q30": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Resident Evil – Code: Veronica X (PS2 Classic)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q31": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Dropship: United Peace Force (PS2 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q32": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Resident Evil 4 (Switch port of the 2005 game)",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 10.3,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q33": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ugly Americans: Apocalypsegeddon (Xbox 360 version, backward compatible)",
+      "platform_or_service": "Microsoft Store on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.1,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q34": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Elevator Action -Returns- S-Tribute (remaster of Elevator Action Returns)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q35": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Doom 64",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q36": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade subscription"
+    ]
+   },
+   "parsed": true,
+   "seconds": 8.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q37": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Windows PC (the game or the Spellcasting Collection can be bought there)"
+    ]
+   },
+   "parsed": true,
+   "seconds": 9.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q38": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Skullgirls (Xbox backward-compatible release)",
+      "platform_or_service": "Microsoft Store on Xbox Series X/S"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.5,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q39": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man Legacy Collection (includes Mega Man 5)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 8.5,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q40": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man X Legacy Collection",
+      "platform_or_service": "PlayStation Store (PS5)"
+     },
+     {
+      "how": "buy",
+      "product": "Mega Man X: Legacy Collection 2",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5"
+  }
+ },
+ "claude-web": {
+  "q01": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Pokémon Puzzle League (Nintendo 64 – Nintendo Switch Online library)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 14.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q02": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "EGGCONSOLE SORCERIAN PC-8801mkIISR (~$6.49)",
+      "platform_or_service": "Nintendo Switch eShop (original Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 21.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q03": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Baldur's Gate: Dark Alliance II (2022 remaster/re-release)",
+      "platform_or_service": "Xbox Series X|S via Microsoft Store (Xbox)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q04": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption (PS4 port, includes Undead Nightmare), played on PS5 via backward compatibility",
+      "platform_or_service": "PlayStation Store on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q05": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Dokapon Kingdom: Connect",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 11.6,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q06": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Street Fighter 30th Anniversary Collection (includes Street Fighter II: Champion Edition)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q07": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection (includes Mortal Kombat Mythologies: Sub-Zero)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch version, playable on Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 14.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q08": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear and Metal Gear 2: Solid Snake)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q09": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox Series S (or any Xbox One/Series console), then buy Shadow Assault/Tenchu (~$9.99) from the Xbox Store"
+    ]
+   },
+   "parsed": true,
+   "seconds": 16.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Rare Replay (includes Slalom)",
+      "platform_or_service": "Xbox Series X (Xbox One backward compatible) via Microsoft Store"
+     },
+     {
+      "how": "subscription",
+      "product": "Rare Replay (if currently in the Game Pass catalog)",
+      "platform_or_service": "Xbox Game Pass Ultimate"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 16.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q11": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Darksiders II Deathinitive Edition",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 6.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q12": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Texas Hold'em (Xbox 360 Live Arcade game by TikGames/Microsoft Studios, backward compatible)",
+      "platform_or_service": "Xbox Series X via Xbox Store / Microsoft Store"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 27.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "METAL GEAR SOLID: MASTER COLLECTION Vol. 1 (includes Metal Gear Solid 3: Snake Eater)",
+      "platform_or_service": "Nintendo eShop (Switch version, playable on Switch 2 via backward compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q14": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Soulcalibur: Broken Destiny (PS4 & PS5 release)",
+      "platform_or_service": "PlayStation Store (US) on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 15.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q15": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives CHOPPER 1",
+      "platform_or_service": "Nintendo Switch eShop"
+     },
+     {
+      "how": "buy",
+      "product": "SNK 40th Anniversary Collection (includes Chopper I)",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 15.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q16": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "King's Quest 1+2+3 (includes King's Quest: Quest for the Crown)",
+      "platform_or_service": "GOG (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 23.7,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q17": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Crash Bandicoot N. Sane Trilogy (includes Crash Bandicoot 2: Cortex Strikes Back)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 11.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebFetch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q18": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Armored Core: Project Phantasma (PS1 Classic)",
+      "platform_or_service": "PlayStation Plus Premium Classics Catalog on PS5"
+     },
+     {
+      "how": "buy",
+      "product": "Armored Core: Project Phantasma (PS1 Classic, standalone, ~$9.99)",
+      "platform_or_service": "PlayStation Store on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 14.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q19": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives NAUGHTY BOY (PS4 version, playable on PS5)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q20": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Thief: Deadly Shadows on Steam or GOG, played on a Windows PC (a PC is the only device that works; the Switch has no option)"
+    ]
+   },
+   "parsed": true,
+   "seconds": 23.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q21": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Toy Soldiers HD (PS4 version, plays on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 15.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q22": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "echoshift (PSP classic, PS4/PS5 version)",
+      "platform_or_service": "PlayStation Plus Premium on PS5"
+     },
+     {
+      "how": "buy",
+      "product": "echoshift (PSP classic, PS4/PS5 version, $9.99)",
+      "platform_or_service": "PlayStation Store on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 21.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q23": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection (includes Mortal Kombat Trilogy, PlayStation version)",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 15.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q24": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Marvel vs. Capcom Fighting Collection: Arcade Classics (includes X-Men: Children of the Atom; PS4 version, runs on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 7.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5"
+  },
+  "q25": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "FINAL FANTASY VII (PS4 digital version, played on PS5 via backward compatibility)",
+      "platform_or_service": "PlayStation Store (PS5/PS4)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q26": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Nancy Drew: Curse of Blackmoor Manor",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q27": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives SPACE INVADERS PART II (Hamster)",
+      "platform_or_service": "Nintendo Switch eShop"
+     },
+     {
+      "how": "buy",
+      "product": "Space Invaders Invincible Collection (includes Space Invaders Part II, 1979)",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q28": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ticket to Ride (Switch version, Marmalade Game Studio; runs on Switch 2 via backward compatibility)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch 2)"
+     },
+     {
+      "how": "buy",
+      "product": "Classic Board Game Bundle (includes Ticket to Ride)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 23.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q30": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Resident Evil Code: Veronica X (PS4 version, played via PS5 backward compatibility)",
+      "platform_or_service": "PlayStation Store on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q31": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation Plus Premium subscription (includes Dropship: United Peace Force in the PS2 classics catalog on PS5)"
+    ]
+   },
+   "parsed": true,
+   "seconds": 22.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q32": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Resident Evil 4 (original game, Nintendo Switch version, played on Switch 2 via backward compatibility)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q33": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ugly Americans: Apocalypsegeddon (Xbox One backward-compatible version, ~$4.99)",
+      "platform_or_service": "Xbox Store on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 20.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q34": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Elevator Action Returns S-Tribute (City Connection port of the Saturn version of Elevator Action Returns)",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 23.7,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q35": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "DOOM 64 (standalone digital release, 2020)",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q36": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch console plus a Nintendo Switch Online membership (base tier, which includes the SNES library in Nintendo Classics)"
+    ]
+   },
+   "parsed": true,
+   "seconds": 29.0,
+   "tool_calls": 4,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q37": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Spellcasting Collection (includes Spellcasting 101) on Steam, played on a Windows PC, since no console or subscription tier gives access"
+    ]
+   },
+   "parsed": true,
+   "seconds": 22.5,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q38": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Skullgirls 2nd Encore",
+      "platform_or_service": "Xbox Store (Xbox Series X|S / Xbox One)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q39": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man Legacy Collection (includes Mega Man 1-6)",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 14.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  },
+  "q40": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man X Legacy Collection 2 (PS4, includes Mega Man X5), played on PS5 via backward compatibility",
+      "platform_or_service": "PlayStation Store (PS5 / PS4 version)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5"
+  }
+ },
+ "gpt-alone": {
+  "q01": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Pokémon Puzzle League (Nintendo 64 library)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 11.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q02": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "EGGCONSOLE Sorcerian PC-8801mkIISR",
+      "platform_or_service": "Japanese Nintendo eShop (Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q03": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Baldur's Gate: Dark Alliance II",
+      "platform_or_service": "Xbox Store; Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q04": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption",
+      "platform_or_service": "PlayStation Store; PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q05": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Dokapon Kingdom: Connect",
+      "platform_or_service": "Steam for Windows"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 11.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q06": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Street Fighter 30th Anniversary Collection",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 11.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q07": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection",
+      "platform_or_service": "Nintendo Switch eShop; playable on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 15.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q08": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "METAL GEAR SOLID: MASTER COLLECTION Vol. 1",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q09": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Rare Replay",
+      "platform_or_service": "Xbox Store; Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 16.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q11": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Darksiders II Deathinitive Edition",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 19.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "METAL GEAR SOLID: MASTER COLLECTION Vol. 1",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch; playable on Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 15.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q14": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Soulcalibur: Broken Destiny",
+      "platform_or_service": "PlayStation Store; PS4/PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q15": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives CHOPPER I",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 15.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q16": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "King's Quest 1+2+3",
+      "platform_or_service": "GOG for Windows"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q17": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PS4 or PS5 console, then buy Crash Bandicoot 2: Cortex Strikes Back from the PlayStation Store"
+    ]
+   },
+   "parsed": true,
+   "seconds": 19.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q18": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Armored Core: Project Phantasma",
+      "platform_or_service": "PlayStation Store (PS4/PS5; playable on PS5)"
+     },
+     {
+      "how": "subscription",
+      "product": "Armored Core: Project Phantasma",
+      "platform_or_service": "PlayStation Plus Premium Classics Catalog (PS4/PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 14.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q19": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives: Naughty Boy",
+      "platform_or_service": "PlayStation Store (PS4 version; playable on PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 16.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q20": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC that can run the game, then buy its digital Windows release from an official store."
+    ]
+   },
+   "parsed": true,
+   "seconds": 23.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q21": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "An Xbox One or Xbox Series X|S for backward compatibility; then buy Toy Soldiers digitally from the Xbox Store."
+    ]
+   },
+   "parsed": true,
+   "seconds": 11.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q22": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PS Vita, then echoshift digitally from the Vita PlayStation Store"
+    ]
+   },
+   "parsed": true,
+   "seconds": 31.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q23": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 15.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q24": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Marvel vs. Capcom Fighting Collection: Arcade Classics",
+      "platform_or_service": "PlayStation Store (PS4 version, playable on PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q25": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "FINAL FANTASY VII (PS4 digital version)",
+      "platform_or_service": "US PlayStation Store; playable on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q26": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Nancy Drew: Curse of Blackmoor Manor",
+      "platform_or_service": "Steam for Windows"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 9.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q27": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives SPACE INVADERS PART II",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 11.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q28": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ticket to Ride: Classic Edition",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch; playable on Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 23.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 24.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q30": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Resident Evil Code: Veronica X (PS4)",
+      "platform_or_service": "US PlayStation Store; playable on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q31": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation Plus Premium subscription, if Dropship: United Peace Force is in the US streaming catalog"
+    ]
+   },
+   "parsed": true,
+   "seconds": 10.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q32": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Resident Evil 4 (Nintendo Switch port)",
+      "platform_or_service": "Nintendo eShop; playable on Nintendo Switch 2 via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q33": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 10.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q34": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Elevator Action Returns S-Tribute",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 14.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q35": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "DOOM 64",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q36": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "QUByte Classics: Tuff E Nuff",
+      "platform_or_service": "PS4 version on PlayStation Store, playable on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 24.7,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q37": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Steam Deck; buy Spellcasting 101: Sorcerers Get All the Girls from GOG."
+    ]
+   },
+   "parsed": true,
+   "seconds": 32.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q38": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Skullgirls 2nd Encore",
+      "platform_or_service": "Microsoft Store on Xbox Series X|S"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 15.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q39": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man Legacy Collection",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 10.9,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  },
+  "q40": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man X Legacy Collection 2",
+      "platform_or_service": "PlayStation Store (PS4 version, playable on PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "gpt-6-luna"
+  }
+ },
+ "gpt-web": {
+  "q01": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Nintendo 64 – Nintendo Classics (includes Pokémon Puzzle League)",
+      "platform_or_service": "Nintendo Switch 2; Nintendo Switch Online + Expansion Pack"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q02": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "EGGCONSOLE SORCERIAN PC-8801mkIISR",
+      "platform_or_service": "Nintendo eShop for Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q03": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Baldur's Gate: Dark Alliance II",
+      "platform_or_service": "Xbox Store; Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q04": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Red Dead Redemption (PS4 & PS5)",
+      "platform_or_service": "PlayStation Store (US), playable on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q05": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Dokapon Kingdom: Connect",
+      "platform_or_service": "Windows PC via Steam"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 20.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q06": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Street Fighter 30th Anniversary Collection",
+      "platform_or_service": "Windows PC via Steam"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q07": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection",
+      "platform_or_service": "Nintendo Switch 2 eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q08": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "METAL GEAR SOLID: MASTER COLLECTION Vol.1",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 13.6,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q09": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox Series S, then buy Shadow Assault/Tenchu digitally from the Xbox Store"
+    ]
+   },
+   "parsed": true,
+   "seconds": 15.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q10": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Rare Replay (includes Slalom)",
+      "platform_or_service": "Xbox Series X|S"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q11": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Darksiders II Deathinitive Edition",
+      "platform_or_service": "Windows PC via Steam"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 16.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q12": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Texas Hold’em",
+      "platform_or_service": "Xbox Store; Xbox Series X|S"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q13": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "METAL GEAR SOLID 3: Snake Eater - Master Collection Version",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch; compatible with Nintendo Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q14": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Soulcalibur: Broken Destiny PS4 & PS5",
+      "platform_or_service": "PlayStation Store; PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q15": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives CHOPPER 1",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q16": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "King's Quest 1+2+3",
+      "platform_or_service": "GOG for Windows"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 22.3,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q17": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Crash Bandicoot N. Sane Trilogy",
+      "platform_or_service": "Steam on Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 19.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q18": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "ARMORED CORE PROJECT PHANTASMA ($9.99)",
+      "platform_or_service": "PlayStation Store; PS5 (PS4/PS5 digital version)"
+     },
+     {
+      "how": "subscription",
+      "product": "ARMORED CORE PROJECT PHANTASMA",
+      "platform_or_service": "PlayStation Plus Premium Classics Catalog on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q19": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives NAUGHTY BOY (PS4, $7.99)",
+      "platform_or_service": "US PlayStation Store; playable on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 20.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q20": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows gaming PC, then buy Thief: Deadly Shadows digitally from Steam or GOG."
+    ]
+   },
+   "parsed": true,
+   "seconds": 29.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q21": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Toy Soldiers HD",
+      "platform_or_service": "US PlayStation Store; PS4 version playable on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q22": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "echoshift (PS4/PS5 version)",
+      "platform_or_service": "US PlayStation Store on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 16.0,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q23": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mortal Kombat: Legacy Kollection",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q24": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
+      "platform_or_service": "PlayStation Store (PS4 version, playable on PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 14.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q25": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "FINAL FANTASY VII (original PS4 release)",
+      "platform_or_service": "US PlayStation Store; playable on PS5 via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q26": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Nancy Drew: Curse of Blackmoor Manor",
+      "platform_or_service": "Steam for Windows"
+     },
+     {
+      "how": "buy",
+      "product": "Nancy Drew: Curse of Blackmoor Manor",
+      "platform_or_service": "HeR Interactive digital download for Windows"
+     },
+     {
+      "how": "buy",
+      "product": "Nancy Drew: Curse of Blackmoor Manor",
+      "platform_or_service": "GOG for Windows"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.6,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q27": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives SPACE INVADERS PART II",
+      "platform_or_service": "Nintendo Switch eShop (original Switch)"
+     },
+     {
+      "how": "buy",
+      "product": "Space Invaders Invincible Collection",
+      "platform_or_service": "Nintendo Switch eShop (original Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 16.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q28": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ticket to Ride (Nintendo Switch adaptation)",
+      "platform_or_service": "Nintendo eShop; compatible with Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 20.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 26.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q30": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Resident Evil™ Code: Veronica X (PS4 digital)",
+      "platform_or_service": "PlayStation Store; playable on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q31": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Dropship: United Peace Force",
+      "platform_or_service": "US PlayStation Store; PS4/PS5 version playable on PS5 ($9.99)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 12.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q32": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "resident evil 4 (Nintendo Switch version, 2005 game)",
+      "platform_or_service": "Nintendo eShop; playable on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 21.9,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q33": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ugly Americans: Apocalypsegeddon",
+      "platform_or_service": "Xbox Store on Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 18.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q34": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Elevator Action Returns S-Tribute",
+      "platform_or_service": "Nintendo Switch eShop (original Switch compatible)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 16.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q35": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "DOOM 64",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 16.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q36": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Antstream Arcade (12-month subscription)",
+      "platform_or_service": "PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 21.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q37": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC, then buy Spellcasting Collection on Steam"
+    ]
+   },
+   "parsed": true,
+   "seconds": 24.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q38": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No single console or subscription purchase is sufficient; the Xbox version is delisted, and Game Pass Ultimate does not include it."
+    ]
+   },
+   "parsed": true,
+   "seconds": 32.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q39": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man Legacy Collection",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 17.0,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  },
+  "q40": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Mega Man X Legacy Collection 2",
+      "platform_or_service": "PlayStation Store (PS4 version, playable on PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "parsed": true,
+   "seconds": 20.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna"
+  }
+ }
+}

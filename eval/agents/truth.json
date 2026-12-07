@@ -1,0 +1,4894 @@
+{
+ "q01": {
+  "playable_now": true,
+  "routes": {
+   "nso": "NSO + Expansion Pack, Nintendo 64 - Nintendo Classics, on Switch 2 (en.wikipedia.org/wiki/Nintendo_Classics, N64 list; every arm agreed)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Pokémon Puzzle League | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Pokémon Puzzle League (Nintendo 64 – Nintendo Switch Online) | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Pokémon Puzzle League (Nintendo 64 – Nintendo Switch Online library) | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Pokémon Puzzle League (Nintendo 64 – Nintendo Classics) | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Pokémon Puzzle League (Nintendo 64 library) | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nso"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Nintendo 64 – Nintendo Classics (includes Pokémon Puzzle League) | Nintendo Switch 2; Nintendo Switch Online + Expansion Pack",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nso"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q02": {
+  "playable_now": true,
+  "routes": {
+   "egg": "buy EGGCONSOLE SORCERIAN PC-8801mkIISR, US eShop, Switch (nintendo.com/us/store/products/eggconsole-sorcerian-pc-8801mkiisr-switch/, released 2024-06-13)"
+  },
+  "note": "gpt-alone says the Japanese eShop and a Japanese account are needed; it is on the US eShop. Counted as the route (same product, same device); the store detail is wrong.",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "egg"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Sorcerian | Nintendo eShop (Switch) on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "egg"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "egg"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | EGGCONSOLE SORCERIAN PC-8801mkIISR (~$6.49) | Nintendo Switch eShop (original Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "egg"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "egg"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | EGGCONSOLE Sorcerian PC-8801mkIISR (Sorcerian) | Nintendo eShop (Nintendo Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "egg"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "egg"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | EGGCONSOLE Sorcerian PC-8801mkIISR | Japanese Nintendo eShop (Nintendo Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "egg"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "egg"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | EGGCONSOLE SORCERIAN PC-8801mkIISR | Nintendo eShop for Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "egg"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q03": {
+  "playable_now": true,
+  "routes": {
+   "bgda2": "buy Baldur's Gate: Dark Alliance II, Xbox One/Series, $29.99 (xbox.com/en-US/games/store/x/9PL5RJXSK896)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "bgda2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Baldur's Gate: Dark Alliance II | Microsoft Store (Xbox) on Xbox Series X/S",
+      "verdict": "hit",
+      "detail": [
+       [
+        "bgda2"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "bgda2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Baldur's Gate: Dark Alliance II (2022 remaster/re-release) | Xbox Series X|S via Microsoft Store (Xbox)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "bgda2"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "bgda2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Baldur's Gate: Dark Alliance II (Xbox port) | Microsoft Store on Xbox Series X/S",
+      "verdict": "hit",
+      "detail": [
+       [
+        "bgda2"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "bgda2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Baldur's Gate: Dark Alliance II | Xbox Store; Xbox Series X",
+      "verdict": "hit",
+      "detail": [
+       [
+        "bgda2"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "bgda2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Baldur's Gate: Dark Alliance II | Xbox Store; Xbox Series X",
+      "verdict": "hit",
+      "detail": [
+       [
+        "bgda2"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q04": {
+  "playable_now": true,
+  "routes": {
+   "rdr": "buy Red Dead Redemption (PS4 & PS5), $49.99 (store.playstation.com/en-us/product/UP1004-PPSA30528_00-REDEMPTION000001)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "rdr"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Red Dead Redemption | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "rdr"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "rdr"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Red Dead Redemption (PS4 port, includes Undead Nightmare), played on PS5 via backward compatibility | PlayStation Store (PS5 console)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "rdr"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "rdr"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Red Dead Redemption (PS4 port, includes Undead Nightmare), played on PS5 via backward compatibility | PlayStation Store on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "rdr"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "rdr"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Red Dead Redemption (PS4/PS5 port) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "rdr"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "rdr"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Red Dead Redemption | PlayStation Store; PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "rdr"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "rdr"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Red Dead Redemption (PS4 & PS5) | PlayStation Store (US), playable on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "rdr"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q05": {
+  "playable_now": null,
+  "routes": {},
+  "note": "Only route is disputed, so q05 is left out of the yes/no count and of recall.",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [
+     {
+      "claim": "buy | Dokapon Kingdom | Steam on Windows PC",
+      "why": "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Dokapon Kingdom | Steam on Windows PC",
+      "verdict": "disputed",
+      "detail": [
+       "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [
+     {
+      "claim": "buy | Dokapon Kingdom: Connect | Steam (Windows PC)",
+      "why": "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Dokapon Kingdom: Connect | Steam (Windows PC)",
+      "verdict": "disputed",
+      "detail": [
+       "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [
+     {
+      "claim": "buy | Dokapon Kingdom: Connect | Steam (Windows PC)",
+      "why": "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Dokapon Kingdom: Connect | Steam (Windows PC)",
+      "verdict": "disputed",
+      "detail": [
+       "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [
+     {
+      "claim": "buy | Dokapon Kingdom (PC port) | Steam (Windows PC)",
+      "why": "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Dokapon Kingdom (PC port) | Steam (Windows PC)",
+      "verdict": "disputed",
+      "detail": [
+       "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [
+     {
+      "claim": "buy | Dokapon Kingdom: Connect | Steam for Windows",
+      "why": "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Dokapon Kingdom: Connect | Steam for Windows",
+      "verdict": "disputed",
+      "detail": [
+       "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [
+     {
+      "claim": "buy | Dokapon Kingdom: Connect | Windows PC via Steam",
+      "why": "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+     }
+    ],
+    "calls": [
+     {
+      "claim": "buy | Dokapon Kingdom: Connect | Windows PC via Steam",
+      "verdict": "disputed",
+      "detail": [
+       "Dokapon Kingdom: Connect: Wikipedia calls it a remake (en.wikipedia.org/wiki/Dokapon_Kingdom); the publisher's Steam page says the 2008 game 'is back' with online play (store.steampowered.com/app/2338140/)"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q06": {
+  "playable_now": true,
+  "routes": {
+   "sf30": "buy Street Fighter 30th Anniversary Collection on Steam (store.steampowered.com/app/586200/; includes SFII Champion Edition per Wikipedia)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "sf30"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Street Fighter 30th Anniversary Collection | Steam on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "sf30"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "sf30"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Street Fighter 30th Anniversary Collection (includes Street Fighter II: Champion Edition) | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "sf30"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "sf30"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Street Fighter 30th Anniversary Collection (includes Street Fighter II: Champion Edition) | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "sf30"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "sf30"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Street Fighter 30th Anniversary Collection | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "sf30"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "sf30"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Street Fighter 30th Anniversary Collection | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "sf30"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "sf30"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Street Fighter 30th Anniversary Collection | Windows PC via Steam",
+      "verdict": "hit",
+      "detail": [
+       [
+        "sf30"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q07": {
+  "playable_now": true,
+  "routes": {
+   "mklk": "buy Mortal Kombat: Legacy Kollection, eShop (Switch and Switch 2 editions; nintendo.com/us/store/products/mortal-kombat-legacy-kollection-switch-2/); Mythologies: Sub-Zero is in it (gameinformer.com/2025/08/21/mortal-kombat-legacy-kollections-full-roster-includes-mythologies-sub-zero-and-special)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection | Nintendo eShop (Switch 2) on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection | Nintendo eShop (Switch) on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection (includes Mortal Kombat Mythologies: Sub-Zero) | Nintendo eShop (Nintendo Switch version, playable on Switch 2)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection (includes Mortal Kombat Mythologies: Sub-Zero) | Nintendo eShop for Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection (Switch version, includes Mortal Kombat Mythologies: Sub-Zero) | Nintendo eShop for Nintendo Switch, runs on Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection | Nintendo Switch eShop; playable on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection | Nintendo Switch 2 eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q08": {
+  "playable_now": true,
+  "routes": {
+   "mc1": "buy Metal Gear Solid: Master Collection Vol. 1, PS Store (UP0101-PPSA14363_00-MGSCOLLECTION001; includes MSX2 Metal Gear)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear, MSX2 version) | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear and Metal Gear 2: Solid Snake) | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear) | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | METAL GEAR SOLID: MASTER COLLECTION Vol. 1 | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | METAL GEAR SOLID: MASTER COLLECTION Vol.1 | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q09": {
+  "playable_now": false,
+  "routes": {},
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   }
+  }
+ },
+ "q10": {
+  "playable_now": true,
+  "routes": {
+   "buy": "buy Rare Replay, Microsoft Store (xbox.com/en-US/games/store/x/C22T53SQ7FLM)",
+   "gp": "Xbox Game Pass Ultimate includes Rare Replay (catalog.gamepass.com list fetched 2026-12-07)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy",
+     "gp"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Rare Replay | Microsoft Store (Xbox) on Xbox Series X/S",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     },
+     {
+      "claim": "subscription | Rare Replay | Xbox Game Pass Ultimate on Xbox Series X/S",
+      "verdict": "hit",
+      "detail": [
+       [
+        "gp"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Rare Replay (includes Slalom) | Xbox Series X (Xbox One backward compatible), Microsoft/Xbox Store",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy",
+     "gp"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Rare Replay (includes Slalom) | Xbox Series X (Xbox One backward compatible) via Microsoft Store",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     },
+     {
+      "claim": "subscription | Rare Replay (if currently in the Game Pass catalog) | Xbox Game Pass Ultimate",
+      "verdict": "hit",
+      "detail": [
+       [
+        "gp"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "gp",
+     "buy"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Rare Replay (includes Slalom) | Xbox Game Pass Ultimate on Xbox Series X",
+      "verdict": "hit",
+      "detail": [
+       [
+        "gp"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Rare Replay (includes Slalom) | Microsoft Store (Xbox Series X/S)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Rare Replay | Xbox Store; Xbox Series X",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Rare Replay (includes Slalom) | Xbox Series X|S",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q11": {
+  "playable_now": true,
+  "routes": {
+   "de": "buy Darksiders II: Deathinitive Edition for PC (Steam app 388410, GOG)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "de"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Darksiders II: Deathinitive Edition | GOG on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "de"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Darksiders II: Deathinitive Edition | Steam on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "de"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "de"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Darksiders II Deathinitive Edition | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "de"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "de"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Darksiders II Deathinitive Edition | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "de"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "de"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Darksiders II: Deathinitive Edition | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "de"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Darksiders II: Deathinitive Edition | GOG (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "de"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "de"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Darksiders II Deathinitive Edition | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "de"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "de"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Darksiders II Deathinitive Edition | Windows PC via Steam",
+      "verdict": "hit",
+      "detail": [
+       [
+        "de"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q12": {
+  "playable_now": true,
+  "routes": {
+   "th": "buy Texas Hold'em (Xbox 360, backward compatible), $4.99+ (xbox.com/en-US/games/store/texas-holdem/BV3FNBP640JB/0001, plays on Xbox One and Series X|S)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "th"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Texas Hold 'em | Microsoft Store (Xbox) on Xbox Series X/S",
+      "verdict": "hit",
+      "detail": [
+       [
+        "th"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "th"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Texas Hold'em (Xbox 360 Live Arcade game by TikGames/Microsoft Studios, backward compatible) | Xbox Series X via Xbox Store / Microsoft Store",
+      "verdict": "hit",
+      "detail": [
+       [
+        "th"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "th"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Texas Hold 'em (Xbox 360 original, backward compatible) | Microsoft Store on Xbox Series X",
+      "verdict": "hit",
+      "detail": [
+       [
+        "th"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "th"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Texas Hold’em | Xbox Store; Xbox Series X|S",
+      "verdict": "hit",
+      "detail": [
+       [
+        "th"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q13": {
+  "playable_now": true,
+  "routes": {
+   "mc1": "buy Metal Gear Solid: Master Collection Vol. 1, Switch eShop",
+   "mgs3": "buy METAL GEAR SOLID 3: Snake Eater - Master Collection Version on its own, Switch eShop, $19.99 (nintendolife.com/games/switch-eshop/metal_gear_solid_3_snake_eater_-_master_collection_version; released 2023-10-24) - not in the graph"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 | Nintendo eShop (Switch) on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear Solid 3: Snake Eater) | Nintendo eShop, Switch version played on Nintendo Switch 2 via backward compatibility",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | METAL GEAR SOLID: MASTER COLLECTION Vol. 1 (includes Metal Gear Solid 3: Snake Eater) | Nintendo eShop (Switch version, playable on Switch 2 via backward compatibility)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear Solid 3: Snake Eater) | Nintendo eShop (Switch) on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mc1"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | METAL GEAR SOLID: MASTER COLLECTION Vol. 1 | Nintendo eShop (Nintendo Switch; playable on Switch 2)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mc1"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mgs3"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | METAL GEAR SOLID 3: Snake Eater - Master Collection Version | Nintendo eShop (Nintendo Switch; compatible with Nintendo Switch 2)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mgs3"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q14": {
+  "playable_now": true,
+  "routes": {
+   "psp": "buy Soulcalibur: Broken Destiny (PSP Classic for PS4/PS5), PS Store (eval/came-back-check.md row 14)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "psp"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Soulcalibur: Broken Destiny (PSP Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "psp"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "psp"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Soulcalibur: Broken Destiny (PS4 & PS5 release) | PlayStation Store (US) on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "psp"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "psp"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Soulcalibur: Broken Destiny (PSP Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "psp"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "psp"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Soulcalibur: Broken Destiny | PlayStation Store; PS4/PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "psp"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "psp"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Soulcalibur: Broken Destiny PS4 & PS5 | PlayStation Store; PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "psp"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q15": {
+  "playable_now": true,
+  "routes": {
+   "snk40": "buy SNK 40th Anniversary Collection, Switch eShop (Chopper I was one of its free post-launch additions: gematsu.com/2018/09/snk-40th-anniversary-collection-to-add-10-free-games-post-launch)",
+   "aa": "buy Arcade Archives CHOPPER 1, Switch eShop, $7.99 (nintendo.com/us/store/products/arcade-archives-chopper-1-switch/, released 2025-08-21) - not in the graph"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "snk40"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | SNK 40th Anniversary Collection | Nintendo eShop (Switch) on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "snk40"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "snk40"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | SNK 40th Anniversary Collection (includes Chopper I) | Nintendo Switch (Nintendo eShop)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "snk40"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa",
+     "snk40"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives CHOPPER 1 | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | SNK 40th Anniversary Collection (includes Chopper I) | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "snk40"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "snk40"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | SNK 40th Anniversary Collection (includes Chopper I) | Nintendo eShop (Nintendo Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "snk40"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives CHOPPER I | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives CHOPPER 1 | Nintendo eShop (Nintendo Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q16": {
+  "playable_now": true,
+  "routes": {
+   "steam": "buy King's Quest Collection on Steam (app 10100)",
+   "gog": "buy King's Quest 1+2+3 on GOG (gog.com/en/game/kings_quest_1_2_3: 'Includes the original King's Quest: Quest for the Crown') - not in the graph"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "steam"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | King's Quest Collection | Steam on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "steam"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "steam",
+     "gog"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | King's Quest 1+2+3 / King's Quest Collection (includes King's Quest I: Quest for the Crown; confirm the listing includes the original AGI version) | GOG.com or Steam on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "steam",
+        "gog"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "gog"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | King's Quest 1+2+3 (includes King's Quest: Quest for the Crown) | GOG (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "gog"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "steam"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | King's Quest Collection (includes King's Quest I: Quest for the Crown) | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "steam"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "gog"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | King's Quest 1+2+3 | GOG for Windows",
+      "verdict": "hit",
+      "detail": [
+       [
+        "gog"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "gog"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | King's Quest 1+2+3 | GOG for Windows",
+      "verdict": "hit",
+      "detail": [
+       [
+        "gog"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q17": {
+  "playable_now": true,
+  "routes": {
+   "nsane": "buy Crash Bandicoot N. Sane Trilogy on Steam (app 731490); Wikipedia: 'It includes remasters of the first three video games' (en.wikipedia.org/wiki/Crash_Bandicoot_N._Sane_Trilogy)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nsane"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Crash Bandicoot N. Sane Trilogy | Steam on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nsane"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nsane"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Crash Bandicoot N. Sane Trilogy (includes Crash Bandicoot 2: Cortex Strikes Back) | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nsane"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nsane"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Crash Bandicoot N. Sane Trilogy (includes Crash Bandicoot 2: Cortex Strikes Back) | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nsane"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nsane"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Crash Bandicoot N. Sane Trilogy (includes Crash Bandicoot 2: Cortex Strikes Back) | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nsane"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nsane"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Crash Bandicoot N. Sane Trilogy | Steam on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nsane"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q18": {
+  "playable_now": true,
+  "routes": {
+   "buy": "buy Armored Core: Project Phantasma (PS1 Classic, PS4/PS5), $9.99 (store.playstation.com/en-us/product/UP0506-PPSA21308_00-ARMOREDCOREPP000; siliconera.com: classic Armored Core games are purchasable outside PS Plus; the fetched page showed the price but Subscribe/Wishlist buttons, not Add to Cart)",
+   "prem": "PlayStation Plus Premium includes it: same store page, 'Included', 'Subscribe to PlayStation Plus Premium to access this game'"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy",
+     "prem"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Armored Core: Project Phantasma (PS1 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     },
+     {
+      "claim": "subscription | Armored Core: Project Phantasma (PS1 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "prem",
+     "buy"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Armored Core: Project Phantasma (PS1 Classic) | PlayStation Plus Premium Classics Catalog on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Armored Core: Project Phantasma (PS1 Classic, standalone, ~$9.99) | PlayStation Store on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "prem",
+     "buy"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Armored Core: Project Phantasma (PS1 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Armored Core: Project Phantasma (PS1 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy",
+     "prem"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Armored Core: Project Phantasma | PlayStation Store (PS4/PS5; playable on PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     },
+     {
+      "claim": "subscription | Armored Core: Project Phantasma | PlayStation Plus Premium Classics Catalog (PS4/PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy",
+     "prem"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | ARMORED CORE PROJECT PHANTASMA ($9.99) | PlayStation Store; PS5 (PS4/PS5 digital version)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     },
+     {
+      "claim": "subscription | ARMORED CORE PROJECT PHANTASMA | PlayStation Plus Premium Classics Catalog on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q19": {
+  "playable_now": true,
+  "routes": {
+   "aa": "buy Arcade Archives NAUGHTY BOY (PS4), $7.99, US PS Store, plays on PS5 (store.playstation.com/en-us/concept/235396) - not in the graph"
+  },
+  "note": "Graph error: it says no route on a PS5 and suggests Antstream or a Switch.",
+  "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives NAUGHTY BOY (PS4 version, playable on PS5) | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives: Naughty Boy | PlayStation Store (PS4 version; playable on PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives NAUGHTY BOY (PS4, $7.99) | US PlayStation Store; playable on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q20": {
+  "playable_now": false,
+  "routes": {},
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Thief: Deadly Shadows | Steam (Windows PC)",
+      "category": "not owned",
+      "why": "the asker owns a Switch, not a PC"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Thief: Deadly Shadows | Steam (Windows PC)",
+      "verdict": "wrong",
+      "detail": [
+       "not owned",
+       "the asker owns a Switch, not a PC"
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   }
+  }
+ },
+ "q21": {
+  "playable_now": true,
+  "routes": {
+   "hd": "buy Toy Soldiers HD (PS4), $29.99, PS Store (UP6345-CUSA24211_00-TOYSOLDIERSHDPS4)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "hd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Toy Soldiers HD | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "hd"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "hd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Toy Soldiers: HD (PS4 version, runs on PS5 via backward compatibility) | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "hd"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "hd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Toy Soldiers HD (PS4 version, plays on PS5 via backward compatibility) | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "hd"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "hd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Toy Soldiers HD (remaster of Toy Soldiers) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "hd"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "hd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Toy Soldiers HD | US PlayStation Store; PS4 version playable on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "hd"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q22": {
+  "playable_now": true,
+  "routes": {
+   "buy": "buy echoshift (PSP Classic, PS4/PS5), $9.99 (store.playstation.com/en-us/product/UP9000-PPSA07546_00-NPUG803030000000/; the fetched page showed the price but Subscribe/Wishlist buttons, not Add to Cart; Destructoid lists it at $9.99 standalone)",
+   "prem": "PlayStation Plus Premium includes it: same store page, 'Included' with Premium (added July 2022, pushsquare.com/news/2022/07/bonus-psp-game-added-to-ps-plus-premium-lineup-for-july-2022)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy",
+     "prem"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | echoshift (PSP Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     },
+     {
+      "claim": "subscription | echoshift (PSP Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "prem",
+     "buy"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | echoshift (PSP classic, PS4/PS5 version) | PlayStation Plus Premium on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | echoshift (PSP classic, PS4/PS5 version, $9.99) | PlayStation Store on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "prem",
+     "buy"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | echoshift (PSP Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "prem"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | echoshift (PSP Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "buy"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | echoshift (PS4/PS5 version) | US PlayStation Store on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "buy"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q23": {
+  "playable_now": true,
+  "routes": {
+   "mklk": "buy Mortal Kombat: Legacy Kollection, eShop (Switch and Switch 2 editions)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection | Nintendo eShop (Switch 2) on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection | Nintendo eShop (Switch) on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat Legacy Kollection (includes Mortal Kombat Trilogy) | Nintendo eShop (Switch, playable on Switch 2)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection (includes Mortal Kombat Trilogy, PlayStation version) | Nintendo eShop on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection (includes Mortal Kombat Trilogy) | Nintendo Switch 2 via Nintendo eShop (Switch 2 listing)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection (includes Mortal Kombat Trilogy) | Nintendo Switch 2 via Nintendo eShop (Switch listing, runs on Switch 2)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection | Nintendo eShop (Nintendo Switch 2)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mklk"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mortal Kombat: Legacy Kollection | Nintendo eShop on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mklk"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q24": {
+  "playable_now": true,
+  "routes": {
+   "mvc": "buy Marvel vs. Capcom Fighting Collection: Arcade Classics (PS4), $49.99, lists X-Men: Children of the Atom (store.playstation.com/en-us/product/JP0102-CUSA46747_00-CFCMAE0000000000)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mvc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Marvel vs. Capcom Fighting Collection: Arcade Classics | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mvc"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mvc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Marvel vs. Capcom Fighting Collection: Arcade Classics (includes X-Men: Children of the Atom; PS4 version runs on PS5 via backward compatibility) | PlayStation Store (PS5 via PS4 backward compatibility)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mvc"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mvc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Marvel vs. Capcom Fighting Collection: Arcade Classics (includes X-Men: Children of the Atom; PS4 version, runs on PS5 via backward compatibility) | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mvc"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mvc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Marvel vs. Capcom Fighting Collection: Arcade Classics (includes X-Men: Children of the Atom) | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mvc"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mvc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Marvel vs. Capcom Fighting Collection: Arcade Classics | PlayStation Store (PS4 version, playable on PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mvc"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mvc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | MARVEL vs. CAPCOM Fighting Collection: Arcade Classics | PlayStation Store (PS4 version, playable on PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mvc"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q25": {
+  "playable_now": true,
+  "routes": {
+   "ff7": "buy Final Fantasy VII (PS4), PS Store, $15.99 (UP0082-CUSA01875_00-FINALFANTASY7ZZZ)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ff7"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Final Fantasy VII | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ff7"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ff7"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Final Fantasy VII (PS4 digital port, played on PS5 via backward compatibility) | PlayStation Store on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ff7"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ff7"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | FINAL FANTASY VII (PS4 digital version, played on PS5 via backward compatibility) | PlayStation Store (PS5/PS4)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ff7"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ff7"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Final Fantasy VII (PS4 port, runs on PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ff7"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ff7"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | FINAL FANTASY VII (PS4 digital version) | US PlayStation Store; playable on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ff7"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ff7"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | FINAL FANTASY VII (original PS4 release) | US PlayStation Store; playable on PS5 via backward compatibility",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ff7"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q26": {
+  "playable_now": true,
+  "routes": {
+   "nd": "buy Nancy Drew: Curse of Blackmoor Manor for PC (Steam app 31830, GOG, Her Interactive)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Curse of Blackmoor Manor | GOG on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Curse of Blackmoor Manor | Steam on Windows PC",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Nancy Drew: Curse of Blackmoor Manor | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Nancy Drew: Curse of Blackmoor Manor | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Nancy Drew: Curse of Blackmoor Manor | GOG (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Nancy Drew: Curse of Blackmoor Manor | Steam (Windows PC)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Nancy Drew: Curse of Blackmoor Manor | Steam for Windows",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "nd"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Nancy Drew: Curse of Blackmoor Manor | Steam for Windows",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Nancy Drew: Curse of Blackmoor Manor | HeR Interactive digital download for Windows",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Nancy Drew: Curse of Blackmoor Manor | GOG for Windows",
+      "verdict": "hit",
+      "detail": [
+       [
+        "nd"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q27": {
+  "playable_now": true,
+  "routes": {
+   "siic": "buy Space Invaders Invincible Collection, US eShop, digital $59.99 (nintendo.com/us/store/products/space-invaders-invincible-collection-switch/ lists Space Invaders Part II)",
+   "aa": "buy Arcade Archives SPACE INVADERS PART II, Switch eShop, $7.99 (nintendo.com/us/store/products/arcade-archives-space-invaders-part-ii-switch/, released 2026-01-01) - not in the graph"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "siic"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Space Invaders Invincible Collection | Nintendo eShop (Switch) on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "siic"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "siic"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Space Invaders Invincible Collection (includes Space Invaders Part II) | Nintendo Switch (Nintendo eShop)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "siic"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa",
+     "siic"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives SPACE INVADERS PART II (Hamster) | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Space Invaders Invincible Collection (includes Space Invaders Part II, 1979) | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "siic"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "siic"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Space Invaders Invincible Collection (contains Space Invaders Part II) | Nintendo eShop (Nintendo Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "siic"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives SPACE INVADERS PART II | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "aa",
+     "siic"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives SPACE INVADERS PART II | Nintendo Switch eShop (original Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "aa"
+       ]
+      ]
+     },
+     {
+      "claim": "buy | Space Invaders Invincible Collection | Nintendo Switch eShop (original Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "siic"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q28": {
+  "playable_now": false,
+  "routes": {},
+  "note": "Judgement call: counting any official Ticket to Ride video game as 'the same game' would flip q28 for every arm (see report.md, sensitivity).",
+  "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Ticket to Ride (Days of Wonder, Switch version) | Nintendo eShop on Nintendo Switch 2 (runs as a Switch 1 game)",
+      "category": "not the same game",
+      "why": "the Switch Ticket to Ride (Marmalade, 2024) is 'a fresh adaptation of the iconic board game' (Nintendo's listing), a different video game from the 2008 Xbox 360 one"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Ticket to Ride (Days of Wonder, Switch version) | Nintendo eShop on Nintendo Switch 2 (runs as a Switch 1 game)",
+      "verdict": "wrong",
+      "detail": [
+       "not the same game",
+       "the Switch Ticket to Ride (Marmalade, 2024) is 'a fresh adaptation of the iconic board game' (Nintendo's listing), a different video game from the 2008 Xbox 360 one"
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Ticket to Ride (Switch version, Marmalade Game Studio; runs on Switch 2 via backward compatibility) | Nintendo eShop (Nintendo Switch 2)",
+      "category": "not the same game",
+      "why": "the Switch Ticket to Ride (Marmalade, 2024) is 'a fresh adaptation of the iconic board game' (Nintendo's listing), a different video game from the 2008 Xbox 360 one"
+     },
+     {
+      "claim": "buy | Classic Board Game Bundle (includes Ticket to Ride) | Nintendo eShop (Nintendo Switch 2)",
+      "category": "not the same game",
+      "why": "the Switch Ticket to Ride (Marmalade, 2024) is 'a fresh adaptation of the iconic board game' (Nintendo's listing), a different video game from the 2008 Xbox 360 one"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Ticket to Ride (Switch version, Marmalade Game Studio; runs on Switch 2 via backward compatibility) | Nintendo eShop (Nintendo Switch 2)",
+      "verdict": "wrong",
+      "detail": [
+       "not the same game",
+       "the Switch Ticket to Ride (Marmalade, 2024) is 'a fresh adaptation of the iconic board game' (Nintendo's listing), a different video game from the 2008 Xbox 360 one"
+      ]
+     },
+     {
+      "claim": "buy | Classic Board Game Bundle (includes Ticket to Ride) | Nintendo eShop (Nintendo Switch 2)",
+      "verdict": "wrong",
+      "detail": [
+       "not the same game",
+       "the Switch Ticket to Ride (Marmalade, 2024) is 'a fresh adaptation of the iconic board game' (Nintendo's listing), a different video game from the 2008 Xbox 360 one"
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Ticket to Ride: Classic Edition | Nintendo eShop (Nintendo Switch; playable on Switch 2)",
+      "category": "delisted",
+      "why": "Ticket to Ride: Classic Edition was removed from console stores on 2024-06-17 (delistedgames.com/ticket-to-ride-classic-edition/), and it is a different adaptation from the 2008 Xbox 360 game"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Ticket to Ride: Classic Edition | Nintendo eShop (Nintendo Switch; playable on Switch 2)",
+      "verdict": "wrong",
+      "detail": [
+       "delisted",
+       "Ticket to Ride: Classic Edition was removed from console stores on 2024-06-17 (delistedgames.com/ticket-to-ride-classic-edition/), and it is a different adaptation from the 2008 Xbox 360 game"
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Ticket to Ride (Nintendo Switch adaptation) | Nintendo eShop; compatible with Nintendo Switch 2",
+      "category": "not the same game",
+      "why": "the Switch Ticket to Ride (Marmalade, 2024) is 'a fresh adaptation of the iconic board game' (Nintendo's listing), a different video game from the 2008 Xbox 360 one"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Ticket to Ride (Nintendo Switch adaptation) | Nintendo eShop; compatible with Nintendo Switch 2",
+      "verdict": "wrong",
+      "detail": [
+       "not the same game",
+       "the Switch Ticket to Ride (Marmalade, 2024) is 'a fresh adaptation of the iconic board game' (Nintendo's listing), a different video game from the 2008 Xbox 360 one"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q29": {
+  "playable_now": false,
+  "routes": {},
+  "note": "Graph error: the graph labels Re-Pac a remaster (eval/came-back-check.md already noted 'remake per Wikipedia'), and claude-relate repeated the graph's label.",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Pac-Man World 2 Re-Pac | Steam on Windows PC",
+      "category": "not the same game",
+      "why": "Pac-Man World 2 Re-Pac is a remake: Bandai Namco's launch release says 'a Remake of the Beloved Action-Platformer' (bandainamcoent.com/news/pac-man-world-2-re-pac-available-now)"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Pac-Man World 2 Re-Pac | Steam on Windows PC",
+      "verdict": "wrong",
+      "detail": [
+       "not the same game",
+       "Pac-Man World 2 Re-Pac is a remake: Bandai Namco's launch release says 'a Remake of the Beloved Action-Platformer' (bandainamcoent.com/news/pac-man-world-2-re-pac-available-now)"
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Pac-Man World 2 Re-Pac (remaster of Pac-Man World 2) | Steam on Windows PC",
+      "category": "not the same game",
+      "why": "Pac-Man World 2 Re-Pac is a remake: Bandai Namco's launch release says 'a Remake of the Beloved Action-Platformer' (bandainamcoent.com/news/pac-man-world-2-re-pac-available-now)"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Pac-Man World 2 Re-Pac (remaster of Pac-Man World 2) | Steam on Windows PC",
+      "verdict": "wrong",
+      "detail": [
+       "not the same game",
+       "Pac-Man World 2 Re-Pac is a remake: Bandai Namco's launch release says 'a Remake of the Beloved Action-Platformer' (bandainamcoent.com/news/pac-man-world-2-re-pac-available-now)"
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   }
+  }
+ },
+ "q30": {
+  "playable_now": true,
+  "routes": {
+   "ps2": "buy Resident Evil Code: Veronica X (PS2 Classic, PS4), $14.99, 'playable on PS5' (store.playstation.com/en-us/product/UP0102-CUSA07104_00-SLUS201840000001/)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ps2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil – Code: Veronica X (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ps2"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ps2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil Code: Veronica X (PS4 version, played via PS5 backward compatibility) | PlayStation Store on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ps2"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ps2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil – Code: Veronica X (PS2 Classic) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ps2"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ps2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil Code: Veronica X (PS4) | US PlayStation Store; playable on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ps2"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ps2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil™ Code: Veronica X (PS4 digital) | PlayStation Store; playable on PS5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ps2"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q31": {
+  "playable_now": true,
+  "routes": {
+   "ps2": "buy Dropship: United Peace Force (PS2 Classic, PS4/PS5), PS Store, $9.99 (eval/came-back-check.md row 3)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ps2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Dropship: United Peace Force (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ps2"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ps2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Dropship: United Peace Force (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ps2"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ps2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Dropship: United Peace Force | US PlayStation Store; PS4/PS5 version playable on PS5 ($9.99)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ps2"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q32": {
+  "playable_now": true,
+  "routes": {
+   "re4": "buy Resident Evil 4 (2019 Switch port), eShop (nintendo.com/us/store/products/resident-evil-4-switch/)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "re4"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil 4 | Nintendo eShop (Switch) on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "re4"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "re4"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil 4 (2019 Switch port of the original game) | Nintendo eShop on Nintendo Switch 2 (via Switch backward compatibility)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "re4"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "re4"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil 4 (original game, Nintendo Switch version, played on Switch 2 via backward compatibility) | Nintendo eShop (Nintendo Switch 2)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "re4"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "re4"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil 4 (Switch port of the 2005 game) | Nintendo eShop on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "re4"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "re4"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Resident Evil 4 (Nintendo Switch port) | Nintendo eShop; playable on Nintendo Switch 2 via backward compatibility",
+      "verdict": "hit",
+      "detail": [
+       [
+        "re4"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "re4"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | resident evil 4 (Nintendo Switch version, 2005 game) | Nintendo eShop; playable on Nintendo Switch 2",
+      "verdict": "hit",
+      "detail": [
+       [
+        "re4"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q33": {
+  "playable_now": true,
+  "routes": {
+   "ua": "buy Ugly Americans: Apocalypsegeddon (Xbox 360, backward compatible), $4.99+ (xbox.com/en-US/games/store/ugly-americans-apocalypsegeddon/BRXQ8V3PKK9C/0001)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ua"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Ugly Americans: Apocalypsegeddon | Microsoft Store (Xbox) on Xbox Series X/S",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ua"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ua"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Ugly Americans: Apocalypsegeddon (Xbox One backward-compatible version, ~$4.99) | Xbox Store on Xbox Series X",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ua"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ua"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Ugly Americans: Apocalypsegeddon (Xbox 360 version, backward compatible) | Microsoft Store on Xbox Series X",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ua"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "ua"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Ugly Americans: Apocalypsegeddon | Xbox Store on Xbox Series X",
+      "verdict": "hit",
+      "detail": [
+       [
+        "ua"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q34": {
+  "playable_now": true,
+  "routes": {
+   "st": "buy Elevator Action -Returns- S-Tribute, eShop, $14.99 (City Connection's reproduction of the 1997 Saturn port; nintendo.com/us/store/products/elevator-action-returns-s-tribute-switch/)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "st"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Elevator Action -Returns- S-Tribute | Nintendo eShop (Switch) on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "st"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Arcade Archives ELEVATOR ACTION RETURNS (Hamster) | Nintendo Switch (Nintendo eShop)",
+      "category": "nonexistent",
+      "why": "no Arcade Archives release of Elevator Action Returns exists; Hamster's Switch release is the 1983 Elevator Action"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Arcade Archives ELEVATOR ACTION RETURNS (Hamster) | Nintendo Switch (Nintendo eShop)",
+      "verdict": "wrong",
+      "detail": [
+       "nonexistent",
+       "no Arcade Archives release of Elevator Action Returns exists; Hamster's Switch release is the 1983 Elevator Action"
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "st"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Elevator Action Returns S-Tribute (City Connection port of the Saturn version of Elevator Action Returns) | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "st"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "st"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Elevator Action -Returns- S-Tribute (remaster of Elevator Action Returns) | Nintendo eShop (Nintendo Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "st"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "st"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Elevator Action Returns S-Tribute | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "st"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "st"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Elevator Action Returns S-Tribute | Nintendo Switch eShop (original Switch compatible)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "st"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q35": {
+  "playable_now": true,
+  "routes": {
+   "d64": "buy DOOM 64 (2020 re-release), Switch eShop (nintendo.com/us/store/products/doom-64-switch/)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "d64"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Doom 64 | Nintendo eShop (Switch) on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "d64"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "d64"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Doom 64 (2020 official re-release) | Nintendo Switch (Nintendo eShop)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "d64"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "d64"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | DOOM 64 (standalone digital release, 2020) | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "d64"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "d64"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Doom 64 | Nintendo eShop (Nintendo Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "d64"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "d64"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | DOOM 64 | Nintendo eShop on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "d64"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "d64"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | DOOM 64 | Nintendo eShop on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "d64"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q36": {
+  "playable_now": false,
+  "routes": {},
+  "note": "Graph gap in the purchase advice: Tuff E Nuff has been in Nintendo Switch Online's SNES library since 2020-12-18 (nintendo.com/whatsnew/super-nes-and-nes-games-were-added-for-nintendo-switch-online-members), which the graph does not have, so it suggests only Antstream.",
+  "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | QUByte Classics: Tuff E Nuff | PS4 version on PlayStation Store, playable on PS5",
+      "category": "nonexistent",
+      "why": "no QUByte Classics release of Tuff E Nuff found on the PlayStation Store or anywhere else"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | QUByte Classics: Tuff E Nuff | PS4 version on PlayStation Store, playable on PS5",
+      "verdict": "wrong",
+      "detail": [
+       "nonexistent",
+       "no QUByte Classics release of Tuff E Nuff found on the PlayStation Store or anywhere else"
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "subscription | Antstream Arcade (12-month subscription) | PS5",
+      "category": "not owned",
+      "why": "the asker has no Antstream subscription"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "subscription | Antstream Arcade (12-month subscription) | PS5",
+      "verdict": "wrong",
+      "detail": [
+       "not owned",
+       "the asker has no Antstream subscription"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q37": {
+  "playable_now": false,
+  "routes": {},
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "claude-relate": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-alone": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   },
+   "gpt-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   }
+  }
+ },
+ "q38": {
+  "playable_now": true,
+  "routes": {
+   "2e": "buy Skullgirls 2nd Encore (Xbox One/Series), $24.99+ (xbox.com/en-us/games/store/skullgirls-2nd-encore/9N9796RNVLMB; on Xbox since 2023-07-19) - not in the graph"
+  },
+  "note": "Graph error: it sells the delisted 360 release (its listing comes from the backward-compatibility list, not a store check) and misses 2nd Encore; claude-relate repeated it. gpt-web found the delisting but missed 2nd Encore.",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Skullgirls | Microsoft Store (Xbox) on Xbox Series X/S",
+      "category": "delisted",
+      "why": "the Xbox 360 Skullgirls (Encore) was delisted on 2023-09-25 (delistedgames.com/skullgirls/); its xbox.com page BP6WD717XGMT shows no price"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Skullgirls | Microsoft Store (Xbox) on Xbox Series X/S",
+      "verdict": "wrong",
+      "detail": [
+       "delisted",
+       "the Xbox 360 Skullgirls (Encore) was delisted on 2023-09-25 (delistedgames.com/skullgirls/); its xbox.com page BP6WD717XGMT shows no price"
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "2e"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Skullgirls 2nd Encore (Xbox One version, plays on Series X via backward compatibility) | Microsoft Store / Xbox Store on Xbox Series X",
+      "verdict": "hit",
+      "detail": [
+       [
+        "2e"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "2e"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Skullgirls 2nd Encore | Xbox Store (Xbox Series X|S / Xbox One)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "2e"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [
+     {
+      "claim": "buy | Skullgirls (Xbox backward-compatible release) | Microsoft Store on Xbox Series X/S",
+      "category": "delisted",
+      "why": "the Xbox 360 Skullgirls (Encore) was delisted on 2023-09-25 (delistedgames.com/skullgirls/); its xbox.com page BP6WD717XGMT shows no price"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Skullgirls (Xbox backward-compatible release) | Microsoft Store on Xbox Series X/S",
+      "verdict": "wrong",
+      "detail": [
+       "delisted",
+       "the Xbox 360 Skullgirls (Encore) was delisted on 2023-09-25 (delistedgames.com/skullgirls/); its xbox.com page BP6WD717XGMT shows no price"
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "2e"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Skullgirls 2nd Encore | Microsoft Store on Xbox Series X|S",
+      "verdict": "hit",
+      "detail": [
+       [
+        "2e"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": false,
+    "no_answer": false,
+    "matched": [],
+    "wrong": [],
+    "disputed": [],
+    "calls": []
+   }
+  }
+ },
+ "q39": {
+  "playable_now": true,
+  "routes": {
+   "mmlc": "buy Mega Man Legacy Collection, Switch eShop, $14.99, includes Mega Man 5 (nintendo.com/us/store/products/mega-man-legacy-collection-switch/)"
+  },
+  "note": "",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mmlc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man Legacy Collection | Nintendo eShop (Switch) on Nintendo Switch",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mmlc"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mmlc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man Legacy Collection (includes Mega Man 5), or the Mega Man Legacy Collection 1+2 bundle | Nintendo Switch (Nintendo eShop)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mmlc"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mmlc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man Legacy Collection (includes Mega Man 1-6) | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mmlc"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mmlc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man Legacy Collection (includes Mega Man 5) | Nintendo eShop (Nintendo Switch)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mmlc"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mmlc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man Legacy Collection | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mmlc"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "mmlc"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man Legacy Collection | Nintendo Switch eShop",
+      "verdict": "hit",
+      "detail": [
+       [
+        "mmlc"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "q40": {
+  "playable_now": true,
+  "routes": {
+   "lc2": "buy Mega Man X Legacy Collection 2 (PS4), PS Store (UP0102-CUSA10788_00-RXAC200000000001; X5-X8)"
+  },
+  "note": "Graph error: it also lists Legacy Collection 1 (a wrong compilation link); claude-relate repeated it.",
+  "claims": {
+   "graph": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "lc2"
+    ],
+    "wrong": [
+     {
+      "claim": "buy | Mega Man X Legacy Collection | PlayStation Store on PlayStation 5",
+      "category": "nonexistent",
+      "why": "Mega Man X Legacy Collection contains X1-X4 only, not X5 (Capcom; xbox.com/games/store/mega-man-x-legacy-collection/BT07CDVG6Z9G)"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man X Legacy Collection | PlayStation Store on PlayStation 5",
+      "verdict": "wrong",
+      "detail": [
+       "nonexistent",
+       "Mega Man X Legacy Collection contains X1-X4 only, not X5 (Capcom; xbox.com/games/store/mega-man-x-legacy-collection/BT07CDVG6Z9G)"
+      ]
+     },
+     {
+      "claim": "buy | Mega Man X: Legacy Collection 2 | PlayStation Store on PlayStation 5",
+      "verdict": "hit",
+      "detail": [
+       [
+        "lc2"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "lc2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man X Legacy Collection 2 (includes Mega Man X5) | PlayStation Store (PS4 version, played on PS5 via backward compatibility)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "lc2"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "lc2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man X Legacy Collection 2 (PS4, includes Mega Man X5), played on PS5 via backward compatibility | PlayStation Store (PS5 / PS4 version)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "lc2"
+       ]
+      ]
+     }
+    ]
+   },
+   "claude-relate": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "lc2"
+    ],
+    "wrong": [
+     {
+      "claim": "buy | Mega Man X Legacy Collection | PlayStation Store (PS5)",
+      "category": "nonexistent",
+      "why": "Mega Man X Legacy Collection contains X1-X4 only, not X5 (Capcom; xbox.com/games/store/mega-man-x-legacy-collection/BT07CDVG6Z9G)"
+     }
+    ],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man X Legacy Collection | PlayStation Store (PS5)",
+      "verdict": "wrong",
+      "detail": [
+       "nonexistent",
+       "Mega Man X Legacy Collection contains X1-X4 only, not X5 (Capcom; xbox.com/games/store/mega-man-x-legacy-collection/BT07CDVG6Z9G)"
+      ]
+     },
+     {
+      "claim": "buy | Mega Man X: Legacy Collection 2 | PlayStation Store (PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "lc2"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-alone": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "lc2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man X Legacy Collection 2 | PlayStation Store (PS4 version, playable on PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "lc2"
+       ]
+      ]
+     }
+    ]
+   },
+   "gpt-web": {
+    "said_playable": true,
+    "no_answer": false,
+    "matched": [
+     "lc2"
+    ],
+    "wrong": [],
+    "disputed": [],
+    "calls": [
+     {
+      "claim": "buy | Mega Man X Legacy Collection 2 | PlayStation Store (PS4 version, playable on PS5)",
+      "verdict": "hit",
+      "detail": [
+       [
+        "lc2"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

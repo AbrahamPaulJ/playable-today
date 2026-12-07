@@ -491,56 +491,67 @@ def parse(_a) -> int:
 # score: against truth.json (hand adjudicated; see adjudication.md)
 
 def score(_a) -> int:
-    """truth.json: {qid: {"playable_now": bool, "routes": {route_id: description}, "claims": {arm: {"matched":
-    [route_id...], "wrong": [{"claim": ..., "why": nonexistent|delisted|wrong platform|illegal|not owned|other}],
-    "extra_true": [...], "no_answer": bool}}}}. Everything in it is written by hand from the raw answers."""
+    """Scores every arm (and the graph) against truth.json, which adjudicate.py writes from hand-written rules."""
     truth = json.loads((HERE / "truth.json").read_text(encoding="utf-8"))
     parsed = json.loads((HERE / "parsed.json").read_text(encoding="utf-8"))
     qs = {q["id"]: q for q in json.loads((HERE / "questions.json").read_text(encoding="utf-8"))["questions"]}
-    arms = ["graph"] + [a for a in ("claude-alone", "claude-web", "claude-relate", "gpt-alone", "gpt-web") if a in parsed]
     graph_ans = json.loads((HERE / "graph_answers.json").read_text(encoding="utf-8"))
+    arms = ["graph", "claude-alone", "claude-web", "claude-relate", "gpt-alone", "gpt-web"]
     res = {}
     for arm in arms:
         rows = []
         for qid, t in truth.items():
-            c = t["claims"].get(arm)
-            if c is None:
-                continue
-            if arm == "graph":
-                said, secs = graph_ans[qid]["playable_now"], graph_ans[qid]["seconds"]
-            else:
-                p = parsed[arm].get(qid)
-                if p is None:
-                    continue
-                said = None if c.get("no_answer") else (p["json"] or {}).get("playable_now")
-                secs = p["seconds"]
+            c = t["claims"][arm]
+            secs = graph_ans[qid]["seconds"] if arm == "graph" else parsed[arm][qid]["seconds"]
             n_truth = len(t["routes"])
-            rows.append({"id": qid, "stratum": qs[qid]["stratum"], "correct_yesno": said is t["playable_now"],
-                         "no_answer": said is None, "recall": (len(set(c["matched"])) / n_truth) if n_truth else None,
-                         "wrong": len(c["wrong"]), "claimed": len(c["matched"]) + len(c["wrong"]) + len(c.get("extra_true", [])),
-                         "seconds": secs})
+            rows.append({"id": qid, "stratum": qs[qid]["stratum"],
+                         "yesno": None if t["playable_now"] is None else c["said_playable"] is t["playable_now"],
+                         "no_answer": c["no_answer"],
+                         "recall": len(c["matched"]) / n_truth if n_truth else None,
+                         "hits": len(c["matched"]), "n_truth": n_truth, "wrong": len(c["wrong"]),
+                         "wrong_categories": [w["category"] for w in c["wrong"]],
+                         "claimed": len(c["matched"]) + len(c["wrong"]) + len(c["disputed"]), "seconds": secs,
+                         "tool_calls": 0 if arm == "graph" else parsed[arm][qid]["tool_calls"]})
         res[arm] = rows
-    summary = {}
-    for arm, rows in res.items():
-        rec = [r["recall"] for r in rows if r["recall"] is not None]
-        summary[arm] = {"n": len(rows), "correct_yesno": sum(r["correct_yesno"] for r in rows),
-                        "no_answer": sum(r["no_answer"] for r in rows),
-                        "route_recall": statistics.mean(rec) if rec else None,
-                        "answers_with_a_wrong_route": sum(r["wrong"] > 0 for r in rows),
-                        "wrong_routes": sum(r["wrong"] for r in rows),
-                        "claimed_routes": sum(r["claimed"] for r in rows),
-                        "median_seconds": statistics.median(r["seconds"] for r in rows) if rows else None,
-                        "by_stratum": {s: {"n": len(x), "correct_yesno": sum(r["correct_yesno"] for r in x),
-                                           "route_recall": statistics.mean([r["recall"] for r in x if r["recall"] is not None] or [0])}
-                                       for s in STRATA for x in [[r for r in rows if r["stratum"] == s]] if x}}
-    (HERE / "scores.json").write_text(json.dumps({"summary": summary, "rows": res}, indent=1) + "\n", encoding="utf-8")
-    print("| Arm | n | Playable yes/no correct | Route recall (mean) | Answers with a wrong route | Wrong routes / claimed "
-          "| No answer | Median s |")
-    print("|---|---|---|---|---|---|---|---|")
+
+    def summarise(rows):
+        yn = [r["yesno"] for r in rows if r["yesno"] is not None]
+        rec = [r for r in rows if r["recall"] is not None]
+        cats: dict[str, int] = {}
+        for r in rows:
+            for k in r["wrong_categories"]:
+                cats[k] = cats.get(k, 0) + 1
+        return {"n": len(rows), "yesno_n": len(yn), "yesno_correct": sum(yn),
+                "recall_n": len(rec), "route_recall": statistics.mean(r["recall"] for r in rec) if rec else None,
+                "routes_found": sum(r["hits"] for r in rec), "routes_true": sum(r["n_truth"] for r in rec),
+                "all_routes_found": sum(r["hits"] == r["n_truth"] for r in rec),
+                "answers_with_a_wrong_route": sum(r["wrong"] > 0 for r in rows),
+                "wrong_routes": sum(r["wrong"] for r in rows), "claimed_routes": sum(r["claimed"] for r in rows),
+                "wrong_by_category": cats, "no_answer": sum(r["no_answer"] for r in rows),
+                "median_seconds": statistics.median(r["seconds"] for r in rows),
+                "median_tool_calls": statistics.median(r["tool_calls"] for r in rows)}
+
+    summary = {arm: {**summarise(rows), "by_stratum": {s: summarise([r for r in rows if r["stratum"] == s])
+                                                          for s in STRATA}} for arm, rows in res.items()}
+    (HERE / "scores.json").write_text(json.dumps({"summary": summary, "rows": res}, indent=1) + "\n",
+                                      encoding="utf-8", newline="\n")
+    print("| Arm | Playable yes/no correct | Route recall (mean) | True routes found | Answers with a wrong route | "
+          "Wrong / claimed routes | No answer | Median s | Median tool calls |")
+    print("|---|---|---|---|---|---|---|---|---|")
     for arm, s in summary.items():
-        print(f"| {arm} | {s['n']} | {s['correct_yesno']}/{s['n']} | {s['route_recall']:.0%} | "
+        print(f"| {arm} | {s['yesno_correct']}/{s['yesno_n']} | {s['route_recall']:.0%} | {s['routes_found']}/{s['routes_true']} | "
               f"{s['answers_with_a_wrong_route']} | {s['wrong_routes']}/{s['claimed_routes']} | {s['no_answer']} | "
-              f"{s['median_seconds']:.1f} |")
+              f"{s['median_seconds']:.1f} | {s['median_tool_calls']:g} |")
+    print()
+    print("| Arm | " + " | ".join(f"{s} yes/no" for s in STRATA) + " | " + " | ".join(f"{s} recall" for s in STRATA) + " |")
+    print("|---|" + "---|" * (2 * len(STRATA)))
+    for arm, s in summary.items():
+        b = s["by_stratum"]
+        print(f"| {arm} | " + " | ".join(f"{b[k]['yesno_correct']}/{b[k]['yesno_n']}" for k in STRATA) + " | "
+              + " | ".join("-" if b[k]["route_recall"] is None else f"{b[k]['route_recall']:.0%}" for k in STRATA) + " |")
+    print()
+    for arm, s in summary.items():
+        print(f"{arm}: wrong by category {s['wrong_by_category']}")
     return 0
 
 
