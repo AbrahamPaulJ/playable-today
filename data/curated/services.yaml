@@ -26,6 +26,11 @@ stores:
   eshop-switch2: {name: "Nintendo eShop (Switch 2)", platforms: [switch2], sells_for: [switch2]}
   ps-store:     {name: "PlayStation Store", platforms: [ps4, ps5], sells_for: [ps4, ps5]}
   ms-store:     {name: "Microsoft Store (Xbox)", platforms: [xboxone, xboxseries], sells_for: [xboxone, xboxseries]}
+  # The PC side of an Xbox Play Anywhere purchase: one Microsoft Store purchase also gives the Windows version.
+  # Separate from ms-store (whose rows also sit on multi-platform releases that run on PC) so that only listings
+  # checked to carry Microsoft's XPA flag become PC routes. Rows: data/sources/pcplus/.
+  ms-store-pc:  {name: "Microsoft Store (PC, Xbox Play Anywhere)", platforms: [pc], source: "https://www.xbox.com/en-US/games/xbox-play-anywhere"}
+  epic:         {name: "Epic Games Store", platforms: [pc], source: "https://store.epicgames.com/"}
   # Closed stores: every listing ends by the closure date (`closed`, the first day nothing could be bought). No
   # sells_for, so a release with no listing row is never assumed to have been sold there. Rows: data/sources/legacy/.
   wii-shop:     {name: "Wii Shop Channel", platforms: [wii, wiiu], closed: 2019-01-30, source: "https://en.wikipedia.org/w/index.php?title=Virtual_Console&oldid=1389998458", note: "Also reached from the Wii U's Wii Mode. Wii Points could no longer be added from March 26, 2018; the shop closed on January 30, 2019 (re-downloads stay open)."}
