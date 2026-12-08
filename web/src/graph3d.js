@@ -295,6 +295,9 @@ const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
 
 // ---------- The view ----------
 export async function createGraphView(host, opts) {
+  // Probe first: three.js logs console errors before it throws when there is no WebGL (no GPU, blocklisted driver).
+  const probe = document.createElement('canvas');
+  if (!(probe.getContext('webgl2') || probe.getContext('webgl'))) throw new Error('WebGL is not available in this browser');
   await loadThree();
   const { sourceLink, fmtDate, routeTitle, onSelect } = opts;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');

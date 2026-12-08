@@ -29,7 +29,7 @@ for (let i = 0; i < 50; i++) { try { if ((await fetch(BASE)).ok) break; } catch 
 const CANDIDATES = [process.env.CHROME, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].filter(Boolean);
 const executablePath = CANDIDATES.find((p) => existsSync(p));
-const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : { channel: 'chrome' }) });
+const browser = await chromium.launch({ headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] /* software WebGL on GPU-less CI runners */, ...(executablePath ? { executablePath } : { channel: 'chrome' }) });
 const timings = {};
 
 async function open(hash, { width = 1440, height = 900, scheme = 'light', mobile = false, motion = 'reduce' } = {}) {

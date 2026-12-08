@@ -10,9 +10,9 @@ import { chromium } from 'playwright-core';
 const WEB = fileURLToPath(new URL('..', import.meta.url));
 const port = await new Promise((res) => { const s = createServer(); s.listen(0, () => { const p = s.address().port; s.close(() => res(p)); }); });
 const server = spawn(process.env.PYTHON || 'python', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { cwd: WEB, stdio: 'ignore' });
-await new Promise((r) => setTimeout(r, 1500));
+for (let i = 0; i < 150; i++) { try { if ((await fetch(`http://127.0.0.1:${port}/index.html`)).ok) break; } catch { /* not up yet */ } await new Promise((r) => setTimeout(r, 200)); }
 const exe = [process.env.CHROME, 'C:/Program Files/Google/Chrome/Application/chrome.exe', '/usr/bin/google-chrome'].filter(Boolean).find(existsSync);
-const ctx = await chromium.launchPersistentContext(mkdtempSync(path.join(tmpdir(), 'pt-profile-')), { headless: true, ...(exe ? { executablePath: exe } : { channel: 'chrome' }) });
+const ctx = await chromium.launchPersistentContext(mkdtempSync(path.join(tmpdir(), 'pt-profile-')), { headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'], ...(exe ? { executablePath: exe } : { channel: 'chrome' }) });
 let fail = 0;
 try {
   const open = async () => { const p = await ctx.newPage(); p.on('pageerror', (e) => console.log('pageerror', e.message)); await p.goto(`http://127.0.0.1:${port}/index.html`); return p; };
