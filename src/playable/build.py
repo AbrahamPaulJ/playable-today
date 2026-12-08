@@ -57,7 +57,7 @@ def run(conn, query: str, rows: list[dict]) -> None:
 
 
 EDITION = re.compile(r"\b(hd|remaster(ed)?|definitive|deluxe|anniversary|special edition|enhanced|complete|"
-                     r"director'?s cut|reloaded|redux|edition|classic|collection)\b")
+                     r"director'?s cut|reloaded|redux|edition|classic|collection|final mix|game of the year|goty)\b")
 
 
 def _norm_title(t: str) -> str:

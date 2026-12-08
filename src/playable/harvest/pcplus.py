@@ -486,6 +486,13 @@ WRONG_UPSTREAM = {
     "BZSWRLXJM182": "STAR WARS Battlefront listed 2018-04-23 is the 2004 game (Xbox backward compatibility), not Q54862 (2015)",
     "BPV56ZX2B8PJ": "Star Wars Battlefront II listed 2018-04-23 is the 2005 game, not Q29154231 (2017)",
 }
+# Epic store pages that Wikidata's Epic ID (P6278) puts on the wrong one of our works (found Dec 8 by listing every
+# page claimed by two works; the other pairs are a base game and its edition, which both are fine).
+EPIC_WRONG = {
+    ("Q1051853", "cave-story-plus"): "the page is Cave Story+ (Q101076778, its own row), which our data links as a "
+                                     "remake; same verdict as its eShop listing in fixes2/store_match_reviewed.csv",
+    ("Q1101863", "undying"): "the page is Undying (2021, Vanimals), not Clive Barker's Undying (2001)",
+}
 BIGID = re.compile(r"(?:/store/[^/]+/|bigIds=)([0-9A-Z]{12})")
 
 
@@ -602,6 +609,9 @@ def harvest():
             if res is None or (r["offer"] and not res["offer"]):
                 res, slug = r, s2
         url = f"https://store.epicgames.com/en-US/p/{slug}"
+        if (q, slug) in EPIC_WRONG:
+            stats["epic: page is a different game (EPIC_WRONG), no row"] += 1
+            continue
         if res["status"] == 200 and res["offer"]:
             key = pc_release(q, url, "")
             if ("epic", key) in covered:

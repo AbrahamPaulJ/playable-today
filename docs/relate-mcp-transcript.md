@@ -37,13 +37,13 @@ Our own MCP server (`playable-mcp`) answers the route questions; this one is for
 ```text
 (:Platform) 36: current Boolean, id String, name String, qid String, released Temporal
     -[:PLAYS]->(Platform)
-(:Release) 66544: key String, kind String, source String, title String, year Integer
+(:Release) 66645: key String, kind String, source String, title String, year Integer
     -[:RELEASE_OF]->(Work), -[:RUNS_ON]->(Platform)
 (:Service) 11: id String, name String, source String
     -[:INCLUDES_TIER]->(Service), -[:OFFERS]->(Release), -[:ON]->(Platform)
-(:Store) 9: id String, name String
+(:Store) 11: id String, name String
     -[:NOT_LISTED]->(Release), -[:ON]->(Platform), -[:SELLS]->(Release), -[:SHOP_FOR]->(Platform)
-(:Work) 29516: key String, mobygames String, source String, title String, year Integer
+(:Work) 29590: key String, mobygames String, source String, title String, year Integer
     -[:DERIVED_FROM]->(Work)
 ```
 
@@ -54,14 +54,14 @@ Our own MCP server (`playable-mcp`) answers the route questions; this one is for
 ```
 
 ```text
-{"game": "Pong", "year": 1972, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 3}
-{"game": "Touch Me", "year": 1974, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 3}
-{"game": "Sprint 2", "year": 1976, "inside": ["Atari Flashback Classics Vol.2", "Atari 50: The Anniversary Celebration"], "stores": 3}
-{"game": "Air-Sea Battle", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 3}
-{"game": "Basic Math", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 3}
-{"game": "Combat", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 3}
-{"game": "Indy 500", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 3}
-{"game": "Surround", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 3}
+{"game": "Pong", "year": 1972, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
+{"game": "Touch Me", "year": 1974, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
+{"game": "Sprint 2", "year": 1976, "inside": ["Atari Flashback Classics Vol.2", "Atari 50: The Anniversary Celebration"], "stores": 4}
+{"game": "Air-Sea Battle", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
+{"game": "Basic Math", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
+{"game": "Combat", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
+{"game": "Indy 500", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
+{"game": "Surround", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
 ... 200 rows in all
 ```
 
@@ -72,14 +72,14 @@ Our own MCP server (`playable-mcp`) answers the route questions; this one is for
 ```
 
 ```text
-{"tier": "Antstream Arcade", "games": 1312}
-{"tier": "PlayStation Plus Premium", "games": 930}
-{"tier": "Xbox Game Pass Ultimate", "games": 766}
-{"tier": "PC Game Pass", "games": 555}
-{"tier": "Xbox Game Pass Premium", "games": 493}
-{"tier": "PlayStation Plus Extra", "games": 457}
-{"tier": "Nintendo Switch Online + Expansion Pack", "games": 360}
-{"tier": "Nintendo Switch Online", "games": 209}
+{"tier": "Antstream Arcade", "games": 1313}
+{"tier": "PlayStation Plus Premium", "games": 935}
+{"tier": "Xbox Game Pass Ultimate", "games": 769}
+{"tier": "PC Game Pass", "games": 557}
+{"tier": "Xbox Game Pass Premium", "games": 495}
+{"tier": "PlayStation Plus Extra", "games": 458}
+{"tier": "Nintendo Switch Online + Expansion Pack", "games": 367}
+{"tier": "Nintendo Switch Online", "games": 212}
 ... 10 rows in all
 ```
 

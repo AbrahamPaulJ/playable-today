@@ -46,8 +46,8 @@ sells,gog,Q752835@pc,Q752835,Silent Hill 2,unsure,GOG page silent_hill_2 (2025):
 sells,steam,local:clone-drone-in-the-danger-zone@pc,local:clone-drone-in-the-danger-zone,Clone Drone in the Danger Zone,ok,two works for the same game (Q97362233 and a local key); the listing is that game
 sells,ms-store,Q1200987@xboxseries,Q1200987,Destroy All Humans!,wrong,"the 2020 store products (PS Store id DAH1REMAKE, Xbox Series) are the 2020 remake"
 sells,ps-store,Q1800173@ps4,Q1800173,Secret of Mana,wrong,PS Store SECRETOFMANAPS40 (2018) is the 2018 remake
-sells,ms-store,Q54859@xboxone,Q54859,Star Wars: Battlefront,wrong,PS Store CUSA00640 (2015) and Microsoft Store BZSWRLXJM182 are Star Wars Battlefront (2015)
-sells,ms-store,Q54865@xboxone,Q54865,Star Wars: Battlefront II,wrong,CUSA05770 BATTLEFRONTII000 and Microsoft Store BPV56ZX2B8PJ are Star Wars Battlefront II (2017)
+sells,ms-store,Q54859@xboxone,Q54859,Star Wars: Battlefront,ok,Microsoft Store BZSWRLXJM182 is the Classics STAR WARS Battlefront (2004) added 2018-04-23 (displaycatalog.mp.microsoft.com/v7.0/products?bigIds=BZSWRLXJM182: category Classics; the 2015 game is a separate product). Corrected Dec 8
+sells,ms-store,Q54865@xboxone,Q54865,Star Wars: Battlefront II,ok,Microsoft Store BPV56ZX2B8PJ is Star Wars Battlefront II (2005) added to Xbox One 2018-04-23 (displaycatalog bigIds=BPV56ZX2B8PJ; the 2017 game is C0GWTPD0S8S1). Corrected Dec 8
 sells,ms-store,Q54865@xboxseries,Q54865,Star Wars: Battlefront II,wrong,CUSA05770 BATTLEFRONTII000 and Microsoft Store BPV56ZX2B8PJ are Star Wars Battlefront II (2017)
 sells,ps-store,Q846051@ps4,Q846051,Shadow of the Colossus,wrong,PS Store CUSA08034 (2018) is the 2018 remake
 sells,ms-store,Q92203618@xboxseries,Q92203618,The Walking Dead: The Complete First Season,ok,two works for the same release; listing is that game
@@ -64,3 +64,4 @@ offers,gamepass-premium,local:clone-drone-in-the-danger-zone@xboxseries,local:cl
 offers,psplus-extra,Q942390@ps4,Q942390,MediEvil,wrong,PS Plus Extra (June 2022) lists MediEvil (2019 remake)
 offers,gamepass-ultimate,Q729074@xbox360,Q729074,Dead Space,unsure,EA Play (in Game Pass) lists Dead Space (2008) as well as the 2023 remake; left as it is
 sells,ps-store,Q275950@ps4,Q275950,Resident Evil 4,wrong,PS Store PPSA07411 RE4RMAINGAME (2023-03-24) is the 2023 remake
+sells,epic,Q1051853@pc,Q1051853,Cave Story,wrong,"the Epic page cave-story-plus is Cave Story+, which has its own row (Q101076778@pc) and our data links as a remake; left out in pcplus.EPIC_WRONG"
