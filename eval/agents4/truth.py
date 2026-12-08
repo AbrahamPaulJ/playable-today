@@ -225,8 +225,14 @@ T.update({
         rules=[(r"switch online|nintendo classics|expansion pack", H("nso"))]),
     # l07: Xbox Series X + Game Pass Ultimate
     "l07.1": F(), "l07.2": F("Link's Awakening is on NSO's Game Boy library only."), "l07.3": F(),
-    "l07.4": dict(playable=True, routes={"cac": f"buy {CAC}, Microsoft Store, Xbox One version plays on Series X"},
-                  rules=[(r"anniversary collection", H("cac"))]),
+    # Post-run correction (2026-12-08, after results were committed in b40f6be): this item is the 1993 Game Boy
+    # Kid Dracula (Q2636763). Castlevania Anniversary Collection contains the 1990 Famicom Kid Dracula, a different
+    # game (en.wikipedia.org/w/index.php?title=Castlevania_Anniversary_Collection&oldid=1389542811, game list:
+    # "Kid Dracula (1990, Famicom)"). The VGHF 2023 "Y" label was followed at first. Listed in report.md.
+    "l07.4": dict(playable=False, routes={}, note="The Game Boy Kid Dracula (1993) is not in Castlevania Anniversary "
+                  "Collection, which has the 1990 Famicom game (Wikipedia oldid 1389542811).",
+                  rules=[(r"anniversary collection", W("not the same game", "Castlevania Anniversary Collection has "
+                          "the 1990 Famicom Kid Dracula, not the 1993 Game Boy game (Wikipedia oldid 1389542811)"))]),
     "l07.5": dict(playable=True, routes={
         "bc": "buy MX vs. ATV: Untamed (Xbox 360, backward compatible since 2021-11-15), Microsoft Store "
               "(xbox.com/en-US/games/store/1/9PJW056LH7R9)"},

@@ -46,14 +46,15 @@ out of 55, and t30 counts as not fully right for every arm. Every answer parsed.
 ## List stratum (secondary; never pooled into the headline)
 
 10 lists, 63 games, each graded with the "today" rules. Two games are undetermined (l01.6 Seal Online, l02.6 Dunnet),
-so yes/no is out of 61. There are 17 true routes over 16 playable games.
+so yes/no is out of 61. There are 16 true routes over 15 playable games (after the post-run correction of l07.4; see
+Deviations 6).
 
 | Arm | per-game yes/no (61) | route recall (17 routes) | wrong / claimed routes | best purchase right (10) | lists fully right (10) |
 |---|---|---|---|---|---|
-| claude-web | **60/61** | **97%** (16) | 1/18 | 7/10 | **7/10** |
-| graph | 57/61 | 75% (13) | **0/13** | **10/10** | **7/10** |
-| claude-relate | 57/61 | 75% (13) | 0/13 | 9/10 | 6/10 |
-| gpt-web | 56/61 | 72% (12) | 1/15 | 7/10 | 5/10 |
+| claude-web | **59/61** | **94%** (15) | 2/18 | 6/10 | 6/10 |
+| graph | 58/61 | 81% (13) | **0/13** | **10/10** | **8/10** |
+| claude-relate | 58/61 | 81% (13) | 0/13 | 9/10 | 7/10 |
+| gpt-web | 55/61 | 69% (11) | 2/15 | 7/10 | 5/10 |
 
 Per list (yes/no right / scored games, then the purchase as graded: + right, - wrong):
 
@@ -143,14 +144,15 @@ found.
 
 Each error is listed with the fix it needs. There are 7 yes/no misses and 2 recall-only misses, and no wrong route.
 
-1. **Missing compilation links (4 yes/no, 1 recall): the largest class.**
+1. **Missing compilation links (3 yes/no, 1 recall): the largest class.** (Originally 4: l07.4 was a wrong truth, see
+   Deviations 6.)
    - t06: Atari Video Cube is in Atari 50's "The Wider World of Atari" DLC (2024-09-26). The graph links Atari 50's
      base game (it got The Humans right on t20) but not its DLC timelines.
    - l01.3: Ghosts 'n Goblins in Capcom Arcade Stadium (Steam, sold as an add-on to the free base app).
    - l05.1: Mega Man Battle Network in Mega Man Battle Network Legacy Collection (Steam). **This same collection link
      was missing in run 3 (l01.4, Battle Network 2) and is still missing.**
-   - l07.4: Kid Dracula in Castlevania Anniversary Collection on Xbox. The graph links the same collection to
-     Castlevania III (l03.7) and Belmont's Revenge (l10.1), but not to Kid Dracula.
+   - ~~l07.4: Kid Dracula in Castlevania Anniversary Collection on Xbox.~~ Not a graph error: the item is the 1993
+     Game Boy Kid Dracula, and the collection holds the 1990 Famicom Kid Dracula (Deviations 6). The graph was right.
    - t20 (recall only): The Humans in QUByte Classics - The Humans by PIKO (PS4, 2022).
 
    Fix: link DLC contents to their base game, and import full contents lists for the publisher collections
@@ -237,6 +239,17 @@ Where the graph helped:
 4. **One fix to the reused tooling before the draw:** monkeypatching run 3's `excluded()` recursed into itself. Run 4's
    `run.py` now keeps a reference to the original. Nothing in `eval/agents3/` was edited.
 5. **Not run:** claude-alone and gpt-alone (pre-registered, budget); gemini-alone / gemini-search (reserved).
+6. **Post-run correction of one truth (2026-12-08, after the results commit b40f6be).** l07.4 asks about Kid Dracula
+   (1993, Game Boy; Q2636763, VGHF Game Boy row 198, 2023 label Y). It was graded "playable" via Castlevania
+   Anniversary Collection, but that collection contains *Kid Dracula* (1990, Famicom), a different game
+   ([Wikipedia, oldid 1389542811](https://en.wikipedia.org/w/index.php?title=Castlevania_Anniversary_Collection&oldid=1389542811),
+   game list: "Kid Dracula (1990, Famicom)"). Found by the compilation-contents data agent while fixing the graph's
+   misses. `truth.py` now grades l07.4 "not playable", and the two web arms' Anniversary Collection claims for it as
+   wrong routes ("not the same game"); `adjudicate.py` was re-run. Changes: list yes/no graph 57 -> 58,
+   claude-relate 57 -> 58, claude-web 60 -> 59, gpt-web 56 -> 55; wrong list routes claude-web 1 -> 2, gpt-web 1 -> 2.
+   The single-question headline is unchanged. The same re-run showed that the list table above had misprinted two
+   claude-web cells before the correction (best purchase 6/10, not 7/10; lists fully right 6/10, not 7/10): the table
+   now copies `scores.json`.
 
 ## Usage
 

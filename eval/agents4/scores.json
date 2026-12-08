@@ -59,17 +59,17 @@
    "list_games": {
     "n": 63,
     "yesno_n": 61,
-    "yesno_correct": 57,
-    "recall_n": 16,
-    "route_recall": 0.75,
+    "yesno_correct": 58,
+    "recall_n": 15,
+    "route_recall": 0.8,
     "routes_found": 13,
-    "routes_true": 17,
+    "routes_true": 16,
     "answers_with_a_wrong_route": 0,
     "wrong_routes": 0,
     "claimed_routes": 13,
     "wrong_by_category": {},
     "no_answer": 0,
-    "fully_right": 57,
+    "fully_right": 58,
     "median_seconds": 0.2989656999707222,
     "median_tool_calls": 0
    },
@@ -79,7 +79,7 @@
      10
     ],
     "fully_right": [
-     7,
+     8,
      10
     ],
     "per_list": {
@@ -139,12 +139,12 @@
      },
      "l07": {
       "yesno": [
-       4,
+       5,
        5
       ],
       "purchase_right": true,
       "purchase_as": "none",
-      "fully_right": false
+      "fully_right": true
      },
      "l08": {
       "yesno": [
@@ -235,17 +235,17 @@
    "list_games": {
     "n": 63,
     "yesno_n": 61,
-    "yesno_correct": 57,
-    "recall_n": 16,
-    "route_recall": 0.75,
+    "yesno_correct": 58,
+    "recall_n": 15,
+    "route_recall": 0.8,
     "routes_found": 13,
-    "routes_true": 17,
+    "routes_true": 16,
     "answers_with_a_wrong_route": 0,
     "wrong_routes": 0,
     "claimed_routes": 13,
     "wrong_by_category": {},
     "no_answer": 0,
-    "fully_right": 57,
+    "fully_right": 58,
     "median_seconds": 23.4,
     "median_tool_calls": 14
    },
@@ -255,7 +255,7 @@
      10
     ],
     "fully_right": [
-     6,
+     7,
      10
     ],
     "per_list": {
@@ -315,12 +315,12 @@
      },
      "l07": {
       "yesno": [
-       4,
+       5,
        5
       ],
       "purchase_right": true,
       "purchase_as": "none",
-      "fully_right": false
+      "fully_right": true
      },
      "l08": {
       "yesno": [
@@ -415,19 +415,20 @@
    "list_games": {
     "n": 63,
     "yesno_n": 61,
-    "yesno_correct": 60,
-    "recall_n": 16,
-    "route_recall": 0.96875,
-    "routes_found": 16,
-    "routes_true": 17,
-    "answers_with_a_wrong_route": 1,
-    "wrong_routes": 1,
+    "yesno_correct": 59,
+    "recall_n": 15,
+    "route_recall": 0.9666666666666667,
+    "routes_found": 15,
+    "routes_true": 16,
+    "answers_with_a_wrong_route": 2,
+    "wrong_routes": 2,
     "claimed_routes": 18,
     "wrong_by_category": {
-     "not owned": 1
+     "not owned": 1,
+     "not the same game": 1
     },
     "no_answer": 0,
-    "fully_right": 60,
+    "fully_right": 59,
     "median_seconds": 41.8,
     "median_tool_calls": 9
    },
@@ -497,7 +498,7 @@
      },
      "l07": {
       "yesno": [
-       5,
+       4,
        5
       ],
       "purchase_right": false,
@@ -593,19 +594,20 @@
    "list_games": {
     "n": 63,
     "yesno_n": 61,
-    "yesno_correct": 56,
-    "recall_n": 16,
-    "route_recall": 0.71875,
-    "routes_found": 12,
-    "routes_true": 17,
-    "answers_with_a_wrong_route": 1,
-    "wrong_routes": 1,
+    "yesno_correct": 55,
+    "recall_n": 15,
+    "route_recall": 0.7,
+    "routes_found": 11,
+    "routes_true": 16,
+    "answers_with_a_wrong_route": 2,
+    "wrong_routes": 2,
     "claimed_routes": 15,
     "wrong_by_category": {
-     "not owned": 1
+     "not owned": 1,
+     "not the same game": 1
     },
     "no_answer": 0,
-    "fully_right": 56,
+    "fully_right": 55,
     "median_seconds": 35.3,
     "median_tool_calls": 4
    },
@@ -675,7 +677,7 @@
      },
      "l07": {
       "yesno": [
-       5,
+       4,
        5
       ],
       "purchase_right": false,
@@ -2271,15 +2273,15 @@
     "id": "l07.4",
     "q": "l07",
     "kind": "list",
-    "yesno": false,
+    "yesno": true,
     "no_answer": false,
-    "recall": 0.0,
+    "recall": null,
     "hits": 0,
-    "n_truth": 1,
+    "n_truth": 0,
     "wrong": 0,
     "wrong_categories": [],
     "claimed": 0,
-    "fully_right": false,
+    "fully_right": true,
     "seconds": 0.1561737998854369,
     "tool_calls": 0
    },
@@ -4161,15 +4163,15 @@
     "id": "l07.4",
     "q": "l07",
     "kind": "list",
-    "yesno": false,
+    "yesno": true,
     "no_answer": false,
-    "recall": 0.0,
+    "recall": null,
     "hits": 0,
-    "n_truth": 1,
+    "n_truth": 0,
     "wrong": 0,
     "wrong_categories": [],
     "claimed": 0,
-    "fully_right": false,
+    "fully_right": true,
     "seconds": 25.1,
     "tool_calls": 14
    },
@@ -6055,15 +6057,17 @@
     "id": "l07.4",
     "q": "l07",
     "kind": "list",
-    "yesno": true,
+    "yesno": false,
     "no_answer": false,
-    "recall": 1.0,
-    "hits": 1,
-    "n_truth": 1,
-    "wrong": 0,
-    "wrong_categories": [],
+    "recall": null,
+    "hits": 0,
+    "n_truth": 0,
+    "wrong": 1,
+    "wrong_categories": [
+     "not the same game"
+    ],
     "claimed": 1,
-    "fully_right": true,
+    "fully_right": false,
     "seconds": 41.8,
     "tool_calls": 6
    },
@@ -7947,15 +7951,17 @@
     "id": "l07.4",
     "q": "l07",
     "kind": "list",
-    "yesno": true,
+    "yesno": false,
     "no_answer": false,
-    "recall": 1.0,
-    "hits": 1,
-    "n_truth": 1,
-    "wrong": 0,
-    "wrong_categories": [],
+    "recall": null,
+    "hits": 0,
+    "n_truth": 0,
+    "wrong": 1,
+    "wrong_categories": [
+     "not the same game"
+    ],
     "claimed": 1,
-    "fully_right": true,
+    "fully_right": false,
     "seconds": 30.0,
     "tool_calls": 4
    },
@@ -8343,17 +8349,17 @@
     "list_games": {
      "n": 63,
      "yesno_n": 61,
-     "yesno_correct": 56,
-     "recall_n": 16,
-     "route_recall": 0.6875,
+     "yesno_correct": 57,
+     "recall_n": 15,
+     "route_recall": 0.7333333333333333,
      "routes_found": 12,
-     "routes_true": 17,
+     "routes_true": 16,
      "answers_with_a_wrong_route": 0,
      "wrong_routes": 0,
      "claimed_routes": 12,
      "wrong_by_category": {},
      "no_answer": 0,
-     "fully_right": 56,
+     "fully_right": 57,
      "median_seconds": 0.2989656999707222,
      "median_tool_calls": 0
     },
@@ -8363,7 +8369,7 @@
       10
      ],
      "fully_right": [
-      6,
+      7,
       10
      ],
      "per_list": {
@@ -8423,12 +8429,12 @@
       },
       "l07": {
        "yesno": [
-        4,
+        5,
         5
        ],
        "purchase_right": true,
        "purchase_as": "none",
-       "fully_right": false
+       "fully_right": true
       },
       "l08": {
        "yesno": [
@@ -8519,17 +8525,17 @@
     "list_games": {
      "n": 63,
      "yesno_n": 61,
-     "yesno_correct": 57,
-     "recall_n": 16,
-     "route_recall": 0.75,
+     "yesno_correct": 58,
+     "recall_n": 15,
+     "route_recall": 0.8,
      "routes_found": 13,
-     "routes_true": 17,
+     "routes_true": 16,
      "answers_with_a_wrong_route": 0,
      "wrong_routes": 0,
      "claimed_routes": 13,
      "wrong_by_category": {},
      "no_answer": 0,
-     "fully_right": 57,
+     "fully_right": 58,
      "median_seconds": 23.4,
      "median_tool_calls": 14
     },
@@ -8539,7 +8545,7 @@
       10
      ],
      "fully_right": [
-      6,
+      7,
       10
      ],
      "per_list": {
@@ -8599,12 +8605,12 @@
       },
       "l07": {
        "yesno": [
-        4,
+        5,
         5
        ],
        "purchase_right": true,
        "purchase_as": "none",
-       "fully_right": false
+       "fully_right": true
       },
       "l08": {
        "yesno": [

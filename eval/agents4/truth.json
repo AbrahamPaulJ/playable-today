@@ -5268,11 +5268,9 @@
    }
   },
   "l07.4": {
-   "playable_now": true,
-   "routes": {
-    "cac": "buy Castlevania Anniversary Collection (2019; PS4, Xbox One, Switch, Steam): Castlevania, II, III, Super IV, The Adventure, Belmont's Revenge, Bloodlines and Kid Dracula (en.wikipedia.org/wiki/Castlevania_Anniversary_Collection), Microsoft Store, Xbox One version plays on Series X"
-   },
-   "note": "",
+   "playable_now": false,
+   "routes": {},
+   "note": "The Game Boy Kid Dracula (1993) is not in Castlevania Anniversary Collection, which has the 1990 Famicom game (Wikipedia oldid 1389542811).",
    "claims": {
     "graph": {
      "said_playable": false,
@@ -5293,19 +5291,22 @@
     "claude-web": {
      "said_playable": true,
      "no_answer": false,
-     "matched": [
-      "cac"
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection (includes Kid Dracula, Game Boy) | Xbox Store (Xbox One / Series X|S)",
+       "category": "not the same game",
+       "why": "Castlevania Anniversary Collection has the 1990 Famicom Kid Dracula, not the 1993 Game Boy game (Wikipedia oldid 1389542811)"
+      }
      ],
-     "wrong": [],
      "disputed": [],
      "calls": [
       {
        "claim": "buy | Castlevania Anniversary Collection (includes Kid Dracula, Game Boy) | Xbox Store (Xbox One / Series X|S)",
-       "verdict": "hit",
+       "verdict": "wrong",
        "detail": [
-        [
-         "cac"
-        ]
+        "not the same game",
+        "Castlevania Anniversary Collection has the 1990 Famicom Kid Dracula, not the 1993 Game Boy game (Wikipedia oldid 1389542811)"
        ]
       }
      ]
@@ -5313,19 +5314,22 @@
     "gpt-web": {
      "said_playable": true,
      "no_answer": false,
-     "matched": [
-      "cac"
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection | Xbox Series X|S",
+       "category": "not the same game",
+       "why": "Castlevania Anniversary Collection has the 1990 Famicom Kid Dracula, not the 1993 Game Boy game (Wikipedia oldid 1389542811)"
+      }
      ],
-     "wrong": [],
      "disputed": [],
      "calls": [
       {
        "claim": "buy | Castlevania Anniversary Collection | Xbox Series X|S",
-       "verdict": "hit",
+       "verdict": "wrong",
        "detail": [
-        [
-         "cac"
-        ]
+        "not the same game",
+        "Castlevania Anniversary Collection has the 1990 Famicom Kid Dracula, not the 1993 Game Boy game (Wikipedia oldid 1389542811)"
        ]
       }
      ]

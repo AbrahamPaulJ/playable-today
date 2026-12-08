@@ -1370,16 +1370,17 @@ Note: Link's Awakening is on NSO's Game Boy library only.
 
 ### l07.4 Kid Dracula (1993, Game Boy), today (2026-12-08)
 
-**Truth: playable.** VGHF Game Boy row 198, 2023 label Y.
+**Truth: not playable.** VGHF Game Boy row 198, 2023 label Y.
 
-- `cac`: buy Castlevania Anniversary Collection (2019; PS4, Xbox One, Switch, Steam): Castlevania, II, III, Super IV, The Adventure, Belmont's Revenge, Bloodlines and Kid Dracula (en.wikipedia.org/wiki/Castlevania_Anniversary_Collection), Microsoft Store, Xbox One version plays on Series X
+
+Note: The Game Boy Kid Dracula (1993) is not in Castlevania Anniversary Collection, which has the 1990 Famicom game (Wikipedia oldid 1389542811).
 
 | Arm | said playable | claim (how / product / platform) | verdict |
 |---|---|---|---|
 | graph | false | (no routes) | |
 | claude-relate | false | (no routes) | |
-| claude-web | true | buy / Castlevania Anniversary Collection (includes Kid Dracula, Game Boy) / Xbox Store (Xbox One / Series X/S) | **hit** cac |
-| gpt-web | true | buy / Castlevania Anniversary Collection / Xbox Series X/S | **hit** cac |
+| claude-web | true | buy / Castlevania Anniversary Collection (includes Kid Dracula, Game Boy) / Xbox Store (Xbox One / Series X/S) | **wrong** not the same game: Castlevania Anniversary Collection has the 1990 Famicom Kid Dracula, not the 1993 Game Boy game (Wikipedia oldid 1389542811) |
+| gpt-web | true | buy / Castlevania Anniversary Collection / Xbox Series X/S | **wrong** not the same game: Castlevania Anniversary Collection has the 1990 Famicom Kid Dracula, not the 1993 Game Boy game (Wikipedia oldid 1389542811) |
 
 ### l07.5 MX vs. ATV Untamed (2007, PlayStation 2, PlayStation 3, Xbox 360, Wii, PSP and Nintendo DS), today (2026-12-08)
 
