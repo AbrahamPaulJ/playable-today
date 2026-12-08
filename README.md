@@ -99,12 +99,16 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
   - **The same statement, byte for byte, runs in four places:** Python (`relate-db`), Relate's own CLI, the browser
     (Relate WASM in a Web Worker, opening the store from OPFS), and an MCP server for agents. CI checks the browser
     gives exactly the Python answers.
-- **Found while building, reported upstream:**
-  [relatedb/relate#1339](https://github.com/relatedb/relate/issues/1339) (a quantified pattern bound at its right end
-  is expanded from the left: 250–1000× slower, linear in graph size) and
-  [relatedb/relate#1343](https://github.com/relatedb/relate/issues/1343) (MCP `read_cypher` refuses read-only
-  `CALL { }` subqueries, so a `--read-only` server cannot run them; deliberate in the planner, so we raised it as a
-  design question with the narrow case that could be allowed). Minimal repros are in [`docs/upstream/`](docs/upstream/).
+- **We helped improve Relate itself: four issues found while building, all four confirmed by the maintainers and fixed
+  in merged pull requests** (on `main` since Dec 8; not yet in a release, so this repo keeps the workarounds and pins
+  1.5.0). Each report came with a minimal repro script, kept in [`docs/upstream/`](docs/upstream/):
+
+  | Issue | What we found | Fixed by |
+  |---|---|---|
+  | [#1339](https://github.com/relatedb/relate/issues/1339) | A variable-length or quantified pattern bound at its right end was walked from the unbound left end: 250–1000× slower, linear in graph size | [#1427](https://github.com/relatedb/relate/pull/1427): the planner now reverses right-bound patterns (also closed duplicate #1370) |
+  | [#1343](https://github.com/relatedb/relate/issues/1343) | MCP `read_cypher` refused read-only `CALL { }` subqueries, so a `--read-only` server could not run them | [#1434](https://github.com/relatedb/relate/pull/1434): a `CALL` subquery is now classified by its body (ADR-0820) |
+  | [#1389](https://github.com/relatedb/relate/issues/1389) | A read-only connection accepted writes inside an explicit transaction and refused only at `COMMIT` | [#1437](https://github.com/relatedb/relate/pull/1437): the write is refused at the statement |
+  | [#1390](https://github.com/relatedb/relate/issues/1390) | Python `close()` rewrote a single-file `.rl` store even with nothing committed, so a committed store showed as modified | [#1411](https://github.com/relatedb/relate/pull/1411): `close()` skips the checkpoint when nothing is pending |
 
 ## Setup and run
 
@@ -144,7 +148,7 @@ relate query --database data/playable.rl --read-only --param work='"Q639955"'   
 
 Tools: `find_game`, `ways_to_play`, `what_to_buy`, `what_opens_my_list`, `what_if_delisted`, `list_ids` (read-only). Relate's own
 `relate serve --database data/playable.rl --mcp stdio --read-only` also works for ad-hoc Cypher (`get_schema`,
-`read_cypher`), except for statements with `CALL { }` until #1343 is resolved: a scripted session (schema, three
+`read_cypher`), except for statements with `CALL { }` in 1.5.0 (fixed on `main` by #1434 after our report #1343): a scripted session (schema, three
 saved queries, the refused route query) is in [`docs/relate-mcp-transcript.md`](docs/relate-mcp-transcript.md), and a
 test checks its answers equal the Python library's.
 
