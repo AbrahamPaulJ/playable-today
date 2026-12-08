@@ -37,13 +37,13 @@ Our own MCP server (`playable-mcp`) answers the route questions; this one is for
 ```text
 (:Platform) 36: current Boolean, id String, name String, qid String, released Temporal
     -[:PLAYS]->(Platform)
-(:Release) 66645: key String, kind String, source String, title String, year Integer
+(:Release) 66780: key String, kind String, source String, title String, year Integer
     -[:RELEASE_OF]->(Work), -[:RUNS_ON]->(Platform)
 (:Service) 11: id String, name String, source String
     -[:INCLUDES_TIER]->(Service), -[:OFFERS]->(Release), -[:ON]->(Platform)
 (:Store) 11: id String, name String
     -[:NOT_LISTED]->(Release), -[:ON]->(Platform), -[:SELLS]->(Release), -[:SHOP_FOR]->(Platform)
-(:Work) 29590: key String, mobygames String, source String, title String, year Integer
+(:Work) 29688: key String, mobygames String, source String, title String, year Integer
     -[:DERIVED_FROM]->(Work)
 ```
 
@@ -54,14 +54,14 @@ Our own MCP server (`playable-mcp`) answers the route questions; this one is for
 ```
 
 ```text
-{"game": "Pong", "year": 1972, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
-{"game": "Touch Me", "year": 1974, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
-{"game": "Sprint 2", "year": 1976, "inside": ["Atari Flashback Classics Vol.2", "Atari 50: The Anniversary Celebration"], "stores": 4}
-{"game": "Air-Sea Battle", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
-{"game": "Basic Math", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
-{"game": "Combat", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
-{"game": "Indy 500", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
-{"game": "Surround", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 4}
+{"game": "Pong", "year": 1972, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
+{"game": "Touch Me", "year": 1974, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
+{"game": "Sprint 2", "year": 1976, "inside": ["Atari Flashback Classics Vol.2", "Atari 50: The Anniversary Celebration"], "stores": 5}
+{"game": "Air-Sea Battle", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
+{"game": "Basic Math", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
+{"game": "Combat", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
+{"game": "Destroyer", "year": 1977, "inside": ["Atari 50: The Wider World of Atari (add-on for Atari 50: The Anniversary Celebration)"], "stores": 1}
+{"game": "Indy 500", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
 ... 200 rows in all
 ```
 
