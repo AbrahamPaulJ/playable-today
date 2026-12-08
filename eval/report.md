@@ -2,91 +2,99 @@
 
 Survey labels are as of **2023-04-15**; we replay the graph as of that date for an owner of every
 then-current console and every subscription tier, and ask: is there any legal way to get this game?
-2764 of 4173 labelled games map to a Wikidata item in our graph and are evaluated.
+2765 of 4173 labelled games map to a Wikidata item in our graph and are evaluated.
 
 ## Headline: whole-game sheets (Historical games + PlayStation 2, n = 1200)
 
 | Answer | Recall (survey Y found) | Precision | TP | FP | FN | TN |
 |---|---|---|---|---|---|---|
-| Direct lookup (the game sold as itself) | 65% | 88% | 145 | 19 | 79 | 957 |
-| **Graph walk** (checked routes; same-game links only, remakes excluded) | 79% | 88% | 176 | 24 | 48 | 952 |
-| Graph walk, without listings delisted at an unknown date | 74% | 92% | 166 | 15 | 58 | 961 |
-| Graph walk + console listings not checked | 79% | 86% | 177 | 28 | 47 | 948 |
+| Direct lookup (the game sold as itself) | 66% | 91% | 147 | 15 | 77 | 961 |
+| **Graph walk** (checked routes; same-game links only, remakes excluded) | 83% | 90% | 186 | 21 | 38 | 955 |
+| Graph walk, without listings delisted at an unknown date | 83% | 91% | 185 | 18 | 39 | 958 |
+| Graph walk + console listings not checked | 85% | 89% | 190 | 24 | 34 | 952 |
 
 ## All sheets
 
 | Answer | Recall (survey Y found) | Precision | TP | FP | FN | TN |
 |---|---|---|---|---|---|---|
-| Direct lookup (the game sold as itself) | 55% | 66% | 179 | 93 | 146 | 2346 |
-| **Graph walk** (checked routes; same-game links only, remakes excluded) | 78% | 64% | 252 | 140 | 73 | 2299 |
-| Graph walk, without listings delisted at an unknown date | 74% | 66% | 239 | 123 | 86 | 2316 |
-| Graph walk + console listings not checked | 78% | 63% | 253 | 148 | 72 | 2291 |
+| Direct lookup (the game sold as itself) | 55% | 66% | 180 | 93 | 145 | 2347 |
+| **Graph walk** (checked routes; same-game links only, remakes excluded) | 82% | 63% | 266 | 158 | 59 | 2282 |
+| Graph walk, without listings delisted at an unknown date | 82% | 64% | 265 | 151 | 60 | 2289 |
+| Graph walk + console listings not checked | 83% | 62% | 270 | 166 | 55 | 2274 |
 
 ## Survey-available games found only through a hop
 
-- subscription: 45
-- compilation: 24
+- subscription: 46
+- compilation: 38
 - derived:remaster: 4
 - derived:remake: 1
+- derived:port: 1
 - emulated re-release: 1
 
 ## By sheet
 
 | Sheet | n | Direct recall | Graph recall | Graph precision |
 |---|---|---|---|---|
-| Commodore 64 | 227 | 21% | 57% | 32% |
-| Game Boy | 399 | 14% | 68% | 22% |
-| Game Boy Advance | 623 | 45% | 84% | 62% |
-| Game Boy Color | 315 | 30% | 70% | 28% |
-| Historical games | 834 | 65% | 79% | 89% |
-| PlayStation 2 | 366 | 63% | 78% | 86% |
+| Commodore 64 | 228 | 14% | 50% | 25% |
+| Game Boy | 399 | 9% | 77% | 22% |
+| Game Boy Advance | 623 | 49% | 89% | 64% |
+| Game Boy Color | 315 | 20% | 70% | 21% |
+| Historical games | 834 | 66% | 82% | 90% |
+| PlayStation 2 | 366 | 63% | 87% | 91% |
 
-## Came back since the survey: 27 on the whole-game sheets
+## Came back since the survey: 34 on the whole-game sheets
 
-(84 more on the platform sheets, where a route may be a different version of the game.)
+(91 more on the platform sheets, where a route may be a different version of the game.)
 
 - Mario Clash (Historical games): subscription
 - Rally Cross (Historical games): emulated re-release, subscription
 - Lady Bug (Historical games): direct
-- Dropship: United Peace Force (Historical games): emulated re-release
+- Dropship: United Peace Force (Historical games): emulated re-release, subscription
+- On-Court Tennis (Historical games): direct
 - Whomp 'Em (Historical games): subscription
-- Metal Gear (Historical games): compilation
 - Command & Conquer: Renegade (Historical games): direct
 - Star Wars: The Empire Strikes Back (Historical games): subscription
 - Fire Fighter (Historical games): subscription
 - Wargame Construction Set III: Age of Rifles 1846-1905 (Historical games): direct
 - Arthur's Birthday (Historical games): direct
 - Ninja Emaki (Historical games): direct
+- Super Mario World: Super Mario Advance 2 (Historical games): subscription
 - Roc 'N Rope (Historical games): direct
-- Daxter (Historical games): direct
+- Paper Airplane Chase (Historical games): direct
+- Daxter (Historical games): direct, subscription
 - Zapper: One Wicked Cricket! (Historical games): direct
-- SoulCalibur: Broken Destiny (Historical games): emulated re-release, subscription
+- PO'ed (Historical games): direct
+- SoulCalibur: Broken Destiny (Historical games): direct, emulated re-release
+- Undersea Adventure (Historical games): direct
 - Batty Builders (Historical games): subscription
 - Army Moves (Historical games): subscription
+- Aero the Acro-Bat 2 (Historical games): direct
+- Yu-Gi-Oh!: World Championship Tournament 2004 (Historical games): compilation
 - Las Vegas Poker & Blackjack (Historical games): subscription
 - Sorcerian (Historical games): direct
 - Revenge of the 'Gator (Historical games): subscription
-- Jak and Daxter: The Lost Frontier (PlayStation 2): direct
+- Zero the Kamikaze Squirrel (Historical games): direct
+- Jak and Daxter: The Lost Frontier (PlayStation 2): direct, subscription
 - SoulCalibur II (PlayStation 2): subscription
 - Dokapon Kingdom (PlayStation 2): direct
 - Dynasty Warriors 3 (PlayStation 2): derived:remaster
-- Syphon Filter: Logan's Shadow (PlayStation 2): direct
+- Syphon Filter: Logan's Shadow (PlayStation 2): direct, subscription
 - Ghosthunter (PlayStation 2): emulated re-release, subscription
 - Defender of the Crown (Commodore 64): derived:remaster
 - Mercs (Commodore 64): subscription
 - Medieval Lords: Soldier Kings of Europe (Commodore 64): direct
 - Pole Position (Commodore 64): direct
+- HardBall! (Commodore 64): compilation
 - Beamrider (Commodore 64): subscription
 - River Raid (Commodore 64): subscription
 - Weird Dreams (Commodore 64): direct, subscription
 - Space Shuttle: A Journey into Space (Commodore 64): subscription
 - Butcher Hill (Commodore 64): subscription
-- Metal Gear (Commodore 64): compilation
 
 ## Where the graph disagrees with the survey
 
-- Graph says available, survey says not: 140 (listed in results.json)
-- Survey says available, graph finds nothing: 73 (listed in results.json)
+- Graph says available, survey says not: 158 (listed in results.json)
+- Survey says available, graph finds nothing: 59 (listed in results.json)
 
 ## Caveats
 

@@ -15,6 +15,11 @@ The same game on a Switch 1 in December 2020 was a purchase (inside *Super Mario
 nothing at all (the collection was delisted on March 31, 2021), and today it is a subscription that only a Switch 2
 can use. Three dates, three different answers, all from one query.
 
+On fresh, pre-registered questions, Claude with this graph (through its MCP server) answered as accurately as Claude
+or GPT with live web search, named no route that does not exist, and cost about 40% as much
+([Evaluation](#against-ai-assistants-on-questions-nobody-had-seen)). Along the way we reported four Relate issues,
+all four fixed upstream ([below](#how-it-uses-relate)).
+
 ## Use case
 
 "Can I still play this?" is a question about relationships, not a lookup. A game you remember usually is not sold as
@@ -187,19 +192,48 @@ On the whole-game sheets (Historical games + PlayStation 2, 1,200 games that map
 
 | Answer | Finds (recall) | Precision |
 |---|---|---|
-| Direct lookup: the game sold as itself | 61% | 87% |
-| **Graph walk: remasters, ports, compilations, subscription tiers** | **76%** | **87%** |
+| Direct lookup: the game sold as itself | 66% | 91% |
+| **Graph walk: remasters, ports, compilations, subscription tiers** | **83%** | **90%** |
 
-- The walk finds 33 more of the available games at the same precision. Across all six sheets, of the available
-  games only a hop finds, 56 come through a subscription tier, 27 through a compilation and 4 through a remaster.
-- **Games come back:** the same query run as of today finds 26 games the survey marked unavailable on these sheets.
-  We checked each by hand ([`eval/came-back-check.md`](eval/came-back-check.md)): **20 confirmed** (Metal Gear
-  through the Master Collection, Mario Clash through Nintendo Classics, ...), 2 were in fact already available in
-  2023, 3 have no arrival date we can prove, and 1 was our matching error (now fixed).
+- The walk finds 39 more of the available games at about the same precision (186 against 147). Across all six
+  sheets, of the available games only a hop finds, 46 come through a subscription tier, 38 through a compilation
+  and 6 through a remaster, port or emulated re-release.
+- **Games come back:** the same query run as of today finds 34 games the survey marked unavailable on these sheets.
+  We checked the first 26 by hand ([`eval/came-back-check.md`](eval/came-back-check.md)): **20 confirmed** (Metal
+  Gear through the Master Collection, Mario Clash through Nintendo Classics, ...), 2 were in fact already available
+  in 2023, 3 have no arrival date we can prove, and 1 was our matching error (now fixed). The other 8 came from the
+  Dec 8 data additions and are not yet checked by hand.
 - Remakes never count: the walk follows only same-game links, on both dates.
 - Disagreements are listed in `eval/results.json`, not hidden. On the Game Boy, Game Boy Color, Game Boy Advance and
   Commodore 64 sheets precision is low (23–62%): those sheets ask about one platform's version, and Wikidata keeps
   one item for every version of a game, so the SNES original on Nintendo Switch Online counts for the GBA port.
+
+### Against AI assistants, on questions nobody had seen
+
+Five pre-registered runs ([`eval/agents*/`](eval/)) asked realistic questions ("I own a Switch 2 and the Expansion
+Pack: how can I legally play X today?", "...on March 3, 2021?", "of these 7 games, which can I play, and which one
+purchase opens the most?") to Claude and GPT, with and without web search, to Claude with our MCP server, and to the
+graph itself. Each run's questions and plan were committed before any answer existed, and every disagreement was
+graded by hand against store pages, official posts or archived captures; when our graph was wrong it counted against
+us, and when the question-writer was wrong the correction is listed in that run's report.
+
+Runs 1-3 showed where the graph fell short (missing store listings, compilations, dated catalogue history). We fixed
+each gap as a class at its source (new harvesters, each with its own report), then measured again on fresh questions:
+
+| Fresh run | Graph right (yes/no) | GPT + web search | Claude + web search | Claude + our MCP |
+|---|---|---|---|---|
+| 2 | 40/51 | 50/51 | 51/51 | 43/51 |
+| 3 | 49/55 | 55/55 | 51/55 | 49/55 |
+| 4 | 51/54 | 54/54 | 52/54 | 51/54 |
+| **5** | **50/53** | **51/53** | **51/53** | **52/53** |
+
+In run 5 ([report](eval/agents5/report.md)), Claude with Playable Today's MCP server was the most accurate of the four
+and named no wrong route; GPT with web search found the most routes (98% against 95%) but named two that do not exist.
+Across runs 4 and 5 the graph named **no wrong route** (0 of 38 claimed) and picked the right "one purchase that opens
+the most of my list" in 19 of 20 lists, against 14 (Claude + web search) and 15 (GPT + web search). The arms are within two questions of
+each other in run 5, so the honest summary is: **level with an AI using web search, with a source on every hop, for any
+past date, offline, and about 40% of Claude + web search's cost** (run 4's measured token cost). The data was tuned on
+runs 1-4's questions, which is why only fresh runs are quoted here.
 
 ## Limits (honest list)
 
@@ -211,7 +245,9 @@ On the whole-game sheets (Historical games + PlayStation 2, 1,200 games that map
   Being on Microsoft's backward-compatibility list is not taken as being on sale: each Xbox 360 / original Xbox title
   is looked up in the Microsoft Store, and delistings are dated from delistedgames.com where it has the date.
 - A store listing whose start date no source gives is treated as on sale since the release; a delisting no source dates
-  is only known from the day we checked.
+  is only known from the day we checked. Epic listings are dated from the first archived capture of their page and
+  Steam/GOG periods from archived captures, so a start can be late and an end early, never the reverse. About 800
+  Steam/GOG products could not be checked in the archive yet ([`data/sources/pchistory/report.md`](data/sources/pchistory/report.md)).
 
 ## Credits and licences
 
