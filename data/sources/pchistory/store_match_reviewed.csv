@@ -1,0 +1,6 @@
+table,seller,release,work,title,verdict,note
+sells,steam,Q1346381@pc,Q1346381,Death Rally,ok,"app 358270 is 'Death Rally (Classic)', original 1996-09-05 (Steam store API), the 1996 game, not the 2011 remake"
+sells,steam,Q1930787@pc,Q1930787,Shadow Warrior,ok,"app 238070 is 'Shadow Warrior Classic (1997)', not the 2013 reboot"
+sells,steam,Q1935574@pc,Q1935574,Rise of the Triad,ok,"app 358410 is 'Rise of the Triad: Dark War', original 1994-12-21 (Steam store API), not the 2013 remake"
+sells,steam,Q2482386@pc,Q2482386,Realms of Arkania: Blade of Destiny,ok,"app 267670 is 'Realms of Arkania 1 - Blade of Destiny Classic', the 1992 game, not the 2013 remake"
+sells,steam,Q97275692@pc,Q97275692,The Black Hole,wrong,"app 1577350 is a 2021 third-person shooter (Steam description); Wikidata puts its Steam ID on the 1982 game; excluded in harvest/pchistory.py WRONG_IDS"
