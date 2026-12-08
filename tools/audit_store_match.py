@@ -138,11 +138,17 @@ def audit(sources: Path = SOURCES) -> list[dict]:
     return out
 
 
-def reviewed(path: Path = REVIEWED) -> dict[tuple, dict]:
-    if not path.exists():
-        return {}
-    with path.open(encoding="utf-8", newline="") as f:
-        return {(r["table"], r["seller"], r["release"], r["work"]): r for r in csv.DictReader(f)}
+def reviewed(path: Path | None = None) -> dict[tuple, dict]:
+    """Verdicts: fixes2's file, plus any other source's own store_match_reviewed.csv (its rows' reviews)."""
+    paths = [path] if path else [REVIEWED] + sorted(p for p in SOURCES.glob("*/store_match_reviewed.csv")
+                                                     if p != REVIEWED)
+    out = {}
+    for p in paths:
+        if p.exists():
+            with p.open(encoding="utf-8", newline="") as f:
+                for r in csv.DictReader(f):
+                    out.setdefault((r["table"], r["seller"], r["release"], r["work"]), r)
+    return out
 
 
 def summary(sources: Path = SOURCES) -> dict:
