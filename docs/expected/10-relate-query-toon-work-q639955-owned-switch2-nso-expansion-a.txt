@@ -1,3 +1,3 @@
-$ relate query --database data/playable.rl --read-only --param work='"Q639955"' --param 'owned=["switch2","nso-expansion"]' --param asof='"2026-12-07"' < queries/routes.cypher
+$ relate query --toon --database data/playable.rl --read-only --param work='"Q639955"' --param 'owned=["switch2","nso-expansion"]' --param asof='"2026-12-07"' < queries/routes.cypher
 rows[1]{how,via,via_id,device,device_id,release,release_kind,in_compilation,chain,chain_kinds,sources}:
   subscription,"Nintendo Switch Online + Expansion Pack > Nintendo Classics: GameCube (Expansion Pack, Switch 2 only)",nso-expansion,Nintendo Switch 2,switch2,Super Mario Sunshine,emulated,false,["Super Mario Sunshine"],[],["https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380","https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"]

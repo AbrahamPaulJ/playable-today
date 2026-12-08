@@ -35,7 +35,7 @@ term["cli"] = {"cmd": 'playable "Super Mario Sunshine" --own switch2,nso-expansi
 
 # 2. Relate's own CLI, the same statement on the same file (the README's one-liner).
 params = ["--param", 'work="Q639955"', "--param", 'owned=["switch2","nso-expansion"]', "--param", f'asof="{TODAY}"']
-term["relate"] = {"cmd": "relate query --database data/playable.rl --read-only --param work='\"Q639955\"' "
+term["relate"] = {"cmd": "relate query --toon --database data/playable.rl --read-only --param work='\"Q639955\"' "
                          "--param 'owned=[\"switch2\",\"nso-expansion\"]' --param asof='\"%s\"' < queries/routes.cypher" % TODAY,
                   "out": run([RELATE, "query", "--database", "data/playable.rl", "--read-only", *params],
                              stdin=(ROOT / "queries" / "routes.cypher").read_text(encoding="utf-8"))}

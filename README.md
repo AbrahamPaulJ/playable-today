@@ -87,7 +87,7 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
     itself (games sold today only inside a compilation; games per subscription tier; what joined or left a
     subscription since a date; store delistings; the nightly feed runs; the graph type). The page lists them in **Query the graph
     yourself**, with an editable Cypher box on the read-only store (Relate refuses writes), and Relate's CLI runs the
-    same files: `relate query --database data/playable.rl --read-only --param asof='"2026-12-07"' <
+    same files: `relate query --toon --database data/playable.rl --read-only --param asof='"2026-12-07"' <
     queries/saved/tiers-by-catalogue.cypher`. Dates from our first harvest day (when we first saw or missed a game,
     not when it happened) are flagged on the edge and left out of the joined/left/delisted queries.
   - **What one delisting would erase** is a write that is never kept
@@ -142,7 +142,7 @@ runs every command and compares, so these docs cannot drift from the code).
 ([install](https://relatedb.ai/docs/get-started/install/)):
 
 ```bash
-relate query --database data/playable.rl --read-only --param work='"Q639955"'   --param 'owned=["switch2","nso-expansion"]' --param asof='"2026-12-07"' < queries/routes.cypher
+relate query --toon --database data/playable.rl --read-only --param work='"Q639955"'   --param 'owned=["switch2","nso-expansion"]' --param asof='"2026-12-07"' < queries/routes.cypher
 ```
 
 **Agents (MCP).** Add to Claude Code / Claude Desktop (`.mcp.json` or `claude_desktop_config.json`):

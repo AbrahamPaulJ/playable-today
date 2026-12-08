@@ -1,4 +1,4 @@
-$ relate query --database data/playable.rl --read-only --param asof='"2026-12-07"' < queries/saved/tiers-by-catalogue.cypher
+$ relate query --toon --database data/playable.rl --read-only --param asof='"2026-12-07"' < queries/saved/tiers-by-catalogue.cypher
 rows[10]{tier,games}:
   Antstream Arcade,1313
   PlayStation Plus Premium,935
