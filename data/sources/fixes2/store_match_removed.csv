@@ -1,0 +1,42 @@
+harvester,table,seller,release,from,until,source,reassigned_to,why
+coverage,sells,ps-store,Q2656776@ps4,2023-04-27,,https://store.playstation.com/en-us/product/UP0082-PPSA08177_00-PS5UP00LIVEALIVE,,the 2022-2023 products are the HD-2D remake
+coverage,sells,eshop-switch,Q2656776@switch,2022-07-22,,https://www.nintendo.com/us/store/products/live-a-live-switch/,,the 2022-2023 products are the HD-2D remake
+coverage,sells,ps-store,Q2656776@ps5,2023-04-27,,https://store.playstation.com/en-us/product/UP0082-PPSA08177_00-PS5UP00LIVEALIVE,,the 2022-2023 products are the HD-2D remake
+coverage,sells,ps-store,Q8046054@ps4,2019-10-01,,https://store.playstation.com/en-us/product/UP4774-CUSA13223_00-YUNO000000000PS4,,the 2019 PS4/Switch products are the 2017 remake
+coverage,sells,eshop-switch,Q8046054@switch,2019-10-01,,https://www.nintendo.com/us/store/products/yu-no-a-girl-who-chants-love-at-the-bound-of-this-world-switch/,,the 2019 PS4/Switch products are the 2017 remake
+coverage,sells,eshop-switch,Q16564568@switch,2023-03-09,,https://www.nintendo.com/us/store/products/ib-switch/,,the 2023-2024 console releases are the 2022 remake of Ib
+coverage,sells,ps-store,Q18515944@ps4,2022-10-04,,https://store.playstation.com/en-us/product/UP0002-CUSA01842_00-OWORIGINS0000000,,from 2022-10-04 the Overwatch store pages sell Overwatch 2
+coverage,sells,eshop-switch,Q18515944@switch,2022-10-04,,https://www.nintendo.com/us/store/products/overwatch-switch/,,from 2022-10-04 the Overwatch store pages sell Overwatch 2
+coverage,sells,eshop-switch,Q1051853@switch,2017-06-20,,https://www.nintendo.com/us/store/products/cave-story-plus-switch/,,"the eShop product is Cave Story+ (2017), which our data links as a remake; the same listing is on its release"
+coverage,sells,ps-store,Q54859@ps4,2015-11-17,,https://store.playstation.com/en-us/product/UP0006-CUSA00640_00-SWBULTIMATEPREOR,,PS Store CUSA00640 (2015) and Microsoft Store BZSWRLXJM182 are Star Wars Battlefront (2015)
+coverage,sells,ps-store,Q54865@ps4,2017-11-17,,https://store.playstation.com/en-us/product/UP0006-CUSA05770_00-BATTLEFRONTII000,,CUSA05770 BATTLEFRONTII000 and Microsoft Store BPV56ZX2B8PJ are Star Wars Battlefront II (2017)
+coverage,sells,eshop-switch,Q1886140@switch,2024-05-23,,https://www.nintendo.com/us/store/products/wizardry-proving-grounds-of-the-mad-overlord-switch/,,the 2024 Switch game is the 2023 remake
+coverage,sells,eshop-switch,Q2588801@switch,2020-04-24,,https://www.nintendo.com/us/store/products/trials-of-mana-switch/,,the 2020 Switch game is the remake
+coverage,sells,ps-store,Q7897632@ps5,2024-10-04,,https://store.playstation.com/en-us/product/EP9000-PPSA15421_00-FULLGAME00000001,,the 2024 PS5 product is the remake
+coverage,sells,ps-store,Q16564568@ps4,2024-03-14,,https://store.playstation.com/en-us/product/UP0969-CUSA44547_00-0007100494122674,,the 2023-2024 console releases are the 2022 remake of Ib
+coverage,sells,ps-store,Q16564568@ps5,2024-03-14,,https://store.playstation.com/en-us/product/UP0969-PPSA17837_00-0218418806788350,,the 2023-2024 console releases are the 2022 remake of Ib
+coverage,sells,ms-store,Q23303246@xboxone,2024-09-12,,https://www.xbox.com/en-US/games/store/x/9NG3C8RL2SLN,,"the 2024 console products are Who's Your Daddy?! (2022), linked as a remake"
+coverage,sells,ps-store,Q23303246@ps4,2024-05-02,,https://store.playstation.com/en-us/product/UP7721-PPSA16193_00-0772057819776235,,"the 2024 console products are Who's Your Daddy?! (2022), linked as a remake"
+msstore,sells,ms-store,Q973459@xboxone,2016-03-29,,https://www.xbox.com/en-US/games/store/x/BP4S3XLJG78M,,Microsoft Store BP4S3XLJG78M (2016) is Killer Instinct (2013)
+msstore,sells,ms-store,Q6497116@xboxseries,2021-08-26,,https://www.xbox.com/en-US/games/store/x/9P6PQLFP9BN0,,Microsoft Store 9P6PQLFP9BN0 (2021) is Myst (2021)
+msstore,sells,ms-store,Q6497116@xboxone,2021-08-26,,https://www.xbox.com/en-US/games/store/x/9P6PQLFP9BN0,,Microsoft Store 9P6PQLFP9BN0 (2021) is Myst (2021)
+nintendo,sells,eshop-switch,Q1063119@switch,2023-11-17,,https://en.wikipedia.org/w/index.php?title=Super_Mario_RPG&oldid=1386805930,Q119822934,the 2023 Switch game is the remake
+nintendo,sells,eshop-switch,Q1075255@switch,2024-05-23,,https://en.wikipedia.org/w/index.php?title=Paper_Mario:_The_Thousand-Year_Door&oldid=1381816737,Q122560431,the 2024 Switch game is the remake
+nintendo,sells,eshop-switch,Q1574163@switch,2024-02-16,,https://en.wikipedia.org/w/index.php?title=Mario_vs._Donkey_Kong&oldid=1389680697,Q122616135,the 2024 Switch game is the remake
+psstore,sells,ps-store,Q1200987@ps4,2020-07-28,,https://store.playstation.com/en-us/product/UP4389-CUSA14899_00-DAH1REMAKEUS0000,,"the 2020 store products (PS Store id DAH1REMAKE, Xbox Series) are the 2020 remake"
+psstore,sells,ps-store,Q817369@ps4,2018-04-20,,https://store.playstation.com/en-us/product/UP9000-CUSA07408_00-00000000GODOFWAR,,PS Store CUSA07408 GODOFWAR (2018-04-20) is God of War (2018)
+psstore,sells,ps-store,Q317620@ps4,2014-01-18,,https://store.playstation.com/en-us/product/UP0082-CUSA00107_00-000000TOMBRAIDER,,PS Store CUSA00107 TOMBRAIDER (2014-01) is Tomb Raider: Definitive Edition (2013 reboot)
+storecheck,sells,ms-store,Q1200987@xboxseries,2020-11-10,,https://www.xbox.com/en-US/games/store/x/C01MSK2X5HPQ,,"the 2020 store products (PS Store id DAH1REMAKE, Xbox Series) are the 2020 remake"
+storecheck,sells,ps-store,Q1800173@ps4,2018-02-15,,https://store.playstation.com/en-us/product/UP0082-CUSA09565_00-SECRETOFMANAPS40,,PS Store SECRETOFMANAPS40 (2018) is the 2018 remake
+storecheck,sells,ms-store,Q54859@xboxone,2018-04-23,,https://www.xbox.com/en-US/games/store/x/BZSWRLXJM182,,PS Store CUSA00640 (2015) and Microsoft Store BZSWRLXJM182 are Star Wars Battlefront (2015)
+storecheck,sells,ms-store,Q54865@xboxone,2018-04-23,,https://www.xbox.com/en-US/games/store/x/BPV56ZX2B8PJ,Q29154231@xboxone,CUSA05770 BATTLEFRONTII000 and Microsoft Store BPV56ZX2B8PJ are Star Wars Battlefront II (2017)
+storecheck,sells,ms-store,Q54865@xboxseries,2020-11-10,,https://www.xbox.com/en-US/games/store/x/BPV56ZX2B8PJ,,CUSA05770 BATTLEFRONTII000 and Microsoft Store BPV56ZX2B8PJ are Star Wars Battlefront II (2017)
+storecheck,sells,ps-store,Q846051@ps4,2018-02-06,,https://store.playstation.com/en-us/product/UP9000-CUSA08034_00-SOTC0000000000US,,PS Store CUSA08034 (2018) is the 2018 remake
+subs_history,offers,gamepass-ultimate,Q597781@xboxone,2020-08-20,2026-12-07,https://docs.google.com/spreadsheets/d/1kspw-4paT-eE5-mrCrc4R9tg70lH2ZTFrJOUmOtOytg/edit,Q55210617@xboxone,"Game Pass added Battletoads (2020, Dlala/Rare) on 2020-08-20, the 2020 game, not the 1991 one"
+subs_history,offers,pc-gamepass,Q597781@pc,2020-08-20,2026-12-07,https://docs.google.com/spreadsheets/d/1kspw-4paT-eE5-mrCrc4R9tg70lH2ZTFrJOUmOtOytg/edit,Q55210617@pc,"Game Pass added Battletoads (2020, Dlala/Rare) on 2020-08-20, the 2020 game, not the 1991 one"
+subs_history,offers,gamepass-ultimate,Q597781@pc,2020-08-20,2026-12-07,https://docs.google.com/spreadsheets/d/1kspw-4paT-eE5-mrCrc4R9tg70lH2ZTFrJOUmOtOytg/edit,Q55210617@pc,"Game Pass added Battletoads (2020, Dlala/Rare) on 2020-08-20, the 2020 game, not the 1991 one"
+subs_history,offers,psplus-extra,Q942390@ps4,2022-06-13,,https://web.archive.org/web/20220613122247/https://www.playstation.com/en-us/ps-plus/games/,Q60099491,PS Plus Extra (June 2022) lists MediEvil (2019 remake)
+psstore,sells,ps-store,Q275950@ps4,2023-03-24,,https://store.playstation.com/en-us/product/UP0102-PPSA07411_00-RE4RMAINGAME0000,,PS Store PPSA07411 RE4RMAINGAME (2023-03-24) is the 2023 remake
+subs_history,offers,gamepass-premium,Q597781@pc,2025-10-01,2026-12-07,https://docs.google.com/spreadsheets/d/1kspw-4paT-eE5-mrCrc4R9tg70lH2ZTFrJOUmOtOytg/edit,Q55210617@pc,"Game Pass (Premium, from 2025-10-01) lists Battletoads (2020), not the 1991 game; removed by hand (listing date outside the audit window)"
+xbox,releases+release_of+runs_on,,Q1197566@xbox360,,,https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1387832471,Q78649215@xbox360,"The Xbox 360 Lode Runner (Tozai, 2009; Wikidata Q78649215) is a remake, not the 1983 game; release moved to that work"
+msstore_bc,sells,ms-store,Q1197566@xbox360,2015-11-12,,https://www.xbox.com/en-US/games/store/x/C3MBTRVX085R,Q78649215@xbox360,"Microsoft Store C3MBTRVX085R is Lode Runner (2009, Xbox Live Arcade remake)"

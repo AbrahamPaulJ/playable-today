@@ -1,0 +1,66 @@
+table,seller,release,work,title,verdict,note
+sells,ps-store,Q2656776@ps4,Q2656776,Live A Live,wrong,the 2022-2023 products are the HD-2D remake
+sells,eshop-switch,Q2656776@switch,Q2656776,Live A Live,wrong,the 2022-2023 products are the HD-2D remake
+sells,ps-store,Q2656776@ps5,Q2656776,Live A Live,wrong,the 2022-2023 products are the HD-2D remake
+sells,ps-store,Q8046054@ps4,Q8046054,YU-NO: A girl who chants love at the bound of this world,wrong,the 2019 PS4/Switch products are the 2017 remake
+sells,eshop-switch,Q8046054@switch,Q8046054,YU-NO: A girl who chants love at the bound of this world,wrong,the 2019 PS4/Switch products are the 2017 remake
+sells,eshop-switch,Q16564568@switch,Q16564568,Ib,wrong,the 2023-2024 console releases are the 2022 remake of Ib
+sells,ps-store,Q18515944@ps4,Q18515944,Overwatch,wrong,from 2022-10-04 the Overwatch store pages sell Overwatch 2
+sells,eshop-switch,Q18515944@switch,Q18515944,Overwatch,wrong,from 2022-10-04 the Overwatch store pages sell Overwatch 2
+sells,eshop-switch,Q1051853@switch,Q1051853,Cave Story,wrong,"the eShop product is Cave Story+ (2017), which our data links as a remake; the same listing is on its release"
+sells,ps-store,Q3108852@ps4,Q3108852,Gley Lancer,ok,Ratalaika's 2021 release emulates the 1992 game; the listing is also on Q108935309's release
+sells,ps-store,Q3108852@ps5,Q3108852,Gley Lancer,ok,Ratalaika's 2021 release emulates the 1992 game; the listing is also on Q108935309's release
+sells,ps-store,Q54859@ps4,Q54859,Star Wars: Battlefront,wrong,PS Store CUSA00640 (2015) and Microsoft Store BZSWRLXJM182 are Star Wars Battlefront (2015)
+sells,ps-store,Q54865@ps4,Q54865,Star Wars: Battlefront II,wrong,CUSA05770 BATTLEFRONTII000 and Microsoft Store BPV56ZX2B8PJ are Star Wars Battlefront II (2017)
+sells,ms-store,Q535940@xboxseries,Q535940,Final Fantasy III,ok,Q535940 is Final Fantasy VI (sold as Final Fantasy III in 1994); the product FF6PS4APPNA / Xbox listing is the FF VI Pixel Remaster
+sells,eshop-switch,Q1592267@switch,Q1592267,Head Over Heels,unsure,not checked which version the 2021 Switch product is; left as it is
+sells,eshop-switch,Q1886140@switch,Q1886140,Wizardry: Proving Grounds of the Mad Overlord,wrong,the 2024 Switch game is the 2023 remake
+sells,eshop-switch,Q2588801@switch,Q2588801,Trials of Mana,wrong,the 2020 Switch game is the remake
+sells,eshop-switch,Q2746450@switch,Q2746450,Chip's Challenge,ok,"the 2024 Switch release is a port of the 1989 game; local:chip-s-challenge is a second work for the same game (duplicate work, not a wrong listing)"
+sells,eshop-switch,Q7489775@switch,Q7489775,Shark! Shark!,unsure,not checked which version the 2023 Switch product is; left as it is
+sells,ps-store,Q7897632@ps5,Q7897632,Until Dawn,wrong,the 2024 PS5 product is the remake
+sells,ps-store,Q16564568@ps4,Q16564568,Ib,wrong,the 2023-2024 console releases are the 2022 remake of Ib
+sells,ps-store,Q16564568@ps5,Q16564568,Ib,wrong,the 2023-2024 console releases are the 2022 remake of Ib
+sells,ms-store,Q23303246@xboxone,Q23303246,Who's Your Daddy,wrong,"the 2024 console products are Who's Your Daddy?! (2022), linked as a remake"
+sells,ps-store,Q23303246@ps4,Q23303246,Who's Your Daddy,wrong,"the 2024 console products are Who's Your Daddy?! (2022), linked as a remake"
+sells,eshop-switch,Q92203618@switch,Q92203618,The Walking Dead: The Complete First Season,ok,two works for the same release; listing is that game
+sells,steam,Q2742747@pc,Q2742747,Crack Down,ok,Sega Mega Drive Classics on Steam sold the 1990 game
+sells,ms-store,Q973459@xboxone,Q973459,Killer Instinct,wrong,Microsoft Store BP4S3XLJG78M (2016) is Killer Instinct (2013)
+sells,ms-store,Q6497116@xboxseries,Q6497116,Myst,wrong,Microsoft Store 9P6PQLFP9BN0 (2021) is Myst (2021)
+sells,ms-store,Q6497116@xboxone,Q6497116,Myst,wrong,Microsoft Store 9P6PQLFP9BN0 (2021) is Myst (2021)
+sells,ms-store,Q5459950@xbox360,Q5459950,Flock!,ok,Xbox 360 backward-compatible Flock! (2009)
+sells,ms-store,Q173626@xbox360,Q173626,PAC-MAN,ok,Xbox 360 PAC-MAN (Xbox Live Arcade) emulates the 1980 game
+sells,ms-store,Q1535818@xbox360,Q1535818,Prey,ok,Xbox 360 backward-compatible Prey (2006); Prey (2017) is not an Xbox 360 game
+sells,eshop-switch,Q1063119@switch,Q1063119,Super Mario RPG,wrong,the 2023 Switch game is the remake
+sells,eshop-switch,Q1075255@switch,Q1075255,Paper Mario: The Thousand-Year Door,wrong,the 2024 Switch game is the remake
+sells,eshop-switch,Q1574163@switch,Q1574163,Mario vs. Donkey Kong,wrong,the 2024 Switch game is the remake
+sells,steam,Q1114451@pc,Q1114451,Worms Pinball,ok,Steam app 70660 is Worms Pinball (1998)
+sells,steam,Q1154327@pc,Q1154327,XIII,unsure,Steam app 1170760 (2020-06-11): remake or classic not checked; left as it is
+sells,steam,Q3529185@pc,Q3529185,Tinhead,ok,the 2019 Steam release is the 1993 game re-released
+sells,steam,Q18663726@pc,Q18663726,Stone Protectors,ok,the 2022 Steam release is the 1994 game re-released; the local work is a duplicate of it
+sells,ps-store,Q1200987@ps4,Q1200987,Destroy All Humans!,wrong,"the 2020 store products (PS Store id DAH1REMAKE, Xbox Series) are the 2020 remake"
+sells,ps-store,Q535940@ps4,Q535940,Final Fantasy III,ok,Q535940 is Final Fantasy VI (sold as Final Fantasy III in 1994); the product FF6PS4APPNA / Xbox listing is the FF VI Pixel Remaster
+sells,ps-store,Q817369@ps4,Q817369,God of War,wrong,PS Store CUSA07408 GODOFWAR (2018-04-20) is God of War (2018)
+sells,ps-store,Q317620@ps4,Q317620,Tomb Raider,wrong,PS Store CUSA00107 TOMBRAIDER (2014-01) is Tomb Raider: Definitive Edition (2013 reboot)
+sells,gog,Q752835@pc,Q752835,Silent Hill 2,unsure,GOG page silent_hill_2 (2025): not checked; left as it is
+sells,steam,local:clone-drone-in-the-danger-zone@pc,local:clone-drone-in-the-danger-zone,Clone Drone in the Danger Zone,ok,two works for the same game (Q97362233 and a local key); the listing is that game
+sells,ms-store,Q1200987@xboxseries,Q1200987,Destroy All Humans!,wrong,"the 2020 store products (PS Store id DAH1REMAKE, Xbox Series) are the 2020 remake"
+sells,ps-store,Q1800173@ps4,Q1800173,Secret of Mana,wrong,PS Store SECRETOFMANAPS40 (2018) is the 2018 remake
+sells,ms-store,Q54859@xboxone,Q54859,Star Wars: Battlefront,wrong,PS Store CUSA00640 (2015) and Microsoft Store BZSWRLXJM182 are Star Wars Battlefront (2015)
+sells,ms-store,Q54865@xboxone,Q54865,Star Wars: Battlefront II,wrong,CUSA05770 BATTLEFRONTII000 and Microsoft Store BPV56ZX2B8PJ are Star Wars Battlefront II (2017)
+sells,ms-store,Q54865@xboxseries,Q54865,Star Wars: Battlefront II,wrong,CUSA05770 BATTLEFRONTII000 and Microsoft Store BPV56ZX2B8PJ are Star Wars Battlefront II (2017)
+sells,ps-store,Q846051@ps4,Q846051,Shadow of the Colossus,wrong,PS Store CUSA08034 (2018) is the 2018 remake
+sells,ms-store,Q92203618@xboxseries,Q92203618,The Walking Dead: The Complete First Season,ok,two works for the same release; listing is that game
+offers,psplus-premium,stream:psplus-premium:Q1153708,Q1153708,Demon's Souls,unsure,PS Plus Premium streaming of the PS3 game; not checked further; left as it is
+offers,gamepass-premium,Q729074@xbox360,Q729074,Dead Space,unsure,EA Play (in Game Pass) lists Dead Space (2008) as well as the 2023 remake; left as it is
+offers,gamepass-premium,Q729074@pc,Q729074,Dead Space,unsure,EA Play (in Game Pass) lists Dead Space (2008) as well as the 2023 remake; left as it is
+offers,gamepass-ultimate,Q597781@xboxone,Q597781,Battletoads,wrong,"Game Pass added Battletoads (2020, Dlala/Rare) on 2020-08-20, the 2020 game, not the 1991 one"
+offers,pc-gamepass,Q597781@pc,Q597781,Battletoads,wrong,"Game Pass added Battletoads (2020, Dlala/Rare) on 2020-08-20, the 2020 game, not the 1991 one"
+offers,gamepass-ultimate,Q597781@pc,Q597781,Battletoads,wrong,"Game Pass added Battletoads (2020, Dlala/Rare) on 2020-08-20, the 2020 game, not the 1991 one"
+offers,gamepass-ultimate,local:clone-drone-in-the-danger-zone@xboxseries,local:clone-drone-in-the-danger-zone,Clone Drone in the Danger Zone,ok,two works for the same game (Q97362233 and a local key); the listing is that game
+offers,pc-gamepass,local:clone-drone-in-the-danger-zone@pc,local:clone-drone-in-the-danger-zone,Clone Drone in the Danger Zone,ok,two works for the same game (Q97362233 and a local key); the listing is that game
+offers,gamepass-ultimate,local:clone-drone-in-the-danger-zone@pc,local:clone-drone-in-the-danger-zone,Clone Drone in the Danger Zone,ok,two works for the same game (Q97362233 and a local key); the listing is that game
+offers,gamepass-premium,local:clone-drone-in-the-danger-zone@xboxseries,local:clone-drone-in-the-danger-zone,Clone Drone in the Danger Zone,ok,two works for the same game (Q97362233 and a local key); the listing is that game
+offers,psplus-extra,Q942390@ps4,Q942390,MediEvil,wrong,PS Plus Extra (June 2022) lists MediEvil (2019 remake)
+offers,gamepass-ultimate,Q729074@xbox360,Q729074,Dead Space,unsure,EA Play (in Game Pass) lists Dead Space (2008) as well as the 2023 remake; left as it is
+sells,ps-store,Q275950@ps4,Q275950,Resident Evil 4,wrong,PS Store PPSA07411 RE4RMAINGAME (2023-03-24) is the 2023 remake

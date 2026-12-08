@@ -1,7 +1,6 @@
 store,release,from,until,source
 steam,Q1272466,2005-07-11,,https://store.steampowered.com/app/3920/
 gog,Q1272466,2016-03-29,,https://www.gog.com/en/game/sid_meiers_pirates
-steam,Q15260509,2013-08-13,,https://store.steampowered.com/app/237630/
 steam,Q16267529,2013-11-15,,https://store.steampowered.com/app/257350/
 gog,Q16267529,,,https://www.gog.com/en/game/baldurs_gate_2_enhanced_edition
 steam,Q54920200,2019-01-24,,https://store.steampowered.com/app/883710/
@@ -148,7 +147,6 @@ steam,Q17182448,2019-12-03,,https://store.steampowered.com/app/976730/
 steam,Q51525001,2019-09-03,,https://store.steampowered.com/app/996580/
 steam,Q94579909,2020-06-05,,https://store.steampowered.com/app/1213210/
 steam,Q2320926,2012-08-31,,https://store.steampowered.com/app/214790/
-steam,Q7446152,,2026-12-07,"https://store.steampowered.com/app/34270/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q90004347,2013-11-07,,https://store.steampowered.com/app/260750/
 steam,Q92111420,2019-04-09,,https://store.steampowered.com/app/787480/
 gog,Q92203796,2020-02-17,,https://www.gog.com/en/game/wolfenstein_the_two_pack
@@ -340,7 +338,6 @@ gog,Q55295@pc,2015-04-28,,https://www.gog.com/en/game/star_wars_jedi_knight_jedi
 steam,Q55298@pc,2009-09-16,,https://store.steampowered.com/app/6030/
 gog,Q55298@pc,2015-04-28,,https://www.gog.com/en/game/star_wars_jedi_knight_ii_jedi_outcast
 steam,Q55312@pc,2015-04-28,,https://store.steampowered.com/app/355250/
-steam,Q55607@pc,,2026-12-07,"https://store.steampowered.com/app/34284/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q55817@pc,2022-05-06,,https://store.steampowered.com/app/1942050/
 steam,Q57270@pc,2007-08-21,,https://store.steampowered.com/app/7670/
 steam,Q59154@pc,2011-03-22,,https://store.steampowered.com/app/50130/
@@ -358,7 +355,6 @@ steam,Q74683@pc,2010-02-18,,https://store.steampowered.com/app/32450/
 gog,Q74683@pc,2018-03-01,,https://www.gog.com/en/game/lego_indiana_jones_2_the_adventure_continues
 steam,Q76255@pc,2007-11-12,,https://store.steampowered.com/app/7940/
 steam,Q76868@pc,2014-01-15,,https://store.steampowered.com/app/260210/
-steam,Q83265@pc,,2026-12-07,"https://store.steampowered.com/app/12120/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q83565@pc,2014-10-06,,https://store.steampowered.com/app/245300/
 steam,Q88855@pc,2020-09-04,,https://store.steampowered.com/app/1399480/
 steam,Q94355@pc,2014-10-06,,https://store.steampowered.com/app/301760/
@@ -444,12 +440,9 @@ steam,Q379807@pc,2006-09-14,,https://store.steampowered.com/app/3800/
 gog,Q379807@pc,,,https://www.gog.com/en/game/advent_rising
 steam,Q380918@pc,2012-11-12,,https://store.steampowered.com/app/202970/
 steam,Q388225@pc,2024-03-07,,https://store.steampowered.com/app/2229840/
-steam,Q389215@pc,,2026-12-07,"https://store.steampowered.com/app/557240/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-gog,Q389215@pc,,2026-12-07,https://www.gog.com/game/afterlife (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q390595@pc,2014-10-09,,https://store.steampowered.com/app/292120/
 steam,Q392183@pc,2013-02-22,,https://store.steampowered.com/app/217750/
 steam,Q392707@pc,2008-02-29,,https://store.steampowered.com/app/9460/
-steam,Q427050@pc,,2026-12-07,"https://store.steampowered.com/app/1655410/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q427050@pc,,2026-12-07,https://www.gog.com/game/witchaven (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q454621@pc,2014-06-12,,https://store.steampowered.com/app/287450/
 steam,Q472909@pc,2009-11-16,,https://store.steampowered.com/app/550/
@@ -469,8 +462,6 @@ steam,Q538821@pc,2020-06-04,,https://store.steampowered.com/app/1282690/
 steam,Q539018@pc,2013-09-24,,https://store.steampowered.com/app/242960/
 gog,Q539018@pc,2012-09-04,,https://www.gog.com/en/game/legacy_of_kain_blood_omen_2
 steam,Q540406@pc,2010-09-28,,https://store.steampowered.com/app/35130/
-steam,Q575505@pc,2012-02-16,,https://store.steampowered.com/app/108710/
-gog,Q575505@pc,2012-05-08,,https://www.gog.com/en/game/alan_wake
 steam,Q577381@pc,2020-09-21,,https://store.steampowered.com/app/1347780/
 gog,Q577381@pc,2020-09-21,,https://www.gog.com/en/game/freedom_fighters
 steam,Q577926@pc,2009-11-04,,https://store.steampowered.com/app/38490/
@@ -483,7 +474,6 @@ steam,Q580794@pc,2013-02-26,,https://store.steampowered.com/app/225260/
 gog,Q580794@pc,2013-07-23,,https://www.gog.com/en/game/brutal_legend
 steam,Q588710@pc,2026-11-05,,https://store.steampowered.com/app/2229820/
 gog,Q588710@pc,2012-04-12,,https://www.gog.com/en/game/theme_hospital
-steam,Q593781@pc,,2026-12-07,"https://store.steampowered.com/app/71111/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q599426@pc,2023-02-01,,https://store.steampowered.com/app/1920520/
 gog,Q599426@pc,2021-11-25,,https://www.gog.com/en/game/risky_woods
 steam,Q600707@pc,2014-01-21,,https://store.steampowered.com/app/247430/
@@ -494,7 +484,6 @@ gog,Q606894@pc,2013-06-04,,https://www.gog.com/en/game/rayman_origins
 gog,Q613124@pc,2020-10-02,,https://www.gog.com/en/game/silent_hill_4_the_room
 steam,Q613298@pc,2015-02-24,,https://store.steampowered.com/app/331160/
 steam,Q619427@pc,2013-11-12,,https://store.steampowered.com/app/242700/
-steam,Q626822@pc,,2026-12-07,"https://store.steampowered.com/app/211205/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q633046@pc,2009-11-13,,https://store.steampowered.com/app/24790/
 gog,Q634293@pc,2011-06-16,,https://www.gog.com/en/game/magic_carpet
 steam,Q634393@pc,2012-11-09,,https://store.steampowered.com/app/207040/
@@ -504,13 +493,10 @@ steam,Q640567@pc,2012-09-26,,https://store.steampowered.com/app/204360/
 steam,Q642107@pc,,2026-12-07,"https://store.steampowered.com/app/28050/ (delisted: appdetails success=false on 2026-12-07, US store)"
 steam,Q644433@pc,2014-10-15,,https://store.steampowered.com/app/262000/
 gog,Q644433@pc,2010-01-28,,https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers
-steam,Q648980@pc,2011-06-17,,https://store.steampowered.com/app/19680/
 steam,Q659990@pc,2019-08-22,,https://store.steampowered.com/app/1137650/
 gog,Q659990@pc,2022-01-20,,https://www.gog.com/en/game/switchblade
-steam,Q660148@pc,,2026-12-07,"https://store.steampowered.com/app/4720/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q663540@pc,2014-03-12,,https://store.steampowered.com/app/275570/
 gog,Q663540@pc,2014-12-19,,https://www.gog.com/en/game/summoner
-steam,Q665135@pc,,2026-12-07,"https://store.steampowered.com/app/301830/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q665785@pc,2007-03-29,,https://store.steampowered.com/app/7000/
 gog,Q665785@pc,2021-08-19,,https://www.gog.com/en/game/tomb_raider_legend
 steam,Q671152@pc,2011-03-22,,https://store.steampowered.com/app/108800/
@@ -518,7 +504,6 @@ steam,Q671824@pc,2020-10-02,,https://store.steampowered.com/app/1257890/
 gog,Q671824@pc,2019-12-20,,https://www.gog.com/en/game/the_legacy_realm_of_terror
 steam,Q672380@pc,2009-07-08,,https://store.steampowered.com/app/32340/
 gog,Q672380@pc,2015-03-19,,https://www.gog.com/en/game/loom
-steam,Q676563@pc,,2026-12-07,"https://store.steampowered.com/app/24960/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q677351@pc,2011-03-22,,https://store.steampowered.com/app/48190/
 steam,Q680816@pc,2015-07-16,,https://store.steampowered.com/app/270910/
 gog,Q680816@pc,2015-07-16,,https://www.gog.com/en/game/worms_world_party_remastered
@@ -531,7 +516,6 @@ gog,Q717733@pc,2008-12-04,,https://www.gog.com/en/game/arx_fatalis
 steam,Q718448@pc,2009-06-16,,https://store.steampowered.com/app/22320/
 gog,Q718448@pc,2015-08-26,,https://www.gog.com/en/game/the_elder_scrolls_iii_morrowind_goty_edition
 steam,Q719670@pc,2010-07-20,,https://store.steampowered.com/app/24780/
-steam,Q721001@pc,,2026-12-07,"https://store.steampowered.com/app/211203/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q725057@pc,,,https://store.steampowered.com/app/24980/
 steam,Q725902@pc,2009-09-05,,https://store.steampowered.com/app/32370/
 gog,Q725902@pc,2014-10-28,,https://www.gog.com/en/game/star_wars_knights_of_the_old_republic
@@ -563,10 +547,8 @@ steam,Q753749@pc,2010-10-19,,https://store.steampowered.com/app/22380/
 gog,Q753749@pc,2017-06-01,,https://www.gog.com/en/game/fallout_new_vegas_ultimate_edition
 steam,Q765359@pc,2009-12-23,,https://store.steampowered.com/app/11190/
 gog,Q765359@pc,2016-04-29,,https://www.gog.com/en/game/sherlock_holmes_versus_jack_the_ripper
-steam,Q787462@pc,,2026-12-07,"https://store.steampowered.com/app/71112/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q791454@pc,2020-06-11,,https://store.steampowered.com/app/1238820/
 steam,Q791569@pc,2017-04-11,,https://store.steampowered.com/app/460790/
-steam,Q794367@pc,,2026-12-07,"https://store.steampowered.com/app/15130/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q794367@pc,2009-03-26,,https://www.gog.com/en/game/beyond_good_and_evil
 steam,Q795360@pc,2007-03-29,,https://store.steampowered.com/app/6980/
 gog,Q795360@pc,2012-05-03,,https://www.gog.com/en/game/thief_3
@@ -616,7 +598,6 @@ steam,Q910938@pc,2009-08-19,,https://store.steampowered.com/app/38410/
 gog,Q910938@pc,2015-08-26,,https://www.gog.com/en/game/fallout_2
 steam,Q912958@pc,2012-10-11,,https://store.steampowered.com/app/216910/
 gog,Q912958@pc,2020-01-24,,https://www.gog.com/en/game/of_orcs_and_men
-steam,Q914286@pc,,2026-12-07,"https://store.steampowered.com/app/21660/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q914334@pc,2010-01-28,,https://store.steampowered.com/app/38700/
 steam,Q915860@pc,2008-11-21,,https://store.steampowered.com/app/8140/
 gog,Q915860@pc,2021-08-19,,https://www.gog.com/en/game/tomb_raider_underworld
@@ -636,8 +617,6 @@ steam,Q938935@pc,2008-11-06,,https://store.steampowered.com/app/19000/
 steam,Q939588@pc,2012-04-24,,https://store.steampowered.com/app/207610/
 gog,Q939588@pc,2020-05-11,,https://www.gog.com/en/game/walking_dead_season_1_the
 steam,Q940664@pc,2013-08-27,,https://store.steampowered.com/app/234080/
-steam,Q942588@pc,,2026-12-07,"https://store.steampowered.com/app/6090/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-gog,Q942588@pc,,2026-12-07,https://www.gog.com/game/armed_and_dangerous (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q945340@pc,2009-06-16,,https://store.steampowered.com/app/22340/
 gog,Q945340@pc,2018-08-17,,https://www.gog.com/en/game/call_of_cthulhu_dark_corners_of_the_earth
 steam,Q946795@pc,2008-01-04,,https://store.steampowered.com/app/12150/
@@ -661,7 +640,6 @@ steam,Q970101@pc,2019-07-09,,https://store.steampowered.com/app/1104480/
 gog,Q970101@pc,2022-01-20,,https://www.gog.com/en/game/soccer_kid
 steam,Q972627@pc,2016-04-14,,https://store.steampowered.com/app/366260/
 gog,Q972627@pc,2017-05-30,,https://www.gog.com/en/game/metal_slug_2
-steam,Q979080@pc,,2026-12-07,"https://store.steampowered.com/app/340990/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q985099@pc,2022-12-01,,https://store.steampowered.com/app/1793030/
 steam,Q995874@pc,2009-08-19,,https://store.steampowered.com/app/38420/
 gog,Q995874@pc,2015-08-26,,https://www.gog.com/en/game/fallout_tactics
@@ -671,7 +649,6 @@ steam,Q1027129@pc,2009-07-02,,https://store.steampowered.com/app/21980/
 gog,Q1027129@pc,2019-09-13,,https://www.gog.com/en/game/call_of_juarez_bound_in_blood
 steam,Q1037628@pc,2025-03-18,,https://store.steampowered.com/app/3328910/
 steam,Q1043534@pc,2016-04-19,,https://store.steampowered.com/app/403430/
-steam,Q1046574@pc,,2026-12-07,"https://store.steampowered.com/app/34276/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1051980@pc,,2026-12-07,"https://store.steampowered.com/app/13210/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1061361@pc,2009-01-23,,https://store.steampowered.com/app/22130/
 gog,Q1061361@pc,2015-04-15,,https://www.gog.com/en/game/hearts_of_iron_ii_complete
@@ -684,35 +661,28 @@ steam,Q1067214@pc,2011-10-11,,https://store.steampowered.com/app/102600/
 steam,Q1068778@pc,,2026-12-07,"https://store.steampowered.com/app/13650/ (delisted: appdetails success=false on 2026-12-07, US store)"
 gog,Q1068778@pc,,,https://www.gog.com/en/game/tom_clancys_rainbow_six
 steam,Q1069059@pc,2011-03-04,,https://store.steampowered.com/app/71250/
-steam,Q1069752@pc,,2026-12-07,"https://store.steampowered.com/app/71117/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1070478@pc,2024-03-07,,https://store.steampowered.com/app/2616430/
 gog,Q1070478@pc,2012-04-18,,https://www.gog.com/en/game/populous_the_beginning
 steam,Q1071278@pc,2020-03-19,,https://store.steampowered.com/app/1148590/
 gog,Q1071278@pc,2022-06-23,,https://www.gog.com/en/game/doom_64
-steam,Q1076519@pc,2010-09-09,,https://store.steampowered.com/app/21970/
 steam,Q1077080@pc,2024-03-07,,https://store.steampowered.com/app/2616460/
 gog,Q1077080@pc,2011-08-25,,https://www.gog.com/en/game/dungeon_keeper_2
 steam,Q1091127@pc,2010-12-20,,https://store.steampowered.com/app/15740/
 gog,Q1091127@pc,2016-09-01,,https://www.gog.com/en/game/oddworld_munchs_oddysee
 steam,Q1093995@pc,2017-11-28,,https://store.steampowered.com/app/749140/
 steam,Q1100752@pc,2009-08-24,,https://store.steampowered.com/app/37960/
-steam,Q1112940@pc,,2026-12-07,"https://store.steampowered.com/app/34285/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1114167@pc,2010-03-23,,https://store.steampowered.com/app/8190/
 gog,Q1114167@pc,2021-10-27,,https://www.gog.com/en/game/just_cause_2_complete_edition
 steam,Q1114451@pc,2011-10-19,,https://store.steampowered.com/app/70660/
 steam,Q1114671@pc,,2026-12-07,"https://store.steampowered.com/app/765900/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q1114671@pc,2013-05-14,,https://www.gog.com/en/game/leisure_suit_larry_magna_cum_laude_uncut_and_uncensored
-steam,Q1114985@pc,,2026-12-07,"https://store.steampowered.com/app/34272/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q1128569@pc,2013-08-13,,https://www.gog.com/en/game/the_lords_of_midnight
 gog,Q1130980@pc,2020-12-02,,https://www.gog.com/en/game/sam_max_save_the_world_remastered
-steam,Q1134672@pc,,2026-12-07,"https://store.steampowered.com/app/71116/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1135890@pc,2008-12-08,,https://store.steampowered.com/app/18500/
 steam,Q1138297@pc,2010-03-01,,https://store.steampowered.com/app/40100/
 gog,Q1138297@pc,2020-06-05,,https://www.gog.com/en/game/supreme_commander_2
-steam,Q1139272@pc,,2026-12-07,"https://store.steampowered.com/app/71230/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1141140@pc,2015-10-20,,https://store.steampowered.com/app/397330/
 gog,Q1141140@pc,2014-11-08,,https://www.gog.com/en/game/little_big_adventure
-steam,Q1143285@pc,,2026-12-07,"https://store.steampowered.com/app/71164/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1143738@pc,2007-02-27,,https://store.steampowered.com/app/7110/
 gog,Q1143738@pc,2013-06-11,,https://www.gog.com/en/game/jade_empire_special_edition
 steam,Q1148043@pc,2007-02-02,,https://store.steampowered.com/app/6220/
@@ -735,7 +705,6 @@ gog,Q1187668@pc,2013-04-16,,https://www.gog.com/en/game/overlord_raising_hell
 steam,Q1188904@pc,2017-05-22,,https://store.steampowered.com/app/306130/
 gog,Q1192945@pc,2017-02-16,,https://www.gog.com/en/game/the_dagger_of_amon_ra
 steam,Q1194033@pc,2012-01-19,,https://store.steampowered.com/app/202530/
-steam,Q1206683@pc,,2026-12-07,"https://store.steampowered.com/app/222940/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q1206683@pc,2018-09-14,,https://www.gog.com/en/game/the_king_of_fighters_xiii
 steam,Q1226632@pc,2026-02-12,,https://store.steampowered.com/app/4249130/
 gog,Q1226632@pc,2025-01-29,,https://www.gog.com/en/game/dino_crisis
@@ -743,10 +712,8 @@ steam,Q1229899@pc,2015-06-23,,https://store.steampowered.com/app/371180/
 gog,Q1229899@pc,2020-07-31,,https://www.gog.com/en/game/super_3d_noahs_ark
 steam,Q1248594@pc,2026-04-01,,https://store.steampowered.com/app/4249100/
 gog,Q1248594@pc,2024-06-26,,https://www.gog.com/en/game/resident_evil
-steam,Q1264434@pc,,2026-12-07,"https://store.steampowered.com/app/240180/ (delisted: appdetails success=false on 2026-12-07, US store)"
 steam,Q1265745@pc,2011-06-20,,https://store.steampowered.com/app/39160/
 steam,Q1274056@pc,,2026-12-07,"https://store.steampowered.com/app/251770/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q1275724@pc,,2026-12-07,"https://store.steampowered.com/app/211200/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q1280928@pc,,,https://www.gog.com/en/game/panzer_general_2
 steam,Q1325327@pc,2008-04-09,,https://store.steampowered.com/app/13540/
 steam,Q1328117@pc,2015-04-16,,https://store.steampowered.com/app/359220/
@@ -755,13 +722,11 @@ steam,Q1328166@pc,2015-02-24,,https://store.steampowered.com/app/331750/
 steam,Q1334705@pc,2014-02-14,,https://store.steampowered.com/app/250180/
 gog,Q1334705@pc,2017-05-30,,https://www.gog.com/en/game/metal_slug_3
 steam,Q1339030@pc,2011-08-02,,https://store.steampowered.com/app/48000/
-gog,Q1339030@pc,,2026-12-07,https://www.gog.com/game/limbo (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q1340662@pc,2010-02-16,,https://store.steampowered.com/app/10680/
 steam,Q1343613@pc,2016-12-06,,https://store.steampowered.com/app/366240/
 gog,Q1343613@pc,2017-10-05,,https://www.gog.com/en/game/garou_mark_of_the_wolves
 steam,Q1348266@pc,2014-11-26,,https://store.steampowered.com/app/257260/
 gog,Q1348266@pc,2013-06-04,,https://www.gog.com/en/game/inherit_the_earth
-steam,Q1355850@pc,,2026-12-07,"https://store.steampowered.com/app/34281/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1371726@pc,2014-05-26,,https://store.steampowered.com/app/243470/
 steam,Q1372919@pc,2017-11-17,,https://store.steampowered.com/app/745870/
 steam,Q1411498@pc,2009-07-08,,https://store.steampowered.com/app/6040/
@@ -815,25 +780,19 @@ gog,Q1785007@pc,2020-07-31,,https://www.gog.com/en/game/pushover
 steam,Q1798032@pc,2022-04-26,,https://store.steampowered.com/app/1812290/
 gog,Q1798032@pc,2022-05-19,,https://www.gog.com/en/game/the_elder_scrolls_arena
 steam,Q1801455@pc,2011-11-14,,https://store.steampowered.com/app/55230/
-steam,Q1855957@pc,,2026-12-07,"https://store.steampowered.com/app/219950/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1881315@pc,2009-09-17,,https://store.steampowered.com/app/38450/
 gog,Q1881315@pc,,,https://www.gog.com/en/game/mdk
-steam,Q1929072@pc,,2026-12-07,"https://store.steampowered.com/app/71120/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1944605@pc,2014-07-02,,https://store.steampowered.com/app/286770/
 gog,Q1944605@pc,2020-05-25,,https://www.gog.com/en/game/shadow_ops_red_mercury
 steam,Q1946230@pc,2020-10-13,,https://store.steampowered.com/app/1421120/
 steam,Q1955277@pc,2013-08-20,,https://store.steampowered.com/app/235600/
 gog,Q1970781@pc,2008-11-04,,https://www.gog.com/en/game/jagged_alliance
-steam,Q1971610@pc,,2026-12-07,"https://store.steampowered.com/app/34274/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q1979057@pc,,2026-12-07,"https://store.steampowered.com/app/12830/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q1979142@pc,,2026-12-07,"https://store.steampowered.com/app/71119/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1982922@pc,2008-06-13,,https://store.steampowered.com/app/15080/
 gog,Q1982922@pc,2016-02-16,,https://www.gog.com/en/game/rayman_raving_rabbids
 steam,Q1984081@pc,2021-07-23,,https://store.steampowered.com/app/1672350/
 steam,Q1984093@pc,2018-04-13,,https://store.steampowered.com/app/814570/
 steam,Q1984503@pc,2022-12-19,,https://store.steampowered.com/app/1703070/
 gog,Q1984503@pc,2022-12-19,,https://www.gog.com/en/game/airborne_ranger
-steam,Q1986123@pc,,2026-12-07,"https://store.steampowered.com/app/317580/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2000125@pc,2018-02-08,,https://store.steampowered.com/app/781240/
 steam,Q2004413@pc,2011-06-21,,https://store.steampowered.com/app/21100/
 gog,Q2004413@pc,2022-12-16,,https://www.gog.com/en/game/fear_3
@@ -864,7 +823,6 @@ steam,Q2074746@pc,2013-03-25,,https://store.steampowered.com/app/8870/
 gog,Q2074746@pc,2019-05-30,,https://www.gog.com/en/game/bioshock_infinite
 steam,Q2081437@pc,2007-06-26,,https://store.steampowered.com/app/6510/
 steam,Q2081896@pc,2012-05-04,,https://store.steampowered.com/app/205610/
-steam,Q2082291@pc,2012-11-27,,https://store.steampowered.com/app/214510/
 gog,Q2082291@pc,2024-08-22,,https://www.gog.com/en/game/lego_the_lord_of_the_rings
 steam,Q2087449@pc,2010-04-20,,https://store.steampowered.com/app/40930/
 steam,Q2088341@pc,2011-05-19,,https://store.steampowered.com/app/46510/
@@ -876,15 +834,11 @@ steam,Q2138242@pc,2023-03-23,,https://store.steampowered.com/app/2256420/
 gog,Q2138242@pc,2023-02-13,,https://www.gog.com/en/game/infiltrator
 steam,Q2140407@pc,2020-10-22,,https://store.steampowered.com/app/1443430/
 steam,Q2141683@pc,2016-04-19,,https://store.steampowered.com/app/403410/
-steam,Q2154888@pc,,2026-12-07,"https://store.steampowered.com/app/34312/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2155150@pc,2015-12-10,,https://store.steampowered.com/app/345350/
-steam,Q2160091@pc,,2026-12-07,"https://store.steampowered.com/app/34315/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2180479@pc,2006-11-07,,https://store.steampowered.com/app/4300/
 steam,Q2216367@pc,,2026-12-07,"https://store.steampowered.com/app/901663/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q2216367@pc,2022-01-12,,https://www.gog.com/en/game/sam_max_beyond_time_and_space
-steam,Q2239210@pc,,2026-12-07,"https://store.steampowered.com/app/34313/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2255492@pc,2013-09-03,,https://store.steampowered.com/app/242550/
-steam,Q2260930@pc,2016-04-27,,https://store.steampowered.com/app/366230/
 gog,Q2260930@pc,2017-05-30,,https://www.gog.com/en/game/baseball_stars_2
 steam,Q2264793@pc,2013-10-28,,https://store.steampowered.com/app/252330/
 steam,Q2265002@pc,2010-08-04,,https://store.steampowered.com/app/63610/
@@ -900,21 +854,16 @@ gog,Q2294466@pc,2021-09-29,,https://www.gog.com/en/game/blood_omen_legacy_of_kai
 steam,Q2313070@pc,2012-06-26,,https://store.steampowered.com/app/212630/
 steam,Q2334324@pc,,,https://store.steampowered.com/app/225640/
 gog,Q2334324@pc,,2026-12-07,https://www.gog.com/game/sacred_2_gold (delisted: not in the GOG US catalog on 2026-12-07)
-steam,Q2337304@pc,,2026-12-07,"https://store.steampowered.com/app/433300/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2337936@pc,2013-10-29,,https://store.steampowered.com/app/259190/
 gog,Q2337936@pc,2010-07-20,,https://www.gog.com/en/game/alone_in_the_dark_the_new_nightmare
 steam,Q2337997@pc,2016-12-13,,https://store.steampowered.com/app/548890/
 steam,Q2345685@pc,2011-05-12,,https://store.steampowered.com/app/57680/
 gog,Q2345685@pc,2021-04-26,,https://www.gog.com/en/game/the_first_templar
-steam,Q2362073@pc,,2026-12-07,"https://store.steampowered.com/app/34286/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2366086@pc,2012-04-27,,https://store.steampowered.com/app/98300/
-steam,Q2378952@pc,,2026-12-07,"https://store.steampowered.com/app/34280/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2386012@pc,2008-08-28,,https://store.steampowered.com/app/15710/
 gog,Q2386012@pc,2008-12-23,,https://www.gog.com/en/game/oddworld_abes_exoddus
-steam,Q2388752@pc,,2026-12-07,"https://store.steampowered.com/app/71240/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2389221@pc,2022-07-21,,https://store.steampowered.com/app/2072680/
 steam,Q2405612@pc,2017-04-25,,https://store.steampowered.com/app/624550/
-steam,Q2410458@pc,,2026-12-07,"https://store.steampowered.com/app/71115/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2412291@pc,,2026-12-07,"https://store.steampowered.com/app/201020/ (delisted: appdetails success=false on 2026-12-07, US store)"
 gog,Q2463280@pc,2013-02-12,,https://www.gog.com/en/game/worms_forts_under_siege
 steam,Q2468652@pc,,2026-12-07,"https://store.steampowered.com/app/252150/ (delisted: no price, package or free flag on 2026-12-07, US store)"
@@ -939,7 +888,6 @@ steam,Q2566832@pc,2025-08-12,,https://store.steampowered.com/app/3843530/
 gog,Q2566832@pc,2011-05-03,,https://www.gog.com/en/game/forgotten_realms_demon_stone
 steam,Q2568702@pc,2022-04-26,,https://store.steampowered.com/app/1812420/
 gog,Q2568702@pc,2015-08-26,,https://www.gog.com/en/game/an_elder_scrolls_legend_battlespire
-steam,Q2569030@pc,,2026-12-07,"https://store.steampowered.com/app/71165/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2572697@pc,2009-12-11,,https://store.steampowered.com/app/41900/
 gog,Q2572697@pc,2013-01-29,,https://www.gog.com/en/game/the_bards_tale
 steam,Q2579866@pc,2021-03-30,,https://store.steampowered.com/app/1539100/
@@ -955,22 +903,16 @@ steam,Q2615485@pc,,2026-12-07,"https://store.steampowered.com/app/201700/ (delis
 steam,Q2617930@pc,2015-03-26,,https://store.steampowered.com/app/291650/
 gog,Q2617930@pc,2015-03-26,,https://www.gog.com/en/game/pillars_of_eternity_hero_edition
 steam,Q2618557@pc,2020-06-11,,https://store.steampowered.com/app/1238860/
-steam,Q2627580@pc,,2026-12-07,"https://store.steampowered.com/app/433320/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q2628345@pc,,2026-12-07,"https://store.steampowered.com/app/71161/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q2630217@pc,2014-01-16,,https://store.steampowered.com/app/267900/
 gog,Q2630217@pc,,2026-12-07,https://www.gog.com/game/guilty_gear_isuka (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q2632229@pc,2013-06-06,,https://store.steampowered.com/app/35720/
 gog,Q2632229@pc,2013-12-03,,https://www.gog.com/en/game/trine_2_complete_story
 steam,Q2634205@pc,2021-03-16,,https://store.steampowered.com/app/7800/
 gog,Q2634205@pc,2021-03-16,,https://www.gog.com/en/game/stubbs_the_zombie_in_rebel_without_a_pulse
-steam,Q2638825@pc,,2026-12-07,"https://store.steampowered.com/app/34277/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2641836@pc,2024-07-12,,https://store.steampowered.com/app/2398490/
 steam,Q2642154@pc,2019-05-17,,https://store.steampowered.com/app/987410/
 gog,Q2642154@pc,2019-05-17,,https://www.gog.com/en/game/maui_mallard_in_cold_shadow
 steam,Q2645036@pc,2017-12-12,,https://store.steampowered.com/app/411970/
 steam,Q2645302@pc,2016-12-12,,https://store.steampowered.com/app/411960/
-steam,Q2656891@pc,,2026-12-07,"https://store.steampowered.com/app/211201/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q2660069@pc,,2026-12-07,"https://store.steampowered.com/app/71114/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2660831@pc,2007-03-15,,https://store.steampowered.com/app/6870/
 steam,Q2670750@pc,2023-02-14,,https://store.steampowered.com/app/2022880/
 gog,Q2670750@pc,2023-02-14,,https://www.gog.com/en/game/truxton
@@ -980,23 +922,18 @@ steam,Q2699066@pc,2018-10-22,,https://store.steampowered.com/app/778080/
 gog,Q2699066@pc,2022-12-19,,https://www.gog.com/en/game/40_winks
 steam,Q2700296@pc,2013-08-08,,https://store.steampowered.com/app/239350/
 gog,Q2700296@pc,2013-08-08,,https://www.gog.com/en/game/spelunky
-steam,Q2702192@pc,,2026-12-07,"https://store.steampowered.com/app/316260/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2712152@pc,,2026-12-07,"https://store.steampowered.com/app/765390/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2723207@pc,2022-04-26,,https://store.steampowered.com/app/1812410/
 gog,Q2723207@pc,2015-08-26,,https://www.gog.com/en/game/the_elder_scrolls_adventures_redguard
 steam,Q2735116@pc,2008-01-29,,https://store.steampowered.com/app/12500/
 gog,Q2736827@pc,2017-05-30,,https://www.gog.com/en/game/samurai_shodown_2
 steam,Q2737362@pc,2020-11-19,,https://store.steampowered.com/app/1462970/
-steam,Q2738582@pc,,2026-12-07,"https://store.steampowered.com/app/71160/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q2745925@pc,,2026-12-07,"https://store.steampowered.com/app/211207/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2746450@pc,2015-05-28,,https://store.steampowered.com/app/346850/
 steam,Q2783606@pc,2020-09-11,,https://store.steampowered.com/app/1400680/
-steam,Q2785213@pc,,2026-12-07,"https://store.steampowered.com/app/211206/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2822964@pc,2009-07-23,,https://store.steampowered.com/app/10120/
 steam,Q2823768@pc,2022-12-13,,https://store.steampowered.com/app/2183800/
 steam,Q2878527@pc,2014-07-03,,https://store.steampowered.com/app/255960/
 gog,Q2878527@pc,2014-05-22,,https://www.gog.com/en/game/bad_mojo_redux
-steam,Q2889334@pc,,2026-12-07,"https://store.steampowered.com/app/34311/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2892548@pc,2012-06-21,,https://store.steampowered.com/app/200010/
 steam,Q2909761@pc,2019-08-15,,https://store.steampowered.com/app/1084010/
 gog,Q2909761@pc,2022-04-29,,https://www.gog.com/en/game/bombuzal
@@ -1018,7 +955,6 @@ gog,Q3094225@pc,2023-05-08,,https://www.gog.com/en/game/the_gadget_twins
 steam,Q3098037@pc,2017-03-16,,https://store.steampowered.com/app/405830/
 gog,Q3098037@pc,2017-03-16,,https://www.gog.com/en/game/turok_2_seeds_of_evil
 steam,Q3099937@pc,2022-04-20,,https://store.steampowered.com/app/1257880/
-steam,Q3120813@pc,,2026-12-07,"https://store.steampowered.com/app/379370/ (delisted: appdetails success=false on 2026-12-07, US store)"
 steam,Q3154354@pc,2020-04-08,,https://store.steampowered.com/app/1132230/
 gog,Q3154354@pc,2024-12-12,,https://www.gog.com/en/game/iridion_ii
 steam,Q3154355@pc,2020-04-08,,https://store.steampowered.com/app/1132220/
@@ -1052,7 +988,6 @@ steam,Q3460711@pc,2021-06-04,,https://store.steampowered.com/app/1627140/
 gog,Q3460711@pc,2021-06-04,,https://www.gog.com/en/game/sabre_team
 steam,Q3492568@pc,2020-10-08,,https://store.steampowered.com/app/1430200/
 steam,Q3492575@pc,2009-03-19,,https://store.steampowered.com/app/27800/
-steam,Q3492578@pc,,2026-12-07,"https://store.steampowered.com/app/34279/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q3493387@pc,2017-11-10,,https://store.steampowered.com/app/606710/
 gog,Q3493387@pc,2017-11-10,,https://www.gog.com/en/game/sphinx_and_the_cursed_mummy
 steam,Q3494294@pc,2014-05-01,,https://store.steampowered.com/app/292240/
@@ -1061,9 +996,7 @@ steam,Q3521823@pc,2009-03-09,,https://store.steampowered.com/app/26000/
 steam,Q3529185@pc,2019-08-23,,https://store.steampowered.com/app/1137690/
 gog,Q3529185@pc,2024-06-11,,https://www.gog.com/en/game/tinhead
 steam,Q3530239@pc,2022-10-07,,https://store.steampowered.com/app/2130980/
-steam,Q3530319@pc,,2026-12-07,"https://store.steampowered.com/app/71167/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q3542541@pc,2024-04-08,,https://store.steampowered.com/app/2023020/
-steam,Q3555668@pc,,2026-12-07,"https://store.steampowered.com/app/2337960/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q3574828@pc,2024-02-15,,https://store.steampowered.com/app/2766060/
 steam,Q3611763@pc,2017-10-11,,https://store.steampowered.com/app/516440/
 gog,Q3611763@pc,2017-08-03,,https://www.gog.com/en/game/alien_rampage
@@ -1091,10 +1024,8 @@ steam,Q3939662@pc,2012-04-09,,https://store.steampowered.com/app/202370/
 steam,Q3939772@pc,2010-05-11,,https://store.steampowered.com/app/19030/
 steam,Q4018803@pc,2024-02-15,,https://store.steampowered.com/app/2766070/
 gog,Q4018803@pc,2024-02-15,,https://www.gog.com/en/game/weird_dreams
-steam,Q4035752@pc,2013-05-22,,https://store.steampowered.com/app/204450/
 gog,Q4035752@pc,2019-09-13,,https://www.gog.com/en/game/call_of_juarez_gunslinger
 steam,Q4037583@pc,2020-06-04,,https://store.steampowered.com/app/1222690/
-steam,Q4037828@pc,,2026-12-07,"https://store.steampowered.com/app/71110/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q4039780@pc,2009-11-18,,https://store.steampowered.com/app/23380/
 steam,Q4040359@pc,2012-09-27,,https://store.steampowered.com/app/214830/
 steam,Q4041418@pc,2012-04-17,,https://store.steampowered.com/app/205730/
@@ -1136,7 +1067,6 @@ steam,Q4928508@pc,2018-03-06,,https://store.steampowered.com/app/719070/
 gog,Q4928508@pc,2022-04-29,,https://www.gog.com/en/game/blowout
 steam,Q4943317@pc,,2026-12-07,"https://store.steampowered.com/app/3370/ (delisted: appdetails success=false on 2026-12-07, US store)"
 steam,Q4959236@pc,,2026-12-07,"https://store.steampowered.com/app/1627230/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-gog,Q4959236@pc,,2026-12-07,https://www.gog.com/game/retro_classix_breakthru (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q4964441@pc,,2026-12-07,"https://store.steampowered.com/app/11520/ (delisted: appdetails success=false on 2026-12-07, US store)"
 gog,Q4973485@pc,2010-12-09,,https://www.gog.com/en/game/broken_sword_directors_cut
 steam,Q4980843@pc,2015-04-02,,https://store.steampowered.com/app/359320/
@@ -1181,7 +1111,6 @@ steam,Q6946133@pc,2023-06-22,,https://store.steampowered.com/app/2461750/
 steam,Q7034038@pc,2019-03-07,,https://store.steampowered.com/app/1028500/
 gog,Q7034038@pc,2022-03-11,,https://www.gog.com/en/game/nightshade
 steam,Q7038903@pc,2025-02-25,,https://store.steampowered.com/app/2728200/
-steam,Q7112096@pc,,2026-12-07,"https://store.steampowered.com/app/305050/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q7114062@pc,2017-10-17,,https://store.steampowered.com/app/650070/
 steam,Q7121059@pc,2011-10-28,,https://store.steampowered.com/app/10250/
 steam,Q7121845@pc,2013-09-24,,https://store.steampowered.com/app/236450/
@@ -1189,8 +1118,6 @@ steam,Q7244354@pc,2021-10-26,,https://store.steampowered.com/app/1717410/
 gog,Q7244354@pc,2022-06-23,,https://www.gog.com/en/game/prince_of_qin
 steam,Q7362424@pc,2017-08-29,,https://store.steampowered.com/app/628040/
 steam,Q7362441@pc,2017-12-05,,https://store.steampowered.com/app/628060/
-steam,Q7413089@pc,,2026-12-07,"https://store.steampowered.com/app/1261980/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q7450594@pc,,2026-12-07,"https://store.steampowered.com/app/1279370/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q7460767@pc,2013-07-25,,https://store.steampowered.com/app/234650/
 gog,Q7460767@pc,2013-12-10,,https://www.gog.com/en/game/shadowrun_returns
 steam,Q7539945@pc,2018-04-13,,https://store.steampowered.com/app/814640/
@@ -1229,8 +1156,6 @@ steam,Q10857764@pc,2013-05-01,,https://store.steampowered.com/app/233270/
 steam,Q11051483@pc,2013-08-26,,https://store.steampowered.com/app/226720/
 steam,Q11125803@pc,2014-05-23,,https://store.steampowered.com/app/261110/
 gog,Q11125803@pc,2019-10-25,,https://www.gog.com/en/game/killer_is_dead_nightmare_edition
-steam,Q11315414@pc,,2026-12-07,"https://store.steampowered.com/app/379350/ (delisted: appdetails success=false on 2026-12-07, US store)"
-steam,Q11680710@pc,,2026-12-07,"https://store.steampowered.com/app/339040/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q12147068@pc,2014-03-25,,https://store.steampowered.com/app/209160/
 steam,Q12956031@pc,2014-05-19,,https://store.steampowered.com/app/201810/
 gog,Q12956031@pc,2020-02-17,,https://www.gog.com/en/game/wolfenstein_the_new_order
@@ -1264,9 +1189,7 @@ gog,Q15891648@pc,2020-11-27,,https://www.gog.com/en/game/batman_arkham_knight
 steam,Q15983778@pc,2014-11-11,,https://store.steampowered.com/app/289650/
 steam,Q15984890@pc,2014-04-01,,https://store.steampowered.com/app/265930/
 steam,Q15992359@pc,2014-11-17,,https://store.steampowered.com/app/298110/
-steam,Q16259302@pc,,2026-12-07,"https://store.steampowered.com/app/1279400/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q16259342@pc,2014-08-07,,https://store.steampowered.com/app/45760/
-steam,Q16259348@pc,,2026-12-07,"https://store.steampowered.com/app/34314/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q16259412@pc,2013-11-15,,https://store.steampowered.com/app/231330/
 steam,Q16259467@pc,2017-02-02,,https://store.steampowered.com/app/514140/
 gog,Q16259467@pc,2020-03-20,,https://www.gog.com/en/game/elite_warriors_vietnam
@@ -1301,7 +1224,6 @@ steam,Q18602166@pc,2015-11-18,,https://store.steampowered.com/app/368500/
 steam,Q18663726@pc,2022-03-15,,https://store.steampowered.com/app/1911510/
 steam,Q18668465@pc,2017-12-12,,https://store.steampowered.com/app/285900/
 steam,Q18705896@pc,2014-11-25,,https://store.steampowered.com/app/310790/
-steam,Q18880898@pc,2015-01-23,,https://store.steampowered.com/app/329490/
 steam,Q18881099@pc,2025-07-29,,https://store.steampowered.com/app/3238580/
 steam,Q19515406@pc,2015-05-04,,https://store.steampowered.com/app/350080/
 gog,Q19515406@pc,2020-02-17,,https://www.gog.com/en/game/wolfenstein_the_old_blood
@@ -1315,7 +1237,6 @@ steam,Q20119919@pc,2022-05-16,,https://store.steampowered.com/app/1922560/
 steam,Q20155365@pc,2017-03-06,,https://store.steampowered.com/app/460930/
 steam,Q20189505@pc,2018-09-14,,https://store.steampowered.com/app/537450/
 steam,Q20669131@pc,2016-03-24,,https://store.steampowered.com/app/375900/
-steam,Q20675858@pc,,2026-12-07,"https://store.steampowered.com/app/338300/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q20712563@pc,2026-11-05,,https://store.steampowered.com/app/2448570/
 steam,Q20712663@pc,2018-08-10,,https://store.steampowered.com/app/320240/
 gog,Q20712663@pc,2018-08-10,,https://www.gog.com/en/game/we_happy_few
@@ -1327,7 +1248,6 @@ steam,Q21083982@pc,2017-10-16,,https://store.steampowered.com/app/488790/
 steam,Q22019734@pc,2021-08-24,,https://store.steampowered.com/app/607080/
 gog,Q22019734@pc,2021-08-25,,https://www.gog.com/en/game/psychonauts_2
 steam,Q22019785@pc,2016-07-07,,https://store.steampowered.com/app/304430/
-gog,Q22019785@pc,,2026-12-07,https://www.gog.com/game/inside (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q22245986@pc,2016-01-12,,https://store.steampowered.com/app/359610/
 steam,Q22245987@pc,2016-02-09,,https://store.steampowered.com/app/359600/
 steam,Q22262001@pc,2017-10-17,,https://store.steampowered.com/app/291550/
@@ -1393,7 +1313,6 @@ steam,Q52432849@pc,2019-04-16,,https://store.steampowered.com/app/916440/
 steam,Q54497595@pc,2020-04-14,,https://store.steampowered.com/app/1151340/
 steam,Q54617566@pc,2018-10-05,,https://store.steampowered.com/app/812140/
 steam,Q54875419@pc,2020-06-04,,https://store.steampowered.com/app/1225570/
-steam,Q54893516@pc,2018-08-13,,https://store.steampowered.com/app/866800/
 gog,Q54893516@pc,2020-05-11,,https://www.gog.com/en/game/the_walking_dead_the_final_season
 steam,Q54913467@pc,2019-07-25,,https://store.steampowered.com/app/1056960/
 steam,Q54913666@pc,2021-11-15,,https://store.steampowered.com/app/1240440/
@@ -1418,8 +1337,6 @@ gog,Q55713667@pc,2019-04-18,,https://www.gog.com/en/game/overcooked_2
 steam,Q56033868@pc,2020-05-12,,https://store.steampowered.com/app/1254860/
 gog,Q56033868@pc,2021-03-19,,https://www.gog.com/en/game/word_championship_boxing_manager
 steam,Q56884780@pc,2021-09-22,,https://store.steampowered.com/app/1672970/
-steam,Q59535090@pc,,2026-12-07,"https://store.steampowered.com/app/578650/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-gog,Q59535090@pc,,2026-12-07,https://www.gog.com/game/the_outer_worlds (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q59536524@pc,2019-02-15,,https://store.steampowered.com/app/939960/
 steam,Q59627588@pc,2019-02-25,,https://store.steampowered.com/app/690790/
 steam,Q60793934@pc,2021-05-26,,https://store.steampowered.com/app/784080/
@@ -1728,7 +1645,6 @@ steam,Q141612025@pc,2026-11-10,,https://store.steampowered.com/app/4530370/
 steam,Q837923@pc,2006-11-29,,https://store.steampowered.com/app/4000/
 steam,Q473673@pc,2004-11-01,,https://store.steampowered.com/app/240/
 steam,Q245006@pc,2013-12-05,,https://store.steampowered.com/app/39150/
-steam,Q901405@pc,,2026-12-07,"https://store.steampowered.com/app/2700/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q901405@pc,2024-05-10,,https://www.gog.com/en/game/rollercoaster_tycoon_3
 steam,Q55315@pc,2010-05-25,,https://store.steampowered.com/app/32470/
 gog,Q55315@pc,2015-01-21,,https://www.gog.com/en/game/star_wars_empire_at_war_gold_pack
@@ -1737,7 +1653,6 @@ steam,Q816451@pc,2012-11-28,,https://store.steampowered.com/app/225300/
 steam,Q1123794@pc,2012-11-28,,https://store.steampowered.com/app/225320/
 steam,Q1750905@pc,2024-03-07,,https://store.steampowered.com/app/2741560/
 gog,Q1750905@pc,2016-07-14,,https://www.gog.com/en/game/simcity_3000
-steam,Q3059230@pc,,2026-12-07,"https://store.steampowered.com/app/34288/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q474573@pc,2016-04-14,,https://store.steampowered.com/app/377840/
 gog,Q474573@pc,2026-01-29,,https://www.gog.com/en/game/final_fantasy_ix
 steam,Q1061708@pc,2007-08-07,,https://store.steampowered.com/app/4570/
@@ -1769,7 +1684,6 @@ steam,Q590516@pc,,2026-12-07,"https://store.steampowered.com/app/2780/ (delisted
 steam,Q590699@pc,,2026-12-07,"https://store.steampowered.com/app/763970/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q621616@pc,2012-11-28,,https://store.steampowered.com/app/225020/
 gog,Q621616@pc,2012-08-14,,https://www.gog.com/en/game/tomb_raider_the_angel_of_darkness
-steam,Q625305@pc,,2026-12-07,"https://store.steampowered.com/app/211202/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q642359@pc,2012-11-28,,https://store.steampowered.com/app/225000/
 steam,Q657483@pc,2000-11-01,,https://store.steampowered.com/app/60/
 steam,Q684904@pc,2024-03-07,,https://store.steampowered.com/app/2229850/
@@ -1786,8 +1700,6 @@ gog,Q788762@pc,2025-05-20,,https://www.gog.com/en/game/stalker_call_of_pripyat
 gog,Q804859@pc,,2026-12-07,https://www.gog.com/game/baldurs_gate_2_complete (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q820217@pc,2024-03-07,,https://store.steampowered.com/app/2229870/
 steam,Q831796@pc,2001-06-01,,https://store.steampowered.com/app/130/
-steam,Q851032@pc,,2026-12-07,"https://store.steampowered.com/app/34275/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q853541@pc,,2026-12-07,"https://store.steampowered.com/app/34278/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q856950@pc,2009-10-16,,https://store.steampowered.com/app/40700/
 gog,Q856950@pc,,,https://www.gog.com/en/game/machinarium_collectors_edition
 steam,Q868523@pc,2024-03-07,,https://store.steampowered.com/app/2229830/
@@ -1816,16 +1728,12 @@ gog,Q1467263@pc,2025-01-29,,https://www.gog.com/en/game/dino_crisis_2
 steam,Q1490023@pc,2016-05-18,,https://store.steampowered.com/app/366270/
 gog,Q1490023@pc,2017-05-30,,https://www.gog.com/en/game/shock_troopers
 steam,Q1495152@pc,2009-08-18,,https://store.steampowered.com/app/29180/
-steam,Q1584992@pc,,2026-12-07,"https://store.steampowered.com/app/211209/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1799621@pc,1999-04-01,,https://store.steampowered.com/app/20/
-steam,Q1837963@pc,,2026-12-07,"https://store.steampowered.com/app/211208/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q1967427@pc,,2026-12-07,"https://store.steampowered.com/app/34319/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q1974968@pc,2012-11-02,,https://store.steampowered.com/app/223470/
 gog,Q1974968@pc,2009-05-07,,https://www.gog.com/en/game/postal_2
 gog,Q1997345@pc,2010-11-23,,https://www.gog.com/en/game/moto_racer
 steam,Q2000869@pc,2012-09-28,,https://store.steampowered.com/app/209670/
 steam,Q2066431@pc,2016-10-13,,https://store.steampowered.com/app/464450/
-steam,Q2313010@pc,,2026-12-07,"https://store.steampowered.com/app/34283/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2417526@pc,,2026-12-07,"https://store.steampowered.com/app/765840/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q2422795@pc,2012-11-06,,https://www.gog.com/en/game/street_fighter_alpha_2
 steam,Q2452582@pc,2019-06-06,,https://store.steampowered.com/app/825730/
@@ -1841,24 +1749,17 @@ steam,Q2734496@pc,2017-12-20,,https://store.steampowered.com/app/703310/
 gog,Q2734496@pc,2017-02-23,,https://www.gog.com/en/game/hidden_dangerous_action_pack
 steam,Q2738032@pc,2016-08-31,,https://store.steampowered.com/app/465840/
 gog,Q2738032@pc,2017-05-30,,https://www.gog.com/en/game/the_last_blade
-steam,Q2742747@pc,,2026-12-07,"https://store.steampowered.com/app/34273/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q2756491@pc,2012-10-10,,https://store.steampowered.com/app/200170/
 gog,Q2756491@pc,2022-05-06,,https://www.gog.com/en/game/worms_revolution
 steam,Q2829264@pc,2022-03-29,,https://store.steampowered.com/app/1904640/
 gog,Q2829264@pc,2015-09-17,,https://www.gog.com/en/game/alqadim_the_genies_curse
-steam,Q2904000@pc,,2026-12-07,"https://store.steampowered.com/app/34316/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q3010595@pc,2016-03-10,,https://store.steampowered.com/app/314180/
-steam,Q3020979@pc,,2026-12-07,"https://store.steampowered.com/app/34318/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q3046920@pc,,2026-12-07,"https://store.steampowered.com/app/34287/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q3062745@pc,2015-08-20,,https://www.gog.com/en/game/forgotten_realms_the_archives_collection_one
-steam,Q3067167@pc,,2026-12-07,"https://store.steampowered.com/app/34289/ (delisted: no price, package or free flag on 2026-12-07, US store)"
-steam,Q3084448@pc,,2026-12-07,"https://store.steampowered.com/app/211204/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q3121514@pc,2024-04-08,,https://www.gog.com/en/game/samurai_shodown_iv_amakusas_revenge
 steam,Q3179631@pc,2007-05-04,,https://store.steampowered.com/app/7620/
 gog,Q3179631@pc,2016-03-29,,https://www.gog.com/en/game/railroad_tycoon_2
 steam,Q3284343@pc,2019-06-18,,https://store.steampowered.com/app/1076550/
 gog,Q3284343@pc,2017-05-30,,https://www.gog.com/en/game/samurai_shodown_v
-steam,Q3569784@pc,,2026-12-07,"https://store.steampowered.com/app/71168/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q3570057@pc,2010-08-26,,https://store.steampowered.com/app/22600/
 steam,Q3611755@pc,2010-06-03,,https://store.steampowered.com/app/22610/
 gog,Q3611755@pc,2022-07-01,,https://www.gog.com/en/game/alien_breed_impact
@@ -1869,7 +1770,6 @@ steam,Q4726411@pc,2010-09-22,,https://store.steampowered.com/app/22650/
 gog,Q4726411@pc,2022-07-01,,https://www.gog.com/en/game/alien_breed_2_assault
 steam,Q4726412@pc,2010-11-17,,https://store.steampowered.com/app/22670/
 gog,Q4726412@pc,2022-07-01,,https://www.gog.com/en/game/alien_breed_3_descent
-steam,Q5985049@pc,,2026-12-07,"https://store.steampowered.com/app/34317/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q6151315@pc,2024-01-31,,https://store.steampowered.com/app/675610/
 steam,Q6815613@pc,2024-01-31,,https://store.steampowered.com/app/960730/
 steam,Q6815620@pc,2024-01-31,,https://store.steampowered.com/app/679520/
@@ -1878,17 +1778,14 @@ steam,Q7090608@pc,2024-01-31,,https://store.steampowered.com/app/743910/
 steam,Q7317345@pc,2017-04-18,,https://store.steampowered.com/app/585240/
 gog,Q7317345@pc,2011-02-01,,https://www.gog.com/en/game/return_to_zork
 steam,Q7317942@pc,2011-03-16,,https://store.steampowered.com/app/93200/
-steam,Q7460497@pc,,2026-12-07,"https://store.steampowered.com/app/34282/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q7547811@pc,2014-06-27,,https://store.steampowered.com/app/238090/
 steam,Q8238558@pc,2010-04-28,,https://store.steampowered.com/app/41014/
-steam,Q10373364@pc,,2026-12-07,"https://store.steampowered.com/app/71162/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 gog,Q11287334@pc,,2026-12-07,https://www.gog.com/the_incredible_machine_3 (delisted: not in the GOG US catalog on 2026-12-07)
 steam,Q13045813@pc,2016-09-28,,https://store.steampowered.com/app/465870/
 gog,Q13045813@pc,2017-10-05,,https://www.gog.com/en/game/shock_troopers_2
 steam,Q15214411@pc,2013-08-15,,https://store.steampowered.com/app/233840/
 steam,Q15613717@pc,2014-10-06,,https://store.steampowered.com/app/214490/
 gog,Q15613717@pc,2022-06-06,,https://www.gog.com/en/game/alien_isolation
-steam,Q15630929@pc,,2026-12-07,"https://store.steampowered.com/app/236870/ (delisted: no price, package or free flag on 2026-12-07, US store)"
 steam,Q16743179@pc,2013-10-25,,https://store.steampowered.com/app/238430/
 steam,Q17191831@pc,2015-08-28,,https://store.steampowered.com/app/388800/
 steam,Q18203301@pc,2015-02-24,,https://store.steampowered.com/app/287290/
