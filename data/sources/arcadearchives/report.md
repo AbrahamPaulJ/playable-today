@@ -1,6 +1,6 @@
 # Arcade Archives (Hamster) harvester report
 
-Run: 2026-12-07. Source: English Wikipedia, "Arcade Archives", revision 1389242703 (https://en.wikipedia.org/w/index.php?title=Arcade_Archives&oldid=1389242703), the four game tables *Arcade Archives* (`ACAlist`), *Arcade Archives 2* (`ACA2list`), *ACA Neo Geo* (`neogeolist`) and *ACA2 Neo Geo* (`aca2neogeolist`). Console Archives (console games) and the embedded compilations are out of scope. Wikipedia-derived rows are CC BY-SA 4.0.
+Run: 2026-12-08. Source: English Wikipedia, "Arcade Archives", revision 1389242703 (https://en.wikipedia.org/w/index.php?title=Arcade_Archives&oldid=1389242703), the four game tables *Arcade Archives* (`ACAlist`), *Arcade Archives 2* (`ACA2list`), *ACA Neo Geo* (`neogeolist`) and *ACA2 Neo Geo* (`aca2neogeolist`). Console Archives (console games) and the embedded compilations are out of scope. Wikipedia-derived rows are CC BY-SA 4.0.
 
 ## Method
 
@@ -46,17 +46,17 @@ Run: 2026-12-07. Source: English Wikipedia, "Arcade Archives", revision 13892427
 | releases.csv | 1373 |
 | release_of.csv | 1373 |
 | runs_on.csv | 1373 |
-| sells.csv | 1231 |
+| sells.csv | 1245 |
 | not_listed.csv | 6 |
 
 ## Store checks
 
 | store | products | listed (`sells.csv`) | not listed (no match) | not listed (page, not purchasable) | unsure | already in another harvester's sells.csv | not listed, already in another not_listed.csv |
 |---|---|---|---|---|---|---|---|
-| eshop-switch | 532 | 437 | 5 | 0 | 9 | 80 | 1 |
+| eshop-switch | 532 | 441 | 5 | 0 | 5 | 80 | 1 |
 | eshop-switch2 | 72 | 72 | 0 | 0 | 0 | 0 | 0 |
-| ps-store | 580 | 543 | 1 | 0 | 11 | 25 | 0 |
-| ms-store | 189 | 179 | 0 | 0 | 10 | 0 | 0 |
+| ps-store | 580 | 547 | 1 | 0 | 7 | 25 | 0 |
+| ms-store | 189 | 185 | 0 | 0 | 4 | 0 | 0 |
 
 Already covered pairs whose listing URL is not visibly a Hamster product: 4 (xbox.com URLs do not show the title and are not counted)
 
@@ -125,24 +125,10 @@ Already covered pairs whose listing URL is not visibly a Hamster product: 4 (xbo
 | eshop-switch | Q2338283@switch | Arcade Archives VS. SOCCER | no exact title, but the line has a near title: Arcade Archives SOCCER |
 | eshop-switch | Q3108305@switch | Arcade Archives YŌKAI DOCHUKI | no exact title, but the line has a near title: Arcade Archives YOUKAI DOUCHUKI |
 | ps-store | Q3108305@ps4 | Arcade Archives YŌKAI DOCHUKI | no exact title, but the line has a near title: Arcade Archives YOUKAI DOUCHUKI (second search with other stores' spellings: Arcade Archives YOUKAI DOUCHUKI) |
-| ms-store | Q2864706@xboxone | ACA NEOGEO ART OF FIGHTING 3: THE PATH OF THE WARRIOR | near matches only |
-| eshop-switch | Q1074008@switch | ACA NEOGEO FATAL FURY: KING OF FIGHTERS | no exact title, but the line has a near title: ACA NEOGEO FATAL FURY |
-| ps-store | Q1074008@ps4 | ACA NEOGEO FATAL FURY: KING OF FIGHTERS | near matches: ACA NEOGEO FATAL FURY; ACA NEOGEO FATAL FURY SPECIAL |
-| ms-store | Q1074008@xboxone | ACA NEOGEO FATAL FURY: KING OF FIGHTERS | near matches only |
-| eshop-switch | Q1074309@switch | ACA NEOGEO FATAL FURY 3: ROAD TO THE FINAL VICTORY | no exact title, but the line has a near title: ACA NEOGEO FATAL FURY 3 |
-| ps-store | Q1074309@ps4 | ACA NEOGEO FATAL FURY 3: ROAD TO THE FINAL VICTORY | near matches: ACA NEOGEO FATAL FURY 3 |
-| ms-store | Q1074309@xboxone | ACA NEOGEO FATAL FURY 3: ROAD TO THE FINAL VICTORY | near matches only |
-| eshop-switch | Q850740@switch | ACA NEOGEO KIZUNA ENCOUNTER: SUPER TAG BATTLE | no exact title, but the line has a near title: ACA NEOGEO KIZUNA ENCOUNTER |
-| ms-store | Q850740@xboxone | ACA NEOGEO KIZUNA ENCOUNTER: SUPER TAG BATTLE | near matches only |
-| ms-store | Q3338065@xboxone | ACA NEOGEO NEO GEO CUP '98: THE ROAD TO THE VICTORY | no exact title, but the line has a near title: ACA NEOGEO NEO GEO CUP '98: THE ROAD TO THE VICTORY |
-| eshop-switch | Q1053098@switch | ACA NEOGEO REAL BOUT FATAL FURY 2: THE NEWCOMERS | no exact title, but the line has a near title: ACA NEOGEO REAL BOUT FATAL FURY 2 |
-| ps-store | Q1053098@ps4 | ACA NEOGEO REAL BOUT FATAL FURY 2: THE NEWCOMERS | near matches: ACA NEOGEO REAL BOUT FATAL FURY 2 |
-| ms-store | Q1053098@xboxone | ACA NEOGEO REAL BOUT FATAL FURY 2: THE NEWCOMERS | near matches only |
-| ps-store | Q2081774@ps4 | ACA NEOGEO SUPER BASEBALL 2020 | similar names: ACA NEOGEO 2020 SUPER BASEBALL |
-| ms-store | Q2081774@xboxone | ACA NEOGEO SUPER BASEBALL 2020 | near matches only |
+| ms-store | Q3338065@xboxone | ACA NEOGEO NEO GEO CUP '98: THE ROAD TO THE VICTORY | near matches only |
 | eshop-switch | Q15114612@switch | ACA NEOGEO SUPER SIDEKICKS 2: THE WORLD CHAMPIONSHIP | no exact title, but the line has a near title: ACA NEOGEO SUPER SIDEKICKS |
 | ps-store | Q15114612@ps4 | ACA NEOGEO SUPER SIDEKICKS 2: THE WORLD CHAMPIONSHIP | no exact title, but the line has a near title: ACA NEOGEO SUPER SIDEKICKS |
-| ms-store | Q15114612@xboxone | ACA NEOGEO SUPER SIDEKICKS 2: THE WORLD CHAMPIONSHIP | near matches only |
+| ms-store | Q15114612@xboxone | ACA NEOGEO SUPER SIDEKICKS 2: THE WORLD CHAMPIONSHIP | near matches only; same-title product not sold, but a near-title product is |
 | eshop-switch | Q3823731@switch | ACA NEOGEO SUPER SIDEKICKS 3: THE NEXT GLORY | no exact title, but the line has a near title: ACA NEOGEO SUPER SIDEKICKS |
-| ms-store | Q3823731@xboxone | ACA NEOGEO SUPER SIDEKICKS 3: THE NEXT GLORY | same-title product not sold, but a near-title product is; same-title product not sold, but a near-title product is |
-| ms-store | Q16802084@xboxone | ACA NEOGEO THE ULTIMATE 11: SNK FOOTBALL CHAMPIONSHIP | no exact title, but the line has a near title: ACA NEOGEO THE ULTIMATE 11: SNK FOOTBALL CHAMPIONSHIP |
+| ms-store | Q3823731@xboxone | ACA NEOGEO SUPER SIDEKICKS 3: THE NEXT GLORY | same-title product not sold, but a near-title product is; same-title product not sold, but a near-title product is; same-title product not sold, but a near-title product is |
+| ms-store | Q16802084@xboxone | ACA NEOGEO THE ULTIMATE 11: SNK FOOTBALL CHAMPIONSHIP | near matches only |

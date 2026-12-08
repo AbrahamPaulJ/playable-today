@@ -607,6 +607,7 @@ CHECK = {"eshop-switch": check_eshop, "eshop-switch2": check_eshop, "ps-store": 
 # ------------------------------------------------------------------------------------------------ main
 def products_of(rows: list[dict]) -> list[dict]:
     out = []
+    other_games = {x["display"].casefold() for x in rows}
     for r in rows:
         if not r.get("qid"):
             continue
@@ -615,6 +616,17 @@ def products_of(rows: list[dict]) -> list[dict]:
             art = re.sub(r" \([^)]*\)$", "", r.get("article", ""))
             if art and r["display"].startswith(art) and re.match(r"\s*[:\-–]", r["display"][len(art):]):
                 names.append(art)  # "The King of Fighters '98: The Slugfest" is sold as "... '98"
+            # Hamster often sells a NEOGEO game under its title without the subtitle ("FATAL FURY 3" for "Fatal Fury
+            # 3: Road to the Final Victory") or with a trailing year moved to the front ("2020 SUPER BASEBALL"). Both
+            # are only extra exact-title candidates: a store product must still carry exactly that title.
+            head = re.split(r"\s*:\s+", r["display"], maxsplit=1)[0]
+            # ...but never when the shorter name is another game Hamster sells ("Shock Troopers" for "Shock
+            # Troopers: 2nd Squad", "Ace Driver" for "Ace Driver: Victory Lap").
+            if head != r["display"] and len(head.split()) >= 2 and head.casefold() not in other_games:
+                names.append(head)
+            m = re.match(r"^(.*\S)\s+((?:19|20)\d\d)$", r["display"])
+            if m:
+                names.append(f"{m.group(2)} {m.group(1)}")
             out.append({"key": f"{r['qid']}@{plat}", "qid": r["qid"], "platform": plat, "date": date,
                         "line": r["line"], "store": STORE[plat], "row": r,
                         "title": f"{r['prefix']} {r['display'].upper()}",

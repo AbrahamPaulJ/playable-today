@@ -1014,6 +1014,7 @@ ms-store,Q4156284@xboxone,2017-03-23,,https://www.xbox.com/en-US/games/store/x/C
 eshop-switch,Q1055377@switch,2018-01-11,,https://www.nintendo.com/us/store/products/aca-neogeo-art-of-fighting-2-switch/
 ps-store,Q1055377@ps4,2017-08-11,,https://store.playstation.com/en-us/product/UP0571-CUSA08848_00-HAMPRDC000000001
 ms-store,Q1055377@xboxone,2017-06-22,,https://www.xbox.com/en-US/games/store/x/BW7DVBSR1138
+ms-store,Q2864706@xboxone,2018-07-26,,https://www.xbox.com/en-US/games/store/x/BTXC8P2WNG1X
 ps-store,Q1115561@ps4,2019-03-14,,https://store.playstation.com/en-us/product/UP0571-CUSA11665_00-HAMPRDC000000001
 ms-store,Q1115561@xboxone,2018-05-17,,https://www.xbox.com/en-US/games/store/x/C1RCCQKPLH7W
 ps-store,Q2260930@ps4,2019-03-22,,https://store.playstation.com/en-us/product/UP0571-CUSA13314_00-HAMPRDC000000001
@@ -1032,10 +1033,16 @@ ms-store,Q3003794@xboxone,2018-08-23,,https://www.xbox.com/en-US/games/store/x/B
 eshop-switch,Q3008101@switch,2018-09-20,,https://www.nintendo.com/us/store/products/aca-neogeo-cyber-lip-switch/
 ps-store,Q3008101@ps4,2019-07-03,,https://store.playstation.com/en-us/product/UP0571-CUSA13313_00-HAMPRDC000000001
 ms-store,Q3008101@xboxone,2018-12-04,,https://www.xbox.com/en-US/games/store/x/C0661GLDHZVZ
+eshop-switch,Q1074008@switch,2017-04-20,,https://www.nintendo.com/us/store/products/aca-neogeo-fatal-fury-switch/
+ps-store,Q1074008@ps4,2017-01-12,,https://store.playstation.com/en-us/product/UP0571-CUSA06686_00-HAMPRDC000000001
+ms-store,Q1074008@xboxone,2017-03-23,,https://www.xbox.com/en-US/games/store/x/BNZJH9C1MSX6
 ps-store,Q1152450@ps4,2017-06-27,,https://store.playstation.com/en-us/product/UP0571-CUSA08657_00-HAMPRDC000000001
 ms-store,Q1152450@xboxone,2017-04-20,,https://www.xbox.com/en-US/games/store/x/C0W720GJXW41
 ps-store,Q1074369@ps4,2017-07-13,,https://store.playstation.com/en-us/product/UP0571-CUSA08659_00-HAMPRDC000000001
 ms-store,Q1074369@xboxone,2017-07-13,,https://www.xbox.com/en-US/games/store/x/BR97KX9N8HGC
+eshop-switch,Q1074309@switch,2018-02-15,,https://www.nintendo.com/us/store/products/aca-neogeo-fatal-fury-3-switch/
+ps-store,Q1074309@ps4,2017-08-31,,https://store.playstation.com/en-us/product/UP0571-CUSA08851_00-HAMPRDC000000001
+ms-store,Q1074309@xboxone,2017-08-31,,https://www.xbox.com/en-US/games/store/x/BZ3CCVBG3H59
 eshop-switch,Q3076601@switch,2018-08-30,,https://www.nintendo.com/us/store/products/aca-neogeo-football-frenzy-switch/
 ps-store,Q3076601@ps4,2019-05-07,,https://store.playstation.com/en-us/product/UP0571-CUSA13459_00-HAMPRDC000000001
 ms-store,Q3076601@xboxone,2018-08-30,,https://www.xbox.com/en-US/games/store/x/BTPHDDMCGP2B
@@ -1078,6 +1085,8 @@ ms-store,Q1999554@xboxone,2017-06-08,,https://www.xbox.com/en-US/games/store/x/B
 eshop-switch,Q2743913@switch,2018-11-22,,https://www.nintendo.com/us/store/products/aca-neogeo-king-of-the-monsters-2-switch/
 ps-store,Q2743913@ps4,2019-07-30,,https://store.playstation.com/en-us/product/UP0571-CUSA13673_00-HAMPRDC000000001
 ms-store,Q2743913@xboxone,2018-11-22,,https://www.xbox.com/en-US/games/store/x/BWJJP75ML9TW
+eshop-switch,Q850740@switch,2019-01-10,,https://www.nintendo.com/us/store/products/aca-neogeo-kizuna-encounter-switch/
+ms-store,Q850740@xboxone,2019-01-10,,https://www.xbox.com/en-US/games/store/x/BT060D2W1FX1
 ps-store,Q2738032@ps4,2017-06-15,,https://store.playstation.com/en-us/product/UP0571-CUSA07466_00-HAMPRDC000000001
 ms-store,Q2738032@xboxone,2017-05-18,,https://www.xbox.com/en-US/games/store/x/BV5JPQ2D9XZT
 eshop-switch,Q3062787@switch,2018-06-21,,https://www.nintendo.com/us/store/products/aca-neogeo-the-last-blade-2-switch/
@@ -1147,6 +1156,9 @@ ms-store,Q1136894@xboxone,2017-10-12,,https://www.xbox.com/en-US/games/store/x/B
 eshop-switch,Q1137268@switch,2018-04-19,,https://www.nintendo.com/us/store/products/aca-neogeo-real-bout-fatal-fury-special-switch/
 ps-store,Q1137268@ps4,2018-01-08,,https://store.playstation.com/en-us/product/UP0571-CUSA10409_00-HAMPRDC000000001
 ms-store,Q1137268@xboxone,2017-12-14,,https://www.xbox.com/en-US/games/store/x/BNN0SP86TLV0
+eshop-switch,Q1053098@switch,2018-08-16,,https://www.nintendo.com/us/store/products/aca-neogeo-real-bout-fatal-fury-2-switch/
+ps-store,Q1053098@ps4,2019-01-30,,https://store.playstation.com/en-us/product/UP0571-CUSA11080_00-HAMPRDC000000001
+ms-store,Q1053098@xboxone,2018-03-08,,https://www.xbox.com/en-US/games/store/x/BVD0MSQDJH3V
 ps-store,Q3935224@ps4,2019-02-05,,https://store.playstation.com/en-us/product/UP0571-CUSA11796_00-HAMPRDC000000001
 ms-store,Q3935224@xboxone,2018-06-07,,https://www.xbox.com/en-US/games/store/x/BRSR1RHJ2QPK
 eshop-switch,Q3437229@switch,2017-10-19,,https://www.nintendo.com/us/store/products/aca-neogeo-robo-army-switch/
@@ -1197,6 +1209,8 @@ ms-store,Q1450787@xboxone,2017-11-09,,https://www.xbox.com/en-US/games/store/x/B
 eshop-switch,Q7623870@switch,2018-10-18,,https://www.nintendo.com/us/store/products/aca-neogeo-strikers-1945-plus-switch/
 ps-store,Q7623870@ps4,2019-07-01,,https://store.playstation.com/en-us/product/UP0571-CUSA13713_00-HAMPRDC000000001
 ms-store,Q7623870@xboxone,2018-10-18,,https://www.xbox.com/en-US/games/store/x/C3K0ZV53970M
+ps-store,Q2081774@ps4,2017-06-29,,https://store.playstation.com/en-us/product/UP0571-CUSA06691_00-HAMPRDC000000001
+ms-store,Q2081774@xboxone,2017-06-29,,https://www.xbox.com/en-US/games/store/x/C2JX4888HGP4
 eshop-switch,Q107623601@switch,2017-07-27,,https://www.nintendo.com/us/store/products/aca-neogeo-super-sidekicks-switch/
 ps-store,Q107623601@ps4,2017-07-28,,https://store.playstation.com/en-us/product/UP0571-CUSA09123_00-HAMPRDC000000001
 ms-store,Q107623601@xboxone,2017-07-27,,https://www.xbox.com/en-US/games/store/x/C3Q24Z8FQKD9
