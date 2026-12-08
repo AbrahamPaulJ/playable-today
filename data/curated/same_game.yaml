@@ -179,3 +179,16 @@
   kind: remake
   source: https://www.wikidata.org/wiki/Q134967864
   note: 'Princess Maker ~Faery Tales Come True~ (HD Remake) -> Princess Maker: Faery Tales Come True. Wikidata calls it a remaster; its own title says "HD Remake".'
+
+# Found by eval run 5 (d15, Dec 8): Wikidata links Heretic + Hexen (Nightdive, 2025) to both games as "based on", so
+# the rule treated it as a different game. It is a re-release of both originals with their expansions.
+- work: Q135678922
+  from_work: Q936016
+  kind: compilation
+  source: https://www.gog.com/en/game/heretic_hexen
+  note: 'Heretic + Hexen (2025) contains Heretic: Shadow of the Serpent Riders and Hexen: Beyond Heretic with their expansions (GOG product page).'
+- work: Q135678922
+  from_work: Q1423930
+  kind: compilation
+  source: https://www.gog.com/en/game/heretic_hexen
+  note: 'Heretic + Hexen (2025) contains Hexen: Beyond Heretic (GOG product page).'

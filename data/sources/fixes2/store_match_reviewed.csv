@@ -65,3 +65,4 @@ offers,psplus-extra,Q942390@ps4,Q942390,MediEvil,wrong,PS Plus Extra (June 2022)
 offers,gamepass-ultimate,Q729074@xbox360,Q729074,Dead Space,unsure,EA Play (in Game Pass) lists Dead Space (2008) as well as the 2023 remake; left as it is
 sells,ps-store,Q275950@ps4,Q275950,Resident Evil 4,wrong,PS Store PPSA07411 RE4RMAINGAME (2023-03-24) is the 2023 remake
 sells,epic,Q1051853@pc,Q1051853,Cave Story,wrong,"the Epic page cave-story-plus is Cave Story+, which has its own row (Q101076778@pc) and our data links as a remake; left out in pcplus.EPIC_WRONG"
+sells,gog,Q752835@pc,Q752835,Silent Hill 2,wrong,"gog.com/en/game/silent_hill_2 (2025-05-08) is the 2024 Bloober remake (Q114770599, which has its own row); found by eval run 5 (l03), removed from storecheck/sells.csv Dec 8"
