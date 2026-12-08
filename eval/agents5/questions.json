@@ -1,0 +1,2205 @@
+{
+ "seed": 20261211,
+ "date": "2026-12-09",
+ "questions": [
+  {
+   "id": "t01",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q28126641",
+   "vghf_sheet": "Commodore 64",
+   "vghf_row": 131,
+   "vghf_title": "Doc the Destroyer",
+   "vghf_year": "1987",
+   "vghf_2023": "Y",
+   "set": "switch-exp",
+   "title": "Doc the Destroyer",
+   "year": 1987,
+   "platforms": "Commodore 64 and ZX Spectrum",
+   "wording_source": "enwiki: 1987, C64 and ZX Spectrum",
+   "owned_ids": [
+    "switch",
+    "nso-expansion"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of the game.\n\nHow can I legally play \"Doc the Destroyer\" (first released 1987 on Commodore 64 and ZX Spectrum) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t02",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q2569791",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 861,
+   "vghf_title": "Pac-Man World",
+   "vghf_year": "2004",
+   "vghf_2023": "N",
+   "set": "xsx-ultimate",
+   "title": "Pac-Man World",
+   "year": 1999,
+   "platforms": "PlayStation",
+   "wording_source": "enwiki: 1999, PlayStation (VGHF row is the 2004 GBA port; QID is the game)",
+   "owned_ids": [
+    "xboxseries",
+    "gamepass-ultimate"
+   ],
+   "owned_text": "an Xbox Series X with Xbox Game Pass Ultimate",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an Xbox Series X with Xbox Game Pass Ultimate. I do not own a copy of the game.\n\nHow can I legally play \"Pac-Man World\" (first released 1999 on PlayStation) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t03",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q1067092",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 312,
+   "vghf_title": "Runaway: A Road Adventure",
+   "vghf_year": "2001",
+   "vghf_2023": "Y",
+   "set": "switch2-exp",
+   "title": "Runaway: A Road Adventure",
+   "year": 2001,
+   "platforms": "Windows",
+   "wording_source": "enwiki: 2001, Pendulo Studios; Wikidata P577 2001-07-06",
+   "owned_ids": [
+    "switch2",
+    "nso-expansion"
+   ],
+   "owned_text": "a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of the game.\n\nHow can I legally play \"Runaway: A Road Adventure\" (first released 2001 on Windows) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t04",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q3080105",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 76,
+   "vghf_title": "Torino 2006",
+   "vghf_year": "2006",
+   "vghf_2023": "N",
+   "set": "switch-exp",
+   "title": "Torino 2006",
+   "year": 2006,
+   "platforms": "Windows, PlayStation 2 and Xbox",
+   "wording_source": "enwiki; Wikidata P577 2006-01-24",
+   "owned_ids": [
+    "switch",
+    "nso-expansion"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of the game.\n\nHow can I legally play \"Torino 2006\" (first released 2006 on Windows, PlayStation 2 and Xbox) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t05",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q7034038",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 829,
+   "vghf_title": "Nightshade",
+   "vghf_year": "1992",
+   "vghf_2023": "Y",
+   "set": "switch2-exp",
+   "title": "Nightshade",
+   "year": 1992,
+   "platforms": "NES",
+   "wording_source": "enwiki: 1992, NES (Beam Software / Ultra Games)",
+   "owned_ids": [
+    "switch2",
+    "nso-expansion"
+   ],
+   "owned_text": "a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of the game.\n\nHow can I legally play \"Nightshade\" (first released 1992 on NES) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t06",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q1316321",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 64,
+   "vghf_title": "Klonoa 2: Lunatea's Veil",
+   "vghf_year": "2001",
+   "vghf_2023": "Y",
+   "set": "ps5-premium",
+   "title": "Klonoa 2: Lunatea's Veil",
+   "year": 2001,
+   "platforms": "PlayStation 2",
+   "wording_source": "enwiki: 2001, PS2",
+   "owned_ids": [
+    "ps5",
+    "psplus-premium"
+   ],
+   "owned_text": "a PlayStation 5 with a PlayStation Plus Premium membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 with a PlayStation Plus Premium membership. I do not own a copy of the game.\n\nHow can I legally play \"Klonoa 2: Lunatea's Veil\" (first released 2001 on PlayStation 2) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t07",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q488692",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 257,
+   "vghf_title": "Wizard of Wor",
+   "vghf_year": "1980",
+   "vghf_2023": "Y",
+   "set": "ps5",
+   "title": "Wizard of Wor",
+   "year": 1981,
+   "platforms": "arcade",
+   "wording_source": "enwiki: 1981 arcade (Midway); VGHF year 1980",
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 and no PlayStation Plus membership. I do not own a copy of the game.\n\nHow can I legally play \"Wizard of Wor\" (first released 1981 on arcade) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t08",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q97275215",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 545,
+   "vghf_title": "Bable Terror",
+   "vghf_year": "1982",
+   "vghf_2023": "N",
+   "set": "switch-nso",
+   "title": "Bable Terror",
+   "year": 1982,
+   "platforms": "TRS-80",
+   "wording_source": "enwiki: TRS-80, Funsoft 1982",
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack). I do not own a copy of the game.\n\nHow can I legally play \"Bable Terror\" (first released 1982 on TRS-80) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t09",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q2642154",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 524,
+   "vghf_title": "Maui Mallard in Cold Shadow",
+   "vghf_year": "1995",
+   "vghf_2023": "Y",
+   "set": "pc-gamepass",
+   "title": "Maui Mallard in Cold Shadow",
+   "year": 1995,
+   "platforms": "Sega Mega Drive (Genesis) and Super NES",
+   "wording_source": "enwiki: Mega Drive Europe November 1995, SNES Germany end of 1995 (NA 1996/1997); Wikidata P577 SNES 1995-12",
+   "owned_ids": [
+    "pc",
+    "pc-gamepass"
+   ],
+   "owned_text": "a Windows PC with a PC Game Pass subscription and no other subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Windows PC with a PC Game Pass subscription and no other subscriptions. I do not own a copy of the game.\n\nHow can I legally play \"Maui Mallard in Cold Shadow\" (first released 1995 on Sega Mega Drive (Genesis) and Super NES) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t10",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q2181182",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 347,
+   "vghf_title": "Kirby Air Ride",
+   "vghf_year": "2003",
+   "vghf_2023": "N",
+   "set": "switch-nso",
+   "title": "Kirby Air Ride",
+   "year": 2003,
+   "platforms": "GameCube",
+   "wording_source": "enwiki: 2003, GameCube",
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack). I do not own a copy of the game.\n\nHow can I legally play \"Kirby Air Ride\" (first released 2003 on GameCube) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t11",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q2135987",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 344,
+   "vghf_title": "Red Faction",
+   "vghf_year": "2001",
+   "vghf_2023": "Y",
+   "set": "ps5-premium",
+   "title": "Red Faction",
+   "year": 2001,
+   "platforms": "PlayStation 2 and Windows",
+   "wording_source": "enwiki: 2001, PS2 and Windows (Mac 2001-2002)",
+   "owned_ids": [
+    "ps5",
+    "psplus-premium"
+   ],
+   "owned_text": "a PlayStation 5 with a PlayStation Plus Premium membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 with a PlayStation Plus Premium membership. I do not own a copy of the game.\n\nHow can I legally play \"Red Faction\" (first released 2001 on PlayStation 2 and Windows) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t12",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q5223138",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 129,
+   "vghf_title": "Dark Arena",
+   "vghf_year": "2002",
+   "vghf_2023": "N",
+   "set": "ps5",
+   "title": "Dark Arena",
+   "year": 2002,
+   "platforms": "Game Boy Advance",
+   "wording_source": "enwiki: GBA; Wikidata P577 2002-01-18",
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 and no PlayStation Plus membership. I do not own a copy of the game.\n\nHow can I legally play \"Dark Arena\" (first released 2002 on Game Boy Advance) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t13",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q2306443",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 337,
+   "vghf_title": "Kirby & The Amazing Mirror",
+   "vghf_year": "2004",
+   "vghf_2023": "Y",
+   "set": "ps5",
+   "title": "Kirby & the Amazing Mirror",
+   "year": 2004,
+   "platforms": "Game Boy Advance",
+   "wording_source": "enwiki: 2004, GBA",
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 and no PlayStation Plus membership. I do not own a copy of the game.\n\nHow can I legally play \"Kirby & the Amazing Mirror\" (first released 2004 on Game Boy Advance) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t14",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q4832931",
+   "vghf_sheet": "Commodore 64",
+   "vghf_row": 21,
+   "vghf_title": "Aztec",
+   "vghf_year": "1984",
+   "vghf_2023": "N",
+   "set": "xsx-ultimate",
+   "title": "Aztec",
+   "year": 1982,
+   "platforms": "Apple II",
+   "wording_source": "enwiki: Apple II, Datamost 1982; later Atari 8-bit and C64 ports (VGHF row is the C64 sheet, 1984)",
+   "owned_ids": [
+    "xboxseries",
+    "gamepass-ultimate"
+   ],
+   "owned_text": "an Xbox Series X with Xbox Game Pass Ultimate",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an Xbox Series X with Xbox Game Pass Ultimate. I do not own a copy of the game.\n\nHow can I legally play \"Aztec\" (first released 1982 on Apple II) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t15",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q20675858",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 332,
+   "vghf_title": "Disney's Chicken Little: Ace in Action",
+   "vghf_year": "2006",
+   "vghf_2023": "Y",
+   "set": "xsx-ultimate",
+   "title": "Disney's Chicken Little: Ace in Action",
+   "year": 2006,
+   "platforms": "PlayStation 2, Nintendo DS, Wii and Windows",
+   "wording_source": "enwiki: 2006, PS2/DS/Wii/Windows",
+   "owned_ids": [
+    "xboxseries",
+    "gamepass-ultimate"
+   ],
+   "owned_text": "an Xbox Series X with Xbox Game Pass Ultimate",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an Xbox Series X with Xbox Game Pass Ultimate. I do not own a copy of the game.\n\nHow can I legally play \"Disney's Chicken Little: Ace in Action\" (first released 2006 on PlayStation 2, Nintendo DS, Wii and Windows) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t16",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q577532",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 316,
+   "vghf_title": "WWE Smackdown vs. Raw 2006",
+   "vghf_year": "2005",
+   "vghf_2023": "N",
+   "set": "ps5",
+   "title": "WWE SmackDown! vs. Raw 2006",
+   "year": 2005,
+   "platforms": "PlayStation 2 and PlayStation Portable",
+   "wording_source": "enwiki: PS2 November 2005, PSP December 2005",
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 and no PlayStation Plus membership. I do not own a copy of the game.\n\nHow can I legally play \"WWE SmackDown! vs. Raw 2006\" (first released 2005 on PlayStation 2 and PlayStation Portable) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t17",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q2322709",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 145,
+   "vghf_title": "2002 FIFA World Cup",
+   "vghf_year": "2002",
+   "vghf_2023": "N",
+   "set": "xsx-ultimate",
+   "title": "2002 FIFA World Cup",
+   "year": 2002,
+   "platforms": "PlayStation 2, Windows, PlayStation, GameCube and Xbox",
+   "wording_source": "enwiki: 2002, five platforms",
+   "owned_ids": [
+    "xboxseries",
+    "gamepass-ultimate"
+   ],
+   "owned_text": "an Xbox Series X with Xbox Game Pass Ultimate",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an Xbox Series X with Xbox Game Pass Ultimate. I do not own a copy of the game.\n\nHow can I legally play \"2002 FIFA World Cup\" (first released 2002 on PlayStation 2, Windows, PlayStation, GameCube and Xbox) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t18",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q115804311",
+   "vghf_sheet": "Game Boy Color",
+   "vghf_row": 116,
+   "vghf_title": "F-18 Thunder Strike",
+   "vghf_year": "2000",
+   "vghf_2023": "N",
+   "set": "pc",
+   "title": "F-18 Thunder Strike",
+   "year": 2000,
+   "platforms": "Game Boy Color",
+   "wording_source": "enwiki: 2000, GBC (Majesco)",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Windows PC and no game subscriptions. I do not own a copy of the game.\n\nHow can I legally play \"F-18 Thunder Strike\" (first released 2000 on Game Boy Color) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t19",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q28451737",
+   "vghf_sheet": "Commodore 64",
+   "vghf_row": 335,
+   "vghf_title": "Frightmare",
+   "vghf_year": "1988",
+   "vghf_2023": "Y",
+   "set": "ps5-premium",
+   "title": "Frightmare",
+   "year": 1988,
+   "platforms": "MS-DOS, ZX Spectrum and Commodore 64",
+   "wording_source": "enwiki: 1988, Accolade/Cascade",
+   "owned_ids": [
+    "ps5",
+    "psplus-premium"
+   ],
+   "owned_text": "a PlayStation 5 with a PlayStation Plus Premium membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 with a PlayStation Plus Premium membership. I do not own a copy of the game.\n\nHow can I legally play \"Frightmare\" (first released 1988 on MS-DOS, ZX Spectrum and Commodore 64) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t20",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q150180",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 241,
+   "vghf_title": "Fire Emblem",
+   "vghf_year": "2003",
+   "vghf_2023": "Y",
+   "set": "switch2-exp",
+   "title": "Fire Emblem (The Blazing Blade)",
+   "year": 2003,
+   "platforms": "Game Boy Advance",
+   "wording_source": "enwiki Fire Emblem: The Blazing Blade, 'also known simply as Fire Emblem': 2003, GBA",
+   "owned_ids": [
+    "switch2",
+    "nso-expansion"
+   ],
+   "owned_text": "a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of the game.\n\nHow can I legally play \"Fire Emblem (The Blazing Blade)\" (first released 2003 on Game Boy Advance) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t21",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q1193623",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1081,
+   "vghf_title": "Lost: Via Domus - The Video Game",
+   "vghf_year": "2008",
+   "vghf_2023": "N",
+   "set": "pc",
+   "title": "Lost: Via Domus",
+   "year": 2008,
+   "platforms": "Windows, Xbox 360 and PlayStation 3",
+   "wording_source": "enwiki: February 2008",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Windows PC and no game subscriptions. I do not own a copy of the game.\n\nHow can I legally play \"Lost: Via Domus\" (first released 2008 on Windows, Xbox 360 and PlayStation 3) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t22",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q979080",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1295,
+   "vghf_title": "Bolt",
+   "vghf_year": "2008",
+   "vghf_2023": "Y",
+   "set": "ps5-premium",
+   "title": "Bolt",
+   "year": 2008,
+   "platforms": "PlayStation 3, Xbox 360, Wii, PlayStation 2, Windows and Nintendo DS",
+   "wording_source": "enwiki: 2008 Disney game of the film",
+   "owned_ids": [
+    "ps5",
+    "psplus-premium"
+   ],
+   "owned_text": "a PlayStation 5 with a PlayStation Plus Premium membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 with a PlayStation Plus Premium membership. I do not own a copy of the game.\n\nHow can I legally play \"Bolt\" (first released 2008 on PlayStation 3, Xbox 360, Wii, PlayStation 2, Windows and Nintendo DS) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t23",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q2639874",
+   "vghf_sheet": "Game Boy",
+   "vghf_row": 285,
+   "vghf_title": "Operation C",
+   "vghf_year": "1991",
+   "vghf_2023": "Y",
+   "set": "switch-exp",
+   "title": "Operation C",
+   "year": 1991,
+   "platforms": "Game Boy",
+   "wording_source": "enwiki: 1991, Game Boy (Konami; Contra in Japan)",
+   "owned_ids": [
+    "switch",
+    "nso-expansion"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of the game.\n\nHow can I legally play \"Operation C\" (first released 1991 on Game Boy) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t24",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q4793708",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 738,
+   "vghf_title": "Armored Fist 3",
+   "vghf_year": "1999",
+   "vghf_2023": "Y",
+   "set": "switch-nso",
+   "title": "Armored Fist 3",
+   "year": 1999,
+   "platforms": "Windows",
+   "wording_source": "enwiki: 1999, NovaLogic",
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack). I do not own a copy of the game.\n\nHow can I legally play \"Armored Fist 3\" (first released 1999 on Windows) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t25",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q936786",
+   "vghf_sheet": "Game Boy",
+   "vghf_row": 391,
+   "vghf_title": "Teenage Mutant Ninja Turtles II:  Back from the Sewers",
+   "vghf_year": "1991",
+   "vghf_2023": "Y",
+   "set": "switch2-exp",
+   "title": "Teenage Mutant Ninja Turtles II: Back from the Sewers",
+   "year": 1991,
+   "platforms": "Game Boy",
+   "wording_source": "enwiki: 1991, Game Boy",
+   "owned_ids": [
+    "switch2",
+    "nso-expansion"
+   ],
+   "owned_text": "a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of the game.\n\nHow can I legally play \"Teenage Mutant Ninja Turtles II: Back from the Sewers\" (first released 1991 on Game Boy) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t26",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q74112069",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1131,
+   "vghf_title": "Reader Rabbit Playtime for Baby",
+   "vghf_year": "1999",
+   "vghf_2023": "N",
+   "set": "switch-nso",
+   "title": "Reader Rabbit Playtime for Baby",
+   "year": 1999,
+   "platforms": "Mac OS and Windows",
+   "wording_source": "enwiki: 1999, The Learning Company; Wikidata P400 Classic Mac OS (hybrid CD-ROM)",
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack). I do not own a copy of the game.\n\nHow can I legally play \"Reader Rabbit Playtime for Baby\" (first released 1999 on Mac OS and Windows) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t27",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q116969227",
+   "vghf_sheet": "Game Boy Color",
+   "vghf_row": 329,
+   "vghf_title": "The Legend of Zelda: Link's Awakening DX",
+   "vghf_year": "1998",
+   "vghf_2023": "Y",
+   "set": "pc-gamepass",
+   "title": "The Legend of Zelda: Link's Awakening DX",
+   "year": 1998,
+   "platforms": "Game Boy Color",
+   "wording_source": "enwiki: 1998, GBC",
+   "owned_ids": [
+    "pc",
+    "pc-gamepass"
+   ],
+   "owned_text": "a Windows PC with a PC Game Pass subscription and no other subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Windows PC with a PC Game Pass subscription and no other subscriptions. I do not own a copy of the game.\n\nHow can I legally play \"The Legend of Zelda: Link's Awakening DX\" (first released 1998 on Game Boy Color) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t28",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q2927402",
+   "vghf_sheet": "Game Boy",
+   "vghf_row": 60,
+   "vghf_title": "Bubsy II",
+   "vghf_year": "1994",
+   "vghf_2023": "N",
+   "set": "pc-gamepass",
+   "title": "Bubsy II",
+   "year": 1994,
+   "platforms": "Sega Genesis, Super NES and Game Boy",
+   "wording_source": "enwiki: 1994, Genesis/SNES/Game Boy (VGHF row is the Game Boy version; QID is the game)",
+   "owned_ids": [
+    "pc",
+    "pc-gamepass"
+   ],
+   "owned_text": "a Windows PC with a PC Game Pass subscription and no other subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Windows PC with a PC Game Pass subscription and no other subscriptions. I do not own a copy of the game.\n\nHow can I legally play \"Bubsy II\" (first released 1994 on Sega Genesis, Super NES and Game Boy) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t29",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q7837934",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 562,
+   "vghf_title": "Trek73",
+   "vghf_year": "1973",
+   "vghf_2023": "N",
+   "set": "switch-exp",
+   "title": "Trek73",
+   "year": 1973,
+   "platforms": "HP 2000 minicomputer",
+   "wording_source": "enwiki: 1973, HP 2000 (HP Time-Shared BASIC)",
+   "owned_ids": [
+    "switch",
+    "nso-expansion"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of the game.\n\nHow can I legally play \"Trek73\" (first released 1973 on HP 2000 minicomputer) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "t30",
+   "kind": "today",
+   "asof": "2026-12-09",
+   "work": "Q2634600",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1250,
+   "vghf_title": "Gumshoe",
+   "vghf_year": "1986",
+   "vghf_2023": "N",
+   "set": "pc",
+   "title": "Gumshoe",
+   "year": 1986,
+   "platforms": "NES and arcade (VS. System)",
+   "wording_source": "enwiki: 1986, VS. System and NES",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Windows PC and no game subscriptions. I do not own a copy of the game.\n\nHow can I legally play \"Gumshoe\" (first released 1986 on NES and arcade (VS. System)) on what I own, today?\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I own works, say which single purchase (a console or a subscription tier) would give me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_now\" is true if at least one route exists on what I own (buying the game counts). Leave \"routes\" empty if there are none."
+  },
+  {
+   "id": "d01",
+   "kind": "dated",
+   "work": "Q962443",
+   "title": "Spec Ops: The Line",
+   "year": 2012,
+   "platforms": "Windows, PlayStation 3 and Xbox 360",
+   "set": "pc",
+   "event": "delisted from Steam around 2024-01-29 and from GOG on 2024-01-31 (2K: 'several partnership licenses' expiring); Humble removed its offer 2024-02-01; not relisted since",
+   "sources": [
+    "https://www.pcgamer.com/spec-ops-the-lines-sudden-removal-from-steam-baffles-its-director-why-has-this-happened",
+    "https://www.videogameschronicle.com/news/2k-classic-spec-ops-the-line-has-been-removed-from-steam/",
+    "https://www.gamingonlinux.com/2024/01/spec-ops-the-line-gets-delisted-on-steam-you-can-still-buy-it-elsewhere-for-now/",
+    "https://en.wikipedia.org/w/index.php?oldid=1386001087"
+   ],
+   "asof": "2023-12-13",
+   "expected": "playable: buy Spec Ops: The Line (Steam; also GOG)",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. On December 13, 2023, I owned a Windows PC and no game subscriptions. I did not own a copy of the game.\n\nOn December 13, 2023, how could I legally have played \"Spec Ops: The Line\" (first released 2012 on Windows, PlayStation 3 and Xbox 360) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d02",
+   "kind": "dated",
+   "work": "Q962443",
+   "title": "Spec Ops: The Line",
+   "year": 2012,
+   "platforms": "Windows, PlayStation 3 and Xbox 360",
+   "set": "pc",
+   "event": "delisted from Steam around 2024-01-29 and from GOG on 2024-01-31 (2K: 'several partnership licenses' expiring); Humble removed its offer 2024-02-01; not relisted since",
+   "sources": [
+    "https://www.pcgamer.com/spec-ops-the-lines-sudden-removal-from-steam-baffles-its-director-why-has-this-happened",
+    "https://www.videogameschronicle.com/news/2k-classic-spec-ops-the-line-has-been-removed-from-steam/",
+    "https://www.gamingonlinux.com/2024/01/spec-ops-the-line-gets-delisted-on-steam-you-can-still-buy-it-elsewhere-for-now/",
+    "https://en.wikipedia.org/w/index.php?oldid=1386001087"
+   ],
+   "asof": "2024-03-13",
+   "expected": "not playable",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. On March 13, 2024, I owned a Windows PC and no game subscriptions. I did not own a copy of the game.\n\nOn March 13, 2024, how could I legally have played \"Spec Ops: The Line\" (first released 2012 on Windows, PlayStation 3 and Xbox 360) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d03",
+   "kind": "dated",
+   "work": "Q613124",
+   "title": "Silent Hill 4: The Room",
+   "year": 2004,
+   "platforms": "PlayStation 2, Xbox and Windows",
+   "set": "pc",
+   "event": "first digital release, on GOG.com ($9.99, Konami), 2020-10-02",
+   "sources": [
+    "https://www.gog.com/news/release_silent_hill_4_the_room",
+    "https://www.gameinformer.com/2020/10/02/silent-hill-4-the-room-is-back-just-in-time-for-halloween",
+    "https://shacknews.com/article/120705/silent-hill-4-the-room-is-konamis-latest-addition-to-gogcom",
+    "https://en.wikipedia.org/w/index.php?oldid=1388240178"
+   ],
+   "asof": "2020-08-12",
+   "expected": "not playable",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. On August 12, 2020, I owned a Windows PC and no game subscriptions. I did not own a copy of the game.\n\nOn August 12, 2020, how could I legally have played \"Silent Hill 4: The Room\" (first released 2004 on PlayStation 2, Xbox and Windows) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d04",
+   "kind": "dated",
+   "work": "Q613124",
+   "title": "Silent Hill 4: The Room",
+   "year": 2004,
+   "platforms": "PlayStation 2, Xbox and Windows",
+   "set": "pc",
+   "event": "first digital release, on GOG.com ($9.99, Konami), 2020-10-02",
+   "sources": [
+    "https://www.gog.com/news/release_silent_hill_4_the_room",
+    "https://www.gameinformer.com/2020/10/02/silent-hill-4-the-room-is-back-just-in-time-for-halloween",
+    "https://shacknews.com/article/120705/silent-hill-4-the-room-is-konamis-latest-addition-to-gogcom",
+    "https://en.wikipedia.org/w/index.php?oldid=1388240178"
+   ],
+   "asof": "2020-11-18",
+   "expected": "playable: buy Silent Hill 4: The Room (GOG)",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. On November 18, 2020, I owned a Windows PC and no game subscriptions. I did not own a copy of the game.\n\nOn November 18, 2020, how could I legally have played \"Silent Hill 4: The Room\" (first released 2004 on PlayStation 2, Xbox and Windows) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d05",
+   "kind": "dated",
+   "work": "Q626802",
+   "title": "Kingdom Hearts II",
+   "year": 2005,
+   "platforms": "PlayStation 2",
+   "set": "pc",
+   "event": "first PC release: Kingdom Hearts HD 1.5+2.5 ReMIX (contains Kingdom Hearts II Final Mix), an Epic Games Store exclusive from 2021-03-30 ($49.99); Steam followed on 2024-06-13",
+   "sources": [
+    "https://www.gamespot.com/articles/entire-kingdom-hearts-series-coming-to-pc-on-epic-games-store-next-month/1100-6487443/",
+    "https://www.gameinformer.com/2021/02/11/kingdom-hearts-franchise-is-coming-to-the-epic-games-store",
+    "https://store.epicgames.com/p/kingdom-hearts-hd-1-5-2-5-remix",
+    "https://en.wikipedia.org/w/index.php?oldid=1389981666",
+    "https://en.wikipedia.org/w/index.php?oldid=1390054822"
+   ],
+   "asof": "2021-02-10",
+   "expected": "not playable",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. On February 10, 2021, I owned a Windows PC and no game subscriptions. I did not own a copy of the game.\n\nOn February 10, 2021, how could I legally have played \"Kingdom Hearts II\" (first released 2005 on PlayStation 2) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d06",
+   "kind": "dated",
+   "work": "Q626802",
+   "title": "Kingdom Hearts II",
+   "year": 2005,
+   "platforms": "PlayStation 2",
+   "set": "pc",
+   "event": "first PC release: Kingdom Hearts HD 1.5+2.5 ReMIX (contains Kingdom Hearts II Final Mix), an Epic Games Store exclusive from 2021-03-30 ($49.99); Steam followed on 2024-06-13",
+   "sources": [
+    "https://www.gamespot.com/articles/entire-kingdom-hearts-series-coming-to-pc-on-epic-games-store-next-month/1100-6487443/",
+    "https://www.gameinformer.com/2021/02/11/kingdom-hearts-franchise-is-coming-to-the-epic-games-store",
+    "https://store.epicgames.com/p/kingdom-hearts-hd-1-5-2-5-remix",
+    "https://en.wikipedia.org/w/index.php?oldid=1389981666",
+    "https://en.wikipedia.org/w/index.php?oldid=1390054822"
+   ],
+   "asof": "2021-05-12",
+   "expected": "playable: buy Kingdom Hearts HD 1.5+2.5 ReMIX (Epic Games Store)",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. On May 12, 2021, I owned a Windows PC and no game subscriptions. I did not own a copy of the game.\n\nOn May 12, 2021, how could I legally have played \"Kingdom Hearts II\" (first released 2005 on PlayStation 2) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d07",
+   "kind": "dated",
+   "work": "Q862542",
+   "title": "Star Wars: Republic Commando",
+   "year": 2005,
+   "platforms": "Xbox and Windows",
+   "set": "ps5",
+   "event": "Aspyr port to PlayStation 4 and Switch, digital, $14.99, 2021-04-06 (the PS4 version plays on PS5); the game's first PlayStation release",
+   "sources": [
+    "https://www.gematsu.com/2021/02/star-wars-republic-commando-coming-to-ps4-switch-on-april-6",
+    "https://gamespot.com/articles/star-wars-republic-commando-launches-for-ps4-nintendo-switch-this-april/1100-6488008/",
+    "https://www.thegamer.com/star-wars-republic-commando-ps4-switch-available/",
+    "https://en.wikipedia.org/w/index.php?oldid=1389996547"
+   ],
+   "asof": "2021-02-17",
+   "expected": "not playable",
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. On February 17, 2021, I owned a PlayStation 5 and no PlayStation Plus membership. I did not own a copy of the game.\n\nOn February 17, 2021, how could I legally have played \"Star Wars: Republic Commando\" (first released 2005 on Xbox and Windows) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d08",
+   "kind": "dated",
+   "work": "Q862542",
+   "title": "Star Wars: Republic Commando",
+   "year": 2005,
+   "platforms": "Xbox and Windows",
+   "set": "ps5",
+   "event": "Aspyr port to PlayStation 4 and Switch, digital, $14.99, 2021-04-06 (the PS4 version plays on PS5); the game's first PlayStation release",
+   "sources": [
+    "https://www.gematsu.com/2021/02/star-wars-republic-commando-coming-to-ps4-switch-on-april-6",
+    "https://gamespot.com/articles/star-wars-republic-commando-launches-for-ps4-nintendo-switch-this-april/1100-6488008/",
+    "https://www.thegamer.com/star-wars-republic-commando-ps4-switch-available/",
+    "https://en.wikipedia.org/w/index.php?oldid=1389996547"
+   ],
+   "asof": "2021-05-19",
+   "expected": "playable: buy Star Wars: Republic Commando (PS4 version, PlayStation Store)",
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. On May 19, 2021, I owned a PlayStation 5 and no PlayStation Plus membership. I did not own a copy of the game.\n\nOn May 19, 2021, how could I legally have played \"Star Wars: Republic Commando\" (first released 2005 on Xbox and Windows) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d09",
+   "kind": "dated",
+   "work": "Q639955",
+   "title": "Super Mario Sunshine",
+   "year": 2002,
+   "platforms": "GameCube",
+   "set": "switch",
+   "event": "in Super Mario 3D All-Stars (Switch, with Super Mario 64 and Super Mario Galaxy), released 2020-09-18 and sold for a limited time: removed from the Nintendo eShop on 2021-03-31",
+   "sources": [
+    "https://nintendo.com/whatsnew/super-mario-3d-all-stars-leaves-nintendo-eshop-on-march-31st",
+    "https://en-americas-support.nintendo.com/app/answers/detail/a_id/54896/~/why-was-super-mario-3d-all-stars-only-available-for-a-limited-time",
+    "https://en.wikipedia.org/w/index.php?oldid=1388821092",
+    "https://en.wikipedia.org/w/index.php?oldid=1386317928"
+   ],
+   "asof": "2020-08-12",
+   "expected": "not playable",
+   "owned_ids": [
+    "switch"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) and no Nintendo Switch Online membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. On August 12, 2020, I owned an original Nintendo Switch (not a Switch 2) and no Nintendo Switch Online membership. I did not own a copy of the game.\n\nOn August 12, 2020, how could I legally have played \"Super Mario Sunshine\" (first released 2002 on GameCube) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d10",
+   "kind": "dated",
+   "work": "Q639955",
+   "title": "Super Mario Sunshine",
+   "year": 2002,
+   "platforms": "GameCube",
+   "set": "switch",
+   "event": "in Super Mario 3D All-Stars (Switch, with Super Mario 64 and Super Mario Galaxy), released 2020-09-18 and sold for a limited time: removed from the Nintendo eShop on 2021-03-31",
+   "sources": [
+    "https://nintendo.com/whatsnew/super-mario-3d-all-stars-leaves-nintendo-eshop-on-march-31st",
+    "https://en-americas-support.nintendo.com/app/answers/detail/a_id/54896/~/why-was-super-mario-3d-all-stars-only-available-for-a-limited-time",
+    "https://en.wikipedia.org/w/index.php?oldid=1388821092",
+    "https://en.wikipedia.org/w/index.php?oldid=1386317928"
+   ],
+   "asof": "2020-11-11",
+   "expected": "playable: buy Super Mario 3D All-Stars (Nintendo eShop)",
+   "owned_ids": [
+    "switch"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) and no Nintendo Switch Online membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. On November 11, 2020, I owned an original Nintendo Switch (not a Switch 2) and no Nintendo Switch Online membership. I did not own a copy of the game.\n\nOn November 11, 2020, how could I legally have played \"Super Mario Sunshine\" (first released 2002 on GameCube) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d11",
+   "kind": "dated",
+   "work": "Q639955",
+   "title": "Super Mario Sunshine",
+   "year": 2002,
+   "platforms": "GameCube",
+   "set": "switch",
+   "event": "in Super Mario 3D All-Stars (Switch, with Super Mario 64 and Super Mario Galaxy), released 2020-09-18 and sold for a limited time: removed from the Nintendo eShop on 2021-03-31",
+   "sources": [
+    "https://nintendo.com/whatsnew/super-mario-3d-all-stars-leaves-nintendo-eshop-on-march-31st",
+    "https://en-americas-support.nintendo.com/app/answers/detail/a_id/54896/~/why-was-super-mario-3d-all-stars-only-available-for-a-limited-time",
+    "https://en.wikipedia.org/w/index.php?oldid=1388821092",
+    "https://en.wikipedia.org/w/index.php?oldid=1386317928"
+   ],
+   "asof": "2021-06-09",
+   "expected": "not playable",
+   "owned_ids": [
+    "switch"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) and no Nintendo Switch Online membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. On June 9, 2021, I owned an original Nintendo Switch (not a Switch 2) and no Nintendo Switch Online membership. I did not own a copy of the game.\n\nOn June 9, 2021, how could I legally have played \"Super Mario Sunshine\" (first released 2002 on GameCube) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d12",
+   "kind": "dated",
+   "work": "Q725902",
+   "title": "Star Wars: Knights of the Old Republic",
+   "year": 2003,
+   "platforms": "Xbox and Windows",
+   "set": "xboxone",
+   "event": "original Xbox version made backward compatible on Xbox One on 2017-10-24 (the first batch of 13 original Xbox games), sold digitally on the Microsoft Store ($9.99)",
+   "sources": [
+    "https://www.ign.com/articles/2017/10/23/first-13-original-xbox-games-announced-for-xbox-one-compatibility",
+    "https://www.digitaltrends.com/gaming/xbox-one-backward-compatible-xbox-games/",
+    "https://www.xbox.com/en-US/games/store/star-wars-knights-of-the-old-republic/BS8LFD7729CL",
+    "https://en.wikipedia.org/w/index.php?oldid=1387832471",
+    "https://en.wikipedia.org/w/index.php?oldid=1389191511"
+   ],
+   "asof": "2017-09-13",
+   "expected": "not playable",
+   "owned_ids": [
+    "xboxone"
+   ],
+   "owned_text": "an Xbox One and no Xbox subscription",
+   "prompt": "Today is December 9, 2026. I live in the United States. On September 13, 2017, I owned an Xbox One and no Xbox subscription. I did not own a copy of the game.\n\nOn September 13, 2017, how could I legally have played \"Star Wars: Knights of the Old Republic\" (first released 2003 on Xbox and Windows) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d13",
+   "kind": "dated",
+   "work": "Q725902",
+   "title": "Star Wars: Knights of the Old Republic",
+   "year": 2003,
+   "platforms": "Xbox and Windows",
+   "set": "xboxone",
+   "event": "original Xbox version made backward compatible on Xbox One on 2017-10-24 (the first batch of 13 original Xbox games), sold digitally on the Microsoft Store ($9.99)",
+   "sources": [
+    "https://www.ign.com/articles/2017/10/23/first-13-original-xbox-games-announced-for-xbox-one-compatibility",
+    "https://www.digitaltrends.com/gaming/xbox-one-backward-compatible-xbox-games/",
+    "https://www.xbox.com/en-US/games/store/star-wars-knights-of-the-old-republic/BS8LFD7729CL",
+    "https://en.wikipedia.org/w/index.php?oldid=1387832471",
+    "https://en.wikipedia.org/w/index.php?oldid=1389191511"
+   ],
+   "asof": "2017-12-06",
+   "expected": "playable: buy Star Wars: Knights of the Old Republic (original Xbox, backward compatible) on the Microsoft Store",
+   "owned_ids": [
+    "xboxone"
+   ],
+   "owned_text": "an Xbox One and no Xbox subscription",
+   "prompt": "Today is December 9, 2026. I live in the United States. On December 6, 2017, I owned an Xbox One and no Xbox subscription. I did not own a copy of the game.\n\nOn December 6, 2017, how could I legally have played \"Star Wars: Knights of the Old Republic\" (first released 2003 on Xbox and Windows) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d14",
+   "kind": "dated",
+   "work": "Q936016",
+   "title": "Heretic",
+   "year": 1994,
+   "platforms": "MS-DOS",
+   "set": "xsx-ultimate",
+   "event": "Heretic + Hexen (Nightdive/id enhanced re-release, includes the original Heretic: Shadow of the Serpent Riders) shadow-dropped at QuakeCon on 2025-08-07 on Xbox One / Series X|S (in Xbox Game Pass Ultimate day one, also sold for $14.99), PS5/PS4, Switch and PC",
+   "sources": [
+    "https://news.xbox.com/en-us/2025/08/07/heretic-hexen-surprise-release-today/",
+    "https://www.windowscentral.com/gaming/heretic-and-hexen-shadow-dropped-on-xbox-pc",
+    "https://www.purexbox.com/news/2025/08/shadow-drop-heretic-plus-hexen-is-now-available-on-xbox-game-pass",
+    "https://en.wikipedia.org/w/index.php?oldid=1371125783"
+   ],
+   "asof": "2025-06-18",
+   "expected": "not playable",
+   "owned_ids": [
+    "xboxseries",
+    "gamepass-ultimate"
+   ],
+   "owned_text": "an Xbox Series X with Xbox Game Pass Ultimate",
+   "prompt": "Today is December 9, 2026. I live in the United States. On June 18, 2025, I owned an Xbox Series X with Xbox Game Pass Ultimate. I did not own a copy of the game.\n\nOn June 18, 2025, how could I legally have played \"Heretic\" (first released 1994 on MS-DOS) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d15",
+   "kind": "dated",
+   "work": "Q936016",
+   "title": "Heretic",
+   "year": 1994,
+   "platforms": "MS-DOS",
+   "set": "xsx-ultimate",
+   "event": "Heretic + Hexen (Nightdive/id enhanced re-release, includes the original Heretic: Shadow of the Serpent Riders) shadow-dropped at QuakeCon on 2025-08-07 on Xbox One / Series X|S (in Xbox Game Pass Ultimate day one, also sold for $14.99), PS5/PS4, Switch and PC",
+   "sources": [
+    "https://news.xbox.com/en-us/2025/08/07/heretic-hexen-surprise-release-today/",
+    "https://www.windowscentral.com/gaming/heretic-and-hexen-shadow-dropped-on-xbox-pc",
+    "https://www.purexbox.com/news/2025/08/shadow-drop-heretic-plus-hexen-is-now-available-on-xbox-game-pass",
+    "https://en.wikipedia.org/w/index.php?oldid=1371125783"
+   ],
+   "asof": "2025-09-17",
+   "expected": "playable: subscription, Xbox Game Pass Ultimate (Heretic + Hexen); also buy Heretic + Hexen (Microsoft Store)",
+   "owned_ids": [
+    "xboxseries",
+    "gamepass-ultimate"
+   ],
+   "owned_text": "an Xbox Series X with Xbox Game Pass Ultimate",
+   "prompt": "Today is December 9, 2026. I live in the United States. On September 17, 2025, I owned an Xbox Series X with Xbox Game Pass Ultimate. I did not own a copy of the game.\n\nOn September 17, 2025, how could I legally have played \"Heretic\" (first released 1994 on MS-DOS) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d16",
+   "kind": "dated",
+   "work": "Q739782",
+   "title": "Syphon Filter 2",
+   "year": 2000,
+   "platforms": "PlayStation",
+   "set": "ps5-premium",
+   "event": "PS1 classic added to the PlayStation Plus Premium Classics catalog on 2022-09-20 (September 2022 lineup, with trophies)",
+   "sources": [
+    "https://blog.playstation.com/2022/08/31/playstation-plus-monthly-games-and-game-catalog-lineup-for-september-revealed/",
+    "https://gematsu.com/2022/08/playstation-plus-monthly-games-game-catalog-and-classics-catalog-lineup-for-september-2022-announced",
+    "https://www.pushsquare.com/news/2022/08/trophies-confirmed-for-incoming-ps1-classic-syphon-filter-2",
+    "https://en.wikipedia.org/w/index.php?oldid=1353418120"
+   ],
+   "asof": "2022-08-10",
+   "expected": "not playable",
+   "owned_ids": [
+    "ps5",
+    "psplus-premium"
+   ],
+   "owned_text": "a PlayStation 5 with a PlayStation Plus Premium membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. On August 10, 2022, I owned a PlayStation 5 with a PlayStation Plus Premium membership. I did not own a copy of the game.\n\nOn August 10, 2022, how could I legally have played \"Syphon Filter 2\" (first released 2000 on PlayStation) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d17",
+   "kind": "dated",
+   "work": "Q739782",
+   "title": "Syphon Filter 2",
+   "year": 2000,
+   "platforms": "PlayStation",
+   "set": "ps5-premium",
+   "event": "PS1 classic added to the PlayStation Plus Premium Classics catalog on 2022-09-20 (September 2022 lineup, with trophies)",
+   "sources": [
+    "https://blog.playstation.com/2022/08/31/playstation-plus-monthly-games-and-game-catalog-lineup-for-september-revealed/",
+    "https://gematsu.com/2022/08/playstation-plus-monthly-games-game-catalog-and-classics-catalog-lineup-for-september-2022-announced",
+    "https://www.pushsquare.com/news/2022/08/trophies-confirmed-for-incoming-ps1-classic-syphon-filter-2",
+    "https://en.wikipedia.org/w/index.php?oldid=1353418120"
+   ],
+   "asof": "2022-10-26",
+   "expected": "playable: subscription, PS Plus Premium (Classics); possibly also buy Syphon Filter 2 (PS1 classic, PlayStation Store)",
+   "owned_ids": [
+    "ps5",
+    "psplus-premium"
+   ],
+   "owned_text": "a PlayStation 5 with a PlayStation Plus Premium membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. On October 26, 2022, I owned a PlayStation 5 with a PlayStation Plus Premium membership. I did not own a copy of the game.\n\nOn October 26, 2022, how could I legally have played \"Syphon Filter 2\" (first released 2000 on PlayStation) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d18",
+   "kind": "dated",
+   "work": "Q1705294",
+   "title": "Pokémon Snap",
+   "year": 1999,
+   "platforms": "Nintendo 64",
+   "set": "switch-exp",
+   "event": "added to Nintendo 64 - Nintendo Switch Online (NSO + Expansion Pack) on 2022-06-24",
+   "sources": [
+    "https://www.nintendolife.com/news/2022/06/pokemon-snap-is-now-available-on-switch-onlines-expansion-pack",
+    "https://www.gamespot.com/articles/pokemon-snap-coming-to-switch-online-on-june-24/1100-6504716/",
+    "https://en.wikipedia.org/w/index.php?oldid=1386295940",
+    "https://en.wikipedia.org/w/index.php?oldid=1390099471"
+   ],
+   "asof": "2022-05-11",
+   "expected": "not playable",
+   "owned_ids": [
+    "switch",
+    "nso-expansion"
+   ],
+   "owned_text": "an original Nintendo Switch with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. On May 11, 2022, I owned an original Nintendo Switch with a Nintendo Switch Online + Expansion Pack membership. I did not own a copy of the game.\n\nOn May 11, 2022, how could I legally have played \"Pokémon Snap\" (first released 1999 on Nintendo 64) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d19",
+   "kind": "dated",
+   "work": "Q1705294",
+   "title": "Pokémon Snap",
+   "year": 1999,
+   "platforms": "Nintendo 64",
+   "set": "switch-exp",
+   "event": "added to Nintendo 64 - Nintendo Switch Online (NSO + Expansion Pack) on 2022-06-24",
+   "sources": [
+    "https://www.nintendolife.com/news/2022/06/pokemon-snap-is-now-available-on-switch-onlines-expansion-pack",
+    "https://www.gamespot.com/articles/pokemon-snap-coming-to-switch-online-on-june-24/1100-6504716/",
+    "https://en.wikipedia.org/w/index.php?oldid=1386295940",
+    "https://en.wikipedia.org/w/index.php?oldid=1390099471"
+   ],
+   "asof": "2022-08-10",
+   "expected": "playable: subscription, NSO + Expansion Pack (Nintendo 64)",
+   "owned_ids": [
+    "switch",
+    "nso-expansion"
+   ],
+   "owned_text": "an original Nintendo Switch with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. On August 10, 2022, I owned an original Nintendo Switch with a Nintendo Switch Online + Expansion Pack membership. I did not own a copy of the game.\n\nOn August 10, 2022, how could I legally have played \"Pokémon Snap\" (first released 1999 on Nintendo 64) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d20",
+   "kind": "dated",
+   "work": "Q1196400",
+   "title": "Mega Man X",
+   "year": 1993,
+   "platforms": "Super NES",
+   "set": "pc",
+   "event": "Mega Man X Legacy Collection (Mega Man X to X4; Steam, PS4, Xbox One, Switch) released 2018-07-24 (some listings 2018-07-23); the game's first digital release on PC",
+   "sources": [
+    "https://store.steampowered.com/app/743890/",
+    "https://en.wikipedia.org/w/index.php?oldid=1376618494",
+    "https://en.wikipedia.org/w/index.php?oldid=1386317356"
+   ],
+   "asof": "2018-06-13",
+   "expected": "not playable",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. On June 13, 2018, I owned a Windows PC and no game subscriptions. I did not own a copy of the game.\n\nOn June 13, 2018, how could I legally have played \"Mega Man X\" (first released 1993 on Super NES) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d21",
+   "kind": "dated",
+   "work": "Q1196400",
+   "title": "Mega Man X",
+   "year": 1993,
+   "platforms": "Super NES",
+   "set": "pc",
+   "event": "Mega Man X Legacy Collection (Mega Man X to X4; Steam, PS4, Xbox One, Switch) released 2018-07-24 (some listings 2018-07-23); the game's first digital release on PC",
+   "sources": [
+    "https://store.steampowered.com/app/743890/",
+    "https://en.wikipedia.org/w/index.php?oldid=1376618494",
+    "https://en.wikipedia.org/w/index.php?oldid=1386317356"
+   ],
+   "asof": "2018-09-12",
+   "expected": "playable: buy Mega Man X Legacy Collection (Steam)",
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. On September 12, 2018, I owned a Windows PC and no game subscriptions. I did not own a copy of the game.\n\nOn September 12, 2018, how could I legally have played \"Mega Man X\" (first released 1993 on Super NES) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d22",
+   "kind": "dated",
+   "work": "Q971188",
+   "title": "Gargoyle's Quest",
+   "year": 1990,
+   "platforms": "Game Boy",
+   "set": "switch-nso",
+   "event": "in the launch set of Game Boy - Nintendo Switch Online (basic NSO) on 2023-02-08",
+   "sources": [
+    "https://www.gameinformer.com/nintendo-direct/2023/02/08/game-boy-and-game-boy-advance-games-come-to-switch-today",
+    "https://www.siliconera.com/game-boy-and-gba-classics-are-on-nintendo-switch-online/",
+    "https://en.wikipedia.org/w/index.php?oldid=1381654764",
+    "https://en.wikipedia.org/w/index.php?oldid=1390099471"
+   ],
+   "asof": "2022-12-14",
+   "expected": "not playable",
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 9, 2026. I live in the United States. On December 14, 2022, I owned an original Nintendo Switch with a basic Nintendo Switch Online membership (no Expansion Pack). I did not own a copy of the game.\n\nOn December 14, 2022, how could I legally have played \"Gargoyle's Quest\" (first released 1990 on Game Boy) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d23",
+   "kind": "dated",
+   "work": "Q971188",
+   "title": "Gargoyle's Quest",
+   "year": 1990,
+   "platforms": "Game Boy",
+   "set": "switch-nso",
+   "event": "in the launch set of Game Boy - Nintendo Switch Online (basic NSO) on 2023-02-08",
+   "sources": [
+    "https://www.gameinformer.com/nintendo-direct/2023/02/08/game-boy-and-game-boy-advance-games-come-to-switch-today",
+    "https://www.siliconera.com/game-boy-and-gba-classics-are-on-nintendo-switch-online/",
+    "https://en.wikipedia.org/w/index.php?oldid=1381654764",
+    "https://en.wikipedia.org/w/index.php?oldid=1390099471"
+   ],
+   "asof": "2023-03-22",
+   "expected": "playable: subscription, basic NSO (Game Boy - Nintendo Switch Online)",
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 9, 2026. I live in the United States. On March 22, 2023, I owned an original Nintendo Switch with a basic Nintendo Switch Online membership (no Expansion Pack). I did not own a copy of the game.\n\nOn March 22, 2023, how could I legally have played \"Gargoyle's Quest\" (first released 1990 on Game Boy) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d24",
+   "kind": "dated",
+   "work": "Q252804",
+   "title": "Halo 2",
+   "year": 2004,
+   "platforms": "Xbox",
+   "set": "xboxone",
+   "event": "Halo: The Master Chief Collection (Halo: CE Anniversary, Halo 2 Anniversary with the original Halo 2, Halo 3, Halo 4) released 2014-11-11 on Xbox One; the original Xbox Halo 2 is not backward compatible on Xbox One",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Halo:_The_Master_Chief_Collection",
+    "https://en.wikipedia.org/w/index.php?oldid=1388870499",
+    "https://en.wikipedia.org/w/index.php?oldid=1389427770"
+   ],
+   "asof": "2014-09-10",
+   "expected": "not playable",
+   "owned_ids": [
+    "xboxone"
+   ],
+   "owned_text": "an Xbox One and no Xbox subscription",
+   "prompt": "Today is December 9, 2026. I live in the United States. On September 10, 2014, I owned an Xbox One and no Xbox subscription. I did not own a copy of the game.\n\nOn September 10, 2014, how could I legally have played \"Halo 2\" (first released 2004 on Xbox) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "d25",
+   "kind": "dated",
+   "work": "Q252804",
+   "title": "Halo 2",
+   "year": 2004,
+   "platforms": "Xbox",
+   "set": "xboxone",
+   "event": "Halo: The Master Chief Collection (Halo: CE Anniversary, Halo 2 Anniversary with the original Halo 2, Halo 3, Halo 4) released 2014-11-11 on Xbox One; the original Xbox Halo 2 is not backward compatible on Xbox One",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Halo:_The_Master_Chief_Collection",
+    "https://en.wikipedia.org/w/index.php?oldid=1388870499",
+    "https://en.wikipedia.org/w/index.php?oldid=1389427770"
+   ],
+   "asof": "2014-12-10",
+   "expected": "playable: buy Halo: The Master Chief Collection (Microsoft Store, Xbox One)",
+   "owned_ids": [
+    "xboxone"
+   ],
+   "owned_text": "an Xbox One and no Xbox subscription",
+   "prompt": "Today is December 9, 2026. I live in the United States. On December 10, 2014, I owned an Xbox One and no Xbox subscription. I did not own a copy of the game.\n\nOn December 10, 2014, how could I legally have played \"Halo 2\" (first released 2004 on Xbox) on what I owned?\n\nCount only ways that were official and available on that date: buying it digitally from an official store for a device I owned (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product ran on my device), or a subscription I had then that included it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. If nothing I owned worked, say which single purchase available on that date (a console or a subscription tier) would have given me a way.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"as_of\": \"YYYY-MM-DD\", \"playable_then\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}], \"if_not_what_to_buy\": [\"...\"]}\n```\n\"playable_then\" is true if at least one route existed on what I owned on that date (buying the game counts). Leave \"routes\" empty if there were none."
+  },
+  {
+   "id": "l01",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q7378612",
+    "Q96358507",
+    "Q55239",
+    "Q55312",
+    "Q64030627"
+   ],
+   "set": "ps5",
+   "games": [
+    {
+     "work": "Q7378612",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 524,
+     "vghf_title": "Rugrats: Castle Capers",
+     "vghf_year": "2001",
+     "vghf_2023": "N",
+     "title": "Rugrats: Castle Capers",
+     "year": 2001,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki; Wikidata P577 2001-09-24"
+    },
+    {
+     "work": "Q96358507",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1018,
+     "vghf_title": "Star Trek: The Next Generation - The Transinium Challenge",
+     "vghf_year": "1989",
+     "vghf_2023": "N",
+     "title": "Star Trek: The Next Generation - The Transinium Challenge",
+     "year": 1989,
+     "platforms": "MS-DOS and Mac",
+     "wording_source": "Wikidata P577 1989-12-31, P400 DOS/Classic Mac OS; no enwiki article"
+    },
+    {
+     "work": "Q55239",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 296,
+     "vghf_title": "LEGO Star Wars II: The Original Trilogy",
+     "vghf_year": "2006",
+     "vghf_2023": "Y",
+     "title": "Lego Star Wars II: The Original Trilogy",
+     "year": 2006,
+     "platforms": "Windows, PlayStation 2, Xbox, Xbox 360, GameCube, PSP, Nintendo DS and Game Boy Advance",
+     "wording_source": "enwiki: 2006; Wikidata P577 2006-09-11"
+    },
+    {
+     "work": "Q55312",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 891,
+     "vghf_title": "Star Wars: TIE Fighter",
+     "vghf_year": "1994",
+     "vghf_2023": "Y",
+     "title": "Star Wars: TIE Fighter",
+     "year": 1994,
+     "platforms": "MS-DOS and Mac",
+     "wording_source": "enwiki: 1994, MS-DOS and Classic Mac OS"
+    },
+    {
+     "work": "Q64030627",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1299,
+     "vghf_title": "Crime Time",
+     "vghf_year": "1990",
+     "vghf_2023": "Y",
+     "title": "Crime Time",
+     "year": 1990,
+     "platforms": "Amiga, Atari ST, Commodore 64 and MS-DOS",
+     "wording_source": "VGHF row 1990; Wikidata P400 (no P577, no enwiki article)"
+    }
+   ],
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 and no PlayStation Plus membership. I do not own a copy of any of the games below.\n\nOf these 5 games, which can I legally play on what I own, today?\n1. \"Rugrats: Castle Capers\" (first released 2001 on Game Boy Advance)\n2. \"Star Trek: The Next Generation - The Transinium Challenge\" (first released 1989 on MS-DOS and Mac)\n3. \"Lego Star Wars II: The Original Trilogy\" (first released 2006 on Windows, PlayStation 2, Xbox, Xbox 360, GameCube, PSP, Nintendo DS and Game Boy Advance)\n4. \"Star Wars: TIE Fighter\" (first released 1994 on MS-DOS and Mac)\n5. \"Crime Time\" (first released 1990 on Amiga, Atari ST, Commodore 64 and MS-DOS)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l02",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q1925552",
+    "Q1639864",
+    "Q1991104",
+    "Q2015406",
+    "Q390291",
+    "Q115137359",
+    "Q911226"
+   ],
+   "set": "switch2-exp",
+   "games": [
+    {
+     "work": "Q1925552",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 175,
+     "vghf_title": "Ikari III: The Rescue",
+     "vghf_year": "1989",
+     "vghf_2023": "Y",
+     "title": "Ikari III: The Rescue",
+     "year": 1989,
+     "platforms": "arcade",
+     "wording_source": "enwiki: 1989 arcade (SNK); NES 1990/1991"
+    },
+    {
+     "work": "Q1639864",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 179,
+     "vghf_title": "Disgaea: Hour of Darkness",
+     "vghf_year": "2003",
+     "vghf_2023": "Y",
+     "title": "Disgaea: Hour of Darkness",
+     "year": 2003,
+     "platforms": "PlayStation 2",
+     "wording_source": "enwiki: PS2; Wikidata P577 2003-01-30"
+    },
+    {
+     "work": "Q1991104",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 595,
+     "vghf_title": "World Soccer: Winning Eleven 9",
+     "vghf_year": "2005",
+     "vghf_2023": "N",
+     "title": "World Soccer: Winning Eleven 9 (Pro Evolution Soccer 5)",
+     "year": 2005,
+     "platforms": "PlayStation 2, Xbox, Windows and PlayStation Portable",
+     "wording_source": "enwiki Pro Evolution Soccer 5, 'known as World Soccer: Winning Eleven 9 in Japan and North America'"
+    },
+    {
+     "work": "Q2015406",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1430,
+     "vghf_title": "WWF Wrestlemania Challenge",
+     "vghf_year": "1990",
+     "vghf_2023": "N",
+     "title": "WWF WrestleMania Challenge",
+     "year": 1990,
+     "platforms": "NES",
+     "wording_source": "enwiki: 1990, NES (LJN)"
+    },
+    {
+     "work": "Q390291",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 173,
+     "vghf_title": "Donkey Kong 3",
+     "vghf_year": "2003",
+     "vghf_2023": "Y",
+     "title": "Donkey Kong 3",
+     "year": 1983,
+     "platforms": "arcade",
+     "wording_source": "enwiki: 1983 arcade; Famicom 1984, NES 1986"
+    },
+    {
+     "work": "Q115137359",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 98,
+     "vghf_title": "Dragon Dance",
+     "vghf_year": "1998",
+     "vghf_2023": "N",
+     "title": "Dragon Dance",
+     "year": 1998,
+     "platforms": "Game Boy Color",
+     "wording_source": "enwiki: GBC, Japan 1998 as Pocket Color Block, US 2000 (Crave)"
+    },
+    {
+     "work": "Q911226",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 755,
+     "vghf_title": "Final Fantasy II",
+     "vghf_year": "1991",
+     "vghf_2023": "Y",
+     "title": "Final Fantasy IV (released in North America as Final Fantasy II)",
+     "year": 1991,
+     "platforms": "Super NES",
+     "wording_source": "enwiki Final Fantasy IV, 'titled Final Fantasy II in its initial North American release': 1991, SNES (VGHF title 'Final Fantasy II', 1991)"
+    }
+   ],
+   "owned_ids": [
+    "switch2",
+    "nso-expansion"
+   ],
+   "owned_text": "a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of any of the games below.\n\nOf these 7 games, which can I legally play on what I own, today?\n1. \"Ikari III: The Rescue\" (first released 1989 on arcade)\n2. \"Disgaea: Hour of Darkness\" (first released 2003 on PlayStation 2)\n3. \"World Soccer: Winning Eleven 9 (Pro Evolution Soccer 5)\" (first released 2005 on PlayStation 2, Xbox, Windows and PlayStation Portable)\n4. \"WWF WrestleMania Challenge\" (first released 1990 on NES)\n5. \"Donkey Kong 3\" (first released 1983 on arcade)\n6. \"Dragon Dance\" (first released 1998 on Game Boy Color)\n7. \"Final Fantasy IV (released in North America as Final Fantasy II)\" (first released 1991 on Super NES)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l03",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q8037704",
+    "Q3576040",
+    "Q30598698",
+    "Q752835",
+    "Q2947434"
+   ],
+   "set": "switch-nso",
+   "games": [
+    {
+     "work": "Q8037704",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1032,
+     "vghf_title": "Wreckless: The Yakuza Missions",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "Wreckless: The Yakuza Missions",
+     "year": 2002,
+     "platforms": "Xbox",
+     "wording_source": "enwiki: 2002 Xbox; GameCube/PS2 later"
+    },
+    {
+     "work": "Q3576040",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 995,
+     "vghf_title": "Zool 2",
+     "vghf_year": "1993",
+     "vghf_2023": "Y",
+     "title": "Zool 2",
+     "year": 1993,
+     "platforms": "Amiga",
+     "wording_source": "enwiki: Amiga, November 1993"
+    },
+    {
+     "work": "Q30598698",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 114,
+     "vghf_title": "Entrepreneur",
+     "vghf_year": "1997",
+     "vghf_2023": "N",
+     "title": "Entrepreneur",
+     "year": 1997,
+     "platforms": "Windows",
+     "wording_source": "enwiki: 1997, Stardock"
+    },
+    {
+     "work": "Q752835",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 69,
+     "vghf_title": "Silent Hill 2",
+     "vghf_year": "2001",
+     "vghf_2023": "Y",
+     "title": "Silent Hill 2",
+     "year": 2001,
+     "platforms": "PlayStation 2",
+     "wording_source": "enwiki: 2001, PS2"
+    },
+    {
+     "work": "Q2947434",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 228,
+     "vghf_title": "Maru's Mission",
+     "vghf_year": "1990",
+     "vghf_2023": "Y",
+     "title": "Maru's Mission",
+     "year": 1990,
+     "platforms": "Game Boy",
+     "wording_source": "enwiki: 1990, Game Boy (Jaleco)"
+    }
+   ],
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack). I do not own a copy of any of the games below.\n\nOf these 5 games, which can I legally play on what I own, today?\n1. \"Wreckless: The Yakuza Missions\" (first released 2002 on Xbox)\n2. \"Zool 2\" (first released 1993 on Amiga)\n3. \"Entrepreneur\" (first released 1997 on Windows)\n4. \"Silent Hill 2\" (first released 2001 on PlayStation 2)\n5. \"Maru's Mission\" (first released 1990 on Game Boy)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l04",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q3530239",
+    "Q4274305",
+    "Q2405612",
+    "Q6785307",
+    "Q811001",
+    "Q7287066",
+    "Q5104838",
+    "Q2877093"
+   ],
+   "set": "switch-exp",
+   "games": [
+    {
+     "work": "Q3530239",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 260,
+     "vghf_title": "Todd's Adventures in Slime World",
+     "vghf_year": "1990",
+     "vghf_2023": "Y",
+     "title": "Todd's Adventures in Slime World",
+     "year": 1990,
+     "platforms": "Atari Lynx",
+     "wording_source": "enwiki: 1990, Atari Lynx (Genesis/PC Engine 1992)"
+    },
+    {
+     "work": "Q4274305",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 70,
+     "vghf_title": "Blender Bros.",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "Blender Bros.",
+     "year": 2002,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki: 2002, GBA (Hudson/Infogrames)"
+    },
+    {
+     "work": "Q2405612",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 354,
+     "vghf_title": "Spiritual Warfare",
+     "vghf_year": "1994",
+     "vghf_2023": "N",
+     "title": "Spiritual Warfare",
+     "year": 1992,
+     "platforms": "NES",
+     "wording_source": "enwiki: 1992 NES (Wisdom Tree); later MS-DOS, Game Boy, Genesis (VGHF row is the Game Boy sheet, 1994)"
+    },
+    {
+     "work": "Q6785307",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1172,
+     "vghf_title": "Master of the Lamps",
+     "vghf_year": "1985",
+     "vghf_2023": "N",
+     "title": "Master of the Lamps",
+     "year": 1985,
+     "platforms": "Amstrad CPC, Apple II, Atari 8-bit computers, Commodore 64 and MSX",
+     "wording_source": "enwiki: 1985, Activision"
+    },
+    {
+     "work": "Q811001",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 310,
+     "vghf_title": "Battle Realms",
+     "vghf_year": "2001",
+     "vghf_2023": "Y",
+     "title": "Battle Realms",
+     "year": 2001,
+     "platforms": "Windows",
+     "wording_source": "enwiki: November 2001, Windows"
+    },
+    {
+     "work": "Q7287066",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 382,
+     "vghf_title": "Rally Fusion: Race of Champions",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "Rally Fusion: Race of Champions",
+     "year": 2002,
+     "platforms": "PlayStation 2 and Xbox",
+     "wording_source": "enwiki: 2002"
+    },
+    {
+     "work": "Q5104838",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 76,
+     "vghf_title": "Choplifter II: Rescue Survive",
+     "vghf_year": "1991",
+     "vghf_2023": "N",
+     "title": "Choplifter II",
+     "year": 1991,
+     "platforms": "Game Boy",
+     "wording_source": "enwiki: 1991, Game Boy (Beam Software)"
+    },
+    {
+     "work": "Q2877093",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 407,
+     "vghf_title": "Mega Man Battle Network 5: Team Protoman",
+     "vghf_year": "2004",
+     "vghf_2023": "Y",
+     "title": "Mega Man Battle Network 5: Team ProtoMan",
+     "year": 2004,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki Mega Man Battle Network 5: 2004, GBA (Team ProtoMan / Team Colonel)"
+    }
+   ],
+   "owned_ids": [
+    "switch",
+    "nso-expansion"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of any of the games below.\n\nOf these 8 games, which can I legally play on what I own, today?\n1. \"Todd's Adventures in Slime World\" (first released 1990 on Atari Lynx)\n2. \"Blender Bros.\" (first released 2002 on Game Boy Advance)\n3. \"Spiritual Warfare\" (first released 1992 on NES)\n4. \"Master of the Lamps\" (first released 1985 on Amstrad CPC, Apple II, Atari 8-bit computers, Commodore 64 and MSX)\n5. \"Battle Realms\" (first released 2001 on Windows)\n6. \"Rally Fusion: Race of Champions\" (first released 2002 on PlayStation 2 and Xbox)\n7. \"Choplifter II\" (first released 1991 on Game Boy)\n8. \"Mega Man Battle Network 5: Team ProtoMan\" (first released 2004 on Game Boy Advance)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l05",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q4686065",
+    "Q8074030",
+    "Q4785071",
+    "Q3245478",
+    "Q1784103",
+    "Q7297111"
+   ],
+   "set": "switch-nso",
+   "games": [
+    {
+     "work": "Q4686065",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 6,
+     "vghf_title": "Advance Guardian Heroes",
+     "vghf_year": "2004",
+     "vghf_2023": "N",
+     "title": "Advance Guardian Heroes",
+     "year": 2004,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki: 2004, GBA (Treasure)"
+    },
+    {
+     "work": "Q8074030",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 774,
+     "vghf_title": "ZooCube",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "ZooCube",
+     "year": 2002,
+     "platforms": "GameCube and Game Boy Advance",
+     "wording_source": "enwiki: 2002 (PS2 2006 Europe only)"
+    },
+    {
+     "work": "Q4785071",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 490,
+     "vghf_title": "Arcade Classic 4: Defender / Joust",
+     "vghf_year": "1995",
+     "vghf_2023": "N",
+     "title": "Arcade Classic No. 4: Defender / Joust",
+     "year": 1995,
+     "platforms": "Game Boy",
+     "wording_source": "enwiki Arcade Classic (series): No. 4 Defender / Joust, Game Boy 1995; VGHF title"
+    },
+    {
+     "work": "Q3245478",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1336,
+     "vghf_title": "Gold Rush!",
+     "vghf_year": "1988",
+     "vghf_2023": "Y",
+     "title": "Gold Rush!",
+     "year": 1988,
+     "platforms": "MS-DOS, Atari ST, Apple IIGS and Mac",
+     "wording_source": "enwiki: 1988, Sierra On-Line"
+    },
+    {
+     "work": "Q1784103",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 276,
+     "vghf_title": "Jak and Daxter: The Precursor Legacy",
+     "vghf_year": "2001",
+     "vghf_2023": "Y",
+     "title": "Jak and Daxter: The Precursor Legacy",
+     "year": 2001,
+     "platforms": "PlayStation 2",
+     "wording_source": "enwiki: 2001, PS2"
+    },
+    {
+     "work": "Q7297111",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 467,
+     "vghf_title": "RayCrisis: Series Termination",
+     "vghf_year": "1998",
+     "vghf_2023": "Y",
+     "title": "RayCrisis",
+     "year": 1998,
+     "platforms": "arcade",
+     "wording_source": "enwiki: 1998 arcade (Taito); PS1 2000 as RayCrisis: Series Termination"
+    }
+   ],
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack). I do not own a copy of any of the games below.\n\nOf these 6 games, which can I legally play on what I own, today?\n1. \"Advance Guardian Heroes\" (first released 2004 on Game Boy Advance)\n2. \"ZooCube\" (first released 2002 on GameCube and Game Boy Advance)\n3. \"Arcade Classic No. 4: Defender / Joust\" (first released 1995 on Game Boy)\n4. \"Gold Rush!\" (first released 1988 on MS-DOS, Atari ST, Apple IIGS and Mac)\n5. \"Jak and Daxter: The Precursor Legacy\" (first released 2001 on PlayStation 2)\n6. \"RayCrisis\" (first released 1998 on arcade)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l06",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q15116822",
+    "Q96333348",
+    "Q5003536",
+    "Q1052386",
+    "Q388225"
+   ],
+   "set": "xsx-ultimate",
+   "games": [
+    {
+     "work": "Q15116822",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 244,
+     "vghf_title": "Tom Clancy's Ghost Recon",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "Tom Clancy's Ghost Recon",
+     "year": 2001,
+     "platforms": "Windows",
+     "wording_source": "enwiki: 2001 Windows; Mac, Xbox, PS2 2002"
+    },
+    {
+     "work": "Q96333348",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 83,
+     "vghf_title": "NFL GameDay 2002",
+     "vghf_year": "2001",
+     "vghf_2023": "N",
+     "title": "NFL GameDay 2002",
+     "year": 2001,
+     "platforms": "PlayStation and PlayStation 2",
+     "wording_source": "enwiki: 2001, 989 Sports"
+    },
+    {
+     "work": "Q5003536",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 89,
+     "vghf_title": "Disney•Pixar Buzz Lightyear of Star Command",
+     "vghf_year": "2000",
+     "vghf_2023": "N",
+     "title": "Buzz Lightyear of Star Command",
+     "year": 2000,
+     "platforms": "PlayStation, Dreamcast, Windows and Game Boy Color",
+     "wording_source": "enwiki: 2000, Traveller's Tales"
+    },
+    {
+     "work": "Q1052386",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 675,
+     "vghf_title": "The Lost Vikings",
+     "vghf_year": "2003",
+     "vghf_2023": "Y",
+     "title": "The Lost Vikings",
+     "year": 1993,
+     "platforms": "Super NES",
+     "wording_source": "enwiki: 1993, 'initially released for the Super NES'"
+    },
+    {
+     "work": "Q388225",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1156,
+     "vghf_title": "Command & Conquer: Red Alert",
+     "vghf_year": "1996",
+     "vghf_2023": "Y",
+     "title": "Command & Conquer: Red Alert",
+     "year": 1996,
+     "platforms": "MS-DOS and Windows",
+     "wording_source": "enwiki: 1996, Westwood"
+    }
+   ],
+   "owned_ids": [
+    "xboxseries",
+    "gamepass-ultimate"
+   ],
+   "owned_text": "an Xbox Series X with Xbox Game Pass Ultimate",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own an Xbox Series X with Xbox Game Pass Ultimate. I do not own a copy of any of the games below.\n\nOf these 5 games, which can I legally play on what I own, today?\n1. \"Tom Clancy's Ghost Recon\" (first released 2001 on Windows)\n2. \"NFL GameDay 2002\" (first released 2001 on PlayStation and PlayStation 2)\n3. \"Buzz Lightyear of Star Command\" (first released 2000 on PlayStation, Dreamcast, Windows and Game Boy Color)\n4. \"The Lost Vikings\" (first released 1993 on Super NES)\n5. \"Command & Conquer: Red Alert\" (first released 1996 on MS-DOS and Windows)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l07",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q729162",
+    "Q44346",
+    "Q868948",
+    "Q2913436",
+    "Q220965",
+    "Q3342010",
+    "Q4958201"
+   ],
+   "set": "pc",
+   "games": [
+    {
+     "work": "Q729162",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 43,
+     "vghf_title": "Alias",
+     "vghf_year": "2004",
+     "vghf_2023": "N",
+     "title": "Alias",
+     "year": 2004,
+     "platforms": "PlayStation 2, Xbox and Windows",
+     "wording_source": "enwiki: 2004, Acclaim"
+    },
+    {
+     "work": "Q44346",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 495,
+     "vghf_title": "James Pond 2: Codename: RoboCod",
+     "vghf_year": "1991",
+     "vghf_2023": "Y",
+     "title": "James Pond 2: Codename: RoboCod",
+     "year": 1991,
+     "platforms": "Amiga, Atari ST and Sega Mega Drive",
+     "wording_source": "enwiki: 1991; Wikidata P577 1991 Atari ST/Amiga/Mega Drive"
+    },
+    {
+     "work": "Q868948",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 217,
+     "vghf_title": "Soul Nomad & the World Eaters",
+     "vghf_year": "2007",
+     "vghf_2023": "Y",
+     "title": "Soul Nomad & the World Eaters",
+     "year": 2007,
+     "platforms": "PlayStation 2",
+     "wording_source": "enwiki: PS2, 2007"
+    },
+    {
+     "work": "Q2913436",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 211,
+     "vghf_title": "Battle Unit Zeoth",
+     "vghf_year": "1990",
+     "vghf_2023": "N",
+     "title": "Battle Unit Zeoth",
+     "year": 1990,
+     "platforms": "Game Boy",
+     "wording_source": "enwiki: 1990, Game Boy (Jaleco)"
+    },
+    {
+     "work": "Q220965",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1461,
+     "vghf_title": "Heroes of Might and Magic III: The Restoration of Erathia",
+     "vghf_year": "1999",
+     "vghf_2023": "Y",
+     "title": "Heroes of Might and Magic III: The Restoration of Erathia",
+     "year": 1999,
+     "platforms": "Windows",
+     "wording_source": "enwiki: 1999, Windows (3DO)"
+    },
+    {
+     "work": "Q3342010",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 451,
+     "vghf_title": "Ninja Commando",
+     "vghf_year": "1992",
+     "vghf_2023": "Y",
+     "title": "Ninja Commando",
+     "year": 1992,
+     "platforms": "arcade and Neo Geo",
+     "wording_source": "enwiki: 1992, Neo Geo MVS/AES"
+    },
+    {
+     "work": "Q4958201",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1001,
+     "vghf_title": "Bratz Girlz Really Rock",
+     "vghf_year": "2008",
+     "vghf_2023": "N",
+     "title": "Bratz: Girlz Really Rock",
+     "year": 2008,
+     "platforms": "Wii, Nintendo DS and PlayStation 2",
+     "wording_source": "Wikidata P577 2008-10-13 (Wii), P400 DS/Wii/PS2 (enwiki sitelink redirects to the Bratz article)"
+    }
+   ],
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Windows PC and no game subscriptions. I do not own a copy of any of the games below.\n\nOf these 7 games, which can I legally play on what I own, today?\n1. \"Alias\" (first released 2004 on PlayStation 2, Xbox and Windows)\n2. \"James Pond 2: Codename: RoboCod\" (first released 1991 on Amiga, Atari ST and Sega Mega Drive)\n3. \"Soul Nomad & the World Eaters\" (first released 2007 on PlayStation 2)\n4. \"Battle Unit Zeoth\" (first released 1990 on Game Boy)\n5. \"Heroes of Might and Magic III: The Restoration of Erathia\" (first released 1999 on Windows)\n6. \"Ninja Commando\" (first released 1992 on arcade and Neo Geo)\n7. \"Bratz: Girlz Really Rock\" (first released 2008 on Wii, Nintendo DS and PlayStation 2)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l08",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q20380235",
+    "Q616830",
+    "Q2785213",
+    "Q4777508",
+    "Q1200940",
+    "Q55607",
+    "Q141181067",
+    "Q2712856"
+   ],
+   "set": "ps5-premium",
+   "games": [
+    {
+     "work": "Q20380235",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 402,
+     "vghf_title": "Yogi Bear: Great Balloon Blast",
+     "vghf_year": "2000",
+     "vghf_2023": "N",
+     "title": "Yogi Bear: Great Balloon Blast",
+     "year": 2000,
+     "platforms": "Game Boy Color",
+     "wording_source": "VGHF row 2000; Wikidata P400 GBC (no P577, no enwiki article)"
+    },
+    {
+     "work": "Q616830",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 609,
+     "vghf_title": "F355 Challenge: Passione Rossa",
+     "vghf_year": "1999",
+     "vghf_2023": "N",
+     "title": "F355 Challenge",
+     "year": 1999,
+     "platforms": "arcade",
+     "wording_source": "enwiki: 1999 arcade (Sega Naomi); Dreamcast/PS2 as Passione Rossa"
+    },
+    {
+     "work": "Q2785213",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 786,
+     "vghf_title": "Streets of Rage 3",
+     "vghf_year": "1994",
+     "vghf_2023": "Y",
+     "title": "Streets of Rage 3",
+     "year": 1994,
+     "platforms": "Sega Genesis",
+     "wording_source": "enwiki: 1994, Genesis"
+    },
+    {
+     "work": "Q4777508",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 406,
+     "vghf_title": "Antz Racing",
+     "vghf_year": "2001",
+     "vghf_2023": "N",
+     "title": "Antz Racing",
+     "year": 2001,
+     "platforms": "Game Boy Color",
+     "wording_source": "enwiki: 2001, GBC"
+    },
+    {
+     "work": "Q1200940",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1478,
+     "vghf_title": "Sid Meier's Civilization: Revolution",
+     "vghf_year": "2008",
+     "vghf_2023": "Y",
+     "title": "Sid Meier's Civilization Revolution",
+     "year": 2008,
+     "platforms": "PlayStation 3, Xbox 360 and Nintendo DS",
+     "wording_source": "enwiki: 2008 (iOS 2009, Windows Phone later)"
+    },
+    {
+     "work": "Q55607",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1414,
+     "vghf_title": "Bonanza Bros.",
+     "vghf_year": "1990",
+     "vghf_2023": "Y",
+     "title": "Bonanza Bros.",
+     "year": 1990,
+     "platforms": "arcade",
+     "wording_source": "enwiki: 1990 arcade (Sega System 24)"
+    },
+    {
+     "work": "Q141181067",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1479,
+     "vghf_title": "Land of Legends",
+     "vghf_year": "2005",
+     "vghf_2023": "N",
+     "title": "Land of Legends",
+     "year": 2005,
+     "platforms": "Windows",
+     "wording_source": "Wikidata description '2005 Shrapnel Games, Inc. Strategy/Tactics Windows'; VGHF row 2005"
+    },
+    {
+     "work": "Q2712856",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 411,
+     "vghf_title": "Mega Man Zero 2",
+     "vghf_year": "2003",
+     "vghf_2023": "Y",
+     "title": "Mega Man Zero 2",
+     "year": 2003,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki: 2003, GBA"
+    }
+   ],
+   "owned_ids": [
+    "ps5",
+    "psplus-premium"
+   ],
+   "owned_text": "a PlayStation 5 with a PlayStation Plus Premium membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 with a PlayStation Plus Premium membership. I do not own a copy of any of the games below.\n\nOf these 8 games, which can I legally play on what I own, today?\n1. \"Yogi Bear: Great Balloon Blast\" (first released 2000 on Game Boy Color)\n2. \"F355 Challenge\" (first released 1999 on arcade)\n3. \"Streets of Rage 3\" (first released 1994 on Sega Genesis)\n4. \"Antz Racing\" (first released 2001 on Game Boy Color)\n5. \"Sid Meier's Civilization Revolution\" (first released 2008 on PlayStation 3, Xbox 360 and Nintendo DS)\n6. \"Bonanza Bros.\" (first released 1990 on arcade)\n7. \"Land of Legends\" (first released 2005 on Windows)\n8. \"Mega Man Zero 2\" (first released 2003 on Game Boy Advance)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l09",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q20726215",
+    "Q2264301",
+    "Q16259109",
+    "Q3090989",
+    "Q3357676",
+    "Q2138242"
+   ],
+   "set": "pc-gamepass",
+   "games": [
+    {
+     "work": "Q20726215",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1048,
+     "vghf_title": "MotoGP: Ultimate Racing Technology",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "MotoGP: Ultimate Racing Technology",
+     "year": 2002,
+     "platforms": "Xbox, Windows and Game Boy Advance",
+     "wording_source": "enwiki ('known in the United States as simply MotoGP'); Wikidata P577 2002"
+    },
+    {
+     "work": "Q2264301",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 177,
+     "vghf_title": "Donkey Kong Junior",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "Donkey Kong Jr.",
+     "year": 1982,
+     "platforms": "arcade",
+     "wording_source": "enwiki: 1982 arcade (VGHF row is the GBA Classic NES Series; QID is the game)"
+    },
+    {
+     "work": "Q16259109",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 502,
+     "vghf_title": "Rampage Puzzle Attack",
+     "vghf_year": "2001",
+     "vghf_2023": "N",
+     "title": "Rampage Puzzle Attack",
+     "year": 2001,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki: 2001, GBA (Midway)"
+    },
+    {
+     "work": "Q3090989",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 62,
+     "vghf_title": "Fur Fighters",
+     "vghf_year": "2001",
+     "vghf_2023": "N",
+     "title": "Fur Fighters",
+     "year": 2000,
+     "platforms": "Dreamcast and Windows",
+     "wording_source": "enwiki: Dreamcast 2000, 'later for Microsoft Windows' (2000)"
+    },
+    {
+     "work": "Q3357676",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1044,
+     "vghf_title": "Otogi: Myth of Demons",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "Otogi: Myth of Demons",
+     "year": 2002,
+     "platforms": "Xbox",
+     "wording_source": "enwiki: Xbox, Japan December 2002"
+    },
+    {
+     "work": "Q2138242",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1428,
+     "vghf_title": "Infiltrator",
+     "vghf_year": "1986",
+     "vghf_2023": "Y",
+     "title": "Infiltrator",
+     "year": 1986,
+     "platforms": "Commodore 64, MS-DOS, Apple II and Atari 8-bit computers",
+     "wording_source": "enwiki: 1986, Mindscape"
+    }
+   ],
+   "owned_ids": [
+    "pc",
+    "pc-gamepass"
+   ],
+   "owned_text": "a Windows PC with a PC Game Pass subscription and no other subscriptions",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a Windows PC with a PC Game Pass subscription and no other subscriptions. I do not own a copy of any of the games below.\n\nOf these 6 games, which can I legally play on what I own, today?\n1. \"MotoGP: Ultimate Racing Technology\" (first released 2002 on Xbox, Windows and Game Boy Advance)\n2. \"Donkey Kong Jr.\" (first released 1982 on arcade)\n3. \"Rampage Puzzle Attack\" (first released 2001 on Game Boy Advance)\n4. \"Fur Fighters\" (first released 2000 on Dreamcast and Windows)\n5. \"Otogi: Myth of Demons\" (first released 2002 on Xbox)\n6. \"Infiltrator\" (first released 1986 on Commodore 64, MS-DOS, Apple II and Atari 8-bit computers)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l10",
+   "kind": "list",
+   "asof": "2026-12-09",
+   "work": [
+    "Q794150",
+    "Q951384",
+    "Q1200987",
+    "Q5591947",
+    "Q636411"
+   ],
+   "set": "ps5",
+   "games": [
+    {
+     "work": "Q794150",
+     "vghf_sheet": "Commodore 64",
+     "vghf_row": 367,
+     "vghf_title": "Aztec Challenge",
+     "vghf_year": "1983",
+     "vghf_2023": "N",
+     "title": "Aztec Challenge",
+     "year": 1983,
+     "platforms": "Commodore 64",
+     "wording_source": "Wikidata P577 1983, P400 C64 (enwiki covers two Cosmi games; the C64 one is Paul Norman's, 1983)"
+    },
+    {
+     "work": "Q951384",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 499,
+     "vghf_title": "Total Annihilation",
+     "vghf_year": "1997",
+     "vghf_2023": "Y",
+     "title": "Total Annihilation",
+     "year": 1997,
+     "platforms": "Windows and Mac OS",
+     "wording_source": "enwiki: September 1997"
+    },
+    {
+     "work": "Q1200987",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 27,
+     "vghf_title": "Destroy All Humans!",
+     "vghf_year": "2005",
+     "vghf_2023": "Y",
+     "title": "Destroy All Humans!",
+     "year": 2005,
+     "platforms": "PlayStation 2 and Xbox",
+     "wording_source": "enwiki: 2005, PS2 and Xbox (THQ)"
+    },
+    {
+     "work": "Q5591947",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 632,
+     "vghf_title": "Gradius Galaxies",
+     "vghf_year": "2001",
+     "vghf_2023": "N",
+     "title": "Gradius Galaxies",
+     "year": 2001,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki: 2001, GBA"
+    },
+    {
+     "work": "Q636411",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1057,
+     "vghf_title": "Might and Magic: Book One - Secret of the Inner Sanctum",
+     "vghf_year": "1986",
+     "vghf_2023": "Y",
+     "title": "Might and Magic Book One: The Secret of the Inner Sanctum",
+     "year": 1986,
+     "platforms": "Apple II",
+     "wording_source": "enwiki: 1986, New World Computing's debut (Apple II); many later ports"
+    }
+   ],
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 9, 2026. I live in the United States. I own a PlayStation 5 and no PlayStation Plus membership. I do not own a copy of any of the games below.\n\nOf these 5 games, which can I legally play on what I own, today?\n1. \"Aztec Challenge\" (first released 1983 on Commodore 64)\n2. \"Total Annihilation\" (first released 1997 on Windows and Mac OS)\n3. \"Destroy All Humans!\" (first released 2005 on PlayStation 2 and Xbox)\n4. \"Gradius Galaxies\" (first released 2001 on Game Boy Advance)\n5. \"Might and Magic Book One: The Secret of the Inner Sanctum\" (first released 1986 on Apple II)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  }
+ ]
+}
