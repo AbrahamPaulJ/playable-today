@@ -809,35 +809,36 @@ def xbox_bc(report: list[str]) -> dict[str, list[dict]]:
     return {"sells.csv": out, "not_listed.csv": nl_out}
 
 
-def source_rows(h: str, part: str) -> list[dict]:
+def source_rows(h: str, part: str, state: Path = STATE) -> list[dict]:
     """Another harvester's sells.csv rows plus the rows an earlier run of this part replaced (and --prune removed
-    from it), so a re-run sees the same input."""
+    from it), so a re-run sees the same input. `state`: the replacing harvester's _state folder (fixes2 uses it too)."""
     key = lambda r: (r["store"], r["release"], r["from"], r["until"], r["source"])
     with (SOURCES / h / "sells.csv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
     have = {key(r) for r in rows}
-    p = STATE / f"{part}.replaced.tsv"
+    p = state / f"{part}.replaced.tsv"
     if p.exists():
         with p.open(encoding="utf-8", newline="") as f:
             rows += [r for r in csv.DictReader(f, delimiter="\t") if key(r) not in have]
     return rows
 
 
-def save_replaced(part: str, rows: list[dict]) -> None:
-    STATE.mkdir(parents=True, exist_ok=True)
+def save_replaced(part: str, rows: list[dict], state: Path = STATE) -> None:
+    state.mkdir(parents=True, exist_ok=True)
     hdr = ["store", "release", "from", "until", "source"]
-    with (STATE / f"{part}.replaced.tsv").open("w", newline="", encoding="utf-8") as f:
+    with (state / f"{part}.replaced.tsv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=hdr, lineterminator="\n", delimiter="\t", extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
 
 
-def prune() -> dict[str, int]:
+def prune(state: Path = STATE, targets: tuple = (("pc", "pcstores"), ("xbox", "msstore_bc"))) -> dict[str, int]:
     """Remove from pcstores/ and msstore_bc/ sells.csv exactly the rows this harvester replaced with dated ones
-    (rows listed in data/sources/legacy/_state/*.replaced.tsv). Other rows and the files' order stay as they are."""
+    (rows listed in data/sources/legacy/_state/*.replaced.tsv). Other rows and the files' order stay as they are.
+    Another harvester passes its own `state` folder and (part, harvester) `targets` (harvest/fixes2.py)."""
     n = {}
-    for part, h in (("pc", "pcstores"), ("xbox", "msstore_bc")):
-        p = STATE / f"{part}.replaced.tsv"
+    for part, h in targets:
+        p = state / f"{part}.replaced.tsv"
         if not p.exists():
             continue
         with p.open(encoding="utf-8", newline="") as f:
