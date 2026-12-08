@@ -37,13 +37,22 @@ const back = {
   total: grab(checkMd, /CONFIRMED, \d+ AVAILABLE-BUT-NOT-NEW, \d+ WRONG, \d+ UNSURE \((\d+) games\)/, 'checked count')[1],
   titles: [...checkMd.matchAll(/^\| \d+ \| ([^|]+?) \| Q\d+ \|[^|]*\| CONFIRMED \|/gm)].map((m) => m[1]),
 };
+// Fresh pre-registered AI run 5 (eval/agents5): yes/no on single questions and wrong routes, per arm.
+const run5 = JSON.parse(readFileSync(path('../../eval/agents5/scores.json'), 'utf8')).summary;
+const arm = (a) => ({ ok: run5[a].all.yesno_correct, n: run5[a].all.yesno_n, wrong: run5[a].all.wrong_routes, claimed: run5[a].all.claimed_routes });
+const ai = { relate: arm('claude-relate'), cweb: arm('claude-web'), gweb: arm('gpt-web'), graph: arm('graph') };
+// The four upstream issues and the pull requests that fixed them (docs/upstream/FILED.md, outcome line).
+const filed = readFileSync(path('../../docs/upstream/FILED.md'), 'utf8');
+const fixes = [...filed.matchAll(/#(\d{4}) -> PR #(\d{4})/g)].map((m) => ({ issue: m[1], pr: m[2] }));
+if (fixes.length !== 4) throw new Error('docs/upstream/FILED.md: expected four issue -> PR lines');
 // The narration says these numbers out loud: stop rather than record a video that disagrees with the reports.
 const said = (id) => script.beats.find((b) => b.id === id).text;
-for (const [id, want] of [['eval', `${ev.directRecall}%`], ['eval', `${ev.graphRecall}%`], ['eval', `${ev.graphPrec}%`], ['back', `${back.confirmed} games`]]) {
+for (const [id, want] of [['eval', `${ev.directRecall}%`], ['eval', `${ev.graphRecall}%`], ['eval', `${ev.graphPrec}%`],
+  ['agents', `${ai.relate.ok} of ${ai.relate.n}`], ['agents', `search: ${ai.cweb.ok}`], ['upstream', 'four bugs']]) {
   if (!said(id).includes(want)) throw new Error(`beat ${id} does not say ${want}, which the report has`);
 }
-if (ev.directPrec !== ev.graphPrec) throw new Error('the narration says "at the same precision"');
-if (back.titles.length !== Number(back.confirmed)) throw new Error('came-back-check.md: confirmed rows do not match its summary');
+if (ai.cweb.ok !== ai.gweb.ok) throw new Error('the narration gives one figure for both web-search arms');
+if (ai.graph.wrong !== 0 || ai.relate.wrong !== 0) throw new Error('the narration says the graph named no wrong route');
 
 // ---------- Serve web/ and open the page; wait until it is ready before anything is recorded. ----------
 rmSync(path('work/frames'), { recursive: true, force: true });
@@ -335,10 +344,6 @@ const ACT = {
     await point('#result .card:first-child .chain .hop:nth-child(3) .node');
     await until(t0, 'halo', 'inside the subscription', 0.2);
     await point('#result .card:first-child .chain .hop:nth-last-child(2) .node');
-    await until(t0, 'halo', 'The remake', 0.8);
-    expect(/remake/.test(await textOf('#related')), 'a remake is listed as related');
-    await cam(['#result .cards', '#related'], { max: 1.6, fill: 0.92, ms: 800, top: false });
-    await point('#related a');
   },
   cypher: async (t0) => {
     await cam(['#cypher'], { max: 1.4, fill: 0.9, ms: 600 });
@@ -371,7 +376,7 @@ const ACT = {
       <div class="in g" style="--d:${when('eval', 'The graph walk').toFixed(2)}s"><div class="lbl">Graph walk: remasters, ports, compilations, tiers <b>${ev.graphRecall}%</b></div>
         <div class="track"><div class="fill" data-w="${ev.graphRecall}%" data-delay="${(when('eval', 'The graph walk') + 0.3).toFixed(2)}"></div></div></div>
     </div>
-    <p class="prec in" style="--d:${when('eval', 'at the same').toFixed(2)}s">of the games the study found available, both at <b>${ev.graphPrec}%</b> precision</p>
+    <p class="prec in" style="--d:${when('eval', 'at ninety').toFixed(2)}s">of the games the study found available; the walk at <b>${ev.graphPrec}%</b> precision (direct lookup ${ev.directPrec}%)</p>
     <p class="fine in" style="--d:.4s">VGHF / Software Preservation Network survey (CC BY 4.0), whole-game sheets: Historical games and PlayStation 2. Recall = survey-available games we find; precision = our "available" answers the survey agrees with. Full table: eval/report.md.</p>`),
   back: () => card(`
     <p class="kicker in">Since the study</p>
@@ -380,6 +385,20 @@ const ACT = {
     <p class="line dim in" style="--d:${when('back', 'have come').toFixed(2)}s">Checked by hand: ${back.confirmed} of the ${back.total} the graph found.</p>
     <p class="titles in" style="--d:1.2s">${back.titles.map(esc).join(' · ')}</p>
     <p class="fine in" style="--d:.4s">eval/came-back-check.md: each route checked against a store page, a catalogue, an announcement or a dated Wikipedia revision.</p>`),
+  agents: () => card(`
+    <p class="kicker in">Fresh questions, written before any answer (eval run 5)</p>
+    <div class="bars">
+      ${[['Claude + this graph (MCP)', ai.relate, true, 'Claude with this graph'], ['Claude + live web search', ai.cweb, false, 'Claude or GPT'], ['GPT + live web search', ai.gweb, false, 'Claude or GPT']]
+        .map(([label, a, hi, phrase]) => `<div class="in${hi ? ' g' : ''}" style="--d:${when('agents', phrase).toFixed(2)}s"><div class="lbl">${label} <b>${a.ok} / ${a.n}</b></div>
+        <div class="track"><div class="fill" data-w="${(100 * a.ok / a.n).toFixed(1)}%" data-delay="${(when('agents', phrase) + 0.3).toFixed(2)}"></div></div></div>`).join('')}
+    </div>
+    <p class="prec in" style="--d:${when('agents', 'And the graph').toFixed(2)}s">routes named that do not exist: graph <b>${ai.graph.wrong} of ${ai.graph.claimed}</b> · GPT + web ${ai.gweb.wrong} of ${ai.gweb.claimed}</p>
+    <p class="fine in" style="--d:.4s">yes/no right on ${ai.relate.n} scored questions, each disagreement graded by hand against store pages and archives. eval/agents5/report.md (runs 2 to 4 in the README).</p>`),
+  upstream: () => card(`
+    <p class="kicker in">Found while building, reported to relatedb/relate</p>
+    ${fixes.map((f, i) => `<p class="line in" style="--d:${(0.3 + 0.35 * i).toFixed(2)}s; font-size:40px">issue #${f.issue} <span style="color:#a49fd0">fixed in</span> PR #${f.pr}</p>`).join('')}
+    <p class="q in" style="--d:${when('upstream', 'All four').toFixed(2)}s">All four fixed upstream.</p>
+    <p class="fine in" style="--d:.4s">Planner slow path, MCP read-only CALL subqueries, read-only transactions, store rewritten on close. Repro scripts: docs/upstream/.</p>`),
   everywhere: async () => {
     await card(`
       <div class="tgrid">
@@ -394,8 +413,7 @@ const ACT = {
     <p class="mark in" style="--d:.1s">Playable Today</p>
     <p class="sub in" style="--d:${when('close', 'Every').toFixed(2)}s">Every legal way to play, on what you own.</p>
     <p class="sub in" style="--d:${(when('close', 'Every') + 0.6).toFixed(2)}s; font-size:26px; color:#a49fd0">Relate 1.5 · one store: CLI, browser (WebAssembly, OPFS), MCP</p>
-    <p class="fine in" style="--d:.8s">Reported upstream while building: relatedb/relate#1339 (planner slow path) and #1343 (MCP and read-only CALL subqueries).<br>
-    The page was recorded in real time in Chrome; the zoom, pointer and cards are added by the recorder. Narration: Kokoro, a synthetic voice. Music: generated from sine waves. Captions: ffmpeg-skill.</p>`),
+    <p class="fine in" style="--d:.8s">The page was recorded in real time in Chrome; the zoom, pointer and cards are added by the recorder. Narration: Kokoro, a synthetic voice. Music: generated from sine waves. Captions: ffmpeg-skill.</p>`),
 };
 
 // --------------------------------------------------------------------------------------------------

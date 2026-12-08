@@ -1,11 +1,12 @@
 # How the video is made
 
-`playable-today.mp4` (1:59) is the real page (`web/`, Relate 1.5.0 in WebAssembly, the store opened
+`playable-today.mp4` (1:56) is the real page (`web/`, Relate 1.5.0 in WebAssembly, the store opened
 read-only from OPFS) driven in Chrome in real time: the owned set is ticked with the pointer, every answer is the
 route query running in the tab, and nothing on the page is sped up or staged. The recorder adds presentation only:
 a pointer, a camera (a CSS zoom of the whole page toward what is being talked about) and full-frame cards. The
-figures on the cards are read from `eval/report.md` and `eval/came-back-check.md`, never typed, and `record.mjs`
-stops if the narration and the reports disagree, or if the page does not show what a beat says it shows. The
+figures on the cards are read from `eval/report.md` (the VGHF replay), `eval/agents5/scores.json` (the fresh
+pre-registered AI run) and `docs/upstream/FILED.md` (the four Relate issues and the pull requests that fixed them),
+never typed, and `record.mjs` stops if the narration and the reports disagree, or if the page does not show what a beat says it shows. The
 terminal panels are the captured output of real commands (`capture.py`: our CLI, Relate's own CLI on the same file
 and statement, and our MCP server over stdio), shown as captured with colour added.
 

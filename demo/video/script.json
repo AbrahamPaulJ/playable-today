@@ -1,81 +1,81 @@
 {
-  "voice": "af_heart",
-  "speed": 1.08,
-  "note": "Each beat is one action in the recording (record.mjs, by id) and what is said over it. `say` overrides `text` where the speech engine needs help; `text` is the caption. Short sentences: the captions show a few words at a time. `captions: false` marks a beat whose full-frame card already shows the words. Figures must match eval/report.md and eval/came-back-check.md (record.mjs checks them).",
-  "beats": [
-    {
-      "id": "hook",
-      "captions": false,
-      "text": "In 2023, a study found that 87% of classic games are out of release. But out of release where? And how?",
-      "say": "In twenty twenty-three, a study found that eighty-seven percent of classic games are out of release. But out of release where? And how?"
-    },
-    {
-      "id": "title",
-      "text": "Playable Today answers that for what you own: every legal way to play a game, as a path through a Relate graph, right here in the browser."
-    },
-    {
-      "id": "turtles",
-      "text": "Turtles in Time isn't sold on its own. On a PS5, it lives inside the Cowabunga Collection: a compilation hop, with a source on every step.",
-      "say": "Turtles in Time isn't sold on its own. On a P S 5, it lives inside the Cowabunga Collection: a compilation hop, with a source on every step."
-    },
-    {
-      "id": "own",
-      "text": "Now tell it what you own: a Switch with the Expansion Pack. And pick Super Mario Sunshine."
-    },
-    {
-      "id": "sun2020",
-      "text": "December 2020: buy it, inside Super Mario 3D All-Stars.",
-      "say": "December twenty twenty: buy it, inside Super Mario 3D All-Stars."
-    },
-    {
-      "id": "sun2022",
-      "text": "January 2022: the collection was delisted. No legal route at all.",
-      "say": "January twenty twenty-two: the collection was delisted. No legal route at all."
-    },
-    {
-      "id": "suntoday",
-      "text": "Today: still nothing on a Switch 1. But the page knows which purchase would open a route.",
-      "say": "Today: still nothing on a Switch one. But the page knows which purchase would open a route."
-    },
-    {
-      "id": "unlock",
-      "text": "A Switch 2. Now it's in the GameCube library of the Expansion Pack. One query, three dates, three answers.",
-      "say": "A Switch two. Now it's in the GameCube library of the Expansion Pack. One query, three dates, three answers."
-    },
-    {
-      "id": "halo",
-      "text": "Halo, on an Xbox Series with Game Pass Ultimate: the Anniversary edition, inside the Master Chief Collection, inside the subscription. The remake is only listed as related."
-    },
-    {
-      "id": "cypher",
-      "text": "It's all one Cypher statement: a quantified path through remasters and compilations, then one branch per way to get it. Every edge is dated, so time travel is a parameter.",
-      "say": "It's all one Cypher statement: a quantified path through remasters and compilations, then one branch per way to get it. Every edge is dated, so time travel is a parameter."
-    },
-    {
-      "id": "mylist",
-      "text": "Give it a wish list, and it ranks the one purchase that unlocks the most."
-    },
-    {
-      "id": "eval",
-      "captions": false,
-      "text": "Does the graph matter? We replayed the study's own date. A direct lookup finds 61% of the games it called available. The graph walk finds 76%, at the same 87% precision.",
-      "say": "Does the graph matter? We replayed the study's own date. A direct lookup finds sixty-one percent of the games it called available. The graph walk finds seventy-six percent, at the same eighty-seven percent precision."
-    },
-    {
-      "id": "back",
-      "captions": false,
-      "text": "And 20 games the study marked unavailable have come back since 2023, checked by hand.",
-      "say": "And twenty games the study marked unavailable have come back since twenty twenty-three, checked by hand."
-    },
-    {
-      "id": "everywhere",
-      "text": "One Relate store: our CLI, Relate's own CLI, the browser and an MCP server for agents all open it. A nightly job writes catalogue changes into it in one transaction.",
-      "say": "One Relate store: our C L I, Relate's own C L I, the browser and an M C P server for agents all open it. A nightly job writes catalogue changes into it in one transaction."
-    },
-    {
-      "id": "close",
-      "captions": false,
-      "text": "Playable Today. Every legal way to play, on what you own."
-    }
-  ]
+ "voice": "af_heart",
+ "speed": 1.08,
+ "note": "Each beat is one action in the recording (record.mjs, by id) and what is said over it. `say` overrides `text` where the speech engine needs help; `text` is the caption. Short sentences: the captions show a few words at a time. `captions: false` marks a beat whose full-frame card already shows the words. Figures must match eval/report.md and eval/agents5/scores.json (record.mjs checks them).",
+ "beats": [
+  {
+   "id": "hook",
+   "captions": false,
+   "text": "In 2023, a study found that 87% of classic games are out of release. But out of release where? And how?",
+   "say": "In twenty twenty-three, a study found that eighty-seven percent of classic games are out of release. But out of release where? And how?"
+  },
+  {
+   "id": "title",
+   "text": "Playable Today answers that for what you own: every legal way to play a game, as a path through a Relate graph, right here in the browser."
+  },
+  {
+   "id": "own",
+   "text": "Now tell it what you own: a Switch with the Expansion Pack. And pick Super Mario Sunshine."
+  },
+  {
+   "id": "sun2020",
+   "text": "December 2020: buy it, inside Super Mario 3D All-Stars.",
+   "say": "December twenty twenty: buy it, inside Super Mario 3D All-Stars."
+  },
+  {
+   "id": "sun2022",
+   "text": "January 2022: the collection was delisted. No legal route at all.",
+   "say": "January twenty twenty-two: the collection was delisted. No legal route at all."
+  },
+  {
+   "id": "suntoday",
+   "text": "Today: still nothing on a Switch 1. But the page knows which purchase would open a route.",
+   "say": "Today: still nothing on a Switch one. But the page knows which purchase would open a route."
+  },
+  {
+   "id": "unlock",
+   "text": "A Switch 2. Now it's in the GameCube library of the Expansion Pack. One query, three dates, three answers.",
+   "say": "A Switch two. Now it's in the GameCube library of the Expansion Pack. One query, three dates, three answers."
+  },
+  {
+   "id": "halo",
+   "text": "Now an Xbox Series with Game Pass Ultimate, and Halo. It's the Anniversary edition, inside the Master Chief Collection, inside the subscription."
+  },
+  {
+   "id": "cypher",
+   "text": "It's one Cypher statement: a quantified path through remasters and compilations, then one branch per way to get it. Every edge is dated."
+  },
+  {
+   "id": "mylist",
+   "text": "Give it a wish list, and it ranks the one purchase that unlocks the most."
+  },
+  {
+   "id": "eval",
+   "captions": false,
+   "text": "We replayed the study's own date. A direct lookup finds 66% of the games it called available. The graph walk finds 83%, at 90% precision.",
+   "say": "We replayed the study's own date. A direct lookup finds sixty-six percent of the games it called available. The graph walk finds eighty-three percent, at ninety percent precision."
+  },
+  {
+   "id": "agents",
+   "captions": false,
+   "text": "And for agents: on fresh questions, written before any answer, Claude with this graph got 52 of 53 right. Claude or GPT with live web search: 51. And the graph never named a route that doesn't exist.",
+   "say": "And for agents: on fresh questions, written before any answer, Claude with this graph got fifty-two of fifty-three right. Claude or GPT with live web search: fifty-one. And the graph never named a route that doesn't exist."
+  },
+  {
+   "id": "everywhere",
+   "text": "One Relate store: our CLI, Relate's own CLI, the browser and an MCP server for agents all open it. A nightly job writes catalogue changes into it in one transaction.",
+   "say": "One Relate store: our C L I, Relate's own C L I, the browser and an M C P server for agents all open it. A nightly job writes catalogue changes into it in one transaction."
+  },
+  {
+   "id": "upstream",
+   "captions": false,
+   "text": "Building it, we found four bugs in Relate itself. All four are now fixed upstream.",
+   "say": "Building it, we found four bugs in Relate itself. All four are now fixed upstream."
+  },
+  {
+   "id": "close",
+   "captions": false,
+   "text": "Playable Today. Every legal way to play, on what you own."
+  }
+ ]
 }

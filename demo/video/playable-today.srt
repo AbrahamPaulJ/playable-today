@@ -1,139 +1,123 @@
 1
-00:00:08,057 --> 00:00:10,634
+00:00:08,048 --> 00:00:10,625
 Playable Today answers that for what you own:
 
 2
-00:00:10,634 --> 00:00:12,409
+00:00:10,625 --> 00:00:12,400
 every legal way to play a game,
 
 3
-00:00:12,409 --> 00:00:15,844
+00:00:12,400 --> 00:00:15,835
 as a path through a Relate graph, right here in the browser.
 
 4
-00:00:16,118 --> 00:00:18,717
-Turtles in Time isn't sold on its own.
-
-5
-00:00:18,717 --> 00:00:22,205
-On a PS5, it lives inside the Cowabunga Collection:
-
-6
-00:00:22,205 --> 00:00:25,419
-a compilation hop, with a source on every step.
-
-7
-00:00:25,677 --> 00:00:27,144
+00:00:16,091 --> 00:00:17,558
 Now tell it what you own:
 
-8
-00:00:27,144 --> 00:00:29,080
+5
+00:00:17,558 --> 00:00:19,494
 a Switch with the Expansion Pack.
 
-9
-00:00:29,080 --> 00:00:30,840
+6
+00:00:19,494 --> 00:00:21,254
 And pick Super Mario Sunshine.
 
-10
-00:00:31,667 --> 00:00:32,867
+7
+00:00:21,514 --> 00:00:22,715
 December 2020:
 
-11
-00:00:32,867 --> 00:00:36,296
+8
+00:00:22,715 --> 00:00:26,144
 buy it, inside Super Mario 3D All-Stars.
 
-12
-00:00:36,567 --> 00:00:37,540
+9
+00:00:26,406 --> 00:00:27,379
 January 2022:
 
-13
-00:00:37,540 --> 00:00:39,635
+10
+00:00:27,379 --> 00:00:29,475
 the collection was delisted.
 
-14
-00:00:39,635 --> 00:00:41,282
+11
+00:00:29,475 --> 00:00:31,121
 No legal route at all.
 
-15
-00:00:41,545 --> 00:00:41,876
+12
+00:00:31,403 --> 00:00:31,735
 Today:
 
-16
-00:00:41,876 --> 00:00:43,421
+13
+00:00:31,735 --> 00:00:33,279
 still nothing on a Switch 1.
 
-17
-00:00:43,421 --> 00:00:46,345
+14
+00:00:33,279 --> 00:00:36,203
 But the page knows which purchase would open a route.
 
-18
-00:00:46,611 --> 00:00:47,293
+15
+00:00:36,469 --> 00:00:37,151
 A Switch 2.
 
-19
-00:00:47,293 --> 00:00:50,700
+16
+00:00:37,151 --> 00:00:40,558
 Now it's in the GameCube library of the Expansion Pack.
 
-20
-00:00:50,700 --> 00:00:53,054
+17
+00:00:40,558 --> 00:00:42,912
 One query, three dates, three answers.
 
+18
+00:00:43,187 --> 00:00:46,548
+Now an Xbox Series with Game Pass Ultimate, and Halo.
+
+19
+00:00:46,548 --> 00:00:48,386
+It's the Anniversary edition,
+
+20
+00:00:48,386 --> 00:00:52,190
+inside the Master Chief Collection, inside the subscription.
+
 21
-00:00:53,322 --> 00:00:56,497
-Halo, on an Xbox Series with Game Pass Ultimate:
+00:00:53,072 --> 00:00:54,728
+It's one Cypher statement:
 
 22
-00:00:56,497 --> 00:01:00,466
-the Anniversary edition, inside the Master Chief Collection,
-
-23
-00:01:00,466 --> 00:01:02,053
-inside the subscription.
-
-24
-00:01:02,053 --> 00:01:04,501
-The remake is only listed as related.
-
-25
-00:01:05,333 --> 00:01:07,226
-It's all one Cypher statement:
-
-26
-00:01:07,226 --> 00:01:10,571
+00:00:54,728 --> 00:00:58,103
 a quantified path through remasters and compilations,
 
-27
-00:01:10,571 --> 00:01:12,717
+23
+00:00:58,103 --> 00:01:00,268
 then one branch per way to get it.
 
-28
-00:01:12,717 --> 00:01:15,936
-Every edge is dated, so time travel is a parameter.
+24
+00:01:00,268 --> 00:01:01,542
+Every edge is dated.
 
-29
-00:01:16,205 --> 00:01:19,509
+25
+00:01:02,540 --> 00:01:05,844
 Give it a wish list, and it ranks the one purchase that unlocks
 
-30
-00:01:19,509 --> 00:01:19,981
+26
+00:01:05,844 --> 00:01:06,316
 the most.
 
-31
-00:01:41,340 --> 00:01:42,633
+27
+00:01:33,203 --> 00:01:34,496
 One Relate store:
 
-32
-00:01:42,633 --> 00:01:44,611
+28
+00:01:34,496 --> 00:01:36,474
 our CLI, Relate's own CLI,
 
-33
-00:01:44,611 --> 00:01:48,642
+29
+00:01:36,474 --> 00:01:40,505
 the browser and an MCP server for agents all open it.
 
-34
-00:01:48,642 --> 00:01:52,673
+30
+00:01:40,505 --> 00:01:44,536
 A nightly job writes catalogue changes into it in one
 
-35
-00:01:52,673 --> 00:01:53,585
+31
+00:01:44,536 --> 00:01:45,449
 transaction.
