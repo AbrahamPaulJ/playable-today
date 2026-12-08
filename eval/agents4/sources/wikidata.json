@@ -1,0 +1,2541 @@
+{
+ "fetched_utc": "2026-12-08T05:34:40.938932+00:00",
+ "items": {
+  "Q187339": {
+   "label": "Zelda II: The Adventure of Link",
+   "description": "1987 video game",
+   "enwiki": "Zelda II: The Adventure of Link",
+   "P577": [
+    {
+     "time": "+1987-01-14T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1988-09-26T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q34",
+      "Q46"
+     ]
+    },
+    {
+     "time": "+1988-12-01T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Game Boy Advance",
+    "Nintendo Entertainment System",
+    "Famicom Disk System",
+    "Wii U"
+   ]
+  },
+  "Q2084884": {
+   "label": "Phantasy Star Universe",
+   "description": "2006 video game",
+   "enwiki": "Phantasy Star Universe",
+   "P577": [
+    {
+     "time": "+2006-08-31T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Xbox 360",
+    "PlayStation 2",
+    "Microsoft Windows"
+   ]
+  },
+  "Q74811674": {
+   "label": "Naruto: Ninja Council",
+   "description": "2003 video game",
+   "enwiki": null,
+   "P577": [
+    {
+     "time": "+2003-05-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Advance"
+   ]
+  },
+  "Q939597": {
+   "label": "Mega Lo Mania",
+   "description": "1991 video game",
+   "enwiki": "Mega-Lo-Mania",
+   "P577": [
+    {
+     "time": "+1991-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1993-12-00T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1994-00-00T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "DOS",
+    "Commodore Amiga",
+    "Atari ST",
+    "Super Nintendo Entertainment System",
+    "Sega Genesis/Mega Drive",
+    "FM Towns",
+    "Sharp X68000"
+   ]
+  },
+  "Q58181072": {
+   "label": "Space Doubt",
+   "description": "1985 video game",
+   "enwiki": null,
+   "P577": [
+    {
+     "time": "+1985-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Commodore 64"
+   ]
+  },
+  "Q4812844": {
+   "label": "Atari Video Cube",
+   "description": "1982 video game",
+   "enwiki": "Atari Video Cube",
+   "P577": [
+    {
+     "time": "+1982-01-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Atari 2600"
+   ]
+  },
+  "Q806590": {
+   "label": "Banjo-Kazooie: Grunty's Revenge",
+   "description": "2003 platform video game developed by Rare",
+   "enwiki": "Banjo-Kazooie: Grunty's Revenge",
+   "P577": [
+    {
+     "time": "+2003-09-12T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Advance"
+   ]
+  },
+  "Q1061361": {
+   "label": "Hearts of Iron II",
+   "description": "2005 grand strategy video game",
+   "enwiki": "Hearts of Iron II",
+   "P577": [
+    {
+     "time": "+2005-01-04T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows",
+    "macOS"
+   ]
+  },
+  "Q3480792": {
+   "label": "Seven Samurai 20XX",
+   "description": "2004 video game",
+   "enwiki": "Seven Samurai 20XX",
+   "P577": [
+    {
+     "time": "+2004-01-08T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 2"
+   ]
+  },
+  "Q3702705": {
+   "label": "Dark Angel",
+   "description": "2002 video game",
+   "enwiki": "James Cameron's Dark Angel",
+   "P577": [
+    {
+     "time": "+2002-11-18T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Xbox",
+    "PlayStation 2"
+   ]
+  },
+  "Q1180916": {
+   "label": "Deadline",
+   "description": "1982 interactive fiction computer game",
+   "enwiki": "Deadline (1982 video game)",
+   "P577": [
+    {
+     "time": "+1982-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1982-00-00T00:00:00Z",
+     "platforms": [
+      "Apple II"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1982-00-00T00:00:00Z",
+     "platforms": [
+      "Atari 8-bit family"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1982-00-00T00:00:00Z",
+     "platforms": [
+      "PC booter"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1982-00-00T00:00:00Z",
+     "platforms": [
+      "Texas Instruments TI-99/4A"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1982-03-11T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1983-00-00T00:00:00Z",
+     "platforms": [
+      "Commodore 64"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1983-00-00T00:00:00Z",
+     "platforms": [
+      "TRS-80 Model I"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1984-00-00T00:00:00Z",
+     "platforms": [
+      "Commodore 64"
+     ],
+     "places": [
+      "Q30"
+     ]
+    },
+    {
+     "time": "+1984-00-00T00:00:00Z",
+     "platforms": [
+      "DOS"
+     ],
+     "places": [
+      "Q30"
+     ]
+    },
+    {
+     "time": "+1984-00-00T00:00:00Z",
+     "platforms": [
+      "Mac"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1984-00-00T00:00:00Z",
+     "platforms": [
+      "PC booter"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1984-00-00T00:00:00Z",
+     "platforms": [
+      "Classic Mac OS"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1985-00-00T00:00:00Z",
+     "platforms": [
+      "Atari ST"
+     ],
+     "places": [
+      "Q30"
+     ]
+    },
+    {
+     "time": "+1986-00-00T00:00:00Z",
+     "platforms": [
+      "Commodore Amiga"
+     ],
+     "places": [
+      "Q30"
+     ]
+    },
+    {
+     "time": "+1986-00-00T00:00:00Z",
+     "platforms": [
+      "Amstrad CPC"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1986-00-00T00:00:00Z",
+     "platforms": [
+      "Amstrad PCW"
+     ],
+     "places": []
+    },
+    {
+     "time": "+1991-00-00T00:00:00Z",
+     "platforms": [
+      "Commodore Amiga"
+     ],
+     "places": [
+      "Q145"
+     ]
+    },
+    {
+     "time": "+1991-00-00T00:00:00Z",
+     "platforms": [
+      "Atari ST"
+     ],
+     "places": [
+      "Q145"
+     ]
+    },
+    {
+     "time": "+1991-00-00T00:00:00Z",
+     "platforms": [
+      "DOS"
+     ],
+     "places": [
+      "Q145"
+     ]
+    }
+   ],
+   "P400": [
+    "DOS",
+    "Amstrad CPC",
+    "Commodore 64",
+    "Commodore Amiga",
+    "Atari ST",
+    "Atari 8-bit family",
+    "Apple II",
+    "Osborne 1",
+    "Amstrad PCW",
+    "Mac",
+    "PC booter",
+    "Texas Instruments TI-99/4A",
+    "TRS-80 Model I",
+    "Classic Mac OS"
+   ]
+  },
+  "Q1066657": {
+   "label": "Ice Climber",
+   "description": "1985 video game",
+   "enwiki": "Ice Climber",
+   "P577": [
+    {
+     "time": "+1985-01-30T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1985-10-18T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1986-09-01T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q34",
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Game Boy Advance",
+    "Nintendo Entertainment System",
+    "Famicom Disk System",
+    "arcade video game machine"
+   ]
+  },
+  "Q7490935": {
+   "label": "Shaun Palmer's Pro Snowboarder",
+   "description": "2001 video game",
+   "enwiki": "Shaun Palmer's Pro Snowboarder",
+   "P577": [
+    {
+     "time": "+2001-11-13T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Advance",
+    "PlayStation 2"
+   ]
+  },
+  "Q287985": {
+   "label": "dnd",
+   "description": "1975 role-playing video game",
+   "enwiki": "Dnd (1975 video game)",
+   "P577": [
+    {
+     "time": "+1975-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PLATO"
+   ]
+  },
+  "Q429658": {
+   "label": "Zatch Bell! Mamodo Fury",
+   "description": "2004 video game",
+   "enwiki": "Zatch Bell! Mamodo Fury",
+   "P577": [
+    {
+     "time": "+2005-12-15T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2006-12-12T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "PlayStation 2",
+    "Nintendo GameCube"
+   ]
+  },
+  "Q6917992": {
+   "label": "Motocross Maniacs",
+   "description": "1989 motorcycle video game",
+   "enwiki": "Motocross Maniacs",
+   "P577": [
+    {
+     "time": "+1989-09-20T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy"
+   ]
+  },
+  "Q343120": {
+   "label": "Act of War: Direct Action",
+   "description": "2005 video game",
+   "enwiki": "Act of War: Direct Action",
+   "P577": [
+    {
+     "time": "+2005-03-15T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows"
+   ]
+  },
+  "Q4943468": {
+   "label": "Boomer's Adventure in ASMIK World",
+   "description": "1989 video game",
+   "enwiki": "Boomer's Adventure in ASMIK World",
+   "P577": [
+    {
+     "time": "+1989-12-27T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy"
+   ]
+  },
+  "Q2356104": {
+   "label": "Kirby Tilt 'n' Tumble",
+   "description": "2000 video game",
+   "enwiki": "Kirby Tilt 'n' Tumble",
+   "P577": [
+    {
+     "time": "+2000-08-23T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Color"
+   ]
+  },
+  "Q93655": {
+   "label": "The Humans",
+   "description": "1992 video game",
+   "enwiki": "The Humans (video game)",
+   "P577": [
+    {
+     "time": "+1992-01-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1992-11-00T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1993-04-22T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "DOS",
+    "Atari ST",
+    "Super Nintendo Entertainment System",
+    "Sega Genesis/Mega Drive",
+    "Amiga 1200",
+    "Game Boy",
+    "Commodore Amiga",
+    "Amiga CD32",
+    "Atari Falcon",
+    "Atari Jaguar",
+    "Atari Lynx"
+   ]
+  },
+  "Q2704951": {
+   "label": "Teenage Mutant Ninja Turtles III: Radical Rescue",
+   "description": "1993 TMNT video game",
+   "enwiki": "Teenage Mutant Ninja Turtles III: Radical Rescue",
+   "P577": [
+    {
+     "time": "+1993-11-25T00:00:00Z",
+     "platforms": [
+      "Game Boy"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1993-11-26T00:00:00Z",
+     "platforms": [
+      "Game Boy"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1993-11-27T00:00:00Z",
+     "platforms": [
+      "Game Boy"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Game Boy"
+   ]
+  },
+  "Q2014560": {
+   "label": "On-Court Tennis",
+   "description": "1984 video game",
+   "enwiki": "On-Court Tennis",
+   "P577": [
+    {
+     "time": "+1984-01-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Commodore 64"
+   ]
+  },
+  "Q94778": {
+   "label": "Grand Theft Auto: Liberty City Stories",
+   "description": "2005 action-adventure open world video game developed by Rockstar Leeds",
+   "enwiki": "Grand Theft Auto: Liberty City Stories",
+   "P577": [
+    {
+     "time": "+2005-10-25T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows",
+    "PlayStation 3",
+    "PlayStation 2",
+    "PlayStation Portable",
+    "iOS",
+    "Android",
+    "PlayStation Vita"
+   ]
+  },
+  "Q2633566": {
+   "label": "Shin Megami Tensei: Digital Devil Saga",
+   "description": "2004 video game",
+   "enwiki": "Shin Megami Tensei: Digital Devil Saga",
+   "P577": [
+    {
+     "time": "+2004-07-15T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 2"
+   ]
+  },
+  "Q8033716": {
+   "label": "Woody Woodpecker: Escape from Buzz Buzzard Park",
+   "description": "2001 video game",
+   "enwiki": "Woody Woodpecker: Escape from Buzz Buzzard Park",
+   "P577": [
+    {
+     "time": "+2001-12-07T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 2",
+    "Microsoft Windows"
+   ]
+  },
+  "Q668757": {
+   "label": "Urban Champion",
+   "description": "1984 video game",
+   "enwiki": "Urban Champion",
+   "P577": [
+    {
+     "time": "+1984-11-14T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1986-00-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+1986-08-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo Entertainment System"
+   ]
+  },
+  "Q2711226": {
+   "label": "Okage: Shadow King",
+   "description": "2001 video game",
+   "enwiki": "Okage: Shadow King",
+   "P577": [
+    {
+     "time": "+2001-03-15T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 2",
+    "PlayStation 4"
+   ]
+  },
+  "Q2966017": {
+   "label": "Christmas Nights into Dreams",
+   "description": "1996 video game",
+   "enwiki": null,
+   "P577": [
+    {
+     "time": "+1996-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Sega Saturn"
+   ]
+  },
+  "Q1428892": {
+   "label": "Flip & Flop",
+   "description": "1983 video game",
+   "enwiki": "Flip and Flop",
+   "P577": [
+    {
+     "time": "+1983-01-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Atari 8-bit family",
+    "Commodore 64"
+   ]
+  },
+  "Q3288573": {
+   "label": "SpongeBob SquarePants: Battle for Bikini Bottom",
+   "description": "2003 video game",
+   "enwiki": "SpongeBob SquarePants: Battle for Bikini Bottom",
+   "P577": [
+    {
+     "time": "+2003-10-29T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2003-10-31T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2003-11-28T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Game Boy Advance",
+    "Xbox",
+    "PlayStation 2",
+    "Microsoft Windows",
+    "Nintendo GameCube"
+   ]
+  },
+  "Q6738130": {
+   "label": "Major League Baseball 2K8",
+   "description": "2008 video game",
+   "enwiki": "Major League Baseball 2K8",
+   "P577": [
+    {
+     "time": "+2008-03-04T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Wii",
+    "Xbox 360",
+    "PlayStation 2",
+    "PlayStation 3"
+   ]
+  },
+  "Q1980812": {
+   "label": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+   "description": "2005 video game",
+   "enwiki": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (video game)",
+   "P577": [
+    {
+     "time": "+2005-11-14T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2005-11-15T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2006-03-31T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo DS",
+    "Game Boy Advance",
+    "Xbox",
+    "PlayStation 2",
+    "Microsoft Windows",
+    "Nintendo GameCube"
+   ]
+  },
+  "Q956303": {
+   "label": "Ghosts 'n Goblins",
+   "description": "1985 video game",
+   "enwiki": "Ghosts 'n Goblins (video game)",
+   "P577": [
+    {
+     "time": "+1985-09-19T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1985-10-00T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+1986-06-13T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1986-11-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1989-03-23T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q34",
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Game Boy Advance",
+    "ZX Spectrum",
+    "PlayStation 3",
+    "Commodore Amiga",
+    "Nintendo Entertainment System",
+    "Atari ST",
+    "Commodore 64",
+    "Amstrad CPC",
+    "Game Boy Color"
+   ]
+  },
+  "Q109383409": {
+   "label": "Who Wants to Be a Millionaire 2nd Edition",
+   "description": "2002 video game",
+   "enwiki": null,
+   "P577": [],
+   "P400": [
+    "PlayStation 2"
+   ]
+  },
+  "Q3624491": {
+   "label": "Artura",
+   "description": "1988 video game",
+   "enwiki": null,
+   "P577": [
+    {
+     "time": "+1988-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Commodore 64",
+    "ZX Spectrum"
+   ]
+  },
+  "Q4189309": {
+   "label": "Seal Online",
+   "description": "2007 video game",
+   "enwiki": "Seal Online",
+   "P577": [
+    {
+     "time": "+2007-11-19T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows"
+   ]
+  },
+  "Q14942715": {
+   "label": "Wizard's Crown",
+   "description": "1986 video game",
+   "enwiki": "Wizard's Crown",
+   "P577": [
+    {
+     "time": "+1986-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "DOS",
+    "Atari ST",
+    "Commodore 64"
+   ]
+  },
+  "Q7534117": {
+   "label": "Skate or Die: Tour de Thrash",
+   "description": "1991 video game",
+   "enwiki": "Skate or Die: Tour de Thrash",
+   "P577": [
+    {
+     "time": "+1991-06-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy"
+   ]
+  },
+  "Q2751109": {
+   "label": "Kid Klown in Crazy Chase",
+   "description": "1994 platform video game",
+   "enwiki": "Kid Klown in Crazy Chase",
+   "P577": [
+    {
+     "time": "+1994-09-10T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1994-10-21T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    }
+   ],
+   "P400": [
+    "Game Boy Advance",
+    "Super Nintendo Entertainment System"
+   ]
+  },
+  "Q1068778": {
+   "label": "Tom Clancy's Rainbow Six",
+   "description": "1998 tactical shooter computer game and the first in the Rainbow Six series",
+   "enwiki": "Tom Clancy's Rainbow Six (video game)",
+   "P577": [
+    {
+     "time": "+1998-08-21T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1999-11-17T00:00:00Z",
+     "platforms": [
+      "Nintendo 64"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1999-12-01T00:00:00Z",
+     "platforms": [
+      "Nintendo 64"
+     ],
+     "places": [
+      "Q2729044"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo 64",
+    "Microsoft Windows",
+    "PlayStation",
+    "Dreamcast",
+    "Classic Mac OS"
+   ]
+  },
+  "Q94797": {
+   "label": "Grand Theft Auto IV",
+   "description": "2008 video game",
+   "enwiki": "Grand Theft Auto IV",
+   "P577": [
+    {
+     "time": "+2008-04-29T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2009-01-04T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Xbox 360",
+    "Microsoft Windows",
+    "PlayStation 3",
+    "Xbox One"
+   ]
+  },
+  "Q5315586": {
+   "label": "Dunnet",
+   "description": "1983 video game",
+   "enwiki": "Dunnet (video game)",
+   "P577": [
+    {
+     "time": "+1983-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Linux",
+    "macOS"
+   ]
+  },
+  "Q2333557": {
+   "label": "Final Fantasy Adventure",
+   "description": "1991 Game Boy game",
+   "enwiki": "Final Fantasy Adventure",
+   "P577": [
+    {
+     "time": "+1991-06-08T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy"
+   ]
+  },
+  "Q5756667": {
+   "label": "High Seas Trader",
+   "description": "1995 video game",
+   "enwiki": "High Seas Trader",
+   "P577": [
+    {
+     "time": "+1995-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "DOS"
+   ]
+  },
+  "Q6953753": {
+   "label": "NFL Street",
+   "description": "2004 video game",
+   "enwiki": "NFL Street",
+   "P577": [
+    {
+     "time": "+2004-01-13T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2004-01-30T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Xbox",
+    "PlayStation 2",
+    "Nintendo GameCube"
+   ]
+  },
+  "Q741716": {
+   "label": "Warcraft II: Tides of Darkness",
+   "description": "fantasy-themed real-time strategy game published by Blizzard Entertainment",
+   "enwiki": "Warcraft II: Tides of Darkness",
+   "P577": [
+    {
+     "time": "+1995-12-09T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1996-00-00T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q458"
+     ]
+    }
+   ],
+   "P400": [
+    "Microsoft Windows",
+    "DOS",
+    "Sega Saturn",
+    "PlayStation",
+    "Classic Mac OS"
+   ]
+  },
+  "Q16259733": {
+   "label": "Laser Arena",
+   "description": "2000 video game",
+   "enwiki": "Laser Arena",
+   "P577": [
+    {
+     "time": "+2000-09-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "IBM PC compatible"
+   ]
+  },
+  "Q7993492": {
+   "label": "Where the Wild Things Are",
+   "description": "2009 video game",
+   "enwiki": "Where the Wild Things Are (video game)",
+   "P577": [
+    {
+     "time": "+2009-10-13T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2009-11-25T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q408"
+     ]
+    },
+    {
+     "time": "+2009-11-27T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo DS",
+    "Wii",
+    "Xbox 360",
+    "PlayStation 3"
+   ]
+  },
+  "Q643018": {
+   "label": "The Final Fantasy Legend",
+   "description": "1989 video game",
+   "enwiki": "The Final Fantasy Legend",
+   "P577": [
+    {
+     "time": "+1989-12-15T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy",
+    "Android"
+   ]
+  },
+  "Q2321818": {
+   "label": "Castlevania III: Dracula's Curse",
+   "description": "1989 video game",
+   "enwiki": "Castlevania III: Dracula's Curse",
+   "P577": [
+    {
+     "time": "+1989-12-22T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1990-09-19T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1992-05-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+1992-12-10T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q34"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo Entertainment System"
+   ]
+  },
+  "Q22019737": {
+   "label": "Return of the Ninja",
+   "description": "2001 video game",
+   "enwiki": "Return of the Ninja",
+   "P577": [
+    {
+     "time": "+2001-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Color"
+   ]
+  },
+  "Q96354566": {
+   "label": "NCAA Football 2002",
+   "description": "2001 video game",
+   "enwiki": "NCAA Football 2002",
+   "P577": [
+    {
+     "time": "+2001-07-24T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 2"
+   ]
+  },
+  "Q3519191": {
+   "label": "Tetris",
+   "description": "1989 Game Boy version of Tetris",
+   "enwiki": "Tetris (Game Boy video game)",
+   "P577": [
+    {
+     "time": "+1989-06-14T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1989-07-31T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1990-09-28T00:00:00Z",
+     "platforms": [],
+     "places": [
+      "Q2729044"
+     ]
+    }
+   ],
+   "P400": [
+    "Game Boy"
+   ]
+  },
+  "Q17494453": {
+   "label": "Disney's Aladdin",
+   "description": "1993 video game based on the film of the same name developed by Virgin Games",
+   "enwiki": "Disney's Aladdin (Genesis video game)",
+   "P577": [
+    {
+     "time": "+1993-11-11T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1994-12-31T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+1995-02-23T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q34"
+     ]
+    }
+   ],
+   "P400": [
+    "Sega Genesis/Mega Drive",
+    "Game Gear",
+    "Amiga 1200",
+    "DOS",
+    "Nintendo Entertainment System",
+    "Game Boy",
+    "Game Boy Color",
+    "Microsoft Windows",
+    "macOS",
+    "Commodore Amiga",
+    "MS-DOS",
+    "personal computer"
+   ]
+  },
+  "Q16259652": {
+   "label": "Hidden Expedition Everest",
+   "description": "2007 video game",
+   "enwiki": "Hidden Expedition Everest",
+   "P577": [
+    {
+     "time": "+2007-06-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows",
+    "macOS"
+   ]
+  },
+  "Q7957299": {
+   "label": "WWII Aces",
+   "description": "2008 video game",
+   "enwiki": "WWII Aces",
+   "P577": [
+    {
+     "time": "+2008-03-21T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Wii"
+   ]
+  },
+  "Q936008": {
+   "label": "Republic: The Revolution",
+   "description": "2003 video game",
+   "enwiki": "Republic: The Revolution",
+   "P577": [
+    {
+     "time": "+2003-08-27T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows",
+    "macOS"
+   ]
+  },
+  "Q134964463": {
+   "label": "Pacific Storm Allies",
+   "description": "2008 video game developed by Lesta Studio",
+   "enwiki": null,
+   "P577": [
+    {
+     "time": "+2008-08-18T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows"
+   ]
+  },
+  "Q2626638": {
+   "label": "The Simpsons: Itchy & Scratchy in Miniature Golf Madness",
+   "description": "1994 video game",
+   "enwiki": "The Simpsons: Itchy & Scratchy in Miniature Golf Madness",
+   "P577": [
+    {
+     "time": "+1993-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy"
+   ]
+  },
+  "Q2609107": {
+   "label": "Mega Man Battle Network",
+   "description": "2001 video game",
+   "enwiki": "Mega Man Battle Network (video game)",
+   "P577": [
+    {
+     "time": "+2001-03-21T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Advance",
+    "Wii U"
+   ]
+  },
+  "Q11168": {
+   "label": "Super Mario Bros.",
+   "description": "1985 platform video game",
+   "enwiki": "Super Mario Bros.",
+   "P577": [
+    {
+     "time": "+1985-00-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1985-09-13T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1985-10-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1986-00-00T00:00:00Z",
+     "platforms": [
+      "arcade video game machine"
+     ],
+     "places": [
+      "Q17",
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1986-02-21T00:00:00Z",
+     "platforms": [
+      "Famicom Disk System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1987-00-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q408"
+     ]
+    },
+    {
+     "time": "+1987-05-15T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46",
+      "Q34"
+     ]
+    },
+    {
+     "time": "+1999-05-10T00:00:00Z",
+     "platforms": [
+      "Game Boy Color"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1999-07-00T00:00:00Z",
+     "platforms": [
+      "Game Boy Color"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+2000-03-01T00:00:00Z",
+     "platforms": [
+      "Game Boy Color"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+2004-02-14T00:00:00Z",
+     "platforms": [
+      "Game Boy Advance"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+2004-06-02T00:00:00Z",
+     "platforms": [
+      "Game Boy Advance"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2004-07-09T00:00:00Z",
+     "platforms": [
+      "Game Boy Advance"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+2006-12-02T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+2006-12-25T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2007-01-05T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q2729044"
+     ]
+    },
+    {
+     "time": "+2011-08-31T00:00:00Z",
+     "platforms": [
+      "Nintendo 3DS"
+     ],
+     "places": [
+      "Q17",
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2011-09-01T00:00:00Z",
+     "platforms": [
+      "Nintendo 3DS"
+     ],
+     "places": [
+      "Q2729044"
+     ]
+    },
+    {
+     "time": "+2013-07-15T00:00:00Z",
+     "platforms": [
+      "Wii U"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+2013-09-12T00:00:00Z",
+     "platforms": [
+      "Wii U"
+     ],
+     "places": [
+      "Q2729044"
+     ]
+    },
+    {
+     "time": "+2013-09-19T00:00:00Z",
+     "platforms": [
+      "Wii U"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2014-01-27T00:00:00Z",
+     "platforms": [
+      "Nintendo 3DS"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+2014-02-13T00:00:00Z",
+     "platforms": [
+      "Nintendo 3DS"
+     ],
+     "places": [
+      "Q2729044"
+     ]
+    },
+    {
+     "time": "+2014-02-27T00:00:00Z",
+     "platforms": [
+      "Nintendo 3DS"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+2014-12-25T00:00:00Z",
+     "platforms": [
+      "Nintendo 3DS"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2018-09-19T00:00:00Z",
+     "platforms": [
+      "Nintendo Switch"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo Entertainment System",
+    "Game Boy Advance",
+    "arcade video game machine",
+    "Famicom Disk System",
+    "Game Boy Color",
+    "Nintendo GameCube",
+    "Game & Watch series",
+    "NEC PC-8800 series",
+    "PlayChoice-10",
+    "Super Nintendo Entertainment System",
+    "Wii",
+    "Nintendo 3DS",
+    "Wii U",
+    "Nintendo Switch"
+   ]
+  },
+  "Q2721899": {
+   "label": "Top Gear",
+   "description": "1992 racing video game",
+   "enwiki": "Top Gear (video game)",
+   "P577": [
+    {
+     "time": "+1992-00-00T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+1992-03-00T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1992-03-27T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    }
+   ],
+   "P400": [
+    "Super Nintendo Entertainment System"
+   ]
+  },
+  "Q113307242": {
+   "label": "NFL Blitz 2000",
+   "description": "1999 handheld video game",
+   "enwiki": null,
+   "P577": [
+    {
+     "time": "+1999-01-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Color"
+   ]
+  },
+  "Q7885736": {
+   "label": "Dark Sun Online: Crimson Sands",
+   "description": "1996 video game",
+   "enwiki": "Dark Sun Online: Crimson Sands",
+   "P577": [
+    {
+     "time": "+1996-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows"
+   ]
+  },
+  "Q2471974": {
+   "label": "Arc the Lad: Twilight of the Spirits",
+   "description": "2003 video game",
+   "enwiki": "Arc the Lad: Twilight of the Spirits",
+   "P577": [
+    {
+     "time": "+2003-03-20T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 2",
+    "PlayStation 4"
+   ]
+  },
+  "Q973459": {
+   "label": "Killer Instinct",
+   "description": "1994 video game",
+   "enwiki": "Killer Instinct (1994 video game)",
+   "P577": [
+    {
+     "time": "+1994-10-28T00:00:00Z",
+     "platforms": [
+      "arcade video game machine"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1995-08-30T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1995-09-21T00:00:00Z",
+     "platforms": [
+      "Super Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Xbox One",
+    "Super Nintendo Entertainment System",
+    "Game Boy",
+    "R4600",
+    "arcade video game machine",
+    "Nintendo 64"
+   ]
+  },
+  "Q2088616": {
+   "label": "Resident Evil Outbreak",
+   "description": "2003 video game",
+   "enwiki": "Resident Evil Outbreak",
+   "P577": [
+    {
+     "time": "+2003-12-11T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 2"
+   ]
+  },
+  "Q2069424": {
+   "label": "The Texas Chainsaw Massacre",
+   "description": "1983 video game",
+   "enwiki": "The Texas Chainsaw Massacre (1983 video game)",
+   "P577": [
+    {
+     "time": "+1982-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1983-03-14T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Atari 2600"
+   ]
+  },
+  "Q11287335": {
+   "label": "The Incredible Machine 2",
+   "description": "1994 video game",
+   "enwiki": "The Incredible Machine 2",
+   "P577": [
+    {
+     "time": "+1994-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "DOS"
+   ]
+  },
+  "Q3048043": {
+   "label": "Mickey's Speedway USA",
+   "description": "2000 racing video game",
+   "enwiki": "Mickey's Speedway USA",
+   "P577": [
+    {
+     "time": "+2000-11-13T00:00:00Z",
+     "platforms": [
+      "Nintendo 64"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2000-12-01T00:00:00Z",
+     "platforms": [
+      "Nintendo 64"
+     ],
+     "places": [
+      "Q2729044"
+     ]
+    },
+    {
+     "time": "+2001-01-21T00:00:00Z",
+     "platforms": [
+      "Nintendo 64"
+     ],
+     "places": [
+      "Q17"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo 64"
+   ]
+  },
+  "Q1060323": {
+   "label": "The Legend of Zelda: Link's Awakening",
+   "description": "1993 video game released by Nintendo",
+   "enwiki": "The Legend of Zelda: Link's Awakening",
+   "P577": [
+    {
+     "time": "+1993-06-06T00:00:00Z",
+     "platforms": [
+      "Game Boy"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1993-08-00T00:00:00Z",
+     "platforms": [
+      "Game Boy"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1993-08-31T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1993-11-18T00:00:00Z",
+     "platforms": [
+      "Game Boy"
+     ],
+     "places": [
+      "Q145"
+     ]
+    },
+    {
+     "time": "+1993-12-00T00:00:00Z",
+     "platforms": [
+      "Game Boy"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+1993-12-31T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1998-12-12T00:00:00Z",
+     "platforms": [
+      "Game Boy Color"
+     ],
+     "places": [
+      "Q17"
+     ]
+    },
+    {
+     "time": "+1998-12-15T00:00:00Z",
+     "platforms": [
+      "Game Boy Color"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+1999-01-01T00:00:00Z",
+     "platforms": [
+      "Game Boy Color"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Game Boy",
+    "Game Boy Color"
+   ]
+  },
+  "Q16654749": {
+   "label": "Fantastic Four: Flame On",
+   "description": "2005 video game",
+   "enwiki": null,
+   "P577": [
+    {
+     "time": "+2005-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Advance"
+   ]
+  },
+  "Q2636763": {
+   "label": "Kid Dracula",
+   "description": "1993 video game",
+   "enwiki": "Kid Dracula (1993 video game)",
+   "P577": [
+    {
+     "time": "+1993-01-03T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy"
+   ]
+  },
+  "Q6720312": {
+   "label": "MX vs. ATV Untamed",
+   "description": "2007 video game",
+   "enwiki": "MX vs. ATV Untamed",
+   "P577": [
+    {
+     "time": "+2007-12-17T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2008-03-07T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q46"
+     ]
+    },
+    {
+     "time": "+2008-03-27T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q408"
+     ]
+    },
+    {
+     "time": "+2008-11-18T00:00:00Z",
+     "platforms": [
+      "Wii"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo DS",
+    "Wii",
+    "Xbox 360",
+    "PlayStation 2",
+    "PlayStation 3",
+    "PlayStation Portable",
+    "mobile phone"
+   ]
+  },
+  "Q16665950": {
+   "label": "Narc",
+   "description": "2005 video game",
+   "enwiki": null,
+   "P577": [
+    {
+     "time": "+2005-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 2",
+    "Xbox"
+   ]
+  },
+  "Q7699555": {
+   "label": "Tenchu: Dark Secret",
+   "description": "2006 video game",
+   "enwiki": "Tenchu: Dark Secret",
+   "P577": [
+    {
+     "time": "+2006-04-06T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Nintendo DS"
+   ]
+  },
+  "Q1280928": {
+   "label": "Panzer General II",
+   "description": "1997 video game",
+   "enwiki": "Panzer General II",
+   "P577": [
+    {
+     "time": "+1997-09-30T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows"
+   ]
+  },
+  "Q526700": {
+   "label": "Jak II",
+   "description": "2003 video game",
+   "enwiki": "Jak II",
+   "P577": [
+    {
+     "time": "+2003-10-14T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "PlayStation 2",
+    "PlayStation Vita",
+    "PlayStation 3",
+    "PlayStation 4"
+   ]
+  },
+  "Q2011244": {
+   "label": "Age of Pirates: Caribbean Tales",
+   "description": "2006 video game",
+   "enwiki": "Age of Pirates: Caribbean Tales",
+   "P577": [
+    {
+     "time": "+2006-09-12T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows"
+   ]
+  },
+  "Q3788019": {
+   "label": "Hysteria",
+   "description": "1987 video game",
+   "enwiki": "Hysteria (video game)",
+   "P577": [
+    {
+     "time": "+1987-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Commodore 64",
+    "ZX Spectrum"
+   ]
+  },
+  "Q3848915": {
+   "label": "Mario Party-e",
+   "description": "2003 video game",
+   "enwiki": "Mario Party-e",
+   "P577": [
+    {
+     "time": "+2003-02-07T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Advance"
+   ]
+  },
+  "Q1064350": {
+   "label": "Oddworld: Abe's Oddysee",
+   "description": "1997 video game",
+   "enwiki": "Oddworld: Abe's Oddysee",
+   "P577": [
+    {
+     "time": "+1997-08-31T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Microsoft Windows",
+    "DOS",
+    "PlayStation",
+    "Game Boy Color",
+    "Game Boy",
+    "PlayStation 4"
+   ]
+  },
+  "Q5324259": {
+   "label": "ESPN NHL 2K5",
+   "description": "2004 ice hockey video game",
+   "enwiki": "ESPN NHL 2K5",
+   "P577": [
+    {
+     "time": "+2004-08-30T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Xbox",
+    "PlayStation 2"
+   ]
+  },
+  "Q7718794": {
+   "label": "The Blue Marlin",
+   "description": "1991 video game",
+   "enwiki": "The Blue Marlin",
+   "P577": [
+    {
+     "time": "+1991-12-27T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1992-07-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo Entertainment System"
+   ]
+  },
+  "Q512624": {
+   "label": "Loopz",
+   "description": "1990 video game",
+   "enwiki": "Loopz",
+   "P577": [
+    {
+     "time": "+1990-01-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1990-10-00T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "ZX Spectrum",
+    "DOS",
+    "Amstrad CPC",
+    "Commodore 64",
+    "Nintendo Entertainment System",
+    "Sharp X68000"
+   ]
+  },
+  "Q56702756": {
+   "label": "Namco Museum: 50th Anniversary",
+   "description": "2005 video game compilation",
+   "enwiki": "Namco Museum: 50th Anniversary",
+   "P577": [
+    {
+     "time": "+1955-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2005-08-30T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2006-06-09T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Nintendo GameCube"
+   ]
+  },
+  "Q3154354": {
+   "label": "Iridion II",
+   "description": "2003 video game",
+   "enwiki": "Iridion II",
+   "P577": [
+    {
+     "time": "+2003-05-12T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy Advance",
+    "Microsoft Windows"
+   ]
+  },
+  "Q2562585": {
+   "label": "Castlevania II: Belmont's Revenge",
+   "description": "1991 Game Boy game",
+   "enwiki": "Castlevania II: Belmont's Revenge",
+   "P577": [
+    {
+     "time": "+1991-07-12T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy",
+    "Game Boy Color"
+   ]
+  },
+  "Q2825607": {
+   "label": "Aero Fighters 2",
+   "description": "1994 video game",
+   "enwiki": "Aero Fighters 2",
+   "P577": [
+    {
+     "time": "+1994-01-01T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1994-07-18T00:00:00Z",
+     "platforms": [
+      "Neo Geo MVS"
+     ],
+     "places": [
+      "Q13780930"
+     ]
+    },
+    {
+     "time": "+1994-08-26T00:00:00Z",
+     "platforms": [
+      "Neo Geo AES"
+     ],
+     "places": [
+      "Q46",
+      "Q17",
+      "Q49"
+     ]
+    }
+   ],
+   "P400": [
+    "arcade video game machine",
+    "Neo Geo",
+    "Neo Geo CD",
+    "Nintendo Switch"
+   ]
+  },
+  "Q2881381": {
+   "label": "Balloon Kid",
+   "description": "1990 Game Boy Game",
+   "enwiki": "Balloon Kid",
+   "P577": [
+    {
+     "time": "+1990-10-05T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+1992-03-27T00:00:00Z",
+     "platforms": [
+      "Nintendo Entertainment System"
+     ],
+     "places": [
+      "Q17"
+     ]
+    }
+   ],
+   "P400": [
+    "Game Boy",
+    "Nintendo Entertainment System",
+    "Nintendo 3DS"
+   ]
+  },
+  "Q3235095": {
+   "label": "The Rugrats Movie",
+   "description": "1999 video game",
+   "enwiki": "The Rugrats Movie (video game)",
+   "P577": [
+    {
+     "time": "+1999-02-28T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "Game Boy",
+    "Game Boy Color"
+   ]
+  },
+  "Q539018": {
+   "label": "Blood Omen 2",
+   "description": "2002 video game",
+   "enwiki": "Blood Omen 2",
+   "P577": [
+    {
+     "time": "+2002-03-21T00:00:00Z",
+     "platforms": [],
+     "places": []
+    },
+    {
+     "time": "+2002-12-04T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q49"
+     ]
+    },
+    {
+     "time": "+2003-01-24T00:00:00Z",
+     "platforms": [
+      "Nintendo GameCube"
+     ],
+     "places": [
+      "Q46"
+     ]
+    }
+   ],
+   "P400": [
+    "Xbox",
+    "PlayStation 2",
+    "Microsoft Windows",
+    "Nintendo GameCube",
+    "PlayStation 4",
+    "PlayStation 5"
+   ]
+  },
+  "Q102399512": {
+   "label": "Baron: The Real Estate Simulation",
+   "description": "1983 video game",
+   "enwiki": "Baron: The Real Estate Simulation",
+   "P577": [
+    {
+     "time": "+1983-00-00T00:00:00Z",
+     "platforms": [],
+     "places": []
+    }
+   ],
+   "P400": [
+    "DOS",
+    "Apple II series",
+    "Atari 8-bit family",
+    "Commodore 64",
+    "macOS",
+    "Classic Mac OS"
+   ]
+  }
+ }
+}

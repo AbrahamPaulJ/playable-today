@@ -1,0 +1,1041 @@
+{
+ "seed": 20261210,
+ "pool": {
+  "Commodore 64/N": 187,
+  "Commodore 64/Y": 5,
+  "Game Boy/N": 321,
+  "Game Boy/Y": 22,
+  "Game Boy Advance/N": 487,
+  "Game Boy Advance/Y": 37,
+  "Game Boy Color/N": 261,
+  "Game Boy Color/Y": 7,
+  "Historical games/N": 611,
+  "Historical games/Y": 136,
+  "PlayStation 2/N": 245,
+  "PlayStation 2/Y": 29
+ },
+ "excluded_works": [
+  "Q100320013",
+  "Q1050284",
+  "Q105592203",
+  "Q1071278",
+  "Q1071721",
+  "Q108813099",
+  "Q109413037",
+  "Q1109914",
+  "Q11167437",
+  "Q1117741",
+  "Q111802605",
+  "Q11313808",
+  "Q1144140",
+  "Q116179311",
+  "Q1166314",
+  "Q1182594",
+  "Q1195267",
+  "Q1197566",
+  "Q1201014",
+  "Q1264434",
+  "Q129000",
+  "Q1300499",
+  "Q1300673",
+  "Q1343411",
+  "Q134695270",
+  "Q1409043",
+  "Q141733672",
+  "Q141761052",
+  "Q1422943",
+  "Q1457450",
+  "Q1467263",
+  "Q1477686",
+  "Q1487484",
+  "Q15733047",
+  "Q1619246",
+  "Q16267227",
+  "Q16267513",
+  "Q170489",
+  "Q1721167",
+  "Q1742194",
+  "Q1765733",
+  "Q18215885",
+  "Q1837699",
+  "Q1959943",
+  "Q19702948",
+  "Q1970425",
+  "Q1970781",
+  "Q1974230",
+  "Q1974580",
+  "Q2014577",
+  "Q20199237",
+  "Q2078596",
+  "Q2080333",
+  "Q2081774",
+  "Q214232",
+  "Q2154888",
+  "Q2168378",
+  "Q2191592",
+  "Q220960",
+  "Q223381",
+  "Q2254026",
+  "Q225912",
+  "Q2272080",
+  "Q2273753",
+  "Q2291309",
+  "Q2351827",
+  "Q2360194",
+  "Q2360769",
+  "Q2366086",
+  "Q239889",
+  "Q2431467",
+  "Q2450676",
+  "Q2454468",
+  "Q2467868",
+  "Q2472816",
+  "Q2478949",
+  "Q247935",
+  "Q2515386",
+  "Q2526009",
+  "Q2530638",
+  "Q25377021",
+  "Q25396610",
+  "Q2547041",
+  "Q2558242",
+  "Q2562228",
+  "Q2563041",
+  "Q25991446",
+  "Q2628345",
+  "Q2635263",
+  "Q2653167",
+  "Q2737135",
+  "Q2746704",
+  "Q275122",
+  "Q275950",
+  "Q284064",
+  "Q2964474",
+  "Q29919381",
+  "Q3005559",
+  "Q3023029",
+  "Q3026640",
+  "Q3029522",
+  "Q3042524",
+  "Q3046150",
+  "Q3091529",
+  "Q317620",
+  "Q3213206",
+  "Q3282014",
+  "Q3283936",
+  "Q3336143",
+  "Q3417475",
+  "Q3504318",
+  "Q369086",
+  "Q3811378",
+  "Q383700",
+  "Q3840579",
+  "Q3905849",
+  "Q3985728",
+  "Q3986142",
+  "Q4049891",
+  "Q457957",
+  "Q4675292",
+  "Q4770861",
+  "Q4867758",
+  "Q5075219",
+  "Q5154312",
+  "Q5190179",
+  "Q5229396",
+  "Q5259105",
+  "Q5308495",
+  "Q5332836",
+  "Q5451412",
+  "Q5472711",
+  "Q548203",
+  "Q54839",
+  "Q54846",
+  "Q5505253",
+  "Q55229",
+  "Q55232",
+  "Q55739280",
+  "Q5575485",
+  "Q569822",
+  "Q575505",
+  "Q579708",
+  "Q582642",
+  "Q588710",
+  "Q596392",
+  "Q5968677",
+  "Q610968",
+  "Q6199858",
+  "Q629055",
+  "Q6296501",
+  "Q6296588",
+  "Q63120677",
+  "Q63120678",
+  "Q644793",
+  "Q6455660",
+  "Q646691",
+  "Q65040612",
+  "Q6552947",
+  "Q67988590",
+  "Q684690",
+  "Q692715",
+  "Q693311",
+  "Q7121059",
+  "Q7179453",
+  "Q7279973",
+  "Q7314360",
+  "Q7353296",
+  "Q7353400",
+  "Q7460445",
+  "Q7600994",
+  "Q765359",
+  "Q766633",
+  "Q7705666",
+  "Q7707744",
+  "Q7757155",
+  "Q7800668",
+  "Q7852557",
+  "Q7877787",
+  "Q7911563",
+  "Q795360",
+  "Q796916",
+  "Q804850",
+  "Q8059011",
+  "Q822849",
+  "Q840167",
+  "Q843015",
+  "Q9195542",
+  "Q925269",
+  "Q936657",
+  "Q943546",
+  "Q953855",
+  "Q97171201"
+ ],
+ "excluded_titles": 201,
+ "draw": [
+  {
+   "work": "Q187339",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 771,
+   "vghf_title": "Zelda II: The Adventure of Link",
+   "vghf_year": "2004",
+   "vghf_2023": "Y",
+   "set": "ps5-premium"
+  },
+  {
+   "work": "Q2084884",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 296,
+   "vghf_title": "Phantasy Star Universe",
+   "vghf_year": "2006",
+   "vghf_2023": "Y",
+   "set": "switch-exp"
+  },
+  {
+   "work": "Q74811674",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 444,
+   "vghf_title": "Naruto: Ninja Council",
+   "vghf_year": "2003",
+   "vghf_2023": "N",
+   "set": "switch2-exp"
+  },
+  {
+   "work": "Q939597",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1184,
+   "vghf_title": "Mega lo Mania",
+   "vghf_year": "1991",
+   "vghf_2023": "Y",
+   "set": "switch-nso"
+  },
+  {
+   "work": "Q58181072",
+   "vghf_sheet": "Commodore 64",
+   "vghf_row": 111,
+   "vghf_title": "Space Doubt",
+   "vghf_year": "1985",
+   "vghf_2023": "Y",
+   "set": "switch-nso"
+  },
+  {
+   "work": "Q4812844",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1321,
+   "vghf_title": "Atari Video Cube",
+   "vghf_year": "1982",
+   "vghf_2023": "Y",
+   "set": "pc-gamepass"
+  },
+  {
+   "work": "Q806590",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 46,
+   "vghf_title": "Banjo-Kazooie: Grunty's Revenge",
+   "vghf_year": "2003",
+   "vghf_2023": "N",
+   "set": "switch-exp"
+  },
+  {
+   "work": "Q1061361",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 446,
+   "vghf_title": "Hearts of Iron II",
+   "vghf_year": "2005",
+   "vghf_2023": "Y",
+   "set": "switch2-exp"
+  },
+  {
+   "work": "Q3480792",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 716,
+   "vghf_title": "Seven Samurai 20XX",
+   "vghf_year": "2004",
+   "vghf_2023": "N",
+   "set": "switch-exp"
+  },
+  {
+   "work": "Q3702705",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 81,
+   "vghf_title": "James Cameron's Dark Angel",
+   "vghf_year": "2002",
+   "vghf_2023": "N",
+   "set": "ps5-premium"
+  },
+  {
+   "work": "Q1180916",
+   "vghf_sheet": "Commodore 64",
+   "vghf_row": 219,
+   "vghf_title": "Deadline",
+   "vghf_year": "1983",
+   "vghf_2023": "N",
+   "set": "pc-gamepass"
+  },
+  {
+   "work": "Q1066657",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 729,
+   "vghf_title": "Ice Climber",
+   "vghf_year": "1984",
+   "vghf_2023": "Y",
+   "set": "xsx-ultimate"
+  },
+  {
+   "work": "Q7490935",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 938,
+   "vghf_title": "Shaun Palmer's Pro Snowboarder",
+   "vghf_year": "2001",
+   "vghf_2023": "N",
+   "set": "pc"
+  },
+  {
+   "work": "Q287985",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 789,
+   "vghf_title": "dnd",
+   "vghf_year": "1975",
+   "vghf_2023": "N",
+   "set": "ps5"
+  },
+  {
+   "work": "Q429658",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 185,
+   "vghf_title": "Zatch Bell!: Mamodo Fury",
+   "vghf_year": "2004",
+   "vghf_2023": "N",
+   "set": "switch-exp"
+  },
+  {
+   "work": "Q6917992",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 349,
+   "vghf_title": "Motocross Maniacs",
+   "vghf_year": "1989",
+   "vghf_2023": "N",
+   "set": "switch-nso"
+  },
+  {
+   "work": "Q343120",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1346,
+   "vghf_title": "Act of War: Direct Action",
+   "vghf_year": "2005",
+   "vghf_2023": "Y",
+   "set": "ps5-premium"
+  },
+  {
+   "work": "Q4943468",
+   "vghf_sheet": "Game Boy",
+   "vghf_row": 50,
+   "vghf_title": "Boomer's Adventure in ASMIK World",
+   "vghf_year": "1989",
+   "vghf_2023": "N",
+   "set": "switch2-exp"
+  },
+  {
+   "work": "Q2356104",
+   "vghf_sheet": "Game Boy Color",
+   "vghf_row": 159,
+   "vghf_title": "Kirby Tilt 'n' Tumble",
+   "vghf_year": "2000",
+   "vghf_2023": "Y",
+   "set": "ps5-premium"
+  },
+  {
+   "work": "Q93655",
+   "vghf_sheet": "Game Boy",
+   "vghf_row": 417,
+   "vghf_title": "The Humans",
+   "vghf_year": "1992",
+   "vghf_2023": "Y",
+   "set": "ps5"
+  },
+  {
+   "work": "Q2704951",
+   "vghf_sheet": "Game Boy",
+   "vghf_row": 392,
+   "vghf_title": "Teenage Mutant Ninja Turtles III: Radical Rescue",
+   "vghf_year": "1993",
+   "vghf_2023": "Y",
+   "set": "ps5"
+  },
+  {
+   "work": "Q2014560",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 301,
+   "vghf_title": "On-Court Tennis",
+   "vghf_year": "1985",
+   "vghf_2023": "N",
+   "set": "xsx-ultimate"
+  },
+  {
+   "work": "Q94778",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 282,
+   "vghf_title": "Grand Theft Auto: Liberty City Stories",
+   "vghf_year": "2006",
+   "vghf_2023": "Y",
+   "set": "xsx-ultimate"
+  },
+  {
+   "work": "Q2633566",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 1378,
+   "vghf_title": "Shin Megami Tensei: Digital Devil Saga",
+   "vghf_year": "2004",
+   "vghf_2023": "N",
+   "set": "pc"
+  },
+  {
+   "work": "Q8033716",
+   "vghf_sheet": "Game Boy Color",
+   "vghf_row": 388,
+   "vghf_title": "Woody Woodpecker",
+   "vghf_year": "2001",
+   "vghf_2023": "N",
+   "set": "pc"
+  },
+  {
+   "work": "Q668757",
+   "vghf_sheet": "Game Boy Advance",
+   "vghf_row": 732,
+   "vghf_title": "Urban Champion",
+   "vghf_year": "2002",
+   "vghf_2023": "Y",
+   "set": "switch-nso"
+  },
+  {
+   "work": "Q2711226",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 277,
+   "vghf_title": "Okage: Shadow King",
+   "vghf_year": "2001",
+   "vghf_2023": "Y",
+   "set": "xsx-ultimate"
+  },
+  {
+   "work": "Q2966017",
+   "vghf_sheet": "Historical games",
+   "vghf_row": 835,
+   "vghf_title": "Christmas NiGHTS into Dreams...",
+   "vghf_year": "1996",
+   "vghf_2023": "Y",
+   "set": "pc-gamepass"
+  },
+  {
+   "work": "Q1428892",
+   "vghf_sheet": "Commodore 64",
+   "vghf_row": 221,
+   "vghf_title": "Flip and Flop",
+   "vghf_year": "1983",
+   "vghf_2023": "Y",
+   "set": "ps5"
+  },
+  {
+   "work": "Q3288573",
+   "vghf_sheet": "PlayStation 2",
+   "vghf_row": 287,
+   "vghf_title": "SpongeBob SquarePants: Battle for Bikini Bottom",
+   "vghf_year": "2003",
+   "vghf_2023": "N",
+   "set": "switch2-exp"
+  }
+ ],
+ "lists": [
+  {
+   "set": "pc-gamepass",
+   "games": [
+    {
+     "work": "Q6738130",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 275,
+     "vghf_title": "Major League Baseball 2K8",
+     "vghf_year": "2008",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q1980812",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 651,
+     "vghf_title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+     "vghf_year": "2005",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q956303",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 126,
+     "vghf_title": "Ghosts 'N Goblins",
+     "vghf_year": "1999",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q109383409",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 386,
+     "vghf_title": "Who Wants to Be a Millionaire: 2nd Edition",
+     "vghf_year": "2001",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q3624491",
+     "vghf_sheet": "Commodore 64",
+     "vghf_row": 240,
+     "vghf_title": "Artura",
+     "vghf_year": "1988",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q4189309",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1192,
+     "vghf_title": "Seal Online",
+     "vghf_year": "2003",
+     "vghf_2023": "Y"
+    }
+   ]
+  },
+  {
+   "set": "pc",
+   "games": [
+    {
+     "work": "Q14942715",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 355,
+     "vghf_title": "Wizard's Crown",
+     "vghf_year": "1986",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q7534117",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 338,
+     "vghf_title": "Skate or Die: Tour de Thrash",
+     "vghf_year": "1991",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q2751109",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 330,
+     "vghf_title": "Kid Klown in Crazy Chase",
+     "vghf_year": "2002",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q1068778",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 350,
+     "vghf_title": "Tom Clancy's Rainbow Six",
+     "vghf_year": "2000",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q94797",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 180,
+     "vghf_title": "Grand Theft Auto IV",
+     "vghf_year": "2008",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q5315586",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1498,
+     "vghf_title": "Dunnet",
+     "vghf_year": "1982",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q2333557",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 140,
+     "vghf_title": "Final Fantasy Adventure",
+     "vghf_year": "1991",
+     "vghf_2023": "Y"
+    }
+   ]
+  },
+  {
+   "set": "ps5",
+   "games": [
+    {
+     "work": "Q5756667",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 781,
+     "vghf_title": "High Seas Trader",
+     "vghf_year": "1995",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q6953753",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 387,
+     "vghf_title": "NFL Street",
+     "vghf_year": "2004",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q741716",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1090,
+     "vghf_title": "WarCraft II: Tides of Darkness",
+     "vghf_year": "1995",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q16259733",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 80,
+     "vghf_title": "Laser Arena",
+     "vghf_year": "2000",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q7993492",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 394,
+     "vghf_title": "Where the Wild Things Are",
+     "vghf_year": "2009",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q643018",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 411,
+     "vghf_title": "The Final Fantasy Legend",
+     "vghf_year": "1989",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q2321818",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 771,
+     "vghf_title": "Castlevania III: Dracula's Curse",
+     "vghf_year": "1989",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q22019737",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 273,
+     "vghf_title": "Return of The Ninja",
+     "vghf_year": "2001",
+     "vghf_2023": "N"
+    }
+   ]
+  },
+  {
+   "set": "switch2-exp",
+   "games": [
+    {
+     "work": "Q96354566",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1241,
+     "vghf_title": "NCAA Football 2002",
+     "vghf_year": "2001",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q3519191",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 397,
+     "vghf_title": "Tetris",
+     "vghf_year": "1989",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q17494453",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 98,
+     "vghf_title": "Disney's Aladdin",
+     "vghf_year": "1995",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q16259652",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 684,
+     "vghf_title": "Hidden Expedition: Everest",
+     "vghf_year": "2007",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q7957299",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1003,
+     "vghf_title": "WWII Aces",
+     "vghf_year": "2008",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q936008",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 825,
+     "vghf_title": "Republic: The Revolution",
+     "vghf_year": "2003",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q134964463",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 140,
+     "vghf_title": "Pacific Storm: Allies",
+     "vghf_year": "2008",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q2626638",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 180,
+     "vghf_title": "Itchy & Scratchy in Miniature Golf Madness",
+     "vghf_year": "1994",
+     "vghf_2023": "N"
+    }
+   ]
+  },
+  {
+   "set": "pc-gamepass",
+   "games": [
+    {
+     "work": "Q2609107",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 400,
+     "vghf_title": "Mega Man Battle Network",
+     "vghf_year": "2001",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q11168",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 617,
+     "vghf_title": "Super Mario Bros.",
+     "vghf_year": "2004",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q2721899",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1259,
+     "vghf_title": "Top Gear",
+     "vghf_year": "1992",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q113307242",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 231,
+     "vghf_title": "NFL Blitz 2000",
+     "vghf_year": "1999",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q7885736",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1442,
+     "vghf_title": "AD&D Dark Sun Online: Crimson Sands",
+     "vghf_year": "1996",
+     "vghf_2023": "N"
+    }
+   ]
+  },
+  {
+   "set": "switch-exp",
+   "games": [
+    {
+     "work": "Q2471974",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 56,
+     "vghf_title": "Arc the Lad: Twilight of the Spirits",
+     "vghf_year": "2003",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q973459",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 933,
+     "vghf_title": "Killer Instinct",
+     "vghf_year": "1994",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q2088616",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 297,
+     "vghf_title": "Resident Evil: Outbreak",
+     "vghf_year": "2004",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q2069424",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1364,
+     "vghf_title": "The Texas Chainsaw Massacre",
+     "vghf_year": "1983",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q11287335",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 265,
+     "vghf_title": "The Incredible Machine 2",
+     "vghf_year": "1994",
+     "vghf_2023": "Y"
+    }
+   ]
+  },
+  {
+   "set": "xsx-ultimate",
+   "games": [
+    {
+     "work": "Q3048043",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 203,
+     "vghf_title": "Mickey's Speedway USA",
+     "vghf_year": "2001",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q1060323",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 422,
+     "vghf_title": "The Legend of Zelda: Link's Awakening",
+     "vghf_year": "1993",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q16654749",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 230,
+     "vghf_title": "Fantastic 4: Flame On",
+     "vghf_year": "2005",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q2636763",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 198,
+     "vghf_title": "Kid Dracula",
+     "vghf_year": "1993",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q6720312",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1301,
+     "vghf_title": "MX vs. ATV: Untamed",
+     "vghf_year": "2007",
+     "vghf_2023": "Y"
+    }
+   ]
+  },
+  {
+   "set": "switch2-exp",
+   "games": [
+    {
+     "work": "Q16665950",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 254,
+     "vghf_title": "NARC",
+     "vghf_year": "2005",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q7699555",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1423,
+     "vghf_title": "Tenchu: Dark Secret",
+     "vghf_year": "2006",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q1280928",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 240,
+     "vghf_title": "Panzer General II",
+     "vghf_year": "1997",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q526700",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 931,
+     "vghf_title": "Jak II",
+     "vghf_year": "2003",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q2011244",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 224,
+     "vghf_title": "Age of Pirates: Caribbean Tales",
+     "vghf_year": "2005",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q3788019",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 199,
+     "vghf_title": "Hysteria",
+     "vghf_year": "1987",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q3848915",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 382,
+     "vghf_title": "Mario Party-e",
+     "vghf_year": "2003",
+     "vghf_2023": "N"
+    }
+   ]
+  },
+  {
+   "set": "switch-nso",
+   "games": [
+    {
+     "work": "Q1064350",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 423,
+     "vghf_title": "Oddworld: Abe's Oddysee",
+     "vghf_year": "1997",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q5324259",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 40,
+     "vghf_title": "ESPN NHL 2K5",
+     "vghf_year": "2004",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q7718794",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 2,
+     "vghf_title": "The Blue Marlin",
+     "vghf_year": "1991",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q512624",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 165,
+     "vghf_title": "Loopz",
+     "vghf_year": "1990",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q56702756",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 852,
+     "vghf_title": "Namco Museum 50th Anniversary",
+     "vghf_year": "2005",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q3154354",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 311,
+     "vghf_title": "Iridion II",
+     "vghf_year": "2003",
+     "vghf_2023": "Y"
+    }
+   ]
+  },
+  {
+   "set": "ps5-premium",
+   "games": [
+    {
+     "work": "Q2562585",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 69,
+     "vghf_title": "Castlevania II: Belmont's Revenge",
+     "vghf_year": "1991",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q2825607",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 546,
+     "vghf_title": "Aero Fighters 2",
+     "vghf_year": "1994",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q2881381",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 20,
+     "vghf_title": "Balloon Kid",
+     "vghf_year": "1990",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q3235095",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 430,
+     "vghf_title": "The Rugrats Movie",
+     "vghf_year": "1998",
+     "vghf_2023": "N"
+    },
+    {
+     "work": "Q539018",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 356,
+     "vghf_title": "The Legacy of Kain Series: Blood Omen 2",
+     "vghf_year": "2002",
+     "vghf_2023": "Y"
+    },
+    {
+     "work": "Q102399512",
+     "vghf_sheet": "Commodore 64",
+     "vghf_row": 383,
+     "vghf_title": "Baron: The Real Estate Simulation",
+     "vghf_year": "1983",
+     "vghf_2023": "N"
+    }
+   ]
+  }
+ ]
+}
