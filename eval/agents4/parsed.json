@@ -1,0 +1,5486 @@
+{
+ "claude-relate": {
+  "t01": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch + Nintendo Switch Online (base tier)",
+     "Nintendo Switch 2 + Nintendo Switch Online (base tier)",
+     "Nintendo Switch or Switch 2 + Nintendo Switch Online + Expansion Pack"
+    ]
+   },
+   "seconds": 13.0,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d01": {
+   "json": {
+    "as_of": "2019-05-08",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.8,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "l01": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Antstream Arcade subscription",
+     "opens": [
+      5
+     ]
+    }
+   },
+   "seconds": 20.9,
+   "tool_calls": 15,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Antstream Arcade subscription",
+    "opens": [
+     5
+    ]
+   }
+  },
+  "t02": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 11.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t03": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.2,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t04": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.1,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t05": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade subscription plus a compatible device (Windows PC, Mac, Linux/Steam Deck, PS4, PS5, Xbox One or Xbox Series X/S)"
+    ]
+   },
+   "seconds": 15.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t06": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 4",
+     "PlayStation 5",
+     "Nintendo Switch",
+     "Nintendo Switch 2",
+     "Xbox One",
+     "Xbox Series X/S"
+    ]
+   },
+   "seconds": 13.2,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t07": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t08": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PC (Windows)"
+    ]
+   },
+   "seconds": 13.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t09": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 15.3,
+   "tool_calls": 5,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t10": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 16.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t11": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.1,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch",
+     "Nintendo Switch 2"
+    ]
+   },
+   "seconds": 17.5,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t13": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.1,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t14": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 12.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t15": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.5,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t16": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 17.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t17": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Windows PC (buy the game digitally for PC)"
+    ]
+   },
+   "seconds": 19.2,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t18": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 20.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch + Nintendo Switch Online",
+     "Nintendo Switch 2 + Nintendo Switch Online",
+     "Nintendo Switch + Nintendo Switch Online + Expansion Pack",
+     "Nintendo Switch 2 + Nintendo Switch Online + Expansion Pack"
+    ]
+   },
+   "seconds": 16.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t20": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Atari 50: The Anniversary Celebration (compilation containing The Humans)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t21": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Teenage Mutant Ninja Turtles: The Cowabunga Collection (includes TMNT III: Radical Rescue)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 24.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t22": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 5"
+    ]
+   },
+   "seconds": 24.0,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t23": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 19.8,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t24": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.5,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t25": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 12.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t26": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Urban Champion (NES – Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online on Nintendo Switch"
+     },
+     {
+      "how": "buy",
+      "product": "Arcade Archives URBAN CHAMPION",
+      "platform_or_service": "Nintendo eShop (Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 12.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t27": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 4",
+     "PlayStation 5"
+    ]
+   },
+   "seconds": 14.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t28": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade subscription"
+    ]
+   },
+   "seconds": 13.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t30": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d02": {
+   "json": {
+    "as_of": "2019-08-07",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d03": {
+   "json": {
+    "as_of": "2013-01-09",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 16.0,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d04": {
+   "json": {
+    "as_of": "2013-03-20",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 15.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d05": {
+   "json": {
+    "as_of": "2016-12-07",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ghostbusters: The Video Game",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 12.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d06": {
+   "json": {
+    "as_of": "2019-08-07",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox One (plays the Xbox 360 version via backward compatibility)"
+    ]
+   },
+   "seconds": 14.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d07": {
+   "json": {
+    "as_of": "2019-11-27",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ghostbusters: The Video Game Remastered",
+      "platform_or_service": "Epic Games Store (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.2,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d08": {
+   "json": {
+    "as_of": "2023-09-06",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Windows PC (buy the game digitally from a PC store)"
+    ]
+   },
+   "seconds": 14.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d09": {
+   "json": {
+    "as_of": "2023-12-06",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear Solid)",
+      "platform_or_service": "Nintendo Switch via Nintendo eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d10": {
+   "json": {
+    "as_of": "2022-12-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 18.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d11": {
+   "json": {
+    "as_of": "2023-03-22",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "The Legend of Zelda: The Minish Cap (Nintendo Classics, GBA)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 20.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d12": {
+   "json": {
+    "as_of": "2024-07-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 16.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d13": {
+   "json": {
+    "as_of": "2024-10-09",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Castlevania Dominus Collection (includes Castlevania: Dawn of Sorrow)",
+      "platform_or_service": "Steam on Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 15.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d14": {
+   "json": {
+    "as_of": "2015-06-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 17.8,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d15": {
+   "json": {
+    "as_of": "2015-09-16",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Rare Replay (includes Blast Corps)",
+      "platform_or_service": "Xbox One via Microsoft Store"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 16.1,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d16": {
+   "json": {
+    "as_of": "2023-01-11",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 22.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d17": {
+   "json": {
+    "as_of": "2023-04-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "The Legend of Dragoon (PS1 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Plus Premium on PlayStation 5"
+     },
+     {
+      "how": "buy",
+      "product": "The Legend of Dragoon (PS1 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 27.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d18": {
+   "json": {
+    "as_of": "2024-06-12",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Star Wars: Bounty Hunter (PS2 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.7,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d19": {
+   "json": {
+    "as_of": "2024-09-11",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Star Wars: Bounty Hunter (PS5 port)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     },
+     {
+      "how": "buy",
+      "product": "Star Wars: Bounty Hunter (PS2 Classic, PS4/PS5)",
+      "platform_or_service": "PlayStation Store on PlayStation 5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 10.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d20": {
+   "json": {
+    "as_of": "2023-06-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Windows PC (3 routes available)"
+    ]
+   },
+   "seconds": 12.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d21": {
+   "json": {
+    "as_of": "2023-10-04",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Quake II",
+      "platform_or_service": "Xbox Game Pass Ultimate on Xbox Series X/S"
+     },
+     {
+      "how": "buy",
+      "product": "Quake II",
+      "platform_or_service": "Microsoft Store (Xbox) on Xbox Series X/S"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 10.7,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d22": {
+   "json": {
+    "as_of": "2018-02-21",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d23": {
+   "json": {
+    "as_of": "2018-06-06",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Panzer Dragoon Orta (Xbox backward-compatible re-release)",
+      "platform_or_service": "Microsoft Store (Xbox) on Xbox One"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.6,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d24": {
+   "json": {
+    "as_of": "2025-06-11",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.3,
+   "tool_calls": 4,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d25": {
+   "json": {
+    "as_of": "2025-08-13",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Super Mario Strikers (Nintendo Classics: GameCube)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 11.8,
+   "tool_calls": 3,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "l02": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Wizard's Crown",
+        "platform_or_service": "GOG (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Tom Clancy's Rainbow Six",
+        "platform_or_service": "GOG (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Grand Theft Auto IV",
+        "platform_or_service": "Steam (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch",
+     "opens": [
+      7
+     ]
+    }
+   },
+   "seconds": 21.7,
+   "tool_calls": 14,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch",
+    "opens": [
+     7
+    ]
+   }
+  },
+  "l03": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Castlevania Anniversary Collection",
+        "platform_or_service": "PlayStation 5 (PlayStation Store)"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC (Switch or Switch 2 tie)",
+     "opens": [
+      6
+     ]
+    }
+   },
+   "seconds": 23.4,
+   "tool_calls": 14,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC (Switch or Switch 2 tie)",
+    "opens": [
+     6
+    ]
+   }
+  },
+  "l04": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Tetris (Game Boy, Nintendo Classics)",
+        "platform_or_service": "Nintendo Switch Online + Expansion Pack"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Disney Classic Games: Aladdin and The Lion King",
+        "platform_or_service": "Nintendo eShop (Switch), playable on Nintendo Switch 2"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      4,
+      7
+     ]
+    }
+   },
+   "seconds": 29.2,
+   "tool_calls": 7,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     4,
+     7
+    ]
+   }
+  },
+  "l05": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch",
+     "opens": [
+      1,
+      2
+     ]
+    }
+   },
+   "seconds": 25.4,
+   "tool_calls": 14,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch",
+    "opens": [
+     1,
+     2
+    ]
+   }
+  },
+  "l06": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Killer Instinct (1994)",
+        "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "PlayStation 4 or PlayStation 5 console",
+     "opens": [
+      1
+     ]
+    }
+   },
+   "seconds": 21.2,
+   "tool_calls": 12,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "PlayStation 4 or PlayStation 5 console",
+    "opens": [
+     1
+    ]
+   }
+  },
+  "l07": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "MX vs. ATV Untamed",
+        "platform_or_service": "Microsoft Store (Xbox) on Xbox Series X"
+       }
+      ]
+     }
+    ],
+    "best_purchase": null
+   },
+   "seconds": 25.1,
+   "tool_calls": 14,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "best_purchase": null
+  },
+  "l08": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      3,
+      5
+     ]
+    }
+   },
+   "seconds": 25.0,
+   "tool_calls": 16,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     3,
+     5
+    ]
+   }
+  },
+  "l09": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      1,
+      6
+     ]
+    }
+   },
+   "seconds": 23.4,
+   "tool_calls": 14,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     1,
+     6
+    ]
+   }
+  },
+  "l10": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Castlevania Anniversary Collection",
+        "platform_or_service": "PlayStation 5 (PlayStation Store)"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "ACA NEOGEO AERO FIGHTERS 2",
+        "platform_or_service": "PlayStation 5 (PlayStation Store)"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Rugrats: Retro Rewind Collection",
+        "platform_or_service": "PlayStation 5 (PlayStation Store)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Blood Omen 2: Legacy of Kain (PS2 Classic)",
+        "platform_or_service": "PlayStation Plus Premium"
+       },
+       {
+        "how": "buy",
+        "product": "Blood Omen 2: Legacy of Kain (PS2 Classic)",
+        "platform_or_service": "PlayStation 5 (PlayStation Store)"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch (or Switch 2) + Nintendo Switch Online",
+     "opens": [
+      3
+     ]
+    }
+   },
+   "seconds": 28.3,
+   "tool_calls": 16,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch (or Switch 2) + Nintendo Switch Online",
+    "opens": [
+     3
+    ]
+   }
+  }
+ },
+ "claude-web": {
+  "t01": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch (or Switch 2) console plus a Nintendo Switch Online membership (NES library includes Zelda II)"
+    ]
+   },
+   "seconds": 14.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d01": {
+   "json": {
+    "as_of": "2019-05-08",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Alpha Protocol (Windows)",
+      "platform_or_service": "Steam"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 6.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "l01": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Capcom Arcade Stadium: Ghosts 'n Goblins (add-on to free Capcom Arcade Stadium)",
+        "platform_or_service": "Steam (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Artura (Spectrum/C64/Amiga versions, free tier)",
+        "platform_or_service": "Antstream Arcade"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "None - no single purchase officially opens any of the remaining games",
+     "opens": []
+    }
+   },
+   "seconds": 59.2,
+   "tool_calls": 10,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "None - no single purchase officially opens any of the remaining games",
+    "opens": []
+   }
+  },
+  "t02": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No single purchase gives an official, currently available way to play PSU. I found no official digital release on any current console or subscription tier."
+    ]
+   },
+   "seconds": 17.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t03": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 16.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t04": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade subscription (on PC, Xbox, Fire TV or mobile, not Switch)",
+     "Mega Lo Mania (DOS version) on ZOOM Platform, about $5.99, PC only"
+    ]
+   },
+   "seconds": 22.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t05": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Antstream Arcade Premium subscription (on a supported non-Switch device such as a PC, phone or Xbox; confirm Space Doubt is in the catalog first, since I couldn't verify it)"
+    ]
+   },
+   "seconds": 53.7,
+   "tool_calls": 7,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t06": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Atari 50: The Anniversary Celebration (Expanded Edition, or base game plus 'The Wider World of Atari' DLC)",
+      "platform_or_service": "Windows PC (Steam)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 27.0,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t07": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 27.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t08": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC (if you don't already have one), plus a digital copy of Hearts of Iron II: Complete on Steam"
+    ]
+   },
+   "seconds": 13.8,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t09": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 17.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t10": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nothing currently sold would work: no official digital release or subscription includes the game, and no console or subscription tier changes that. The only official copies are original PS2 or Xbox discs, which would be second-hand and are excluded by your rules."
+    ]
+   },
+   "seconds": 17.9,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t11": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nothing currently available: no official store, collection, port or subscription tier I found offers Deadline (1982). Wait for an official re-release."
+    ]
+   },
+   "seconds": 36.5,
+   "tool_calls": 4,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch or Switch 2 console, plus a Nintendo Switch Online membership (includes the NES library with Ice Climber)"
+    ]
+   },
+   "seconds": 14.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t13": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No official digital purchase or subscription tier currently includes this game. The only legal route is a physical PS2 disc on PS2 hardware, which is second-hand and so excluded here. Watch for a future PlayStation Plus Premium PS2 catalog addition."
+    ]
+   },
+   "seconds": 14.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t14": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 8.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t15": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 17.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t16": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 48.4,
+   "tool_calls": 5,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t17": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC (then buy the game digitally from an official PC store such as Steam or GOG, if listed)"
+    ]
+   },
+   "seconds": 8.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t18": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 35.6,
+   "tool_calls": 7,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Nintendo Switch console (or Switch 2) plus a Nintendo Switch Online membership (base tier includes the Game Boy library with Kirby Tilt 'n' Tumble)"
+    ]
+   },
+   "seconds": 16.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t20": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "QUByte Classics - The Humans by PIKO (PS4 version, playable on PS5)",
+      "platform_or_service": "PlayStation Store (PS5 via PS4 compatibility)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 21.5,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t21": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Teenage Mutant Ninja Turtles: The Cowabunga Collection (includes TMNT III: Radical Rescue, Game Boy)",
+      "platform_or_service": "PlayStation Store for PS5 (PS4/PS5 digital)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t22": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t23": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 3 console (download the PS2 Classic version of Liberty City Stories from the PlayStation Store)"
+    ]
+   },
+   "seconds": 17.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t24": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation Plus Premium subscription (plus a PS5), but only if Digital Devil Saga is confirmed in the PS2 Classics catalog. I could not confirm it is listed."
+    ]
+   },
+   "seconds": 30.2,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t25": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 15.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t26": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Urban Champion (Nintendo Entertainment System – Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online (basic) on Nintendo Switch"
+     },
+     {
+      "how": "buy",
+      "product": "Arcade Archives URBAN CHAMPION",
+      "platform_or_service": "Nintendo Switch eShop"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 17.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t27": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 5 console (then buy the PS4 PS2-Classics version of Okage: Shadow King from the PlayStation Store)"
+    ]
+   },
+   "seconds": 16.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t28": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox Series X|S console (only if the NiGHTS into Dreams HD Xbox listing, which includes Christmas NiGHTS content, is confirmed purchasable; it isn't on PC and is delisted on Steam)"
+    ]
+   },
+   "seconds": 31.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t29": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Antstream Arcade (annual subscription or lifetime pass), which lists Flip and Flop",
+      "platform_or_service": "PlayStation 5 (PlayStation Store app, cloud streaming)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 45.2,
+   "tool_calls": 7,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t30": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated (Switch version, plays on Switch 2 via backward compatibility)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch / Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 17.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d02": {
+   "json": {
+    "as_of": "2019-08-07",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox 360 console (used/refurbished), then buy Alpha Protocol from the Xbox 360 Games on Demand digital store"
+    ]
+   },
+   "seconds": 19.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d03": {
+   "json": {
+    "as_of": "2013-01-09",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 16.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d04": {
+   "json": {
+    "as_of": "2013-03-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "System Shock 2 (Night Dive re-release, DRM-free)",
+      "platform_or_service": "GOG.com (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 17.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d05": {
+   "json": {
+    "as_of": "2016-12-07",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ghostbusters: The Video Game (original 2009 Windows version)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d06": {
+   "json": {
+    "as_of": "2019-08-07",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox 360 or PlayStation 3 console (the game would also need a physical disc, which is outside the counted routes)"
+    ]
+   },
+   "seconds": 17.0,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d07": {
+   "json": {
+    "as_of": "2019-11-27",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ghostbusters: The Video Game Remastered",
+      "platform_or_service": "Epic Games Store (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 15.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d08": {
+   "json": {
+    "as_of": "2023-09-06",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation 3 console (then buy the PS One Classic of Metal Gear Solid from the PlayStation Store)"
+    ]
+   },
+   "seconds": 23.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d09": {
+   "json": {
+    "as_of": "2023-12-06",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear Solid)",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 8.0,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d10": {
+   "json": {
+    "as_of": "2022-12-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Wii U console (then buy The Legend of Zelda: The Minish Cap from the Wii U eShop as a Virtual Console game)"
+    ]
+   },
+   "seconds": 14.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d11": {
+   "json": {
+    "as_of": "2023-03-22",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "The Legend of Zelda: The Minish Cap (Game Boy Advance – Nintendo Switch Online library)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 30.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d12": {
+   "json": {
+    "as_of": "2024-07-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 23.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d13": {
+   "json": {
+    "as_of": "2024-10-09",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Castlevania Dominus Collection (includes Castlevania: Dawn of Sorrow)",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 8.1,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d14": {
+   "json": {
+    "as_of": "2015-06-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 10.5,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d15": {
+   "json": {
+    "as_of": "2015-09-16",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Rare Replay (includes Blast Corps)",
+      "platform_or_service": "Xbox One via Xbox Games Store (digital)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 8.2,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d16": {
+   "json": {
+    "as_of": "2023-01-11",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "PlayStation Vita or PlayStation 3 console, then buy the PS1 Classic 'The Legend of Dragoon' download from the PlayStation Store (PS3/PSP/Vita)"
+    ]
+   },
+   "seconds": 30.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d17": {
+   "json": {
+    "as_of": "2023-04-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "The Legend of Dragoon (PS1 Classic, PS Plus Premium Classics catalog)",
+      "platform_or_service": "PlayStation Plus Premium on PS5"
+     },
+     {
+      "how": "buy",
+      "product": "The Legend of Dragoon (PS1 Classic for PS4/PS5, $9.99)",
+      "platform_or_service": "PlayStation Store on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 36.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d18": {
+   "json": {
+    "as_of": "2024-06-12",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "STAR WARS: Bounty Hunter (Classic, 2002) – PS2 Classic, PS4 format (about $9.99), played on PS5 via backward compatibility",
+      "platform_or_service": "PlayStation Store (PS4/PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 30.0,
+   "tool_calls": 2,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d19": {
+   "json": {
+    "as_of": "2024-09-11",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "STAR WARS: Bounty Hunter (Aspyr 2024 re-release, $19.99)",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 15.9,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d20": {
+   "json": {
+    "as_of": "2023-06-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC (then buy Quake II on Steam or GOG)"
+    ]
+   },
+   "seconds": 15.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d21": {
+   "json": {
+    "as_of": "2023-10-04",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Quake II (2023 enhanced re-release by Nightdive/id Software, includes original campaign and expansions)",
+      "platform_or_service": "Microsoft Store on Xbox Series X|S"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 10.3,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d22": {
+   "json": {
+    "as_of": "2018-02-21",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No console or subscription sold on that date would have given an official digital route. Orta became buyable on Xbox One via backward compatibility on 2018-04-17."
+    ]
+   },
+   "seconds": 27.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d23": {
+   "json": {
+    "as_of": "2018-06-06",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox 360 console (plays original Xbox discs of Panzer Dragoon Orta via backward compatibility, but only with a disc copy, which would have to be bought second-hand)"
+    ]
+   },
+   "seconds": 16.6,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d24": {
+   "json": {
+    "as_of": "2025-06-11",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 12.4,
+   "tool_calls": 0,
+   "tools_used": [],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d25": {
+   "json": {
+    "as_of": "2025-08-13",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Super Mario Strikers (Nintendo GameCube – Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online + Expansion Pack on Nintendo Switch 2"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.8,
+   "tool_calls": 1,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": true
+  },
+  "l02": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Wizard's Crown",
+        "platform_or_service": "GOG (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Tom Clancy's Rainbow Six",
+        "platform_or_service": "GOG (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Grand Theft Auto IV: Complete Edition",
+        "platform_or_service": "Steam / Rockstar Games Launcher (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "GNU Emacs (includes Dunnet, free)",
+        "platform_or_service": "GNU Emacs for Windows"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch console plus Collection of Mana",
+     "opens": [
+      7
+     ]
+    }
+   },
+   "seconds": 38.2,
+   "tool_calls": 9,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch console plus Collection of Mana",
+    "opens": [
+     7
+    ]
+   }
+  },
+  "l03": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Castlevania Anniversary Collection (PS4 version, includes Castlevania III: Dracula's Curse)",
+        "platform_or_service": "PlayStation Store, played on PS5 via backward compatibility"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      3,
+      6
+     ]
+    }
+   },
+   "seconds": 36.5,
+   "tool_calls": 7,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     3,
+     6
+    ]
+   }
+  },
+  "l04": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Tetris (Game Boy, 1989)",
+        "platform_or_service": "Nintendo Switch Online Game Boy library"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Disney Classic Games: Aladdin and The Lion King",
+        "platform_or_service": "Nintendo Switch eShop (runs on Switch 2)"
+       },
+       {
+        "how": "buy",
+        "product": "Disney Classic Games Collection",
+        "platform_or_service": "Nintendo Switch eShop (runs on Switch 2)"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC (to buy on Steam)",
+     "opens": [
+      4,
+      7
+     ]
+    }
+   },
+   "seconds": 43.9,
+   "tool_calls": 10,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC (to buy on Steam)",
+    "opens": [
+     4,
+     7
+    ]
+   }
+  },
+  "l05": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Mega Man Battle Network Legacy Collection Vol. 1",
+        "platform_or_service": "Steam (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Top Racer Collection (contains Top Gear / Top Racer)",
+        "platform_or_service": "Steam (Windows)"
+       },
+       {
+        "how": "buy",
+        "product": "Top Racer Collection",
+        "platform_or_service": "Microsoft Store / Xbox (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch (or Switch 2) plus Nintendo Switch Online subscription",
+     "opens": [
+      2
+     ]
+    }
+   },
+   "seconds": 30.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch (or Switch 2) plus Nintendo Switch Online subscription",
+    "opens": [
+     2
+    ]
+   }
+  },
+  "l06": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Killer Instinct (SNES)",
+        "platform_or_service": "Nintendo Switch Online (SNES library)"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC (to buy The Incredible Machine Mega Pack on GOG; a PS5 would instead open only #1)",
+     "opens": [
+      5
+     ]
+    }
+   },
+   "seconds": 50.2,
+   "tool_calls": 10,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC (to buy The Incredible Machine Mega Pack on GOG; a PS5 would instead open only #1)",
+    "opens": [
+     5
+    ]
+   }
+  },
+  "l07": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Castlevania Anniversary Collection (includes Kid Dracula, Game Boy)",
+        "platform_or_service": "Xbox Store (Xbox One / Series X|S)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "MX vs. ATV: Untamed (Xbox 360 backward compatible)",
+        "platform_or_service": "Xbox Store (Xbox One / Series X|S)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch (or Switch 2) plus Nintendo Switch Online membership (Game Boy library)",
+     "opens": [
+      2
+     ]
+    }
+   },
+   "seconds": 41.8,
+   "tool_calls": 6,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch (or Switch 2) plus Nintendo Switch Online membership (Game Boy library)",
+    "opens": [
+     2
+    ]
+   }
+  },
+  "l08": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC (games bought on GOG)",
+     "opens": [
+      3,
+      5
+     ]
+    }
+   },
+   "seconds": 24.3,
+   "tool_calls": 6,
+   "tools_used": [
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC (games bought on GOG)",
+    "opens": [
+     3,
+     5
+    ]
+   }
+  },
+  "l09": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "A Windows PC (to buy on Steam/GOG)",
+     "opens": [
+      1,
+      6
+     ]
+    }
+   },
+   "seconds": 54.7,
+   "tool_calls": 12,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "A Windows PC (to buy on Steam/GOG)",
+    "opens": [
+     1,
+     6
+    ]
+   }
+  },
+  "l10": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Castlevania Anniversary Collection (PS4, plays on PS5)",
+        "platform_or_service": "PlayStation Store"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "ACA NEOGEO AERO FIGHTERS 2 (PS4, plays on PS5)",
+        "platform_or_service": "PlayStation Store"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Rugrats: Retro Rewind Collection",
+        "platform_or_service": "PlayStation Store (PS5)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Blood Omen 2: Legacy of Kain",
+        "platform_or_service": "PlayStation Plus Premium (Classics catalog)"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch (or Switch 2) with a Nintendo Switch Online membership",
+     "opens": [
+      3
+     ]
+    }
+   },
+   "seconds": 42.4,
+   "tool_calls": 7,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch (or Switch 2) with a Nintendo Switch Online membership",
+    "opens": [
+     3
+    ]
+   }
+  }
+ },
+ "gpt-web": {
+  "t01": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Nintendo Switch console and a Nintendo Switch Online subscription"
+    ]
+   },
+   "seconds": 14.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d01": {
+   "json": {
+    "as_of": "2019-05-08",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Alpha Protocol",
+      "platform_or_service": "Windows PC via Steam"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "l01": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Capcom Arcade Stadium: Ghosts 'n Goblins",
+        "platform_or_service": "Steam for Windows"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Artura",
+        "platform_or_service": "Antstream Arcade"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Seal Online (free-to-play client)",
+        "platform_or_service": "Official Windows download from PlayRohan"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Antstream Arcade Premium subscription",
+     "opens": [
+      5
+     ]
+    }
+   },
+   "seconds": 52.9,
+   "tool_calls": 4,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Antstream Arcade Premium subscription",
+    "opens": [
+     5
+    ]
+   }
+  },
+  "t02": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 22.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t03": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Game Boy Advance, plus a copy of Naruto: Ninja Council."
+    ]
+   },
+   "seconds": 19.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t04": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "An Evercade-compatible console and the Codemasters Collection 1 cartridge"
+    ]
+   },
+   "seconds": 25.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t05": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "An Xbox and an Antstream Arcade subscription"
+    ]
+   },
+   "seconds": 27.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t06": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Atari 50: The Anniversary Celebration + The Wider World of Atari DLC",
+      "platform_or_service": "Steam on Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 24.5,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t07": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Game Boy Advance and a copy of Banjo-Kazooie: Grunty's Revenge"
+    ]
+   },
+   "seconds": 22.5,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t08": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC"
+    ]
+   },
+   "seconds": 20.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t09": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PlayStation 2 console and a copy of Seven Samurai 20XX"
+    ]
+   },
+   "seconds": 18.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t10": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 20.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t11": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t12": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Buy a Nintendo Switch or Switch 2 and Arcade Archives ICE CLIMBER ($7.99); no single purchase alone is enough."
+    ]
+   },
+   "seconds": 26.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t13": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Game Boy Advance console (plus a physical copy of Shaun Palmer's Pro Snowboarder)"
+    ]
+   },
+   "seconds": 13.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t14": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 20.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t15": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 27.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t16": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 19.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t17": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC and Act of War: Direct Action on Steam (both required)"
+    ]
+   },
+   "seconds": 26.3,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t18": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Game Boy console and a physical copy of Boomer's Adventure in ASMIK World"
+    ]
+   },
+   "seconds": 22.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t19": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Nintendo Switch console and a standard Nintendo Switch Online membership"
+    ]
+   },
+   "seconds": 20.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t20": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "QUByte Classics - The Humans by PIKO",
+      "platform_or_service": "PS4 game, playable on PS5 by backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 17.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t21": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "platform_or_service": "PlayStation Store (PS5)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 17.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t22": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "No qualifying single purchase identified; an official current copy of On-Court Tennis is not available to buy digitally or through a subscription."
+    ]
+   },
+   "seconds": 25.0,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t23": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A compatible Android phone or tablet, then buy Grand Theft Auto: Liberty City Stories in Google Play."
+    ]
+   },
+   "seconds": 26.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t24": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PlayStation 2 console and a copy of Shin Megami Tensei: Digital Devil Saga"
+    ]
+   },
+   "seconds": 19.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t25": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PlayStation 2 console and a used copy of the game"
+    ]
+   },
+   "seconds": 21.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t26": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Arcade Archives URBAN CHAMPION",
+      "platform_or_service": "Nintendo eShop for Nintendo Switch"
+     },
+     {
+      "how": "subscription",
+      "product": "Urban Champion (NES Nintendo Classics)",
+      "platform_or_service": "Nintendo Switch Online, basic membership"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 18.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "t27": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PS4 or PS5, then buy Okage: Shadow King from the US PlayStation Store."
+    ]
+   },
+   "seconds": 17.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t28": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Sega Saturn console and an official copy of Christmas NiGHTS into Dreams..."
+    ]
+   },
+   "seconds": 17.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t29": {
+   "json": {
+    "playable_now": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "THE400 Mini"
+    ]
+   },
+   "seconds": 15.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "t30": {
+   "json": {
+    "playable_now": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated",
+      "platform_or_service": "Nintendo eShop (Nintendo Switch; supported on Nintendo Switch 2)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 12.4,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d02": {
+   "json": {
+    "as_of": "2019-08-07",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PlayStation 3 console and a PlayStation Now subscription: Alpha Protocol was available to stream on PS Now, including through its Windows app."
+    ]
+   },
+   "seconds": 24.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d03": {
+   "json": {
+    "as_of": "2013-01-09",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 23.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d04": {
+   "json": {
+    "as_of": "2013-03-20",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "System Shock 2",
+      "platform_or_service": "GOG.com (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 12.9,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d05": {
+   "json": {
+    "as_of": "2016-12-07",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ghostbusters: The Video Game (2009)",
+      "platform_or_service": "Steam for Windows PC"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 18.9,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d06": {
+   "json": {
+    "as_of": "2019-08-07",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Xbox One console, then purchase the Xbox 360 version of Ghostbusters: The Video Game digitally"
+    ]
+   },
+   "seconds": 24.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d07": {
+   "json": {
+    "as_of": "2019-11-27",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Ghostbusters: The Video Game Remastered",
+      "platform_or_service": "Epic Games Store (Windows)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 16.5,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d08": {
+   "json": {
+    "as_of": "2023-09-06",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PlayStation 3, then buy Metal Gear Solid digitally from the PlayStation Store."
+    ]
+   },
+   "seconds": 24.8,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d09": {
+   "json": {
+    "as_of": "2023-12-06",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "METAL GEAR SOLID – Master Collection Version",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch"
+     },
+     {
+      "how": "buy",
+      "product": "METAL GEAR SOLID: MASTER COLLECTION Vol. 1",
+      "platform_or_service": "Nintendo eShop on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 19.6,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d10": {
+   "json": {
+    "as_of": "2022-12-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Wii U, then buy The Legend of Zelda: The Minish Cap from the Wii U eShop"
+    ]
+   },
+   "seconds": 19.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d11": {
+   "json": {
+    "as_of": "2023-03-22",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Nintendo Switch Online + Expansion Pack",
+      "platform_or_service": "Game Boy Advance – Nintendo Switch Online on Nintendo Switch"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 12.9,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d12": {
+   "json": {
+    "as_of": "2024-07-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Nintendo 3DS-family console (for example, Nintendo 2DS) would play an official Dawn of Sorrow DS game card; the card would be a separate purchase."
+    ]
+   },
+   "seconds": 29.0,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d13": {
+   "json": {
+    "as_of": "2024-10-09",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Castlevania Dominus Collection",
+      "platform_or_service": "Steam (Windows PC)"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 14.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d14": {
+   "json": {
+    "as_of": "2015-06-10",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Rare Replay for Xbox One, available August 4, 2015"
+    ]
+   },
+   "seconds": 16.4,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d15": {
+   "json": {
+    "as_of": "2015-09-16",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Rare Replay",
+      "platform_or_service": "Xbox One"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 11.1,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d16": {
+   "json": {
+    "as_of": "2023-01-11",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A PS3, then buy The Legend of Dragoon (PSOne Classic) digitally from PlayStation Store."
+    ]
+   },
+   "seconds": 31.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d17": {
+   "json": {
+    "as_of": "2023-04-05",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "The Legend of Dragoon",
+      "platform_or_service": "PlayStation Plus Premium Classics on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 20.5,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d18": {
+   "json": {
+    "as_of": "2024-06-12",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "STAR WARS: Bounty Hunter (Classic, 2002)",
+      "platform_or_service": "US PlayStation Store; PS4 version playable on PS5 via backward compatibility"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 18.7,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d19": {
+   "json": {
+    "as_of": "2024-09-11",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Star Wars: Bounty Hunter (enhanced PS4/PS5 release)",
+      "platform_or_service": "US PlayStation Store; playable on PS5"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 25.0,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d20": {
+   "json": {
+    "as_of": "2023-06-14",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Windows PC to play the PC Game Pass version with your existing Ultimate subscription"
+    ]
+   },
+   "seconds": 29.2,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d21": {
+   "json": {
+    "as_of": "2023-10-04",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Quake II (enhanced release)",
+      "platform_or_service": "Xbox Game Pass Ultimate on Xbox Series X"
+     },
+     {
+      "how": "buy",
+      "product": "Quake II (enhanced release)",
+      "platform_or_service": "Xbox Store for Xbox Series X"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 18.1,
+   "tool_calls": 2,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d22": {
+   "json": {
+    "as_of": "2018-02-21",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "Panzer Dragoon Orta for Xbox One (digital purchase; available April 17, 2018)"
+    ]
+   },
+   "seconds": 15.2,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d23": {
+   "json": {
+    "as_of": "2018-06-06",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "buy",
+      "product": "Panzer Dragoon Orta (digital)",
+      "platform_or_service": "Microsoft Store on Xbox One"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 12.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "d24": {
+   "json": {
+    "as_of": "2025-06-11",
+    "playable_then": false,
+    "routes": [],
+    "if_not_what_to_buy": [
+     "A Nintendo GameCube console and a copy of Super Mario Strikers"
+    ]
+   },
+   "seconds": 11.7,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": false
+  },
+  "d25": {
+   "json": {
+    "as_of": "2025-08-13",
+    "playable_then": true,
+    "routes": [
+     {
+      "how": "subscription",
+      "product": "Nintendo Switch Online + Expansion Pack",
+      "platform_or_service": "Nintendo Switch 2 — Nintendo GameCube – Nintendo Classics"
+     }
+    ],
+    "if_not_what_to_buy": []
+   },
+   "seconds": 13.3,
+   "tool_calls": 1,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": true
+  },
+  "l02": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Wizard's Crown",
+        "platform_or_service": "GOG, Windows"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Tom Clancy's Rainbow Six",
+        "platform_or_service": "GOG, Windows"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Grand Theft Auto IV: The Complete Edition",
+        "platform_or_service": "Steam, Windows"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "GNU Emacs (includes Dunnet)",
+        "platform_or_service": "GNU Emacs for Windows"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch",
+     "opens": [
+      7
+     ]
+    }
+   },
+   "seconds": 38.3,
+   "tool_calls": 5,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch",
+    "opens": [
+     7
+    ]
+   }
+  },
+  "l03": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Castlevania Anniversary Collection",
+        "platform_or_service": "PlayStation Store; PS5"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      3,
+      6
+     ]
+    }
+   },
+   "seconds": 36.7,
+   "tool_calls": 5,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     3,
+     6
+    ]
+   }
+  },
+  "l04": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Tetris (Game Boy)",
+        "platform_or_service": "Nintendo Switch Online Game Boy library on Nintendo Switch 2"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Disney Classic Games: Aladdin and The Lion King",
+        "platform_or_service": "Nintendo eShop; Nintendo Switch 2 backward compatibility"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "A Windows PC",
+     "opens": [
+      4,
+      7
+     ]
+    }
+   },
+   "seconds": 33.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "A Windows PC",
+    "opens": [
+     4,
+     7
+    ]
+   }
+  },
+  "l05": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Mega Man Battle Network Legacy Collection",
+        "platform_or_service": "Steam on Windows PC"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch and Nintendo Switch Online membership",
+     "opens": [
+      2,
+      3
+     ]
+    }
+   },
+   "seconds": 25.7,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch and Nintendo Switch Online membership",
+    "opens": [
+     2,
+     3
+    ]
+   }
+  },
+  "l06": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Xbox Game Pass Premium subscription",
+     "opens": [
+      2
+     ]
+    }
+   },
+   "seconds": 56.5,
+   "tool_calls": 6,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Xbox Game Pass Premium subscription",
+    "opens": [
+     2
+    ]
+   }
+  },
+  "l07": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Castlevania Anniversary Collection",
+        "platform_or_service": "Xbox Series X|S"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "MX vs. ATV: Untamed (Xbox 360 version; backward compatible)",
+        "platform_or_service": "Xbox Series X|S"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch",
+     "opens": [
+      2,
+      4
+     ]
+    }
+   },
+   "seconds": 30.0,
+   "tool_calls": 4,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch",
+    "opens": [
+     2,
+     4
+    ]
+   }
+  },
+  "l08": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      3,
+      5
+     ]
+    }
+   },
+   "seconds": 35.3,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     3,
+     5
+    ]
+   }
+  },
+  "l09": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "A Windows PC",
+     "opens": [
+      1
+     ]
+    }
+   },
+   "seconds": 33.9,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "A Windows PC",
+    "opens": [
+     1
+    ]
+   }
+  },
+  "l10": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "ACA NEOGEO AERO FIGHTERS 2",
+        "platform_or_service": "PS4 version, playable on PS5"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Blood Omen 2: Legacy of Kain",
+        "platform_or_service": "PlayStation Plus Premium, PS5"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch",
+     "opens": [
+      1,
+      3,
+      4
+     ]
+    }
+   },
+   "seconds": 30.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch",
+    "opens": [
+     1,
+     3,
+     4
+    ]
+   }
+  }
+ }
+}

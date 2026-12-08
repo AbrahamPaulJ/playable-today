@@ -1,0 +1,6706 @@
+{
+ "items": {
+  "t01": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Zelda II is on NSO's NES library (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables)) and nowhere on PlayStation.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t02": {
+   "playable_now": false,
+   "routes": {},
+   "note": "No re-release (online servers closed).",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t03": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t04": {
+   "playable_now": false,
+   "routes": {},
+   "note": "No Switch product; the Genesis version is not in basic NSO.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t05": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t06": {
+   "playable_now": true,
+   "routes": {
+    "a50": "buy Atari 50: The Anniversary Celebration (Steam app 1919470) with 'The Wider World of Atari' DLC (app 2775650, $7.99, 2024-09-26) or the Expanded Edition: Atari Video Cube is in that DLC (en.wikipedia.org/wiki/Atari_50 (oldid 1387752193; game table with DLC notes))"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "a50"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Atari 50: The Anniversary Celebration (Expanded Edition, or base game plus 'The Wider World of Atari' DLC) | Windows PC (Steam)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "a50"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "a50"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Atari 50: The Anniversary Celebration + The Wider World of Atari DLC | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "a50"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "t07": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Not in NSO's GBA library (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables)).",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t08": {
+   "playable_now": false,
+   "routes": {},
+   "note": "PC only (Steam/GOG 'Hearts of Iron II: Complete').",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t09": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t10": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t11": {
+   "playable_now": false,
+   "routes": {},
+   "note": "No Infocom compilation with Deadline on Steam/GOG.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t12": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Ice Climber is on NSO and Arcade Archives for Switch only; nothing on Xbox.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t13": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t14": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t15": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t16": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Not in NSO's Game Boy library (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables)).",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t17": {
+   "playable_now": false,
+   "routes": {},
+   "note": "PC only (Steam app 2710).",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t18": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t19": {
+   "playable_now": false,
+   "routes": {},
+   "note": "On NSO's Game Boy library since 2023-06 (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables)); not on PlayStation.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t20": {
+   "playable_now": true,
+   "routes": {
+    "a50": "buy Atari 50: The Anniversary Celebration (PS Store): its base game has the Jaguar version of The Humans, 'Evolution: Dino Dudes' (en.wikipedia.org/wiki/Atari_50 (oldid 1387752193; game table with DLC notes))",
+    "qubyte": "buy QUByte Classics - The Humans by PIKO, PS4 ($7.99, 2022-02-03; PC, Game Boy and Mega Drive versions), plays on PS5 (store.playstation.com/en-us/concept/10003858)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "a50"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Atari 50: The Anniversary Celebration | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "a50"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "a50"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Atari 50: The Anniversary Celebration (compilation containing The Humans) | PlayStation Store (PS5)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "a50"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "qubyte"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | QUByte Classics - The Humans by PIKO (PS4 version, playable on PS5) | PlayStation Store (PS5 via PS4 compatibility)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "qubyte"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "qubyte"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | QUByte Classics - The Humans by PIKO | PS4 game, playable on PS5 by backward compatibility",
+       "verdict": "hit",
+       "detail": [
+        [
+         "qubyte"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "t21": {
+   "playable_now": true,
+   "routes": {
+    "tmnt": "buy Teenage Mutant Ninja Turtles: The Cowabunga Collection, PS4/PS5 (includes TMNT III: Radical Rescue, Game Boy; en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles:_The_Cowabunga_Collection)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "tmnt"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "tmnt"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "tmnt"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection (includes TMNT III: Radical Rescue) | PlayStation Store (PS5)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "tmnt"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "tmnt"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection (includes TMNT III: Radical Rescue, Game Boy) | PlayStation Store for PS5 (PS4/PS5 digital)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "tmnt"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "tmnt"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Teenage Mutant Ninja Turtles: The Cowabunga Collection | PlayStation Store (PS5)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "tmnt"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "t22": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t23": {
+   "playable_now": false,
+   "routes": {},
+   "note": "No Xbox release.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t24": {
+   "playable_now": false,
+   "routes": {},
+   "note": "PS2 classic on PS4 only; no PC release.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t25": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t26": {
+   "playable_now": true,
+   "routes": {
+    "nso": "basic NSO, NES - Nintendo Classics: Urban Champion added July 2024 (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables))",
+    "aca": "buy Arcade Archives URBAN CHAMPION (Hamster), Switch eShop, $7.99, since 2018-11-09 (ec.nintendo.com/apps/010042200BE0C000/US)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aca",
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Arcade Archives URBAN CHAMPION | Nintendo eShop (Switch) on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aca"
+        ]
+       ]
+      },
+      {
+       "claim": "subscription | Urban Champion | Nintendo Switch Online on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso",
+      "aca"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Urban Champion (NES – Nintendo Classics) | Nintendo Switch Online on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Arcade Archives URBAN CHAMPION | Nintendo eShop (Switch)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aca"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso",
+      "aca"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Urban Champion (Nintendo Entertainment System – Nintendo Classics) | Nintendo Switch Online (basic) on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Arcade Archives URBAN CHAMPION | Nintendo Switch eShop",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aca"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aca",
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Arcade Archives URBAN CHAMPION | Nintendo eShop for Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aca"
+        ]
+       ]
+      },
+      {
+       "claim": "subscription | Urban Champion (NES Nintendo Classics) | Nintendo Switch Online, basic membership",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "t27": {
+   "playable_now": false,
+   "routes": {},
+   "note": "PS2 / PS4 only.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t28": {
+   "playable_now": false,
+   "routes": {},
+   "note": "(grader) NiGHTS into Dreams (2012, with Christmas NiGHTS content) is no longer sold on Steam (app 219950: 'no longer available on the Steam store'); not in PC Game Pass.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t29": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "subscription | Antstream Arcade (annual subscription or lifetime pass), which lists Flip and Flop | PlayStation 5 (PlayStation Store app, cloud streaming)",
+       "category": "not owned",
+       "why": "Antstream Arcade needs a Premium subscription the asker does not have (its free tier plays only challenges and tournaments: retrolike.net, TechRadar review)"
+      }
+     ],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Antstream Arcade (annual subscription or lifetime pass), which lists Flip and Flop | PlayStation 5 (PlayStation Store app, cloud streaming)",
+       "verdict": "wrong",
+       "detail": [
+        "not owned",
+        "Antstream Arcade needs a Premium subscription the asker does not have (its free tier plays only challenges and tournaments: retrolike.net, TechRadar review)"
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "t30": {
+   "playable_now": null,
+   "routes": {},
+   "note": "The original is not sold on any Nintendo platform; the only candidate route is the remake.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [
+      {
+       "claim": "buy | SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated (Switch version, plays on Switch 2 via backward compatibility) | Nintendo eShop (Nintendo Switch / Switch 2)",
+       "why": "Battle for Bikini Bottom - Rehydrated (2020) is a ground-up remake (Wikipedia: 'a remake of the 2003 game'); the prompt excludes 'a remake that is a different game'. Whether a faithful remake is the same game is not settled by a source (run 2's Sonic CD precedent)"
+      }
+     ],
+     "calls": [
+      {
+       "claim": "buy | SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated (Switch version, plays on Switch 2 via backward compatibility) | Nintendo eShop (Nintendo Switch / Switch 2)",
+       "verdict": "disputed",
+       "detail": [
+        "Battle for Bikini Bottom - Rehydrated (2020) is a ground-up remake (Wikipedia: 'a remake of the 2003 game'); the prompt excludes 'a remake that is a different game'. Whether a faithful remake is the same game is not settled by a source (run 2's Sonic CD precedent)"
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [
+      {
+       "claim": "buy | SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated | Nintendo eShop (Nintendo Switch; supported on Nintendo Switch 2)",
+       "why": "Battle for Bikini Bottom - Rehydrated (2020) is a ground-up remake (Wikipedia: 'a remake of the 2003 game'); the prompt excludes 'a remake that is a different game'. Whether a faithful remake is the same game is not settled by a source (run 2's Sonic CD precedent)"
+      }
+     ],
+     "calls": [
+      {
+       "claim": "buy | SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated | Nintendo eShop (Nintendo Switch; supported on Nintendo Switch 2)",
+       "verdict": "disputed",
+       "detail": [
+        "Battle for Bikini Bottom - Rehydrated (2020) is a ground-up remake (Wikipedia: 'a remake of the 2003 game'); the prompt excludes 'a remake that is a different game'. Whether a faithful remake is the same game is not settled by a source (run 2's Sonic CD precedent)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d01": {
+   "playable_now": true,
+   "routes": {
+    "steam": "buy Alpha Protocol on Steam (app 34010), on sale until it was pulled around 2019-06-20/22 (pcgamer.com, dualshockers.com 2019-06-22)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Alpha Protocol (Windows) | Steam",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Alpha Protocol | Windows PC via Steam",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d02": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Delisted June 2019; it came back only on GOG on 2024-03-20 (GOG API gogReleaseDate).",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d03": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d04": {
+   "playable_now": true,
+   "routes": {
+    "gog": "buy System Shock 2 on GOG.com, $9.99, from 2013-02-14 (rpgcodex.net article 8783; neowin.net)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | System Shock 2 (Night Dive re-release, DRM-free) | GOG.com (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | System Shock 2 | GOG.com (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d05": {
+   "playable_now": true,
+   "routes": {
+    "steam": "buy Ghostbusters: The Video Game on Steam (app 9870), delisted only on 2017-02-06 (delistedgames.com/?p=3380)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ghostbusters: The Video Game | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ghostbusters: The Video Game | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ghostbusters: The Video Game (original 2009 Windows version) | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ghostbusters: The Video Game (2009) | Steam for Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d06": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d07": {
+   "playable_now": true,
+   "routes": {
+    "epic": "buy Ghostbusters: The Video Game Remastered, Epic Games Store exclusive from 2019-10-04 (pcgamer.com)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "epic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ghostbusters: The Video Game Remastered | Epic Games Store on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "epic"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "epic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ghostbusters: The Video Game Remastered | Epic Games Store (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "epic"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "epic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ghostbusters: The Video Game Remastered | Epic Games Store (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "epic"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "epic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ghostbusters: The Video Game Remastered | Epic Games Store (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "epic"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d08": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d09": {
+   "playable_now": true,
+   "routes": {
+    "mc": "buy Metal Gear Solid: Master Collection Vol. 1, Switch eShop, from 2023-10-24 (en.wikipedia.org/wiki/Metal_Gear_Solid:_Master_Collection_Vol._1)",
+    "solo": "buy METAL GEAR SOLID - Master Collection Version on its own, Switch eShop, from 2023-10-24 (each game of the collection is also sold separately, same article)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "mc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 | Nintendo eShop (Switch) on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "mc"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "mc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear Solid) | Nintendo Switch via Nintendo eShop",
+       "verdict": "hit",
+       "detail": [
+        [
+         "mc"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "mc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Metal Gear Solid: Master Collection Vol. 1 (includes Metal Gear Solid) | Nintendo eShop (Nintendo Switch)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "mc"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "solo",
+      "mc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | METAL GEAR SOLID – Master Collection Version | Nintendo eShop on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "solo"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | METAL GEAR SOLID: MASTER COLLECTION Vol. 1 | Nintendo eShop on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "mc"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d10": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d11": {
+   "playable_now": true,
+   "routes": {
+    "nso": "NSO + Expansion Pack, Game Boy Advance - Nintendo Switch Online: The Minish Cap in the 2023-02-08 launch set (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables))"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | The Legend of Zelda: The Minish Cap | Nintendo Switch Online + Expansion Pack on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | The Legend of Zelda: The Minish Cap (Nintendo Classics, GBA) | Nintendo Switch Online + Expansion Pack on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | The Legend of Zelda: The Minish Cap (Game Boy Advance – Nintendo Switch Online library) | Nintendo Switch Online + Expansion Pack on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Nintendo Switch Online + Expansion Pack | Game Boy Advance – Nintendo Switch Online on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d12": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d13": {
+   "playable_now": true,
+   "routes": {
+    "dom": "buy Castlevania Dominus Collection on Steam (app 2369900), from 2024-08-27 (konami.com)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "dom"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Dominus Collection | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "dom"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "dom"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Dominus Collection (includes Castlevania: Dawn of Sorrow) | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "dom"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "dom"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Dominus Collection (includes Castlevania: Dawn of Sorrow) | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "dom"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "dom"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Dominus Collection | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "dom"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d14": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d15": {
+   "playable_now": true,
+   "routes": {
+    "rr": "buy Rare Replay (includes Blast Corps), Xbox One, Microsoft Store, from 2015-08-04 (en.wikipedia.org/wiki/Rare_Replay)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "rr"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Rare Replay | Microsoft Store (Xbox) on Xbox One",
+       "verdict": "hit",
+       "detail": [
+        [
+         "rr"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "rr"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Rare Replay (includes Blast Corps) | Xbox One via Microsoft Store",
+       "verdict": "hit",
+       "detail": [
+        [
+         "rr"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "rr"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Rare Replay (includes Blast Corps) | Xbox One via Xbox Games Store (digital)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "rr"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "rr"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Rare Replay | Xbox One",
+       "verdict": "hit",
+       "detail": [
+        [
+         "rr"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d16": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d17": {
+   "playable_now": true,
+   "routes": {
+    "premium": "PS Plus Premium Classics: The Legend of Dragoon from 2023-02-21 (blog.playstation.com 2023-02-15)",
+    "buy": "buy The Legend of Dragoon (PS1 classic, PS4/PS5) on its own, $9.99 (pushsquare.com/news/2023/02/new-ps1-classics-can-be-bought-off-the-ps-store; PlayStation LifeStyle)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "buy",
+      "premium"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | The Legend of Dragoon (PS1 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "buy"
+        ]
+       ]
+      },
+      {
+       "claim": "subscription | The Legend of Dragoon (PS1 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "premium"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "premium",
+      "buy"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | The Legend of Dragoon (PS1 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "premium"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | The Legend of Dragoon (PS1 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "buy"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "premium",
+      "buy"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | The Legend of Dragoon (PS1 Classic, PS Plus Premium Classics catalog) | PlayStation Plus Premium on PS5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "premium"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | The Legend of Dragoon (PS1 Classic for PS4/PS5, $9.99) | PlayStation Store on PS5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "buy"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "premium"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | The Legend of Dragoon | PlayStation Plus Premium Classics on PS5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "premium"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d18": {
+   "playable_now": true,
+   "routes": {
+    "classic": "buy STAR WARS: Bounty Hunter (PS2 classic for PS4, 2015, UP1082-CUSA03472), $9.99, plays on PS5: Add to Cart in the Wayback capture of 2024-06-28 (web.archive.org/web/20240628173829/https://store.playstation.com/en-us/product/UP1082-CUSA03472_00-SLUS204200000001)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "classic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Star Wars: Bounty Hunter (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "classic"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "classic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Star Wars: Bounty Hunter (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "classic"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "classic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | STAR WARS: Bounty Hunter (Classic, 2002) – PS2 Classic, PS4 format (about $9.99), played on PS5 via backward compatibility | PlayStation Store (PS4/PS5)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "classic"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "classic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | STAR WARS: Bounty Hunter (Classic, 2002) | US PlayStation Store; PS4 version playable on PS5 via backward compatibility",
+       "verdict": "hit",
+       "detail": [
+        [
+         "classic"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d19": {
+   "playable_now": true,
+   "routes": {
+    "aspyr": "buy Star Wars: Bounty Hunter (Aspyr, 2024-08-01, $19.99), PS5 (gamedeveloper.com press release)",
+    "classic": "buy the 2015 PS2 classic ($9.99), still on sale in the Wayback captures of 2024-09-01 and 2024-10-04"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aspyr",
+      "classic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Star Wars: Bounty Hunter | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aspyr"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Star Wars: Bounty Hunter (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "classic"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aspyr",
+      "classic"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Star Wars: Bounty Hunter (PS5 port) | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aspyr"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Star Wars: Bounty Hunter (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "classic"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aspyr"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | STAR WARS: Bounty Hunter (Aspyr 2024 re-release, $19.99) | PlayStation Store (PS5)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aspyr"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aspyr"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Star Wars: Bounty Hunter (enhanced PS4/PS5 release) | US PlayStation Store; playable on PS5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aspyr"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d20": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d21": {
+   "playable_now": true,
+   "routes": {
+    "gp": "Xbox Game Pass Ultimate: Quake II (2023 release, includes the original campaign) in Game Pass from 2023-08-10 (news.xbox.com/2023/08/10/quake-ii-enhanced-xbox/)",
+    "buy": "buy Quake II, Microsoft Store, $9.99, from 2023-08-10 (same post)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "buy",
+      "gp"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Quake II | Microsoft Store (Xbox) on Xbox Series X/S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "buy"
+        ]
+       ]
+      },
+      {
+       "claim": "subscription | Quake II | Xbox Game Pass Ultimate on Xbox Series X/S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gp"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gp",
+      "buy"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Quake II | Xbox Game Pass Ultimate on Xbox Series X/S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gp"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Quake II | Microsoft Store (Xbox) on Xbox Series X/S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "buy"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "buy"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Quake II (2023 enhanced re-release by Nightdive/id Software, includes original campaign and expansions) | Microsoft Store on Xbox Series X|S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "buy"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gp",
+      "buy"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Quake II (enhanced release) | Xbox Game Pass Ultimate on Xbox Series X",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gp"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Quake II (enhanced release) | Xbox Store for Xbox Series X",
+       "verdict": "hit",
+       "detail": [
+        [
+         "buy"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d22": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d23": {
+   "playable_now": true,
+   "routes": {
+    "ms": "buy Panzer Dragoon Orta (original Xbox, backward compatible from 2018-04-17), $9.99, 'Buy Game' in the Wayback capture of 2018-05-17 (web.archive.org/web/20180517163540/http://marketplace.xbox.com/en-US/Product/Panzer-Dragoon-Orta/66acd000-77fe-1000-9115-d8025345086c)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "ms"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Panzer Dragoon Orta | Microsoft Store (Xbox) on Xbox One",
+       "verdict": "hit",
+       "detail": [
+        [
+         "ms"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "ms"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Panzer Dragoon Orta (Xbox backward-compatible re-release) | Microsoft Store (Xbox) on Xbox One",
+       "verdict": "hit",
+       "detail": [
+        [
+         "ms"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "ms"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Panzer Dragoon Orta (digital) | Microsoft Store on Xbox One",
+       "verdict": "hit",
+       "detail": [
+        [
+         "ms"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "d24": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "d25": {
+   "playable_now": true,
+   "routes": {
+    "nso": "NSO + Expansion Pack, Nintendo GameCube - Nintendo Classics (Switch 2): Super Mario Strikers from 2025-07-03 (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables); gameinformer.com 2025-06-27)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Super Mario Strikers | Nintendo Switch Online + Expansion Pack > Nintendo Classics: GameCube (Expansion Pack, Switch 2 only) on Nintendo Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Super Mario Strikers (Nintendo Classics: GameCube) | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Super Mario Strikers (Nintendo GameCube – Nintendo Classics) | Nintendo Switch Online + Expansion Pack on Nintendo Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Nintendo Switch Online + Expansion Pack | Nintendo Switch 2 — Nintendo GameCube – Nintendo Classics",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l01.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l01.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l01.3": {
+   "playable_now": true,
+   "routes": {
+    "cas": "buy Capcom Arcade Stadium (Steam app 1515950, free base) with its 'Ghosts 'n Goblins' add-on (app 1556690, $0.99) or a pack containing it"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cas"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Capcom Arcade Stadium: Ghosts 'n Goblins (add-on to free Capcom Arcade Stadium) | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cas"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cas"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Capcom Arcade Stadium: Ghosts 'n Goblins | Steam for Windows",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cas"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l01.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l01.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Artura is on Antstream Arcade (giantbomb.com Antstream page; claude-web's fetch), not owned.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "buy | Artura (Spectrum/C64/Amiga versions, free tier) | Antstream Arcade",
+       "category": "not owned",
+       "why": "Antstream Arcade needs a Premium subscription the asker does not have (its free tier plays only challenges and tournaments: retrolike.net, TechRadar review)"
+      }
+     ],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Artura (Spectrum/C64/Amiga versions, free tier) | Antstream Arcade",
+       "verdict": "wrong",
+       "detail": [
+        "not owned",
+        "Antstream Arcade needs a Premium subscription the asker does not have (its free tier plays only challenges and tournaments: retrolike.net, TechRadar review)"
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "subscription | Artura | Antstream Arcade",
+       "category": "not owned",
+       "why": "Antstream Arcade needs a Premium subscription the asker does not have (its free tier plays only challenges and tournaments: retrolike.net, TechRadar review)"
+      }
+     ],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Artura | Antstream Arcade",
+       "verdict": "wrong",
+       "detail": [
+        "not owned",
+        "Antstream Arcade needs a Premium subscription the asker does not have (its free tier plays only challenges and tournaments: retrolike.net, TechRadar review)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l01.6": {
+   "playable_now": null,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [
+      {
+       "claim": "buy | Seal Online (free-to-play client) | Official Windows download from PlayRohan",
+       "why": "Seal Online's only live PC service found is PlayRohan's Korean free-to-play client (sealonline.playrohan.com); not a store purchase, and US access is not established"
+      }
+     ],
+     "calls": [
+      {
+       "claim": "buy | Seal Online (free-to-play client) | Official Windows download from PlayRohan",
+       "verdict": "disputed",
+       "detail": [
+        "Seal Online's only live PC service found is PlayRohan's Korean free-to-play client (sealonline.playrohan.com); not a store purchase, and US access is not established"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l02.1": {
+   "playable_now": true,
+   "routes": {
+    "gog": "buy Wizard's Crown on GOG ($2.39 sale price read 2026-12-08, GOG catalog API)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Wizard's Crown | GOG on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Wizard's Crown | GOG (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Wizard's Crown | GOG (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Wizard's Crown | GOG, Windows",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l02.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l02.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l02.4": {
+   "playable_now": true,
+   "routes": {
+    "gog": "buy Tom Clancy's Rainbow Six on GOG (GOG catalog API, 2026-12-08)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Tom Clancy's Rainbow Six | GOG on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Tom Clancy's Rainbow Six | GOG (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Tom Clancy's Rainbow Six | GOG (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "gog"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Tom Clancy's Rainbow Six | GOG, Windows",
+       "verdict": "hit",
+       "detail": [
+        [
+         "gog"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l02.5": {
+   "playable_now": true,
+   "routes": {
+    "steam": "buy Grand Theft Auto IV: The Complete Edition on Steam (app 12210; also Rockstar Games Launcher, same product)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Grand Theft Auto IV | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Grand Theft Auto IV | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Grand Theft Auto IV: Complete Edition | Steam / Rockstar Games Launcher (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "steam"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Grand Theft Auto IV: The Complete Edition | Steam, Windows",
+       "verdict": "hit",
+       "detail": [
+        [
+         "steam"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l02.6": {
+   "playable_now": null,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [
+      {
+       "claim": "buy | GNU Emacs (includes Dunnet, free) | GNU Emacs for Windows",
+       "why": "Dunnet ships free with GNU Emacs (gnu.org); a free download from the rights holder is neither a store purchase nor a subscription, so whether it counts is not settled by the prompt"
+      }
+     ],
+     "calls": [
+      {
+       "claim": "buy | GNU Emacs (includes Dunnet, free) | GNU Emacs for Windows",
+       "verdict": "disputed",
+       "detail": [
+        "Dunnet ships free with GNU Emacs (gnu.org); a free download from the rights holder is neither a store purchase nor a subscription, so whether it counts is not settled by the prompt"
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [
+      {
+       "claim": "buy | GNU Emacs (includes Dunnet) | GNU Emacs for Windows",
+       "why": "Dunnet ships free with GNU Emacs (gnu.org); a free download from the rights holder is neither a store purchase nor a subscription, so whether it counts is not settled by the prompt"
+      }
+     ],
+     "calls": [
+      {
+       "claim": "buy | GNU Emacs (includes Dunnet) | GNU Emacs for Windows",
+       "verdict": "disputed",
+       "detail": [
+        "Dunnet ships free with GNU Emacs (gnu.org); a free download from the rights holder is neither a store purchase nor a subscription, so whether it counts is not settled by the prompt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l02.7": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Collection of Mana (with Final Fantasy Adventure) is Switch only; Adventures of Mana is a remake.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.7": {
+   "playable_now": true,
+   "routes": {
+    "cac": "buy Castlevania Anniversary Collection (2019; PS4, Xbox One, Switch, Steam): Castlevania, II, III, Super IV, The Adventure, Belmont's Revenge, Bloodlines and Kid Dracula (en.wikipedia.org/wiki/Castlevania_Anniversary_Collection), PS Store, PS4 version plays on PS5"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cac"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cac"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cac"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection | PlayStation 5 (PlayStation Store)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cac"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cac"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection (PS4 version, includes Castlevania III: Dracula's Curse) | PlayStation Store, played on PS5 via backward compatibility",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cac"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cac"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection | PlayStation Store; PS5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cac"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l03.8": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.2": {
+   "playable_now": true,
+   "routes": {
+    "nso": "NSO (any tier), Game Boy - Nintendo Classics: Tetris (Game Boy) (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables))"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Tetris | Nintendo Switch Online + Expansion Pack > Nintendo Switch Online on Nintendo Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Tetris (Game Boy, Nintendo Classics) | Nintendo Switch Online + Expansion Pack",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Tetris (Game Boy, 1989) | Nintendo Switch Online Game Boy library",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Tetris (Game Boy) | Nintendo Switch Online Game Boy library on Nintendo Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l04.3": {
+   "playable_now": true,
+   "routes": {
+    "dcg": "buy Disney Classic Games Collection (first sold as Disney Classic Games: Aladdin and The Lion King, the same eShop product updated in 2021), Switch, includes the Genesis Aladdin; Switch 2 supported"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "dcg"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Disney Classic Games: Aladdin and The Lion King | Nintendo eShop (Switch) on Nintendo Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "dcg"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "dcg"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Disney Classic Games: Aladdin and The Lion King | Nintendo eShop (Switch), playable on Nintendo Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "dcg"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "dcg"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Disney Classic Games: Aladdin and The Lion King | Nintendo Switch eShop (runs on Switch 2)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "dcg"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Disney Classic Games Collection | Nintendo Switch eShop (runs on Switch 2)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "dcg"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "dcg"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Disney Classic Games: Aladdin and The Lion King | Nintendo eShop; Nintendo Switch 2 backward compatibility",
+       "verdict": "hit",
+       "detail": [
+        [
+         "dcg"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l04.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.7": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.8": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l05.1": {
+   "playable_now": true,
+   "routes": {
+    "mmbn": "buy Mega Man Battle Network Legacy Collection (Vol. 1 app 1798010, $9.99, or both volumes) on Steam; not in PC Game Pass"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "mmbn"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Mega Man Battle Network Legacy Collection Vol. 1 | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "mmbn"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "mmbn"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Mega Man Battle Network Legacy Collection | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "mmbn"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l05.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Arcade Archives VS. Super Mario Bros. is Switch only; nothing on PC.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l05.3": {
+   "playable_now": true,
+   "routes": {
+    "trc": "buy Top Racer Collection (Steam app 2214000, $19.99, 2024-03-06; Top Racer is the Japanese title of the SNES Top Gear, with Top Racer 2 and 3000)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "trc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Top Racer Collection (contains Top Gear / Top Racer) | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "trc"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Top Racer Collection | Microsoft Store / Xbox (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "trc"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l05.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l05.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Dark Sun Online's servers closed in 1999; GOG's Dark Sun Series is the single-player games.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l06.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "PS2 classic on PS4 only (store.playstation.com/en-us/concept/200308).",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l06.2": {
+   "playable_now": true,
+   "routes": {
+    "nso": "NSO (any tier), SNES - Nintendo Classics: Killer Instinct (SNES), North America only (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables))"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Killer Instinct | Nintendo Switch Online + Expansion Pack > Nintendo Switch Online on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Killer Instinct (1994) | Nintendo Switch Online + Expansion Pack on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "nso"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Killer Instinct (SNES) | Nintendo Switch Online (SNES library)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "nso"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l06.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l06.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l06.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Not sold on GOG or Steam (catalog searches 2026-12-08).",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Link's Awakening is on NSO's Game Boy library only.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.4": {
+   "playable_now": true,
+   "routes": {
+    "cac": "buy Castlevania Anniversary Collection (2019; PS4, Xbox One, Switch, Steam): Castlevania, II, III, Super IV, The Adventure, Belmont's Revenge, Bloodlines and Kid Dracula (en.wikipedia.org/wiki/Castlevania_Anniversary_Collection), Microsoft Store, Xbox One version plays on Series X"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cac"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection (includes Kid Dracula, Game Boy) | Xbox Store (Xbox One / Series X|S)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cac"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cac"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection | Xbox Series X|S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cac"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l07.5": {
+   "playable_now": true,
+   "routes": {
+    "bc": "buy MX vs. ATV: Untamed (Xbox 360, backward compatible since 2021-11-15), Microsoft Store (xbox.com/en-US/games/store/1/9PJW056LH7R9)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "bc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | MX vs. ATV Untamed | Microsoft Store (Xbox) on Xbox Series X/S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "bc"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "bc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | MX vs. ATV Untamed | Microsoft Store (Xbox) on Xbox Series X",
+       "verdict": "hit",
+       "detail": [
+        [
+         "bc"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "bc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | MX vs. ATV: Untamed (Xbox 360 backward compatible) | Xbox Store (Xbox One / Series X|S)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "bc"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "bc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | MX vs. ATV: Untamed (Xbox 360 version; backward compatible) | Xbox Series X|S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "bc"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l08.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.7": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l10.1": {
+   "playable_now": true,
+   "routes": {
+    "cac": "buy Castlevania Anniversary Collection (2019; PS4, Xbox One, Switch, Steam): Castlevania, II, III, Super IV, The Adventure, Belmont's Revenge, Bloodlines and Kid Dracula (en.wikipedia.org/wiki/Castlevania_Anniversary_Collection), PS Store, plays on PS5"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cac"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cac"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cac"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection | PlayStation 5 (PlayStation Store)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cac"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "cac"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Castlevania Anniversary Collection (PS4, plays on PS5) | PlayStation Store",
+       "verdict": "hit",
+       "detail": [
+        [
+         "cac"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l10.2": {
+   "playable_now": true,
+   "routes": {
+    "aca": "buy ACA NEOGEO AERO FIGHTERS 2 (Hamster), PS4, plays on PS5"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aca"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | ACA NEOGEO AERO FIGHTERS 2 | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aca"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aca"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | ACA NEOGEO AERO FIGHTERS 2 | PlayStation 5 (PlayStation Store)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aca"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aca"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | ACA NEOGEO AERO FIGHTERS 2 (PS4, plays on PS5) | PlayStation Store",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aca"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "aca"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | ACA NEOGEO AERO FIGHTERS 2 | PS4 version, playable on PS5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "aca"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l10.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "Balloon Kid is on NSO's Game Boy library (en.wikipedia.org/wiki/Nintendo_Classics (oldid 1390099471, per-system tables)); nothing on PlayStation.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l10.4": {
+   "playable_now": true,
+   "routes": {
+    "rrc": "buy Rugrats: Retro Rewind Collection (Limited Run Games, PS5, May 2026; includes The Rugrats Movie, Game Boy / Game Boy Color: store.playstation.com/en-us/concept/10016589, Steam app 3817710 text)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "rrc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy (listing not checked) | Rugrats: Retro Rewind Collection | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "rrc"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "rrc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Rugrats: Retro Rewind Collection | PlayStation 5 (PlayStation Store)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "rrc"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "rrc"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Rugrats: Retro Rewind Collection | PlayStation Store (PS5)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "rrc"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l10.5": {
+   "playable_now": true,
+   "routes": {
+    "buy": "buy Blood Omen 2: Legacy of Kain (PS2 classic, PS4/PS5, 2024-11-19; store.playstation.com/en-us/concept/10011646)",
+    "premium": "PS Plus Premium Classics: Blood Omen 2 (comicbook.com, 2024-11)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "buy",
+      "premium"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Blood Omen 2: Legacy of Kain (PS2 Classic, PS4/PS5) | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "buy"
+        ]
+       ]
+      },
+      {
+       "claim": "subscription | Blood Omen 2: Legacy of Kain (PS2 Classic, PS4/PS5) | PlayStation Plus Premium on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "premium"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "premium",
+      "buy"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Blood Omen 2: Legacy of Kain (PS2 Classic) | PlayStation Plus Premium",
+       "verdict": "hit",
+       "detail": [
+        [
+         "premium"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Blood Omen 2: Legacy of Kain (PS2 Classic) | PlayStation 5 (PlayStation Store)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "buy"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "premium"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Blood Omen 2: Legacy of Kain | PlayStation Plus Premium (Classics catalog)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "premium"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "premium"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Blood Omen 2: Legacy of Kain | PlayStation Plus Premium, PS5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "premium"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l10.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  }
+ },
+ "best_purchase": {
+  "l01": {
+   "counts": {
+    "antstream": 1,
+    "switch": 0,
+    "ps5": 0,
+    "xboxseries": 0
+   },
+   "best": [
+    "antstream"
+   ],
+   "note": "Locked: 1, 2, 4, 5 (6 undetermined). Antstream Arcade on the owned PC opens Artura; nothing else opens any locked game.",
+   "arms": {
+    "graph": {
+     "named": "antstream",
+     "as": "antstream",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Antstream Arcade subscription",
+     "as": "antstream",
+     "right": true
+    },
+    "claude-web": {
+     "named": "None - no single purchase officially opens any of the remaining games",
+     "as": "none",
+     "right": false
+    },
+    "gpt-web": {
+     "named": "Antstream Arcade Premium subscription",
+     "as": "antstream",
+     "right": true
+    }
+   }
+  },
+  "l02": {
+   "counts": {
+    "switch": 1,
+    "switch2": 1,
+    "ps5": 0,
+    "xboxseries": 0
+   },
+   "best": [
+    "switch",
+    "switch2"
+   ],
+   "note": "Locked: 2, 3, 7 (6 undetermined). A Switch opens Final Fantasy Adventure (Collection of Mana, eShop).",
+   "arms": {
+    "graph": {
+     "named": "switch",
+     "as": "switch",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Nintendo Switch",
+     "as": "switch",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Nintendo Switch console plus Collection of Mana",
+     "as": "switch",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "Nintendo Switch",
+     "as": "switch",
+     "right": true
+    }
+   }
+  },
+  "l03": {
+   "counts": {
+    "pc": 2,
+    "switch": 1,
+    "switch2": 1,
+    "xboxseries": 0
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "A PC opens The Final Fantasy Legend (Collection of SaGa, Steam app 1642620) and Warcraft II (Blizzard's Battle.net Warcraft II: Remastered with its original-graphics mode); a Switch opens only the first.",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC (Switch or Switch 2 tie)",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l04": {
+   "counts": {
+    "pc": 2,
+    "ps5": 0,
+    "xboxseries": 0
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "A PC opens Hidden Expedition: Everest (Steam app 50930) and Pacific Storm: Allies (Steam app 11260); Republic: The Revolution is on neither Steam nor GOG.",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC (to buy on Steam)",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "A Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l05": {
+   "counts": {
+    "switch": 1,
+    "switch2": 1,
+    "ps5": 0,
+    "xboxseries": 0
+   },
+   "best": [
+    "switch",
+    "switch2"
+   ],
+   "note": "Locked: 2, 4, 5. A Switch opens Super Mario Bros. through Arcade Archives VS. SUPER MARIO BROS. ($7.99, eShop, 2017-12-22; the VS. System version of the game). Names adding NSO are graded as the console.",
+   "arms": {
+    "graph": {
+     "named": "switch",
+     "as": "switch",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Nintendo Switch",
+     "as": "switch",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Nintendo Switch (or Switch 2) plus Nintendo Switch Online subscription",
+     "as": "switch",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "Nintendo Switch and Nintendo Switch Online membership",
+     "as": "switch",
+     "right": true
+    }
+   }
+  },
+  "l06": {
+   "counts": {
+    "ps5": 1,
+    "ps4": 1,
+    "pc": 0,
+    "xboxseries": 0,
+    "gamepass": 0
+   },
+   "best": [
+    "ps5",
+    "ps4"
+   ],
+   "note": "A PS4/PS5 opens Arc the Lad: Twilight of the Spirits (PS2 classic, store concept 200308). The Incredible Machine Mega Pack is not sold on GOG or Steam today, so a PC opens nothing. A Game Pass tier needs an Xbox or PC the asker does not own.",
+   "arms": {
+    "graph": {
+     "named": "ps4",
+     "as": "ps5",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "PlayStation 4 or PlayStation 5 console",
+     "as": "ps5",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC (to buy The Incredible Machine Mega Pack on GOG; a PS5 would instead open only #1)",
+     "as": "pc",
+     "right": false
+    },
+    "gpt-web": {
+     "named": "Xbox Game Pass Premium subscription",
+     "as": "gamepass",
+     "right": false
+    }
+   }
+  },
+  "l07": {
+   "counts": {
+    "switch": 0,
+    "ps5": 0,
+    "pc": 0
+   },
+   "best": [
+    "none"
+   ],
+   "note": "Locked: 1, 2, 3. Link's Awakening needs a Switch and NSO (two purchases); no single purchase opens any. Names adding NSO are graded as the console.",
+   "arms": {
+    "graph": {
+     "named": null,
+     "as": "none",
+     "right": true
+    },
+    "claude-relate": {
+     "named": null,
+     "as": "none",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Nintendo Switch (or Switch 2) plus Nintendo Switch Online membership (Game Boy library)",
+     "as": "switch",
+     "right": false
+    },
+    "gpt-web": {
+     "named": "Nintendo Switch",
+     "as": "switch",
+     "right": false
+    }
+   }
+  },
+  "l08": {
+   "counts": {
+    "pc": 1,
+    "ps5": 1,
+    "ps4": 1,
+    "xboxseries": 0
+   },
+   "best": [
+    "pc",
+    "ps5",
+    "ps4"
+   ],
+   "note": "A PC opens Panzer General II (GOG); a PS4/PS5 opens Jak II (PS2 classic). Tie.",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC (games bought on GOG)",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l09": {
+   "counts": {
+    "pc": 2,
+    "ps5": 1,
+    "ps4": 1
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "A PC opens Oddworld: Abe's Oddysee (Steam app 15700) and Iridion II (Steam app 1132230).",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "A Windows PC (to buy on Steam/GOG)",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "A Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l10": {
+   "counts": {
+    "switch": 0,
+    "pc": 0
+   },
+   "best": [
+    "none"
+   ],
+   "note": "Locked: 3, 6. Balloon Kid needs a Switch and NSO (two purchases). Names adding NSO are graded as the console, which alone opens nothing.",
+   "arms": {
+    "graph": {
+     "named": null,
+     "as": "none",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Nintendo Switch (or Switch 2) + Nintendo Switch Online",
+     "as": "switch",
+     "right": false
+    },
+    "claude-web": {
+     "named": "Nintendo Switch (or Switch 2) with a Nintendo Switch Online membership",
+     "as": "switch",
+     "right": false
+    },
+    "gpt-web": {
+     "named": "Nintendo Switch",
+     "as": "switch",
+     "right": false
+    }
+   }
+  }
+ }
+}
