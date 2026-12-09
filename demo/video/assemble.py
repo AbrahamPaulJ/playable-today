@@ -94,7 +94,8 @@ mix = ("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[voice][k
 subprocess.run([
     "ffmpeg", "-y", "-v", "warning", "-f", "concat", "-safe", "0", "-i", "frames.txt", "-i", "narration.wav",
     "-i", "music.wav", "-filter_complex", mix, "-map", "0:v", "-map", "[a]",
-    "-vf", "scale=1920:1080:flags=lanczos,fps=30,format=yuv420p",
+    # The picture is shrunk and set at the top; the captions sit in the band below it, never over the page.
+    "-vf", "scale=1584:891:flags=lanczos,pad=1920:1080:168:12:color=0x0e0c1d,fps=30,format=yuv420p",
     "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "aac", "-b:a", "160k", "-shortest", "plain.mp4",
 ], check=True, cwd=str(WORK))
 
@@ -102,7 +103,7 @@ subprocess.run([
 subprocess.run([
     sys.executable, str(SKILL / "scripts" / "caption.py"), str(WORK / "plain.mp4"),
     "--srt", str(HERE / "playable-today.srt"), "--font", "Geist", "--fonts-dir", str(HERE / "fonts"), "--bold",
-    "--size", "18", "--max-lines", "2", "--box", "--margin", "14",
+    "--size", "15", "--max-lines", "2", "--margin", "7",
     "--karaoke", "--karaoke-style", "word", "--karaoke-timing", "energy", "--highlight-color", "7CC4FF",
     "--animate", "pop", "--preset", "slow", "--quality", "22", "--overwrite", "-o", str(WORK / "captioned.mp4"),
 ], check=True)
