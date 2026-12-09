@@ -20,6 +20,25 @@ or GPT with live web search, named no route that does not exist, and cost about 
 ([Evaluation](#against-ai-assistants-on-questions-nobody-had-seen)). Along the way we reported four Relate issues,
 all four fixed upstream ([below](#how-it-uses-relate)).
 
+## What Relate does here
+
+Each Relate feature below carries part of the answer; the [details](#how-it-uses-relate) say how.
+
+| Relate feature | What it does in Playable Today | See it |
+|---|---|---|
+| Quantified path patterns (`-{0,3}`) | Walks from a game through its remasters, ports and compilations to everything it lives on in | [`queries/routes.cypher`](queries/routes.cypher) |
+| `CALL (…) { … UNION … }` subqueries | One branch per way to get it (buy, subscription tier, your own copy, backward compatibility), so the whole answer is one statement | the same file |
+| Properties on relationships | Dated `from`/`until` on listings, offers and ports make `$asof` replay any day; `same: true` keeps a remake from counting as the original | the date slider; `--asof 2020-12-01` |
+| Graph type (schema) | The engine refuses a write with a missing key, a wrong type or the wrong labels at an edge's ends | `SHOW CURRENT GRAPH TYPE` ([`schema.cypher`](queries/schema.cypher)) |
+| Full-text index and `SEARCH` | Finds the game from a misspelt title ("super mario sunshin") | the search box; `playable "<title>"` |
+| Transactions | The nightly Game Pass update lands as one transaction; "what would one delisting erase" writes, measures and rolls back | [`live.py`](src/playable/live.py); `playable what-if` |
+| Single-file store, read-only connections | One <!--s:mb-->7.8 MB<!--/s--> `.rl` file in git; the CLI, the MCP server and the tests read it at the same time | [`data/playable.rl`](data/playable.rl) |
+| WebAssembly and OPFS | The whole graph runs in a browser tab: no server, no account | <PAGES_URL> |
+| Relate CLI | Runs the same `.cypher` files with no Python installed | `relate query` on [`routes.cypher`](queries/routes.cypher) ([command](#setup-and-run)) |
+| MCP (`relate serve --mcp`) | Agents query the graph directly; our MCP server adds task tools on top | [`relate-mcp-transcript.md`](docs/relate-mcp-transcript.md) |
+
+CI checks that the browser returns exactly the Python answers and that Relate's own MCP server agrees with them.
+
 ## Use case
 
 "Can I still play this?" is a question about relationships, not a lookup. A game you remember usually is not sold as
@@ -54,16 +73,20 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
 
 ## How it uses Relate
 
-- **Mode: single file** (`data/playable.rl`, about 2 MB, compacted with `relate clone`).
+- **Mode: single file** (`data/playable.rl`, <!--s:mb-->7.8 MB<!--/s-->, compacted with `relate clone`).
 - **Why this mode:** the graph is a dataset you download, open and query, not a service. One file is what a judge
   clones, what CI rebuilds on three operating systems, and what the CLI, Relate's own CLI and the MCP server open
   read-only (several readers at once). For the browser the same graph is built as a **directory** store and packed
   into Relate's OPFS layout, so the page opens a ready-made store read-only instead of replaying inserts (see
   [`tools/opfs_pack.py`](tools/opfs_pack.py)): one graph, three storage forms, each where it fits.
-- **What the graph models:** about 8.3k games and compilations (Wikidata items), 18.5k releases (Hamster's Arcade
-  Archives line among them), 36 platforms, 11 subscription tiers and 6 stores, joined by about 52k relationships (17k
-  of them carry the dates a listing, offer or port started or ended); console store listings checked by hand-audited
-  harvesters for 4,200 releases, Xbox 360 backward-compatible titles included (counts in
+- **What the graph models:** <!--s:works-->29.7k<!--/s--> games and compilations (Wikidata items),
+  <!--s:releases-->66.8k<!--/s--> releases (Hamster's Arcade Archives line among them),
+  <!--s:platforms-->36<!--/s--> platforms, <!--s:services-->11<!--/s--> subscription tiers and
+  <!--s:stores-->11<!--/s--> stores, joined by <!--s:rels-->186.6k<!--/s--> relationships
+  (<!--s:dated-->56.7k<!--/s--> of them carry the real date a listing, offer or port started or ended); store listings
+  checked by harvesters, with hand-audited title matches, for <!--s:checked-->25.7k<!--/s--> releases, Xbox 360
+  backward-compatible titles included (counts are read from the store by
+  [`tools/readme_stats.py`](tools/readme_stats.py); sources in
   [Where the data lives](#where-the-data-lives)).
 - **Where Relate does the work:**
   - **One Cypher statement answers the question** ([`queries/routes.cypher`](queries/routes.cypher)): a quantified
@@ -79,7 +102,7 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
   - **"Which one purchase opens most of my list"** is one statement for the whole list
     ([`queries/purchases.cypher`](queries/purchases.cypher), generated from `routes.cypher` so the two cannot drift):
     `UNWIND $works`, the same walk with every console and tier counted as owned, then grouped in Cypher by what each
-    route needs beyond what you own (`device_id`, `via_id`). Seven games take about 0.1 s.
+    route needs beyond what you own (`device_id`, `via_id`). Seven games take about 0.3 s.
   - **Same game vs related game is an edge property:** remasters, ports, compilations and edition re-releases are
     `DERIVED_FROM {same: true}` and the walk follows them; remakes and games merely based on it are listed beside
     the answer as related ([`queries/related.cypher`](queries/related.cypher)), never as a way to play the original.
@@ -164,7 +187,7 @@ python -m playable.export && python tools/web_assets.py   # packs the store into
 cd web && python -m http.server 8000                       # then open http://localhost:8000
 ```
 
-**Rebuild everything from the sources** (about 2 minutes): `python -m playable.build`. Tests: `pip install -e ".[dev]"`
+**Rebuild everything from the sources** (under a minute): `python -m playable.build`. Tests: `pip install -e ".[dev]"`
 then `pytest`. Evaluation (about 10 minutes): `python -m playable.eval`.
 
 ## Where the data lives
