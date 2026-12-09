@@ -76,6 +76,19 @@ try {
   await page.waitForSelector('.gv-info:not([hidden])', { timeout: 5000 });
   const card = await page.textContent('.gv-info');
   check(card.includes('Super Mario 3D All-Stars') && card.includes('On route 1') && await page.isVisible('.gv-info .gv-src a'), 'clicking a node shows its label, type, route and source link');
+  // The card sits in front: no node label (CSS2DRenderer gives each its own z-index) is drawn over any part of it.
+  const covered = await page.evaluate(() => {
+    // Labels ignore the pointer, so elementFromPoint would skip them: let them take it for this check only.
+    const st = document.head.appendChild(Object.assign(document.createElement('style'), { textContent: '.gv-labels, .gv-label { pointer-events: auto !important; }' }));
+    const info = document.querySelector('.gv-info'), r = info.getBoundingClientRect(), bad = [];
+    for (let i = 1; i < 10; i++) for (let j = 1; j < 10; j++) {
+      const x = r.left + (r.width * i) / 10, y = r.top + (r.height * j) / 10, hit = document.elementFromPoint(x, y);
+      if (hit && !info.contains(hit)) bad.push(hit.className || hit.tagName);
+    }
+    st.remove();
+    return bad;
+  });
+  check(covered.length === 0, `the info card is in front of the graph labels${covered.length ? ` (covered by ${[...new Set(covered)].join(', ')})` : ''}`);
   await page.keyboard.press('Escape');
   await page.locator('#graph-view').screenshot({ path: `${SCREENS}desktop-graph-light-sunshine-2020.png` });
   await page.click('#cypher summary');
