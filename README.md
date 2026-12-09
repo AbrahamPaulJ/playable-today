@@ -272,6 +272,18 @@ runs 1-4's questions, which is why only fresh runs are quoted here.
   Steam/GOG periods from archived captures, so a start can be late and an end early, never the reverse. About 800
   Steam/GOG products could not be checked in the archive yet ([`data/sources/pchistory/report.md`](data/sources/pchistory/report.md)).
 
+## Tools used
+
+- **Relate capabilities:** the Python library (`relate-db` 1.5.0), WebAssembly (`@relate/relate-wasm` 1.5.0, store in
+  OPFS), the `relate` CLI, Relate's MCP server, and in Cypher: quantified paths, `CALL` subqueries with `UNION`, a
+  graph type, a full-text index, explicit transactions (see [What Relate does here](#what-relate-does-here)).
+- **Third-party:** three.js (the graph view, from jsDelivr), PyYAML; for harvesting requests, mwparserfromhell and
+  openpyxl; for tests pytest and Playwright; for the video ffmpeg and the caption tool of
+  [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill).
+- **AI tools:** the code, data harvesters and docs were written with Claude Code (Anthropic). The evaluation asks
+  Claude (Anthropic, through Claude Code) and GPT (OpenAI, through Codex CLI) the questions; the app itself calls no
+  AI model and needs no API key. The video's voice is synthetic: Kokoro, run locally.
+
 ## Credits and licences
 
 Code: Apache-2.0 ([LICENSE](LICENSE)). Data: Wikidata (CC0), Wikipedia (CC BY-SA; every Wikipedia-derived edge cites the exact revision), VGHF /
