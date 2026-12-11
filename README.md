@@ -20,7 +20,7 @@ can use. Three dates, three different answers, all from one query.
 | Criterion | Where to look |
 |---|---|
 | **Relate (30)** | One statement per answer ([`routes.cypher`](queries/routes.cypher)): a quantified path through remasters, ports and compilations, a `CALL { ... UNION ... }` branch per way to get the game, dated edges replayed with `$asof`. The same file runs in Python, Relate's CLI, its MCP server and WebAssembly in the browser. We reported four Relate bugs while building it; all four are fixed in Relate 1.6.0, which this repo now runs on ([table](#how-it-uses-relate)). |
-| **Functionality (25)** | `pip install -e .`, then the commands in [Setup and run](#setup-and-run) (their outputs are in [`docs/expected/`](docs/expected/)). 104 tests; CI on Linux, Windows and macOS checks the browser against Python; a nightly job writes the Game Pass changes into the store in one transaction. |
+| **Functionality (25)** | `pip install -e .`, then the commands in [Setup and run](#setup-and-run) (their outputs are in [`docs/expected/`](docs/expected/)). 104 tests (pytest's count: 64 test functions, some run once per case); CI on Linux, Windows and macOS checks the browser against Python; a nightly job writes the Game Pass changes into the store in one transaction. |
 | **Usefulness (20)** | The survey replay, the AI comparison and what changed since the 2023 survey, just below. |
 | **Docs (15)** | Every number in this section is rebuilt from its result file by [`tools/check_claims.py`](tools/check_claims.py), and CI fails if one drifts. |
 | **Creativity (10)** | Legal availability as a graph you can replay on any date. |

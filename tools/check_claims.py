@@ -81,6 +81,8 @@ def claims() -> list[tuple[str, str, str]]:
     m = re.search(r"(\d+) tests? collected", n)
     if m:
         out.append((f"{m.group(1)} tests", "pytest tests collected", "pytest --collect-only"))
+    fns = sum(len(re.findall(r"(?m)^def test_", f.read_text(encoding="utf-8"))) for f in (ROOT / "tests").glob("test_*.py"))
+    out.append((f"{fns} test functions", "test functions in tests/", "tests/test_*.py"))
     return out
 
 
