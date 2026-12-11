@@ -22,8 +22,9 @@ const sameGraph = readFileSync(new URL('../../queries/graph.cypher', import.meta
 check(sameGraph, 'public/queries/graph.cypher matches queries/graph.cypher');
 
 const port = await new Promise((res) => { const s = createServer(); s.listen(0, () => { const p = s.address().port; s.close(() => res(p)); }); });
-const server = spawn(process.env.PYTHON || 'python', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { cwd: WEB, stdio: 'ignore' });
-const BASE = `http://127.0.0.1:${port}/`;
+// SMOKE_URL runs the same checks against a deployed copy (e.g. the GitHub Pages site) instead of a local server.
+const server = process.env.SMOKE_URL ? { kill() {} } : spawn(process.env.PYTHON || 'python', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { cwd: WEB, stdio: 'ignore' });
+const BASE = process.env.SMOKE_URL || `http://127.0.0.1:${port}/`;
 for (let i = 0; i < 50; i++) { try { if ((await fetch(BASE)).ok) break; } catch { /* not up yet */ } await new Promise((r) => setTimeout(r, 100)); }
 
 const CANDIDATES = [process.env.CHROME, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
