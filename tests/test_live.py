@@ -59,7 +59,9 @@ def test_a_day_with_one_join_and_one_leave(tmp_path):
         left = c.execute("MATCH (:Service {id: 'gamepass-ultimate'})-[o:OFFERS]->(:Release {key: $k}) "
                          "RETURN o.until AS u", {"k": leaving["release"]}).fetchall()
         assert any(x["u"] == DAY for x in left), "the leaving offer is closed, not deleted"
-        assert c.execute("MATCH (f:FeedRun) RETURN f.joined AS j, f.left AS l").fetchall() == [{"j": 1, "l": 1}]
+        # Only this run's record: once public, the nightly workflow adds real FeedRun nodes to the committed store.
+        assert c.execute("MATCH (f:FeedRun) WHERE f.at = date($d) RETURN f.joined AS j, f.left AS l",
+                         {"d": DAY.isoformat()}).fetchall() == [{"j": 1, "l": 1}]
     finally:
         c.close()
 

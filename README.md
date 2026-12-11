@@ -190,7 +190,7 @@ python -m playable.export && python tools/web_assets.py   # packs the store into
 cd web && python -m http.server 8000                       # then open http://localhost:8000
 ```
 
-**Rebuild everything from the sources** (under a minute): `python -m playable.build`. Tests: `pip install -e ".[dev]"`
+**Rebuild everything from the sources** (under a minute): `python -m playable.build`. Tests: `pip install -e ".[dev,harvest]"`
 then `pytest`. Evaluation (about 10 minutes): `python -m playable.eval`.
 
 ## Where the data lives
