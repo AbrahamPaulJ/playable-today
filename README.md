@@ -4,7 +4,7 @@ You have a Switch 2 and Game Pass. Is the game you loved still playable on them,
 would make it so? Playable Today answers with every legal way to play it, as of any date, each answer a path through
 a Relate graph with a source on every hop.
 
-**Try it in the browser (no install):** https://abrahampaulj.github.io/playable-today/ · **Video (2 min):** [demo/video/playable-today.mp4](demo/video/playable-today.mp4)
+**Try it in the browser (no install):** https://abrahampaulj.github.io/playable-today/ · **Video (2 min):** https://youtu.be/rdplxSNPtj0 (also in the repo: [demo/video/playable-today.mp4](demo/video/playable-today.mp4)) · **Devpost:** https://devpost.com/software/playable-today
 
 ```
 $ playable "Super Mario Sunshine" --own switch2,nso-expansion
