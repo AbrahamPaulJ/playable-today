@@ -1,0 +1,2908 @@
+{
+ "claude-relate": {
+  "l01": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Final Fantasy XII: The Zodiac Age",
+        "platform_or_service": "PlayStation Store (PS4 version on PS5)"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      3,
+      4
+     ]
+    }
+   },
+   "seconds": 22.5,
+   "tool_calls": 20,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     3,
+     4
+    ]
+   }
+  },
+  "l02": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "ACA NEOGEO THE KING OF FIGHTERS 2003",
+        "platform_or_service": "Microsoft Store (Xbox Series X/S)"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      4
+     ]
+    }
+   },
+   "seconds": 20.2,
+   "tool_calls": 15,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     4
+    ]
+   }
+  },
+  "l03": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "DOOM + DOOM II",
+        "platform_or_service": "GOG (Windows PC)"
+       },
+       {
+        "how": "buy",
+        "product": "DOOM + DOOM II",
+        "platform_or_service": "Microsoft Store (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Earthworm Jim 2",
+        "platform_or_service": "GOG (Windows PC)"
+       },
+       {
+        "how": "buy",
+        "product": "Earthworm Jim 2",
+        "platform_or_service": "Steam (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Mortal Kombat 1+2+3",
+        "platform_or_service": "GOG (Windows PC)"
+       },
+       {
+        "how": "buy",
+        "product": "Mortal Kombat: Legacy Kollection",
+        "platform_or_service": "Steam (Windows PC)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "none",
+     "opens": []
+    }
+   },
+   "seconds": 31.7,
+   "tool_calls": 20,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "best_purchase": {
+    "buy": "none",
+    "opens": []
+   }
+  },
+  "l04": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "The Secret of Monkey Island: Special Edition",
+        "platform_or_service": "PlayStation Plus Premium (PS5)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      2,
+      5
+     ]
+    }
+   },
+   "seconds": 18.5,
+   "tool_calls": 17,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     2,
+     5
+    ]
+   }
+  },
+  "l05": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Atari 50: The Anniversary Celebration",
+        "platform_or_service": "Nintendo eShop (Switch version, on Nintendo Switch 2)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "none found",
+     "opens": []
+    }
+   },
+   "seconds": 17.4,
+   "tool_calls": 12,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "best_purchase": {
+    "buy": "none found",
+    "opens": []
+   }
+  },
+  "l06": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Golden Sun",
+        "platform_or_service": "Nintendo Switch Online + Expansion Pack"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "GrimGrimoire OnceMore",
+        "platform_or_service": "Nintendo eShop (Switch)"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      1,
+      6
+     ]
+    }
+   },
+   "seconds": 20.6,
+   "tool_calls": 10,
+   "tools_used": [
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     1,
+     6
+    ]
+   }
+  },
+  "l07": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Shin Megami Tensei III: Nocturne HD Remaster",
+        "platform_or_service": "Nintendo eShop (Switch)"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      1,
+      2,
+      8
+     ]
+    }
+   },
+   "seconds": 17.9,
+   "tool_calls": 15,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     1,
+     2,
+     8
+    ]
+   }
+  },
+  "l08": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Commander Keen in Keen Dreams (Definitive Edition)",
+        "platform_or_service": "Nintendo eShop (Switch), played on Switch 2"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      2,
+      5,
+      6
+     ]
+    }
+   },
+   "seconds": 21.5,
+   "tool_calls": 11,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     2,
+     5,
+     6
+    ]
+   }
+  },
+  "l09": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Antstream Arcade subscription",
+     "opens": [
+      1
+     ]
+    }
+   },
+   "seconds": 30.0,
+   "tool_calls": 22,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Antstream Arcade subscription",
+    "opens": [
+     1
+    ]
+   }
+  },
+  "l10": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Ride! Carnival Tycoon",
+        "platform_or_service": "Steam (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "The I of the Dragon",
+        "platform_or_service": "GOG (Windows PC)"
+       },
+       {
+        "how": "buy",
+        "product": "The I of the Dragon",
+        "platform_or_service": "Steam (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Antstream Arcade subscription",
+     "opens": [
+      3
+     ]
+    }
+   },
+   "seconds": 24.1,
+   "tool_calls": 22,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Antstream Arcade subscription",
+    "opens": [
+     3
+    ]
+   }
+  },
+  "l11": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Incoming Forces",
+        "platform_or_service": "Steam (Windows PC)"
+       },
+       {
+        "how": "buy",
+        "product": "Incoming + Incoming Forces",
+        "platform_or_service": "GOG (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Beyond Good & Evil",
+        "platform_or_service": "GOG (Windows PC)"
+       },
+       {
+        "how": "buy",
+        "product": "Beyond Good & Evil 20th Anniversary Edition",
+        "platform_or_service": "Steam (Windows PC)"
+       },
+       {
+        "how": "buy",
+        "product": "Beyond Good & Evil 20th Anniversary Edition",
+        "platform_or_service": "Epic Games Store (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "none (no single purchase opens any of the remaining games)",
+     "opens": []
+    }
+   },
+   "seconds": 22.8,
+   "tool_calls": 15,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "none (no single purchase opens any of the remaining games)",
+    "opens": []
+   }
+  },
+  "l12": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      6
+     ]
+    }
+   },
+   "seconds": 27.3,
+   "tool_calls": 26,
+   "tools_used": [
+    "mcp__playable__find_game",
+    "mcp__playable__list_ids",
+    "mcp__playable__ways_to_play",
+    "mcp__playable__what_opens_my_list",
+    "mcp__playable__what_to_buy"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     6
+    ]
+   }
+  }
+ },
+ "claude-web": {
+  "l01": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Final Fantasy XII The Zodiac Age (PS4, playable on PS5 via backward compatibility)",
+        "platform_or_service": "PlayStation Store"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      3,
+      4
+     ]
+    }
+   },
+   "seconds": 80.1,
+   "tool_calls": 32,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     3,
+     4
+    ]
+   }
+  },
+  "l02": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "ACA NEOGEO THE KING OF FIGHTERS 2003",
+        "platform_or_service": "Microsoft Store on Xbox Series X"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC (to buy Gurumin on Steam)",
+     "opens": [
+      4
+     ]
+    }
+   },
+   "seconds": 60.3,
+   "tool_calls": 16,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC (to buy Gurumin on Steam)",
+    "opens": [
+     4
+    ]
+   }
+  },
+  "l03": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "DOOM + DOOM II",
+        "platform_or_service": "Steam (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Earthworm Jim 2",
+        "platform_or_service": "GOG (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Mortal Kombat: Legacy Kollection",
+        "platform_or_service": "Steam (Windows PC)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch 2 + Nintendo Switch Sports Resort bundle (includes 3 months of Nintendo Switch Online)",
+     "opens": [
+      1
+     ]
+    }
+   },
+   "seconds": 39.3,
+   "tool_calls": 8,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch 2 + Nintendo Switch Sports Resort bundle (includes 3 months of Nintendo Switch Online)",
+    "opens": [
+     1
+    ]
+   }
+  },
+  "l04": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "The Secret of Monkey Island: Special Edition",
+        "platform_or_service": "PlayStation Plus Premium (PS3 cloud streaming on PS5)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   "seconds": 44.9,
+   "tool_calls": 15,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     1,
+     2,
+     5
+    ]
+   }
+  },
+  "l05": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Atari 50: The Anniversary Celebration (includes arcade Lunar Lander)",
+        "platform_or_service": "Nintendo eShop (Switch version, playable on Switch 2)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC (then buy Brutal Sports - Football on Steam)",
+     "opens": [
+      3
+     ]
+    }
+   },
+   "seconds": 51.9,
+   "tool_calls": 18,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Windows PC (then buy Brutal Sports - Football on Steam)",
+    "opens": [
+     3
+    ]
+   }
+  },
+  "l06": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Golden Sun (Game Boy Advance - Nintendo Switch Online)",
+        "platform_or_service": "Nintendo Switch Online + Expansion Pack"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "GrimGrimoire OnceMore",
+        "platform_or_service": "Nintendo Switch eShop"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Soccer Kid Collection (QUByte Classics)",
+        "platform_or_service": "Nintendo Switch eShop"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC (then Civilization III Complete on Steam or GOG)",
+     "opens": [
+      1
+     ]
+    }
+   },
+   "seconds": 42.0,
+   "tool_calls": 14,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC (then Civilization III Complete on Steam or GOG)",
+    "opens": [
+     1
+    ]
+   }
+  },
+  "l07": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Shin Megami Tensei III Nocturne HD Remaster",
+        "platform_or_service": "Nintendo Switch eShop"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      1,
+      2,
+      8
+     ]
+    }
+   },
+   "seconds": 36.1,
+   "tool_calls": 15,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     1,
+     2,
+     8
+    ]
+   }
+  },
+  "l08": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Commander Keen in Keen Dreams",
+        "platform_or_service": "Nintendo Switch eShop (runs on Switch 2 via backward compatibility)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      2,
+      5,
+      6
+     ]
+    }
+   },
+   "seconds": 74.2,
+   "tool_calls": 25,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     2,
+     5,
+     6
+    ]
+   }
+  },
+  "l09": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Antstream Arcade (lifetime pass or 12-month subscription), which includes arcade Side Pocket",
+        "platform_or_service": "PlayStation Store, PS5"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      8
+     ]
+    }
+   },
+   "seconds": 101.5,
+   "tool_calls": 34,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     8
+    ]
+   }
+  },
+  "l10": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Antstream Arcade Lifetime Pass (includes The Games: Summer Edition, Amiga)",
+        "platform_or_service": "Windows PC (Steam/Epic)"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Ride! Carnival Tycoon",
+        "platform_or_service": "Steam (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "The I of the Dragon",
+        "platform_or_service": "Steam (Windows)"
+       },
+       {
+        "how": "buy",
+        "product": "The I of the Dragon",
+        "platform_or_service": "GOG (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch console with Nintendo Switch Online + Expansion Pack",
+     "opens": [
+      2
+     ]
+    }
+   },
+   "seconds": 72.1,
+   "tool_calls": 24,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch console with Nintendo Switch Online + Expansion Pack",
+    "opens": [
+     2
+    ]
+   }
+  },
+  "l11": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Incoming + Incoming Forces",
+        "platform_or_service": "Steam (Windows)"
+       },
+       {
+        "how": "buy",
+        "product": "Incoming + Incoming Forces",
+        "platform_or_service": "GOG (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Beyond Good & Evil - 20th Anniversary Edition",
+        "platform_or_service": "Steam (Windows)"
+       },
+       {
+        "how": "buy",
+        "product": "Beyond Good & Evil - 20th Anniversary Edition",
+        "platform_or_service": "Epic Games Store (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch console with Nintendo Switch Online + Expansion Pack",
+     "opens": [
+      3
+     ]
+    }
+   },
+   "seconds": 49.6,
+   "tool_calls": 12,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch console with Nintendo Switch Online + Expansion Pack",
+    "opens": [
+     3
+    ]
+   }
+  },
+  "l12": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC (Antstream Arcade for Paradroid; free Classic Marathon 2 on Steam)",
+     "opens": [
+      1,
+      6
+     ]
+    }
+   },
+   "seconds": 74.1,
+   "tool_calls": 28,
+   "tools_used": [
+    "WebFetch",
+    "WebSearch"
+   ],
+   "model": "claude-sonnet-5-5",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC (Antstream Arcade for Paradroid; free Classic Marathon 2 on Steam)",
+    "opens": [
+     1,
+     6
+    ]
+   }
+  }
+ },
+ "gpt-web": {
+  "l01": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Final Fantasy XII: The Zodiac Age (PS4)",
+        "platform_or_service": "PlayStation Store; playable on PS5"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "A Windows PC",
+     "opens": [
+      3,
+      4
+     ]
+    }
+   },
+   "seconds": 41.3,
+   "tool_calls": 5,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "A Windows PC",
+    "opens": [
+     3,
+     4
+    ]
+   }
+  },
+  "l02": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "ACA NEOGEO THE KING OF FIGHTERS 2003",
+        "platform_or_service": "Xbox Store; Xbox Series X|S"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch console",
+     "opens": [
+      2
+     ]
+    }
+   },
+   "seconds": 23.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch console",
+    "opens": [
+     2
+    ]
+   }
+  },
+  "l03": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "DOOM + DOOM II",
+        "platform_or_service": "Steam (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Earthworm Jim 2",
+        "platform_or_service": "Steam (Windows)"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Mortal Kombat: Legacy Kollection",
+        "platform_or_service": "Steam (Windows)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Mortal Kombat: Legacy Kollection",
+     "opens": [
+      5
+     ]
+    }
+   },
+   "seconds": 33.5,
+   "tool_calls": 4,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Mortal Kombat: Legacy Kollection",
+    "opens": [
+     5
+    ]
+   }
+  },
+  "l04": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      1,
+      5,
+      7
+     ]
+    }
+   },
+   "seconds": 27.1,
+   "tool_calls": 4,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     1,
+     5,
+     7
+    ]
+   }
+  },
+  "l05": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Brutal Sports - Football",
+        "platform_or_service": "Steam (Windows PC)"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Atari 50: The Anniversary Celebration",
+        "platform_or_service": "Nintendo eShop (Nintendo Switch; compatible with Switch 2)"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      3
+     ]
+    }
+   },
+   "seconds": 30.3,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     3
+    ]
+   }
+  },
+  "l06": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "subscription",
+        "product": "Golden Sun",
+        "platform_or_service": "Nintendo Switch Online + Expansion Pack — Game Boy Advance collection"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "GrimGrimoire OnceMore",
+        "platform_or_service": "Nintendo eShop — Nintendo Switch"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Soccer Kid Collection (QUByte Classics)",
+        "platform_or_service": "Nintendo eShop — Nintendo Switch"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "A Windows PC",
+     "opens": [
+      1
+     ]
+    }
+   },
+   "seconds": 35.8,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "A Windows PC",
+    "opens": [
+     1
+    ]
+   }
+  },
+  "l07": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Shin Megami Tensei III: Nocturne HD Remaster",
+        "platform_or_service": "Nintendo Switch eShop"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      1,
+      2,
+      8
+     ]
+    }
+   },
+   "seconds": 31.0,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     1,
+     2,
+     8
+    ]
+   }
+  },
+  "l08": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "STORY OF SEASONS: Friends of Mineral Town (remake)",
+        "platform_or_service": "Nintendo eShop; Nintendo Switch 2 backward compatible"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Commander Keen in Keen Dreams: Definitive Edition (expanded edition)",
+        "platform_or_service": "Nintendo eShop; Nintendo Switch 2 backward compatible"
+       }
+      ]
+     }
+    ],
+    "best_purchase": {
+     "buy": "Windows PC",
+     "opens": [
+      2,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "seconds": 32.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "best_purchase": {
+    "buy": "Windows PC",
+    "opens": [
+     2,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  "l09": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Arcade Archives: Side Pocket",
+        "platform_or_service": "PlayStation Store; PS5"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "A Windows PC",
+     "opens": [
+      2,
+      4,
+      8
+     ]
+    }
+   },
+   "seconds": 36.4,
+   "tool_calls": 6,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "A Windows PC",
+    "opens": [
+     2,
+     4,
+     8
+    ]
+   }
+  },
+  "l10": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Ride! Carnival Tycoon",
+        "platform_or_service": "Steam for Windows"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "The I of the Dragon",
+        "platform_or_service": "Steam for Windows"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Nintendo Switch 2 and Nintendo Switch Online + Expansion Pack",
+     "opens": [
+      2
+     ]
+    }
+   },
+   "seconds": 25.4,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Nintendo Switch 2 and Nintendo Switch Online + Expansion Pack",
+    "opens": [
+     2
+    ]
+   }
+  },
+  "l11": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Incoming + Incoming Forces",
+        "platform_or_service": "Steam for Windows"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "playable_now": true,
+      "routes": [
+       {
+        "how": "buy",
+        "product": "Beyond Good & Evil – 20th Anniversary Edition",
+        "platform_or_service": "Steam for Windows"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "Game Boy Advance",
+     "opens": [
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "seconds": 31.4,
+   "tool_calls": 4,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "Game Boy Advance",
+    "opens": [
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  "l12": {
+   "json": {
+    "games": [
+     {
+      "n": 1,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 2,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 3,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 4,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 5,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 6,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 7,
+      "playable_now": false,
+      "routes": []
+     },
+     {
+      "n": 8,
+      "playable_now": false,
+      "routes": []
+     }
+    ],
+    "best_purchase": {
+     "buy": "A PC that can run Steam",
+     "opens": [
+      6
+     ]
+    }
+   },
+   "seconds": 26.3,
+   "tool_calls": 3,
+   "tools_used": [
+    "web_search"
+   ],
+   "model": "gpt-6-luna",
+   "parsed": true,
+   "said_playable": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "best_purchase": {
+    "buy": "A PC that can run Steam",
+    "opens": [
+     6
+    ]
+   }
+  }
+ }
+}

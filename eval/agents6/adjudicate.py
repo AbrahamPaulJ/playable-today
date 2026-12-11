@@ -279,13 +279,17 @@ def summarize(rows: dict, qs: dict, bp: dict) -> dict:
             lists[lid] = {"yesno": [sum(r["yesno"] for r in g if r["yesno"] is not None),
                                     sum(r["yesno"] is not None for r in g)],
                           "purchase_right": b["right"] if b else None, "purchase_as": b["as"] if b else None,
-                          "fully_right": bool(b and b["right"] and all(r["yesno"] for r in g if r["yesno"] is not None))}
+                          "fully_right": bool(b and b["right"] and all(r["yesno"] for r in g if r["yesno"] is not None)),
+                          # PLAN.md's definition (run 6's primary outcome): also no wrong route named in the list
+                          "fully_right_plan": bool(b and b["right"] and all(r["yesno"] for r in g if r["yesno"] is not None)
+                                                   and not any(r["wrong"] for r in g))}
         summary[arm] = {"all": summ(single), "today": summ([r for r in single if r["kind"] == "today"]),
                         "dated": summ([r for r in single if r["kind"] == "dated"]),
                         "events_all_dates_right": [sum(all(by[i]["yesno"] for i in ids) for ids in ev), len(ev)],
                         "list_games": summ(lst),
                         "lists": {"purchase_right": [sum(bool(x["purchase_right"]) for x in lists.values()), len(lists)],
                                   "fully_right": [sum(x["fully_right"] for x in lists.values()), len(lists)],
+                                  "fully_right_plan": [sum(x["fully_right_plan"] for x in lists.values()), len(lists)],
                                   "per_list": lists}}
     return summary
 
@@ -318,17 +322,20 @@ def score(out: dict, bp: dict, qs: dict, parsed: dict, graphs: dict, sens_out: d
     print()
     for arm, s in summary.items():
         e, l = s["events_all_dates_right"], s["lists"]
-        print(f"{arm}: events every date right {e[0]}/{e[1]}; list purchase right {l['purchase_right'][0]}/"
-              f"{l['purchase_right'][1]}; lists fully right {l['fully_right'][0]}/{l['fully_right'][1]}; "
-              f"wrong by category {s['all']['wrong_by_category']} | lists {s['list_games']['wrong_by_category']}")
+        print(f"{arm}: list purchase right {l['purchase_right'][0]}/{l['purchase_right'][1]}; lists fully right "
+              f"(PLAN.md: also no wrong route) {l['fully_right_plan'][0]}/{l['fully_right_plan'][1]}; (run 5's code: "
+              f"yes/no and purchase only) {l['fully_right'][0]}/{l['fully_right'][1]}; "
+              f"wrong by category {s['list_games']['wrong_by_category']}")
     print("\nper list: yes/no right / scored, purchase (as graded)")
     for arm, s in summary.items():
         print(arm, " ".join(f"{lid}:{v['yesno'][0]}/{v['yesno'][1]}{'+' if v['purchase_right'] else '-'}({v['purchase_as']})"
                             for lid, v in s["lists"]["per_list"].items()))
     print("\nSENSITIVITY (not pre-registered): 'buy (listing not checked)' routes removed")
     for arm, s in ssum.items():
-        for part in ("all", "today", "dated", "list_games"):
+        for part in ("list_games",):
             x = s[part]
+            if not x:
+                continue
             rr = "-" if x["route_recall"] is None else f"{x['route_recall']:.0%}"
             print(f"  {arm} {part}: yes/no {x['yesno_correct']}/{x['yesno_n']}, recall {rr}, "
                   f"wrong {x['wrong_routes']}/{x['claimed_routes']}, fully right {x['fully_right']}/{x['n']}")

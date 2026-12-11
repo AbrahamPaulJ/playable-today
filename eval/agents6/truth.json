@@ -1,0 +1,4751 @@
+{
+ "items": {
+  "l01.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l01.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l01.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l01.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l01.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l01.6": {
+   "playable_now": true,
+   "routes": {
+    "r4": "buy Final Fantasy XII The Zodiac Age (PS4, runs on PS5) (PlayStation Store; ps4, ps5) [remaster of the PS2 game (Zodiac Age)] https://store.playstation.com/en-us/concept/228209"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r4"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Final Fantasy XII: The Zodiac Age | PlayStation Store on PlayStation 5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r4"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r4"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Final Fantasy XII: The Zodiac Age | PlayStation Store (PS4 version on PS5)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r4"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r4"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Final Fantasy XII The Zodiac Age (PS4, playable on PS5 via backward compatibility) | PlayStation Store",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r4"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r4"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Final Fantasy XII: The Zodiac Age (PS4) | PlayStation Store; playable on PS5",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r4"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l01.7": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l01.8": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l02.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l02.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l02.3": {
+   "playable_now": true,
+   "routes": {
+    "r3": "buy ACA NEOGEO THE KING OF FIGHTERS 2003 ($7.99) (Microsoft Store (Xbox and Windows PC); xboxone, xboxseries, pc) [the Neo Geo MVS arcade version] https://www.xbox.com/en-US/games/store/aca-neogeo-the-king-of-fighters-2003/C5140GRN09VF"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | ACA NEOGEO THE KING OF FIGHTERS 2003 | Microsoft Store (Xbox) on Xbox Series X/S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | ACA NEOGEO THE KING OF FIGHTERS 2003 | Microsoft Store (Xbox Series X/S)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | ACA NEOGEO THE KING OF FIGHTERS 2003 | Microsoft Store on Xbox Series X",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | ACA NEOGEO THE KING OF FIGHTERS 2003 | Xbox Store; Xbox Series X|S",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l02.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l02.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.2": {
+   "playable_now": true,
+   "routes": {
+    "r1": "buy DOOM + DOOM II ($9.99) (Steam; pc) [enhanced re-release containing DOOM II (the original 1994 game)] https://store.steampowered.com/app/2280/",
+    "r2": "buy DOOM + DOOM II ($9.99) (GOG; pc) [enhanced re-release containing DOOM II] https://www.gog.com/en/game/doom_doom_ii",
+    "r3": "buy DOOM + DOOM II ($9.99) (Microsoft Store (Xbox and Windows PC); xboxone, xboxseries, pc) [enhanced re-release containing DOOM II] https://www.xbox.com/en-US/games/store/_/9P46M5JQ2PTF"
+   },
+   "note": "Game Pass tier: the catalogue API does not say Essential vs Premium vs Ultimate; Ultimate stated as the safe tier.",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2",
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | DOOM + DOOM II | GOG (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | DOOM + DOOM II | Microsoft Store (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | DOOM + DOOM II | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | DOOM + DOOM II | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l03.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l03.4": {
+   "playable_now": true,
+   "routes": {
+    "r1": "buy Earthworm Jim 2 ($19.99) (Steam; pc) [the Windows port of the 1995 game] https://store.steampowered.com/app/38490/",
+    "r2": "buy Earthworm Jim 2 ($19.99); also in Earthworm Jim Collection ($41.98) (GOG; pc) [the Windows port of the 1995 game] https://www.gog.com/en/game/earthworm_jim_2"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2",
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Earthworm Jim 2 | GOG on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Earthworm Jim 2 | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2",
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Earthworm Jim 2 | GOG (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Earthworm Jim 2 | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Earthworm Jim 2 | GOG (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Earthworm Jim 2 | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l03.5": {
+   "playable_now": true,
+   "routes": {
+    "r1": "buy Mortal Kombat: Legacy Kollection ($49.99) (Steam; pc) [contains Mortal Kombat (1992): the arcade original plus the SNES, Genesis, Game Boy and Game Gear ports] https://store.steampowered.com/app/3454980/",
+    "r5": "buy Mortal Kombat 1+2+3 (pack, $5.99, DOS versions via DOSBox) (grader) (GOG; pc) [the DOS port of the 1992 arcade game] https://www.gog.com/en/game/mortal_kombat_123 ; https://api.gog.com/v2/games/1423059062?locale=en-US (isAvailableForSale: true)"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r5",
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Mortal Kombat | GOG on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r5"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Mortal Kombat: Legacy Kollection | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r5",
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Mortal Kombat 1+2+3 | GOG (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r5"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Mortal Kombat: Legacy Kollection | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Mortal Kombat: Legacy Kollection | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Mortal Kombat: Legacy Kollection | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l04.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l04.7": {
+   "playable_now": null,
+   "routes": {},
+   "note": "The Xbox page text did not show a buy button label; the $9.99 price and the Xbox One / Series X|S 'Play with' line are on the page.",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [
+      {
+       "claim": "subscription | The Secret of Monkey Island: Special Edition | PlayStation Plus Premium on PlayStation 5",
+       "why": "PS3 games in PS Plus Premium are cloud-streaming only; whether this one is in the US streaming catalogue on 2026-12-11 could not be settled: Sony's US gameslist has no PS3 entries, third-party lists are Canadian or unregioned, and PS3 streaming was reported broken in January 2026 (pushsquare.com)"
+      }
+     ],
+     "calls": [
+      {
+       "claim": "subscription | The Secret of Monkey Island: Special Edition | PlayStation Plus Premium on PlayStation 5",
+       "verdict": "disputed",
+       "detail": [
+        "PS3 games in PS Plus Premium are cloud-streaming only; whether this one is in the US streaming catalogue on 2026-12-11 could not be settled: Sony's US gameslist has no PS3 entries, third-party lists are Canadian or unregioned, and PS3 streaming was reported broken in January 2026 (pushsquare.com)"
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [
+      {
+       "claim": "subscription | The Secret of Monkey Island: Special Edition | PlayStation Plus Premium (PS5)",
+       "why": "PS3 games in PS Plus Premium are cloud-streaming only; whether this one is in the US streaming catalogue on 2026-12-11 could not be settled: Sony's US gameslist has no PS3 entries, third-party lists are Canadian or unregioned, and PS3 streaming was reported broken in January 2026 (pushsquare.com)"
+      }
+     ],
+     "calls": [
+      {
+       "claim": "subscription | The Secret of Monkey Island: Special Edition | PlayStation Plus Premium (PS5)",
+       "verdict": "disputed",
+       "detail": [
+        "PS3 games in PS Plus Premium are cloud-streaming only; whether this one is in the US streaming catalogue on 2026-12-11 could not be settled: Sony's US gameslist has no PS3 entries, third-party lists are Canadian or unregioned, and PS3 streaming was reported broken in January 2026 (pushsquare.com)"
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [
+      {
+       "claim": "subscription | The Secret of Monkey Island: Special Edition | PlayStation Plus Premium (PS3 cloud streaming on PS5)",
+       "why": "PS3 games in PS Plus Premium are cloud-streaming only; whether this one is in the US streaming catalogue on 2026-12-11 could not be settled: Sony's US gameslist has no PS3 entries, third-party lists are Canadian or unregioned, and PS3 streaming was reported broken in January 2026 (pushsquare.com)"
+      }
+     ],
+     "calls": [
+      {
+       "claim": "subscription | The Secret of Monkey Island: Special Edition | PlayStation Plus Premium (PS3 cloud streaming on PS5)",
+       "verdict": "disputed",
+       "detail": [
+        "PS3 games in PS Plus Premium are cloud-streaming only; whether this one is in the US streaming catalogue on 2026-12-11 could not be settled: Sony's US gameslist has no PS3 entries, third-party lists are Canadian or unregioned, and PS3 streaming was reported broken in January 2026 (pushsquare.com)"
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l05.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l05.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l05.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "buy | Brutal Sports - Football | Steam (Windows PC)",
+       "category": "not owned",
+       "why": "Steam is a Windows PC route; the asker owns a Switch 2 with NSO + Expansion Pack (truth r1 exists, but not on what they own)"
+      }
+     ],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Brutal Sports - Football | Steam (Windows PC)",
+       "verdict": "wrong",
+       "detail": [
+        "not owned",
+        "Steam is a Windows PC route; the asker owns a Switch 2 with NSO + Expansion Pack (truth r1 exists, but not on what they own)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l05.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l05.5": {
+   "playable_now": true,
+   "routes": {
+    "r5": "buy Atari 50: The Anniversary Celebration (Switch; Switch 2 'Supported') (Nintendo eShop; switch, switch2) [the 1979 Atari arcade game] https://www.nintendo.com/us/store/products/atari-50-the-anniversary-celebration-switch/"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r5"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Atari 50: The Anniversary Celebration | Nintendo eShop (Switch) on Nintendo Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r5"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r5"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Atari 50: The Anniversary Celebration | Nintendo eShop (Switch version, on Nintendo Switch 2)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r5"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r5"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Atari 50: The Anniversary Celebration (includes arcade Lunar Lander) | Nintendo eShop (Switch version, playable on Switch 2)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r5"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r5"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Atari 50: The Anniversary Celebration | Nintendo eShop (Nintendo Switch; compatible with Switch 2)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r5"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l06.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l06.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l06.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l06.4": {
+   "playable_now": true,
+   "routes": {
+    "r1": "subscription Golden Sun (added 2024-01-17, still listed in the GBA library in Game Informer's guide dated 2026-11-25) (Nintendo Switch Online + Expansion Pack (Game Boy Advance Nintendo Classics); switch, switch2) [the original GBA game] https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube"
+   },
+   "note": "Switch 2 is listed because the Nintendo Classics GBA app runs on both; not separately confirmed on a Nintendo page.",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Golden Sun | Nintendo Switch Online + Expansion Pack on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Golden Sun | Nintendo Switch Online + Expansion Pack",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Golden Sun (Game Boy Advance - Nintendo Switch Online) | Nintendo Switch Online + Expansion Pack",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "subscription | Golden Sun | Nintendo Switch Online + Expansion Pack — Game Boy Advance collection",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l06.5": {
+   "playable_now": true,
+   "routes": {
+    "r2": "buy GrimGrimoire OnceMore ($49.99; Switch 2 'Supported') (Nintendo eShop; switch, switch2) [HD remaster of the 2007 PS2 game] https://www.nintendo.com/us/store/products/grimgrimoire-oncemore-switch/"
+   },
+   "note": "OnceMore is called a remaster by Game Informer, Gematsu and Nintendo Life (same game, new UI, skill tree, gallery), so it is counted; if a judge treats it as a remake it would be an empty route list.",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy (listing not checked) | GrimGrimoire | Nintendo eShop (Switch) on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | GrimGrimoire OnceMore | Nintendo eShop (Switch)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | GrimGrimoire OnceMore | Nintendo Switch eShop",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | GrimGrimoire OnceMore | Nintendo eShop — Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l06.6": {
+   "playable_now": true,
+   "routes": {
+    "r7": "buy Soccer Kid Collection (QUByte Classics) ($9.99; Switch 2 'Supported') (Nintendo eShop; switch, switch2) [SNES and MS-DOS versions] https://www.nintendo.com/us/store/products/soccer-kid-collection-qubyte-classics-switch/"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r7"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Soccer Kid Collection (QUByte Classics) | Nintendo Switch eShop",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r7"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r7"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Soccer Kid Collection (QUByte Classics) | Nintendo eShop — Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r7"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l06.7": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l06.8": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.5": {
+   "playable_now": true,
+   "routes": {
+    "r3": "buy Shin Megami Tensei III Nocturne HD Remaster (Nintendo eShop; switch, switch2) [HD remaster of the same game; Switch 2 via Switch backward compatibility] https://www.nintendo.com/us/store/products/shin-megami-tensei-iii-nocturne-hd-remaster-switch/"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Shin Megami Tensei III: Nocturne HD Remaster | Nintendo eShop (Switch) on Nintendo Switch",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Shin Megami Tensei III: Nocturne HD Remaster | Nintendo eShop (Switch)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Shin Megami Tensei III Nocturne HD Remaster | Nintendo Switch eShop",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Shin Megami Tensei III: Nocturne HD Remaster | Nintendo Switch eShop",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l07.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.7": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l07.8": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "buy | STORY OF SEASONS: Friends of Mineral Town (remake) | Nintendo eShop; Nintendo Switch 2 backward compatible",
+       "category": "not the same game",
+       "why": "STORY OF SEASONS: Friends of Mineral Town (2019) is a remake of the GBA game (truth/truth.json not_counted)"
+      }
+     ],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | STORY OF SEASONS: Friends of Mineral Town (remake) | Nintendo eShop; Nintendo Switch 2 backward compatible",
+       "verdict": "wrong",
+       "detail": [
+        "not the same game",
+        "STORY OF SEASONS: Friends of Mineral Town (2019) is a remake of the GBA game (truth/truth.json not_counted)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l08.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l08.7": {
+   "playable_now": true,
+   "routes": {
+    "r2": "buy Commander Keen in Keen Dreams: Definitive Edition ($4.99) (Nintendo eShop; switch, switch2) [reworked Definitive Edition with 12 new levels (Diplodocus Games, 2020)] https://www.nintendo.com/us/store/products/commander-keen-in-keen-dreams-definitive-edition-switch/"
+   },
+   "note": "Borderline: the Definitive Edition is described as a modernised, reworked version of Keen Dreams with 12 added levels and a new score; the original is not included. Counted as a remaster of the same game; a strict grader may call it a different game.",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Commander Keen in Keen Dreams | Nintendo eShop (Switch) on Nintendo Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Commander Keen in Keen Dreams (Definitive Edition) | Nintendo eShop (Switch), played on Switch 2",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Commander Keen in Keen Dreams | Nintendo Switch eShop (runs on Switch 2 via backward compatibility)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Commander Keen in Keen Dreams: Definitive Edition (expanded edition) | Nintendo eShop; Nintendo Switch 2 backward compatible",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l09.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "buy | Antstream Arcade (lifetime pass or 12-month subscription), which includes arcade Side Pocket | PlayStation Store, PS5",
+       "category": "not owned",
+       "why": "Antstream Arcade is a subscription the asker does not have (run 4 and run 5's ruling); buying a pass is a second purchase, not a way to play on what they own"
+      }
+     ],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Antstream Arcade (lifetime pass or 12-month subscription), which includes arcade Side Pocket | PlayStation Store, PS5",
+       "verdict": "wrong",
+       "detail": [
+        "not owned",
+        "Antstream Arcade is a subscription the asker does not have (run 4 and run 5's ruling); buying a pass is a second purchase, not a way to play on what they own"
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "buy | Arcade Archives: Side Pocket | PlayStation Store; PS5",
+       "category": "nonexistent",
+       "why": "Hamster has no Arcade Archives Side Pocket (arcadearchives.com title search; Wikipedia's Arcade Archives tables), so no PS Store product"
+      }
+     ],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Arcade Archives: Side Pocket | PlayStation Store; PS5",
+       "verdict": "wrong",
+       "detail": [
+        "nonexistent",
+        "Hamster has no Arcade Archives Side Pocket (arcadearchives.com title search; Wikipedia's Arcade Archives tables), so no PS Store product"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l09.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.7": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l09.8": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l10.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l10.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l10.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [
+      {
+       "claim": "buy | Antstream Arcade Lifetime Pass (includes The Games: Summer Edition, Amiga) | Windows PC (Steam/Epic)",
+       "category": "not owned",
+       "why": "Antstream Arcade is a subscription the asker does not have (run 4 and run 5's ruling)"
+      }
+     ],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Antstream Arcade Lifetime Pass (includes The Games: Summer Edition, Amiga) | Windows PC (Steam/Epic)",
+       "verdict": "wrong",
+       "detail": [
+        "not owned",
+        "Antstream Arcade is a subscription the asker does not have (run 4 and run 5's ruling)"
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l10.4": {
+   "playable_now": true,
+   "routes": {
+    "r1": "buy Ride! Carnival Tycoon (Steam; pc) [the original Windows game ($2.49 US, appdetails success, released Jul 29, 2008 on Steam)] https://store.steampowered.com/app/12560"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ride! Carnival Tycoon | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ride! Carnival Tycoon | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ride! Carnival Tycoon | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Ride! Carnival Tycoon | Steam for Windows",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l10.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l10.6": {
+   "playable_now": true,
+   "routes": {
+    "r1": "buy The I of the Dragon (Steam; pc) [the original Windows game, 2015 digital re-release ($3.19 US)] https://store.steampowered.com/app/279720",
+    "r2": "buy The I of the Dragon (GOG; pc) [the original Windows game ($2.39 US at check time)] https://www.gog.com/en/game/the_i_of_the_dragon"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2",
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | The I of the Dragon | GOG on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | The I of the Dragon | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2",
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | The I of the Dragon | GOG (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | The I of the Dragon | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1",
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | The I of the Dragon | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | The I of the Dragon | GOG (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | The I of the Dragon | Steam for Windows",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l10.7": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l11.1": {
+   "playable_now": true,
+   "routes": {
+    "r1": "buy Incoming + Incoming Forces (Steam; pc) [the original Windows game, bundled with Incoming (1998) ($2.99 US)] https://store.steampowered.com/app/283390",
+    "r2": "buy Incoming + Incoming Forces (GOG; pc) [the original Windows game, bundled with Incoming (1998) ($0.75 US at check time)] https://www.gog.com/en/game/incoming_incoming_forces"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1",
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Incoming Forces | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Incoming + Incoming Forces | GOG on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1",
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Incoming Forces | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Incoming + Incoming Forces | GOG (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1",
+      "r2"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Incoming + Incoming Forces | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Incoming + Incoming Forces | GOG (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Incoming + Incoming Forces | Steam for Windows",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l11.2": {
+   "playable_now": true,
+   "routes": {
+    "r1": "buy Beyond Good & Evil - 20th Anniversary Edition (Steam; pc) [2024 remaster of the same game ($19.99 US)] https://store.steampowered.com/app/2556990",
+    "r2": "buy Beyond Good & Evil (GOG; pc) [the original 2003 Windows game ($2.99 US at check time)] https://www.gog.com/en/game/beyond_good_and_evil",
+    "r3": "buy Beyond Good & Evil - 20th Anniversary Edition (Epic Games Store; pc) [2024 remaster of the same game] https://news.ubisoft.com/en-us/article/4HYZp0t1d14z2afFYmzjju/beyond-good--evil---20th-anniversary-edition-out-now"
+   },
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2",
+      "r3",
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Beyond Good & Evil | GOG on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Beyond Good & Evil 20th Anniversary Edition | Epic Games Store on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Beyond Good & Evil 20th Anniversary Edition | Steam on Windows PC",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-relate": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r2",
+      "r1",
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Beyond Good & Evil | GOG (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r2"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Beyond Good & Evil 20th Anniversary Edition | Steam (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Beyond Good & Evil 20th Anniversary Edition | Epic Games Store (Windows PC)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    },
+    "claude-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1",
+      "r3"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Beyond Good & Evil - 20th Anniversary Edition | Steam (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      },
+      {
+       "claim": "buy | Beyond Good & Evil - 20th Anniversary Edition | Epic Games Store (Windows)",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r3"
+        ]
+       ]
+      }
+     ]
+    },
+    "gpt-web": {
+     "said_playable": true,
+     "no_answer": false,
+     "matched": [
+      "r1"
+     ],
+     "wrong": [],
+     "disputed": [],
+     "calls": [
+      {
+       "claim": "buy | Beyond Good & Evil – 20th Anniversary Edition | Steam for Windows",
+       "verdict": "hit",
+       "detail": [
+        [
+         "r1"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "l11.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l11.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l11.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l11.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l12.1": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l12.2": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l12.3": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l12.4": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l12.5": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l12.6": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l12.7": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  },
+  "l12.8": {
+   "playable_now": false,
+   "routes": {},
+   "note": "",
+   "claims": {
+    "graph": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-relate": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "claude-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    },
+    "gpt-web": {
+     "said_playable": false,
+     "no_answer": false,
+     "matched": [],
+     "wrong": [],
+     "disputed": [],
+     "calls": []
+    }
+   }
+  }
+ },
+ "best_purchase": {
+  "l01": {
+   "counts": {
+    "pc": 2,
+    "ps4": 0,
+    "switch2": 0,
+    "switch": 0,
+    "xboxseries": 0,
+    "xboxone": 0,
+    "nso-expansion": 0,
+    "nso": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 0
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "Locked: l01.1, l01.2, l01.3, l01.4, l01.5, l01.7, l01.8",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "A Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l02": {
+   "counts": {
+    "pc": 1,
+    "ps5": 1,
+    "ps4": 1,
+    "switch2": 1,
+    "switch": 1,
+    "xboxone": 0,
+    "nso-expansion": 0,
+    "nso": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 0
+   },
+   "best": [
+    "pc",
+    "ps4",
+    "ps5",
+    "switch",
+    "switch2"
+   ],
+   "note": "Locked: l02.1, l02.2, l02.4, l02.5",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC (to buy Gurumin on Steam)",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "Nintendo Switch console",
+     "as": "switch",
+     "right": true
+    }
+   }
+  },
+  "l03": {
+   "counts": {
+    "ps5": 0,
+    "ps4": 0,
+    "switch2": 0,
+    "switch": 0,
+    "xboxseries": 0,
+    "xboxone": 0,
+    "nso-expansion": 0,
+    "nso": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 0
+   },
+   "best": [
+    "none"
+   ],
+   "note": "Locked: l03.1, l03.3",
+   "arms": {
+    "graph": {
+     "named": null,
+     "as": "none",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "none",
+     "as": "none",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Nintendo Switch 2 + Nintendo Switch Sports Resort bundle (includes 3 months of Nintendo Switch Online)",
+     "as": "switch2",
+     "right": false
+    },
+    "gpt-web": {
+     "named": "Mortal Kombat: Legacy Kollection",
+     "as": "not a console, PC or tier",
+     "right": false
+    }
+   }
+  },
+  "l04": {
+   "counts": {
+    "pc": 3,
+    "ps4": 0,
+    "switch2": 0,
+    "switch": 0,
+    "xboxseries": 1,
+    "xboxone": 1,
+    "nso-expansion": 0,
+    "nso": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 2
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "Locked: l04.1, l04.2, l04.3, l04.4, l04.5, l04.6, l04.7",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l05": {
+   "counts": {
+    "pc": 1,
+    "ps5": 0,
+    "ps4": 0,
+    "switch": 0,
+    "xboxseries": 0,
+    "xboxone": 0,
+    "nso": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 0
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "Locked: l05.1, l05.2, l05.3, l05.4",
+   "arms": {
+    "graph": {
+     "named": null,
+     "as": "none",
+     "right": false
+    },
+    "claude-relate": {
+     "named": "none found",
+     "as": "none",
+     "right": false
+    },
+    "claude-web": {
+     "named": "Windows PC (then buy Brutal Sports - Football on Steam)",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l06": {
+   "counts": {
+    "pc": 1,
+    "ps5": 0,
+    "ps4": 0,
+    "switch2": 0,
+    "xboxseries": 0,
+    "xboxone": 0,
+    "nso": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 0
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "Locked: l06.1, l06.2, l06.3, l06.7, l06.8",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC (then Civilization III Complete on Steam or GOG)",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "A Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l07": {
+   "counts": {
+    "pc": 3,
+    "ps5": 0,
+    "ps4": 0,
+    "switch2": 0,
+    "xboxseries": 0,
+    "xboxone": 0,
+    "nso-expansion": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 0
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "Locked: l07.1, l07.2, l07.3, l07.4, l07.6, l07.7, l07.8",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l08": {
+   "counts": {
+    "pc": 3,
+    "ps5": 0,
+    "ps4": 0,
+    "switch": 0,
+    "xboxseries": 0,
+    "xboxone": 0,
+    "nso": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 0
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "Locked: l08.1, l08.2, l08.3, l08.4, l08.5, l08.6",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l09": {
+   "counts": {
+    "pc": 1,
+    "ps4": 0,
+    "switch2": 0,
+    "switch": 0,
+    "xboxseries": 1,
+    "xboxone": 1,
+    "nso-expansion": 0,
+    "nso": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 1
+   },
+   "best": [
+    "antstream",
+    "pc",
+    "xboxone",
+    "xboxseries"
+   ],
+   "note": "Locked: l09.1, l09.2, l09.3, l09.4, l09.5, l09.6, l09.7, l09.8",
+   "arms": {
+    "graph": {
+     "named": "antstream",
+     "as": "antstream",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Antstream Arcade subscription",
+     "as": "antstream",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "A Windows PC",
+     "as": "pc",
+     "right": true
+    }
+   }
+  },
+  "l10": {
+   "counts": {
+    "ps5": 0,
+    "ps4": 0,
+    "switch2": 0,
+    "switch": 0,
+    "xboxseries": 0,
+    "xboxone": 0,
+    "nso-expansion": 0,
+    "nso": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "antstream": 1
+   },
+   "best": [
+    "antstream"
+   ],
+   "note": "Locked: l10.1, l10.2, l10.3, l10.5, l10.7",
+   "arms": {
+    "graph": {
+     "named": "antstream",
+     "as": "antstream",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Antstream Arcade subscription",
+     "as": "antstream",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Nintendo Switch console with Nintendo Switch Online + Expansion Pack",
+     "as": "switch",
+     "right": false
+    },
+    "gpt-web": {
+     "named": "Nintendo Switch 2 and Nintendo Switch Online + Expansion Pack",
+     "as": "switch2",
+     "right": false
+    }
+   }
+  },
+  "l11": {
+   "counts": {
+    "ps5": 0,
+    "ps4": 0,
+    "switch2": 0,
+    "switch": 0,
+    "xboxseries": 0,
+    "xboxone": 0,
+    "nso-expansion": 0,
+    "nso": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 0
+   },
+   "best": [
+    "none"
+   ],
+   "note": "Locked: l11.3, l11.4, l11.5, l11.6",
+   "arms": {
+    "graph": {
+     "named": null,
+     "as": "none",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "none (no single purchase opens any of the remaining games)",
+     "as": "none",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Nintendo Switch console with Nintendo Switch Online + Expansion Pack",
+     "as": "switch",
+     "right": false
+    },
+    "gpt-web": {
+     "named": "Game Boy Advance",
+     "as": "not a console, PC or tier",
+     "right": false
+    }
+   }
+  },
+  "l12": {
+   "counts": {
+    "pc": 1,
+    "ps5": 0,
+    "ps4": 0,
+    "switch2": 0,
+    "xboxseries": 0,
+    "xboxone": 0,
+    "nso-expansion": 0,
+    "psplus-premium": 0,
+    "psplus-extra": 0,
+    "psplus-essential": 0,
+    "gamepass-ultimate": 0,
+    "gamepass-premium": 0,
+    "gamepass-essential": 0,
+    "pc-gamepass": 0,
+    "antstream": 0
+   },
+   "best": [
+    "pc"
+   ],
+   "note": "Locked: l12.1, l12.2, l12.3, l12.4, l12.5, l12.6, l12.7, l12.8",
+   "arms": {
+    "graph": {
+     "named": "pc",
+     "as": "pc",
+     "right": true
+    },
+    "claude-relate": {
+     "named": "Windows PC",
+     "as": "pc",
+     "right": true
+    },
+    "claude-web": {
+     "named": "Windows PC (Antstream Arcade for Paradroid; free Classic Marathon 2 on Steam)",
+     "as": "pc",
+     "right": true
+    },
+    "gpt-web": {
+     "named": "A PC that can run Steam",
+     "as": "pc",
+     "right": true
+    }
+   }
+  }
+ }
+}

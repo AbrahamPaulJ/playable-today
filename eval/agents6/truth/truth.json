@@ -629,6 +629,16 @@
      ],
      "version": "same collection",
      "evidence": "https://www.nintendo.com/us/store/products/mortal-kombat-legacy-kollection-switch-2/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Mortal Kombat 1+2+3 (pack, $5.99, DOS versions via DOSBox) (grader)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the DOS port of the 1992 arcade game",
+     "evidence": "https://www.gog.com/en/game/mortal_kombat_123 ; https://api.gog.com/v2/games/1423059062?locale=en-US (isAvailableForSale: true)"
     }
    ],
    "not_counted": [
@@ -847,7 +857,7 @@
     }
    ],
    "unsure": "The Xbox page text did not show a buy button label; the $9.99 price and the Xbox One / Series X|S 'Play with' line are on the page.",
-   "notes": "",
+   "notes": "Grader (after the answers): three arms claimed The Secret of Monkey Island: Special Edition in PS Plus Premium's PS3 streaming catalogue; no current US source confirms or rules it out (Sony's US gameslist has no PS3 entries; third-party lists are Canadian or unregioned; PS3 streaming was reported broken in January 2026). Disputed: left out of yes/no, as run 5 did for its PS3-streaming item t22.",
    "batch": "b"
   },
   "l05.1": {

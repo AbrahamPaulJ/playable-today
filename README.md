@@ -30,11 +30,13 @@ can use. Three dates, three different answers, all from one query.
   game in release or not on April 15, 2023; we replay the graph on that date. On the n = 1200 games of its whole-game
   sheets, recall goes from 66% to 83% (finding the game sold as itself, then walking the graph: same games, same
   date) at 91% / 90% precision ([Evaluation](#evaluation)). Rerun on Relate 1.6.0: the same numbers.
-- **Against AI assistants**, 55 fresh pre-registered questions: a tie. The graph got 50/53, the best web-search arm
-  51/53. The graph is ahead on lists ("which one purchase opens most of my list", a pre-registered secondary
-  measure): 7/10 lists fully right against 6/10 and 5/10 for Claude and GPT with web search, and
-  0 wrong routes out of 21 against their 3/23 and 1/15. It answers in 0.2 s with no model
-  ([details](#against-ai-assistants-on-questions-nobody-had-seen)).
+- **Against AI assistants**, two pre-registered runs on questions nobody had seen. On 55 single questions (run 5) it
+  is a tie: the graph got 50/53, the best web-search arm 51/53. On lists ("here are my games and my console: which
+  can I play, and which one purchase opens most of the rest") the graph was ahead in run 5, and the lead held on 12
+  new lists asked for that alone (run 6): 9/12 lists fully right against 8/12 and 6/12 for Claude and GPT with web
+  search, and 0 wrong routes out of 20 against their 2/21 and 3/18. Claude using our MCP server got 10/12 with no
+  wrong route. (Run 5's 10 lists: 7/10 against 6/10 and 5/10.) The graph answers in about 0.1 s with no model
+  ([run 6](eval/agents6/report.md), [run 5](#against-ai-assistants-on-questions-nobody-had-seen)).
 - **Weak spot:** on the survey's Game Boy, Game Boy Color, Game Boy Advance and C64 sheets precision is 21% to 64%:
   one Wikidata item covers every version of a game, so a route can be another version. The CLI and MCP answers now say
   so, with the measured rate, whenever a game had versions on several platforms.
@@ -298,6 +300,14 @@ the most of my list" in 19 of 20 lists, against 14 (Claude + web search) and 15 
 each other in run 5, so the honest summary is: **level with an AI using web search, with a source on every hop, for any
 past date, offline, and about 40% of Claude + web search's cost** (run 4's measured token cost). The data was tuned on
 runs 1-4's questions, which is why only fresh runs are quoted here.
+
+**Run 6, lists only** ([report](eval/agents6/report.md)). Run 5's one lead was on lists, a secondary measure with
+10 lists, so run 6 asked only that, on 12 new lists (82 games no earlier run asked), pre-registered with the truth
+committed before any answer existed. The truth was established by Claude Code agents against store pages and
+catalogues, one evidence link per route; the routes the arms claimed beyond it were checked one by one
+([adjudication](eval/agents6/adjudication.md)). The lead held: the numbers are in [For judges](#for-judges). The
+graph's two misses are data gaps: a game now sold only inside a later bundle (Doom II in "DOOM + DOOM II") and a
+collection it has no listing for (Soccer Kid Collection on Switch).
 
 ## Limits (honest list)
 

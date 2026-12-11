@@ -448,6 +448,16 @@
      ],
      "version": "same collection",
      "evidence": "https://www.nintendo.com/us/store/products/mortal-kombat-legacy-kollection-switch-2/"
+    },
+    "r5": {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Mortal Kombat 1+2+3 (pack, $5.99, DOS versions via DOSBox) (grader)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the DOS port of the 1992 arcade game",
+     "evidence": "https://www.gog.com/en/game/mortal_kombat_123 ; https://api.gog.com/v2/games/1423059062?locale=en-US (isAvailableForSale: true)"
     }
    }
   },

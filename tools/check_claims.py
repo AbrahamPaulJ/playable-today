@@ -42,18 +42,26 @@ def claims() -> list[tuple[str, str, str]]:
                 "eval/results.json by_sheet"))
     s = load("eval/agents5/scores.json")["summary"]
     g, cw, gw = s["graph"], s["claude-web"], s["gpt-web"]
-    out += [(f"{g['all']['n']} fresh pre-registered questions", "run 5 single questions asked", "eval/agents5/scores.json"),
+    out += [(f"On {g['all']['n']} single questions (run 5)", "run 5 single questions asked", "eval/agents5/scores.json"),
             (f"{g['all']['yesno_correct']}/{g['all']['yesno_n']}", "run 5 single questions, graph", "eval/agents5/scores.json"),
             (f"{max(cw['all']['yesno_correct'], gw['all']['yesno_correct'])}/{gw['all']['yesno_n']}",
              "run 5 single questions, best web arm", "eval/agents5/scores.json"),
-            (f"{g['lists']['fully_right'][0]}/10 lists fully right", "run 5 lists, graph", "eval/agents5/scores.json"),
-            (f"{cw['lists']['fully_right'][0]}/10 and {gw['lists']['fully_right'][0]}/10",
-             "run 5 lists, claude-web and gpt-web", "eval/agents5/scores.json"),
-            (f"{g['list_games']['wrong_routes']} wrong routes out of {g['list_games']['claimed_routes']}",
-             "run 5 lists, graph wrong routes", "eval/agents5/scores.json"),
-            (f"{cw['list_games']['wrong_routes']}/{cw['list_games']['claimed_routes']} and "
-             f"{gw['list_games']['wrong_routes']}/{gw['list_games']['claimed_routes']}",
-             "run 5 lists, web arms' wrong routes", "eval/agents5/scores.json")]
+            (f"Run 5's {len(g['lists']['per_list'])} lists: {g['lists']['fully_right'][0]}/10 against "
+             f"{cw['lists']['fully_right'][0]}/10 and {gw['lists']['fully_right'][0]}/10", "run 5 lists fully right",
+             "eval/agents5/scores.json")]
+    s6 = load("eval/agents6/scores.json")["summary"]
+    g6, r6, c6, w6 = (s6[a] for a in ("graph", "claude-relate", "claude-web", "gpt-web"))
+    fr = lambda x: f"{x['lists']['fully_right_plan'][0]}/{x['lists']['fully_right_plan'][1]}"  # noqa: E731
+    wr = lambda x: f"{x['list_games']['wrong_routes']}/{x['list_games']['claimed_routes']}"  # noqa: E731
+    out += [(f"on {len(g6['lists']['per_list'])} new lists", "run 6 lists asked", "eval/agents6/scores.json"),
+            (f"{fr(g6)} lists fully right against {fr(c6)} and {fr(w6)}", "run 6 lists fully right",
+             "eval/agents6/scores.json"),
+            (f"{g6['list_games']['wrong_routes']} wrong routes out of {g6['list_games']['claimed_routes']} against their "
+             f"{wr(c6)} and {wr(w6)}", "run 6 wrong routes", "eval/agents6/scores.json"),
+            (f"server got {fr(r6)} with no wrong route" if r6['list_games']['wrong_routes'] == 0 else "x",
+             "run 6 claude-relate", "eval/agents6/scores.json"),
+            (f"about {g6['list_games']['median_seconds']:.1f} s with no model", "run 6 graph median seconds",
+             "eval/agents6/scores.json")]
     old_, new_ = load("eval/agents5/graph_answers.json"), load("eval/agents5/graph_answers_relate160.json")
     strip = lambda d: {k: v for k, v in d.items() if k != "seconds"}
     same = sum(strip(old_[k]) == strip(new_.get(k, {})) for k in old_)
@@ -101,10 +109,10 @@ def claims() -> list[tuple[str, str, str]]:
 
 
 def main() -> int:
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    readme = " ".join((ROOT / "README.md").read_text(encoding="utf-8").split())  # line wrapping does not matter
     missing = 0
     for text, what, src in claims():
-        ok = text in readme
+        ok = " ".join(text.split()) in readme
         missing += not ok
         if "--check" not in sys.argv or not ok:
             print(f"{'ok  ' if ok else 'MISSING'}  {text!r:50}  {what} ({src})")
