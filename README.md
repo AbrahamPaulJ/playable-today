@@ -162,7 +162,10 @@ The output of each command in this README is in [`docs/expected/`](docs/expected
 runs every command and compares, so these docs cannot drift from the code).
 
 **No Python at all:** Relate's own CLI runs the same statement on the same file
-([install](https://relatedb.ai/docs/get-started/install/)):
+([install](https://relatedb.ai/docs/get-started/install/); the repo is pinned to 1.5.0: the
+[v1.5.0 binaries](https://github.com/relatedb/relate/releases/tag/v1.5.0), or `bash tools/install_relate_cli.sh` on
+Linux and macOS. 1.6.0, released after the build, also reads the store and answers this query, but its MCP read tool
+refuses one saved query, `only-inside-a-compilation`):
 
 ```bash
 relate query --toon --database data/playable.rl --read-only --param work='"Q639955"'   --param 'owned=["switch2","nso-expansion"]' --param asof='"2026-12-07"' < queries/routes.cypher
