@@ -4,7 +4,7 @@
 // `opfs://playable-<version>`. It answers search / routes / unlock / my-list requests with Cypher.
 // The route query is public/queries/routes.cypher, a byte-for-byte copy of queries/routes.cypher
 // (tools/web_assets.py), so the browser runs the same statement as the Python CLI.
-import init, { RelateDb } from 'https://cdn.jsdelivr.net/npm/@relate/relate-wasm@1.5.0/relate.js';
+import init, { RelateDb } from 'https://cdn.jsdelivr.net/npm/@relate/relate-wasm@1.6.0/relate.js';
 
 const PUBLIC = new URL('../public/', import.meta.url);
 const FIND_EXACT = `MATCH (w:Work) WHERE toLower(w.title) = toLower($t)

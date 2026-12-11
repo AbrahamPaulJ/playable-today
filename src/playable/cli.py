@@ -17,6 +17,7 @@ import unicodedata
 from collections import Counter
 import datetime as dt
 import json
+import textwrap
 import os
 import sys
 from pathlib import Path
@@ -118,6 +119,36 @@ def routes(conn, work: str, owned: list[str], asof: dt.date) -> list[dict]:
         if k not in best or len(r["chain"]) < len(best[k]["chain"]):
             best[k] = r
     return sorted(best.values(), key=lambda r: (ORDER.get(r["how"], 9), len(r["chain"]), r["via"], r["release"]))
+
+
+# The survey sheets that ask about one platform's version (playable.eval): where a "yes" is often another version.
+SHEET = {"gb": "Game Boy", "gbc": "Game Boy Color", "gba": "Game Boy Advance", "c64": "Commodore 64"}
+
+
+def versions(conn, work: str) -> list[dict]:
+    """The platforms the game came out on natively (queries/versions.cypher): originals first."""
+    return conn.execute((QUERIES / "versions.cypher").read_text(encoding="utf-8"), {"work": work}).fetchall()
+
+
+def version_note(vs: list[dict]) -> str:
+    """A note when the game had versions on more than one platform: a route can be a different version than the one
+    you remember. Where the survey replay measured it (eval/results.json), the note gives the rate."""
+    if len(vs) < 2:
+        return ""
+    orig = [v["name"] for v in vs if v["original"]]
+    ports = [v["name"] for v in vs if not v["original"]]
+    text = ("Versions: " + ", ".join(orig) + (" (original)" if orig else "")
+            + ("; " if orig and ports else "") + (("ports: " if orig else "") + ", ".join(ports) if ports else "")
+            + ". A route can be any version of the game, not only the one you remember.")
+    res = ROOT / "eval" / "results.json"
+    if res.exists():
+        sheets = json.loads(res.read_text(encoding="utf-8")).get("by_sheet", {})
+        rates = [f"{SHEET[v['platform']]} {sheets[SHEET[v['platform']]]['graph']['precision']:.0%}"
+                 for v in vs if v["platform"] in SHEET and SHEET[v["platform"]] in sheets]
+        if rates:
+            text += (" When our 2023 replay was asked about one platform's version, a yes was right: "
+                     + ", ".join(rates) + " (eval/report.md).")
+    return text
 
 
 def related(conn, work: str) -> list[dict]:
@@ -270,7 +301,9 @@ def main(argv: list[str] | None = None) -> int:
     rel = related(conn, game["key"])
 
     if a.json:
+        vs = versions(conn, game["key"])
         print(json.dumps({"game": game, "owned": owned, "asof": asof.isoformat(), "routes": rows,
+                          "versions": vs, "version_note": version_note(vs),
                           "would_unlock": [{"buy": k, "routes": n} for k, n in extra], "related": rel,
                           "other_matches": hits[1:4]}, default=str, indent=2))
         return 0
@@ -305,6 +338,10 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{i}. {r['how']}: {r['via']}  on {r['device']}")
         print(f"     {describe_chain(r)}")
         print("     sources: " + " | ".join(source_url(s) for s in r["sources"] if s))
+    note = version_note(versions(conn, game["key"]))
+    if note:
+        print()
+        print(textwrap.fill(note, 100))
     print_related(rel)
     return 0
 

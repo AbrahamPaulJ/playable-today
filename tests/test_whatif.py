@@ -48,29 +48,44 @@ def test_errors_name_the_problem(fixture_store):
         delist(fixture_store, "eshop-switch", "Super Mario 3D All-Stars", dt.date(2022, 1, 1))
 
 
-def test_read_only_accepts_the_write_in_a_transaction_but_refuses_the_commit(fixture_store):
-    """Why the what-if can run on the committed store opened read-only (Relate 1.5.0): inside an explicit transaction
-    the write is accepted and visible, and only the commit is refused, so the file cannot change."""
+def test_read_only_refuses_the_write_at_the_statement(fixture_store):
+    """Relate 1.6.0 (relatedb/relate#1389, fixed by PR #1437): a read-only handle refuses the write itself, not only the
+    commit, so a what-if cannot run on a read-only open; it runs on a writable handle and rolls back."""
     before = fingerprint(fixture_store)
     c = relate.connect(str(fixture_store), read_only=True)
     c.autocommit = False
     try:
-        c.execute("MATCH (:Store {id: 'eshop-switch'})-[s:SELLS]->(:Release {key: 'Q_3DAS'}) SET s.until = date('2020-12-01')").fetchall()
-        assert c.execute("MATCH (:Store {id: 'eshop-switch'})-[s:SELLS]->(:Release {key: 'Q_3DAS'}) RETURN s.until AS u").fetchall() == [
-            {"u": dt.date(2020, 12, 1)}]
         with pytest.raises(Exception, match="WriteOnReadOnlyAccessDatabase"):
-            c.commit()
+            c.execute("MATCH (:Store {id: 'eshop-switch'})-[s:SELLS]->(:Release {key: 'Q_3DAS'}) "
+                      "SET s.until = date('2020-12-01')").fetchall()
     finally:
         c.rollback()
         c.close()
     assert fingerprint(fixture_store) == before
 
 
+def test_writable_open_rollback_and_close_leave_the_file_unchanged(fixture_store):
+    """Relate 1.6.0 (relatedb/relate#1390, fixed by PR #1411): closing with nothing committed skips the checkpoint, so
+    a writable what-if on the committed store leaves its bytes and mtime as they were."""
+    before = fingerprint(fixture_store)
+    c = relate.connect(str(fixture_store))
+    c.autocommit = False
+    try:
+        assert c.execute("MATCH (:Store {id: 'eshop-switch'})-[s:SELLS]->(:Release {key: 'Q_3DAS'}) "
+                         "SET s.until = date('2020-12-01') RETURN count(s) AS n").fetchall() == [{"n": 1}]
+    finally:
+        c.rollback()
+        c.close()
+    assert fingerprint(fixture_store) == before
+    assert sorted(x.name for x in fixture_store.parent.iterdir()) == [fixture_store.name], "no sidecar files left"
+
+
 def test_both_paths_give_the_same_answer(fixture_store):
     before = fingerprint(fixture_store)
     a = delist(fixture_store, "eshop-switch", "Super Mario 3D All-Stars", dt.date(2020, 12, 1))
     b = delist(fixture_store, "eshop-switch", "Super Mario 3D All-Stars", dt.date(2020, 12, 1), copy=True)
-    assert (a["ran_on"], b["ran_on"]) == ("read-only store", "temporary writable copy")
+    assert (a["ran_on"], b["ran_on"]) == ("store itself", "temporary writable copy")
+    assert a["store_unchanged"] and b["store_unchanged"]
     strip = lambda r: {k: v for k, v in r.items() if k != "ran_on"}
     assert strip(a) == strip(b)
     assert fingerprint(fixture_store) == before

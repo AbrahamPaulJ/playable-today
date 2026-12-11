@@ -10,13 +10,13 @@ SELLS or OFFERS edge, then the route query again, inside the same transaction, w
 counted as owned; a copy you already own does not count), so the answer is what the delisting would erase for
 everyone, not for one owner.
 
-The committed store is never opened writable (a writable open rewrites a single-file store when it closes, even if
-nothing was committed). Relate 1.5.0 lets a read-only connection write inside an explicit transaction and refuses
-only the commit (WriteOnReadOnlyAccessDatabase), so the what-if opens the store read-only, writes, re-runs the routes
-and rolls back: the engine itself would refuse to keep the change. Autocommit statements on a read-only connection
-are refused at once, and a later Relate may refuse the transactional write too; then the what-if runs the same
-transaction on a temporary writable copy instead (`copy=True` forces that path). tests/test_whatif.py checks both
-paths give the same answer and leave the store's bytes and mtime unchanged.
+It runs on the store itself, opened writable, and nothing is ever committed. Two Relate fixes we reported make this
+safe (both shipped in Relate 1.6.0): closing a store with nothing committed no longer rewrites the file
+(relatedb/relate#1390, PR #1411), so after the rollback the file's bytes and mtime are unchanged; and a read-only handle
+now refuses the write at the statement (#1389, PR #1437), so a read-only open cannot be used for a what-if at all. The
+result reports `store_unchanged` (size and mtime checked after the close; tests/test_whatif.py also checks the bytes).
+If the store cannot be opened writable (a read-only file system, another writer), the same transaction runs on a
+temporary writable copy instead (`copy=True` forces that path); both give the same answer.
 """
 from __future__ import annotations
 
@@ -85,10 +85,10 @@ def resolve(conn, kind: str, where: str, release: str, asof: dt.date) -> list[di
     raise ValueError(f"{where} does not list or offer {release!r} on {asof}.{tip}")
 
 
-def _transaction(path: Path, read_only: bool, kind: str, where: str, release: str, asof: dt.date):
-    """One explicit transaction: routes before, close the edge, routes after (the transaction sees its own write),
-    then roll back whatever happens."""
-    conn = relate.connect(str(path), read_only=read_only)
+def _transaction(path: Path, kind: str, where: str, release: str, asof: dt.date):
+    """One explicit transaction on a writable handle: routes before, close the edge, routes after (the transaction
+    sees its own write), then roll back whatever happens."""
+    conn = relate.connect(str(path))
     conn.autocommit = False
     try:
         hits = resolve(conn, kind, where, release, asof)
@@ -102,7 +102,13 @@ def _transaction(path: Path, read_only: bool, kind: str, where: str, release: st
     finally:
         conn.rollback()
         conn.close()
-    return hits, games, before, closed, after, "read-only store" if read_only else "temporary writable copy"
+    return hits, games, before, closed, after
+
+
+def _cannot_write(e: Exception) -> bool:
+    """The store could not be opened or written (permissions, a lock, a read-only file system): use a copy."""
+    m = str(e).lower()
+    return any(w in m for w in ("permission", "read-only", "readonly", "lock", "access is denied", "in use"))
 
 
 def delist(store: Path, where: str, release: str, asof: dt.date, copy: bool = False) -> dict:
@@ -115,17 +121,22 @@ def delist(store: Path, where: str, release: str, asof: dt.date, copy: bool = Fa
     if copy:
         with tempfile.TemporaryDirectory(prefix="playable-whatif-") as tmp:
             shutil.copyfile(store, Path(tmp) / store.name)
-            hits, games, before, closed, after, how = _transaction(Path(tmp) / store.name, False, kind, where, release, asof)
+            hits, games, before, closed, after = _transaction(Path(tmp) / store.name, kind, where, release, asof)
+        how, unchanged = "temporary writable copy", True
     else:
+        stat = store.stat()
         try:
-            hits, games, before, closed, after, how = _transaction(store, True, kind, where, release, asof)
-        except relate.Error as e:
-            if "WriteOnReadOnly" not in str(e):
+            hits, games, before, closed, after = _transaction(store, kind, where, release, asof)
+        except (relate.Error, OSError) as e:
+            if isinstance(e, relate.Error) and not _cannot_write(e):
                 raise
             return delist(store, where, release, asof, copy=True)
+        now = store.stat()
+        how, unchanged = "store itself", (now.st_size, now.st_mtime_ns) == (stat.st_size, stat.st_mtime_ns)
     out = {"delist": {"where": where, "kind": kind, "edge": EDGE[kind][1], "releases": [h["key"] for h in hits],
                       "title": hits[0]["title"]},
            "asof": asof.isoformat(), "edges_closed": closed, "rolled_back": True, "ran_on": how,
+           "store_unchanged": unchanged,
            "loses_every_route": [], "keeps_other_routes": [], "had_no_route": []}
     for g in games:
         b, a = before[g["key"]], after[g["key"]]
@@ -144,7 +155,8 @@ def describe(res: dict) -> str:
     what = "listing on" if d["kind"] == "store" else "offer in"
     lines = [f"What if {d['title']} [{', '.join(d['releases'])}] lost its {what} {d['where']} on {res['asof']}?",
              f"(one transaction on the {res['ran_on']}: {res['edges_closed']} {d['edge']} edge(s) closed, routes "
-             "re-run, rolled back; the store is unchanged)"]
+             "re-run, rolled back; " + ("the store file is unchanged)" if res["store_unchanged"]
+                                         else "WARNING: the store file's size or mtime changed)")]
     lose, keep = res["loses_every_route"], res["keeps_other_routes"]
     lines.append(f"Games that would lose every legal route ({len(lose)}):")
     lines += [f"  - {g['title']}" + (f" ({g['year']})" if g.get("year") else "") for g in lose] or ["  none"]

@@ -7,7 +7,7 @@
     "smoke": "node test/smoke.mjs"
   },
   "dependencies": {
-    "@relate/relate-wasm": "1.5.0"
+    "@relate/relate-wasm": "1.6.0"
   },
   "devDependencies": {
     "playwright-core": "1.57.0"

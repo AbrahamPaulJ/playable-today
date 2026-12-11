@@ -1,0 +1,315 @@
+{
+ "drawn": "random.Random(20261211): 20 of the 201 non-Antstream, then 6 of the 189 Antstream-only dated 'lost' games",
+ "games": [
+  {
+   "work": "Q676563",
+   "title": "Battlefield: Bad Company 2",
+   "year": 2010,
+   "routes_2023": [
+    "buy: Steam (Windows PC)",
+    "subscription: PC Game Pass (Windows PC)",
+    "subscription: Xbox Game Pass Ultimate (Windows PC)",
+    "subscription: Xbox Game Pass Ultimate (Xbox One)",
+    "subscription: Xbox Game Pass Ultimate (Xbox Series X/S)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q1855957",
+   "title": "Nights into Dreams",
+   "year": 1996,
+   "routes_2023": [
+    "buy: Steam (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q141482242",
+   "title": "Crysis 2: Maximum Edition",
+   "year": 2011,
+   "routes_2023": [
+    "subscription: PC Game Pass (Windows PC)",
+    "subscription: Xbox Game Pass Ultimate (Windows PC)",
+    "subscription: Xbox Game Pass Ultimate (Xbox One)",
+    "subscription: Xbox Game Pass Ultimate (Xbox Series X/S)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q3094543",
+   "title": "Galaxy Force",
+   "year": 1988,
+   "routes_2023": [
+    "buy: Microsoft Store (Xbox) (Xbox One)",
+    "buy: Microsoft Store (Xbox) (Xbox Series X/S)",
+    "buy: Nintendo eShop (Switch) (Nintendo Switch)",
+    "buy: PlayStation Store (PlayStation 4)",
+    "buy: PlayStation Store (PlayStation 5)",
+    "buy: Steam (Linux / Steam Deck)",
+    "buy: Steam (Windows PC)",
+    "buy: Steam (macOS)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "local:saikyoshogi-gekisashi13",
+   "title": "SAIKYOSHOGI GEKISASHI13",
+   "year": null,
+   "routes_2023": [
+    "subscription: PlayStation Plus Premium (PlayStation 4)",
+    "subscription: PlayStation Plus Premium (PlayStation 5)",
+    "subscription: PlayStation Plus Premium (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q5223474",
+   "title": "Dark Void Zero",
+   "year": 2010,
+   "routes_2023": [
+    "buy: Steam (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "local:dragon-quest-heroes-ii-explorers-edition",
+   "title": "DRAGON QUEST HEROES II Explorer's Edition",
+   "year": null,
+   "routes_2023": [
+    "subscription: PlayStation Plus Extra (PlayStation 4)",
+    "subscription: PlayStation Plus Extra (PlayStation 5)",
+    "subscription: PlayStation Plus Premium > PlayStation Plus Extra (PlayStation 4)",
+    "subscription: PlayStation Plus Premium > PlayStation Plus Extra (PlayStation 5)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q54850",
+   "title": "Star Wars: The Clone Wars – Republic Heroes",
+   "year": 2009,
+   "routes_2023": [
+    "buy: Steam (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q1627083",
+   "title": "The Cursed Crusade",
+   "year": 2011,
+   "routes_2023": [
+    "buy: Steam (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "local:fluster-cluck",
+   "title": "FLUSTER CLUCK",
+   "year": null,
+   "routes_2023": [
+    "subscription: PlayStation Plus Extra (PlayStation 4)",
+    "subscription: PlayStation Plus Extra (PlayStation 5)",
+    "subscription: PlayStation Plus Premium > PlayStation Plus Extra (PlayStation 4)",
+    "subscription: PlayStation Plus Premium > PlayStation Plus Extra (PlayStation 5)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q2472710",
+   "title": "Alice in Wonderland",
+   "year": 2010,
+   "routes_2023": [
+    "buy: Steam (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q56808982",
+   "title": "NBA Live 19",
+   "year": 2018,
+   "routes_2023": [
+    "subscription: Xbox Game Pass Ultimate (Xbox One)",
+    "subscription: Xbox Game Pass Ultimate (Xbox Series X/S)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "local:connectank",
+   "title": "ConnecTank",
+   "year": null,
+   "routes_2023": [
+    "subscription: PlayStation Plus Extra (PlayStation 4)",
+    "subscription: PlayStation Plus Extra (PlayStation 5)",
+    "subscription: PlayStation Plus Premium > PlayStation Plus Extra (PlayStation 4)",
+    "subscription: PlayStation Plus Premium > PlayStation Plus Extra (PlayStation 5)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q2388752",
+   "title": "Sega Bass Fishing",
+   "year": 1999,
+   "routes_2023": [
+    "buy: Steam (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q2478762",
+   "title": "Guild Wars Nightfall",
+   "year": 2006,
+   "routes_2023": [
+    "buy: Steam (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "local:samurai-warriors-3-empires",
+   "title": "SAMURAI WARRIORS 3 Empires",
+   "year": null,
+   "routes_2023": [
+    "subscription: PlayStation Plus Premium (PlayStation 4)",
+    "subscription: PlayStation Plus Premium (PlayStation 5)",
+    "subscription: PlayStation Plus Premium (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "local:reel-fishing-road-trip-adventure",
+   "title": "Reel Fishing: Road Trip Adventure",
+   "year": null,
+   "routes_2023": [
+    "subscription: PlayStation Plus Extra (PlayStation 4)",
+    "subscription: PlayStation Plus Extra (PlayStation 5)",
+    "subscription: PlayStation Plus Premium > PlayStation Plus Extra (PlayStation 4)",
+    "subscription: PlayStation Plus Premium > PlayStation Plus Extra (PlayStation 5)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q3808216",
+   "title": "Jet Set Radio HD",
+   "year": 2012,
+   "routes_2023": [
+    "buy: Steam (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "local:samurai-warriors-2-empires-hd-version",
+   "title": "SAMURAI WARRIORS 2 Empires HD Version",
+   "year": null,
+   "routes_2023": [
+    "subscription: PlayStation Plus Premium (PlayStation 4)",
+    "subscription: PlayStation Plus Premium (PlayStation 5)",
+    "subscription: PlayStation Plus Premium (Windows PC)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "Q1837963",
+   "title": "Vectorman 2",
+   "year": 1996,
+   "routes_2023": [
+    "buy: Microsoft Store (Xbox) (Xbox One)",
+    "buy: Microsoft Store (Xbox) (Xbox Series X/S)",
+    "buy: Nintendo eShop (Switch) (Nintendo Switch)",
+    "buy: PlayStation Store (PlayStation 4)",
+    "buy: PlayStation Store (PlayStation 5)",
+    "buy: Steam (Linux / Steam Deck)",
+    "buy: Steam (Windows PC)",
+    "buy: Steam (macOS)"
+   ],
+   "group": "other"
+  },
+  {
+   "work": "local:pi-mevel-man",
+   "title": "Pi-Mevel Man",
+   "year": null,
+   "routes_2023": [
+    "subscription: Antstream Arcade (Linux / Steam Deck)",
+    "subscription: Antstream Arcade (PlayStation 4)",
+    "subscription: Antstream Arcade (PlayStation 5)",
+    "subscription: Antstream Arcade (Windows PC)",
+    "subscription: Antstream Arcade (Xbox One)",
+    "subscription: Antstream Arcade (Xbox Series X/S)",
+    "subscription: Antstream Arcade (macOS)"
+   ],
+   "group": "antstream"
+  },
+  {
+   "work": "local:generals-of-the-yang-family",
+   "title": "Generals of the Yang Family",
+   "year": null,
+   "routes_2023": [
+    "subscription: Antstream Arcade (Linux / Steam Deck)",
+    "subscription: Antstream Arcade (PlayStation 4)",
+    "subscription: Antstream Arcade (PlayStation 5)",
+    "subscription: Antstream Arcade (Windows PC)",
+    "subscription: Antstream Arcade (Xbox One)",
+    "subscription: Antstream Arcade (Xbox Series X/S)",
+    "subscription: Antstream Arcade (macOS)"
+   ],
+   "group": "antstream"
+  },
+  {
+   "work": "Q4009492",
+   "title": "Vendetta",
+   "year": 1989,
+   "routes_2023": [
+    "subscription: Antstream Arcade (Linux / Steam Deck)",
+    "subscription: Antstream Arcade (PlayStation 4)",
+    "subscription: Antstream Arcade (PlayStation 5)",
+    "subscription: Antstream Arcade (Windows PC)",
+    "subscription: Antstream Arcade (Xbox One)",
+    "subscription: Antstream Arcade (Xbox Series X/S)",
+    "subscription: Antstream Arcade (macOS)"
+   ],
+   "group": "antstream"
+  },
+  {
+   "work": "local:superhero-commodore-64",
+   "title": "Superhero",
+   "year": null,
+   "routes_2023": [
+    "subscription: Antstream Arcade (Linux / Steam Deck)",
+    "subscription: Antstream Arcade (PlayStation 4)",
+    "subscription: Antstream Arcade (PlayStation 5)",
+    "subscription: Antstream Arcade (Windows PC)",
+    "subscription: Antstream Arcade (Xbox One)",
+    "subscription: Antstream Arcade (Xbox Series X/S)",
+    "subscription: Antstream Arcade (macOS)"
+   ],
+   "group": "antstream"
+  },
+  {
+   "work": "local:the-astyanax-originally-the-lord-of-king",
+   "title": "The Astyanax (Originally The Lord of King)",
+   "year": null,
+   "routes_2023": [
+    "subscription: Antstream Arcade (Linux / Steam Deck)",
+    "subscription: Antstream Arcade (PlayStation 4)",
+    "subscription: Antstream Arcade (PlayStation 5)",
+    "subscription: Antstream Arcade (Windows PC)",
+    "subscription: Antstream Arcade (Xbox One)",
+    "subscription: Antstream Arcade (Xbox Series X/S)",
+    "subscription: Antstream Arcade (macOS)"
+   ],
+   "group": "antstream"
+  },
+  {
+   "work": "Q2261368",
+   "title": "Super Seymour Saves The Planet",
+   "year": 1992,
+   "routes_2023": [
+    "subscription: Antstream Arcade (Linux / Steam Deck)",
+    "subscription: Antstream Arcade (PlayStation 4)",
+    "subscription: Antstream Arcade (PlayStation 5)",
+    "subscription: Antstream Arcade (Windows PC)",
+    "subscription: Antstream Arcade (Xbox One)",
+    "subscription: Antstream Arcade (Xbox Series X/S)",
+    "subscription: Antstream Arcade (macOS)"
+   ],
+   "group": "antstream"
+  }
+ ]
+}

@@ -6,8 +6,8 @@
 
 Starts `relate serve --database data/playable.rl --mcp stdio --read-only` (the relate CLI from $RELATE_BIN, PATH or
 ~/.local/bin), sends initialize, tools/list, get_schema and read_cypher with saved queries from queries/saved/
-(the statements byte for byte, their `// params:` line as parameters), and the route query, which Relate 1.5.0's
-read tool refuses because of its CALL subquery (relatedb/relate#1343). tests/test_relate_mcp.py runs it too.
+(the statements byte for byte, their `// params:` line as parameters), and the route query, whose CALL subquery
+Relate 1.5.0's read tool refused (relatedb/relate#1343, fixed by PR #1434 in 1.6.0). tests/test_relate_mcp.py runs it.
 """
 from __future__ import annotations
 
@@ -50,7 +50,7 @@ def steps() -> list[tuple[str, dict]]:
         out.append((f"Saved query `queries/saved/{name}`", {"method": "tools/call", "params": {
             "name": "read_cypher", "arguments": {"statement": text, "parameters": params}}}))
     routes = (ROOT / "queries" / "routes.cypher").read_text(encoding="utf-8")
-    out.append(("The route query (`queries/routes.cypher`): refused in 1.5.0, relatedb/relate#1343",
+    out.append(("The route query (`queries/routes.cypher`), with its CALL subquery: refused by 1.5.0 (relatedb/relate#1343), answered since 1.6.0",
                 {"method": "tools/call", "params": {"name": "read_cypher", "arguments": {
                     "statement": routes, "parameters": {"work": "Q639955", "owned": ["switch2", "nso-expansion"],
                                                         "asof": "2026-12-07"}}}}))

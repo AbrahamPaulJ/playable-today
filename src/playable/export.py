@@ -13,8 +13,10 @@ for), no subscription offer, no backward compatibility, and no console whose own
 that lives on elsewhere, or a PC release that neither Steam nor GOG lists). Every buy and subscription branch in
 queries/routes.cypher needs at least one of those, so those answers are the same (CI checks it), and the store opens
 several times faster. The one difference: "your copy (on its own console)" is only shown on the page for a retired
-console's release that a store listed; the CLI and MCP also show it for an unlisted cartridge or disc. Every game is kept, so a search still
-finds a game with no route. The CLI store (data/playable.rl) keeps everything.
+console's release that a store listed; the CLI and MCP also show it for an unlisted cartridge or disc. The second: the
+version note (queries/versions.cypher, "Versions: Super NES (original); ports: ...") is in the CLI and MCP answers only,
+because it reads original and port releases this store leaves out (keeping them would add about 26,000 releases). Every
+game is kept, so a search still finds a game with no route. The CLI store (data/playable.rl) keeps everything.
 
 meta.json carries what the page shows before its first query: counts, platforms, services and their tiers.
 """

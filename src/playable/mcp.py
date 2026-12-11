@@ -14,9 +14,9 @@ writes only inside a rolled-back transaction on a temporary copy). Tools:
 - list_ids()                           -> the platform and service ids `own` accepts
 
 No dependencies beyond the project's own (newline-delimited JSON-RPC 2.0, MCP protocol 2025-06-18). Relate's own
-`relate serve --mcp stdio --read-only` also works on the store for ad-hoc Cypher (get_schema, read_cypher), but its
-read tool refuses the route query's CALL subquery in 1.5.0 (relatedb/relate#1343), so these domain tools are the way
-in for agents.
+`relate serve --mcp stdio --read-only` also works on the store for ad-hoc Cypher (get_schema, read_cypher), and since
+Relate 1.6.0 its read tool runs the route query too (its CALL subquery was refused by 1.5.0: relatedb/relate#1343,
+fixed by PR #1434). These domain tools are the shorter way in for agents: one call per question, typed arguments.
 """
 from __future__ import annotations
 
@@ -28,7 +28,7 @@ from pathlib import Path
 
 import relate
 
-from playable.cli import STORE, find, ids, my_list, related, routes, stores, unlocks
+from playable.cli import STORE, find, ids, my_list, related, routes, stores, unlocks, version_note, versions
 
 PROTOCOL = "2025-06-18"
 OWN = {"type": "array", "items": {"type": "string"},
@@ -120,7 +120,9 @@ class Server:
         if name == "ways_to_play":
             game, own, asof = self.args(a)
             rows = routes(self.conn, game["key"], own, asof)
+            vs = versions(self.conn, game["key"])
             return {"game": game, "own": own, "asof": asof.isoformat(), "routes": rows,
+                    "versions": vs, "version_note": version_note(vs),
                     "related_not_same_game": related(self.conn, game["key"])}
         if name == "what_to_buy":
             game, own, asof = self.args(a)
@@ -131,7 +133,7 @@ class Server:
             if not a.get("where") or not a.get("release"):
                 raise ValueError("missing argument: where and release are required")
             asof = dt.date.fromisoformat(a["asof"]) if a.get("asof") else dt.date.today()
-            return delist(self.store, str(a["where"]), str(a["release"]), asof)
+            return delist(self.store, str(a["where"]), str(a["release"]), asof, copy=True)  # never the store itself
         if name == "what_opens_my_list":
             if not a.get("games"):
                 raise ValueError("missing argument: games")

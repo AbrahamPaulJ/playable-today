@@ -14,7 +14,7 @@ Our own MCP server (`playable-mcp`) answers the route questions; this one is for
 ```
 
 ```text
-{"protocolVersion": "2025-06-18", "capabilities": {"tools": {}}, "serverInfo": {"name": "relate-mcp", "version": "1.5.0"}}
+{"protocolVersion": "2025-06-18", "capabilities": {"tools": {}}, "serverInfo": {"name": "relate-mcp", "version": "1.6.0"}}
 ```
 
 ## 2. List the tools
@@ -37,13 +37,13 @@ Our own MCP server (`playable-mcp`) answers the route questions; this one is for
 ```text
 (:Platform) 36: current Boolean, id String, name String, qid String, released Temporal
     -[:PLAYS]->(Platform)
-(:Release) 66780: key String, kind String, source String, title String, year Integer
+(:Release) 66785: key String, kind String, source String, title String, year Integer
     -[:RELEASE_OF]->(Work), -[:RUNS_ON]->(Platform)
 (:Service) 11: id String, name String, source String
     -[:INCLUDES_TIER]->(Service), -[:OFFERS]->(Release), -[:ON]->(Platform)
 (:Store) 11: id String, name String
     -[:NOT_LISTED]->(Release), -[:ON]->(Platform), -[:SELLS]->(Release), -[:SHOP_FOR]->(Platform)
-(:Work) 29688: key String, mobygames String, source String, title String, year Integer
+(:Work) 29691: key String, mobygames String, source String, title String, year Integer
     -[:DERIVED_FROM]->(Work)
 ```
 
@@ -56,7 +56,7 @@ Our own MCP server (`playable-mcp`) answers the route questions; this one is for
 ```text
 {"game": "Pong", "year": 1972, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
 {"game": "Touch Me", "year": 1974, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
-{"game": "Sprint 2", "year": 1976, "inside": ["Atari Flashback Classics Vol.2", "Atari 50: The Anniversary Celebration"], "stores": 5}
+{"game": "Sprint 2", "year": 1976, "inside": ["Atari 50: The Anniversary Celebration", "Atari Flashback Classics Vol.2"], "stores": 5}
 {"game": "Air-Sea Battle", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
 {"game": "Basic Math", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
 {"game": "Combat", "year": 1977, "inside": ["Atari 50: The Anniversary Celebration"], "stores": 5}
@@ -115,12 +115,13 @@ Our own MCP server (`playable-mcp`) answers the route questions; this one is for
 }
 ```
 
-## 7. The route query (`queries/routes.cypher`): refused in 1.5.0, relatedb/relate#1343
+## 7. The route query (`queries/routes.cypher`), with its CALL subquery: refused by 1.5.0 (relatedb/relate#1343), answered since 1.6.0
 
 ```json
 {"jsonrpc": "2.0", "id": 7, "method": "tools/call", "params": {"name": "read_cypher", "arguments": {"statement": "// Every legal way to play one game ($work) on what you own ($owned: platform and service ids), as of $asof. ... (69 lines)", "parameters": {"work": "Q639955", "owned": ["switch2", "nso-expansion"], "asof": "2026-12-07"}}}}
 ```
 
 ```text
-isError: Only MATCH queries are allowed for read-query
+{"how": "subscription", "via": "Nintendo Switch Online + Expansion Pack > Nintendo Classics: GameCube (Expansion Pack, Switch 2 only)", "via_id": "nso-expansion", "device": "Nintendo Switch 2", "device_id": "switch2", "release": "Super Mario Sunshine", "release_kind": "emulated", "in_compilation": false, "chain": ["Super Mario Sunshine"], "chain_kinds": [], "sources": ["https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380", "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1387538380"]}
+(1 rows)
 ```

@@ -15,10 +15,38 @@ The same game on a Switch 1 in December 2020 was a purchase (inside *Super Mario
 nothing at all (the collection was delisted on March 31, 2021), and today it is a subscription that only a Switch 2
 can use. Three dates, three different answers, all from one query.
 
-On fresh, pre-registered questions, Claude with this graph (through its MCP server) answered as accurately as Claude
-or GPT with live web search, named no route that does not exist, and cost about 40% as much
-([Evaluation](#against-ai-assistants-on-questions-nobody-had-seen)). Along the way we reported four Relate issues,
-all four fixed upstream ([below](#how-it-uses-relate)).
+## For judges
+
+| Criterion | Where to look |
+|---|---|
+| **Relate (30)** | One statement per answer ([`routes.cypher`](queries/routes.cypher)): a quantified path through remasters, ports and compilations, a `CALL { ... UNION ... }` branch per way to get the game, dated edges replayed with `$asof`. The same file runs in Python, Relate's CLI, its MCP server and WebAssembly in the browser. We reported four Relate bugs while building it; all four are fixed in Relate 1.6.0, which this repo now runs on ([table](#how-it-uses-relate)). |
+| **Functionality (25)** | `pip install -e .`, then the commands in [Setup and run](#setup-and-run) (their outputs are in [`docs/expected/`](docs/expected/)). 104 tests; CI on Linux, Windows and macOS checks the browser against Python; a nightly job writes the Game Pass changes into the store in one transaction. |
+| **Usefulness (20)** | The survey replay, the AI comparison and what changed since the 2023 survey, just below. |
+| **Docs (15)** | Every number in this section is rebuilt from its result file by [`tools/check_claims.py`](tools/check_claims.py), and CI fails if one drifts. |
+| **Creativity (10)** | Legal availability as a graph you can replay on any date. |
+
+**Measured, including where it is weak.**
+- **Survey replay** (n = 1200 games on its whole-game sheets): recall goes from 66% to 83% (finding the game sold as
+  itself, then walking the graph) at 91% / 90% precision ([Evaluation](#evaluation)).
+- **Against AI assistants**, 55 fresh pre-registered questions: a tie. The graph got 50/53, the best web-search arm
+  51/53. The graph is ahead on lists ("which one purchase opens most of my list", a pre-registered secondary
+  measure): 7/10 lists fully right against 6/10 and 5/10 for Claude and GPT with web search, and
+  0 wrong routes out of 21 against their 3/23 and 1/15. It answers in 0.2 s with no model
+  ([details](#against-ai-assistants-on-questions-nobody-had-seen)).
+- **Weak spot:** on the survey's Game Boy, Game Boy Color, Game Boy Advance and C64 sheets precision is 21% to 64%:
+  one Wikidata item covers every version of a game, so a route can be another version. The CLI and MCP answers now say
+  so, with the measured rate, whenever a game had versions on several platforms.
+
+**What changed since the survey, and how far to trust it.** One statement
+([`changed-since.cypher`](queries/changed-since.cypher), generated from the route query) replays every game in the
+store on the survey date (April 15, 2023) and today. It finds **201 games** that lost every legal way to play through
+the big stores and subscriptions (108 left a subscription and 93 were delisted), and 189 more on Antstream, whose end
+dates we infer from archived copies of its games list. Read that list as leads, not verdicts: a random spot check
+found 11 of 20 confirmed gone, 6 still sold somewhere the graph does not list (mostly games that left PS Plus but
+stayed on the PlayStation Store) and 3 unsure, and 4 of 6 Antstream games confirmed gone
+([`eval/lost-check/check.md`](eval/lost-check/check.md): checked by Claude Code, one evidence link per game). The other
+way, 34 games the survey found out of print can be played today; an earlier check of 26 of them confirmed 20
+([`eval/came-back-check.md`](eval/came-back-check.md)). All lists: [`eval/changed-since.md`](eval/changed-since.md).
 
 ## What Relate does here
 
@@ -116,8 +144,9 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
   - **What one delisting would erase** is a write that is never kept
     ([`src/playable/whatif.py`](src/playable/whatif.py)): in one transaction, close one `SELLS` or `OFFERS` edge as of
     a date, re-run the route query for every game that release carries, report which games lose every legal route,
-    then roll back. Relate 1.5.0 lets a read-only connection write inside an explicit transaction and refuses only the
-    commit, so it runs on the committed store opened read-only; tests check the file's bytes and mtime are unchanged.
+    then roll back. It runs on the committed store itself, opened writable: since Relate 1.6.0 a close with nothing
+    committed leaves a single-file store untouched (our #1390), and a read-only handle refuses the write outright (our
+    #1389). The output says whether the file's size and mtime are unchanged; tests also check its bytes.
     Delisting *Super Mario 3D All-Stars* on December 1, 2020 erases Super Mario 64, Sunshine and Galaxy, which is what
     happened on March 31, 2021.
   - **See the graph:** the page draws the current game's neighbourhood in 3D (three.js, loaded only when the view
@@ -128,8 +157,10 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
     (Relate WASM in a Web Worker, opening the store from OPFS), and an MCP server for agents. CI checks the browser
     gives exactly the Python answers.
 - **We helped improve Relate itself: four issues found while building, all four confirmed by the maintainers and fixed
-  in merged pull requests** (on `main` since Dec 8; not yet in a release, so this repo keeps the workarounds and pins
-  1.5.0). Each report came with a minimal repro script, kept in [`docs/upstream/`](docs/upstream/):
+  in merged pull requests, all four shipped in [Relate 1.6.0](https://github.com/relatedb/relate/releases/tag/v1.6.0)**
+  (Dec 8). This repo now runs on 1.6.0 and has dropped its workarounds; the evaluations below ran on the 1.5.0 build
+  of the store (its sha256 is in each report). Each report came with a minimal repro script, kept in
+  [`docs/upstream/`](docs/upstream/):
 
   | Issue | What we found | Fixed by |
   |---|---|---|
@@ -146,7 +177,7 @@ Nothing else for the CLI; the store is in the repo.
 ```bash
 git clone https://github.com/AbrahamPaulJ/playable-today && cd playable-today
 python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
-python -m pip install -U pip && pip install -e .     # relate-db==1.5.0 and pyyaml
+python -m pip install -U pip && pip install -e .     # relate-db==1.6.0 and pyyaml
 
 playable "Super Mario Sunshine" --own switch2,nso-expansion
 playable "Super Mario Sunshine" --own switch,nso-expansion --asof 2020-12-01
@@ -162,10 +193,9 @@ The output of each command in this README is in [`docs/expected/`](docs/expected
 runs every command and compares, so these docs cannot drift from the code).
 
 **No Python at all:** Relate's own CLI runs the same statement on the same file
-([install](https://relatedb.ai/docs/get-started/install/); the repo is pinned to 1.5.0: the
-[v1.5.0 binaries](https://github.com/relatedb/relate/releases/tag/v1.5.0), or `bash tools/install_relate_cli.sh` on
-Linux and macOS. 1.6.0, released after the build, also reads the store and answers this query, but its MCP read tool
-refuses one saved query, `only-inside-a-compilation`):
+([install](https://relatedb.ai/docs/get-started/install/); the repo is pinned to 1.6.0, the same version as the
+Python package: the [v1.6.0 binaries](https://github.com/relatedb/relate/releases/tag/v1.6.0), or
+`bash tools/install_relate_cli.sh` on Linux and macOS):
 
 ```bash
 relate query --toon --database data/playable.rl --read-only --param work='"Q639955"'   --param 'owned=["switch2","nso-expansion"]' --param asof='"2026-12-07"' < queries/routes.cypher
@@ -179,9 +209,10 @@ relate query --toon --database data/playable.rl --read-only --param work='"Q6399
 
 Tools: `find_game`, `ways_to_play`, `what_to_buy`, `what_opens_my_list`, `what_if_delisted`, `list_ids` (read-only). Relate's own
 `relate serve --database data/playable.rl --mcp stdio --read-only` also works for ad-hoc Cypher (`get_schema`,
-`read_cypher`), except for statements with `CALL { }` in 1.5.0 (fixed on `main` by #1434 after our report #1343): a scripted session (schema, three
-saved queries, the refused route query) is in [`docs/relate-mcp-transcript.md`](docs/relate-mcp-transcript.md), and a
-test checks its answers equal the Python library's.
+`read_cypher`), including the route query with its `CALL { }` subquery, which 1.5.0 refused (our report #1343, fixed
+by #1434 in 1.6.0): a scripted session (schema, three saved queries, the route query) is in
+[`docs/relate-mcp-transcript.md`](docs/relate-mcp-transcript.md), and a test checks its answers equal the Python
+library's.
 
 **Browser.** https://abrahampaulj.github.io/playable-today/, or locally:
 
@@ -195,7 +226,7 @@ then `pytest`. Evaluation (about 10 minutes): `python -m playable.eval`.
 
 ## Where the data lives
 
-- **The store:** [`data/playable.rl`](data/playable.rl) (Relate 1.5.0, single file).
+- **The store:** [`data/playable.rl`](data/playable.rl) (Relate 1.6.0, single file).
 - **Its sources:** [`data/sources/<harvester>/*.csv`](data/sources/), one folder per source, each with a `report.md`
   saying what was read, how it was matched, and what was skipped. The CSV contract is
   [`docs/DATA.md`](docs/DATA.md). Hand-curated facts (platforms, subscription tiers, which console plays which) are
@@ -277,7 +308,7 @@ runs 1-4's questions, which is why only fresh runs are quoted here.
 
 ## Tools used
 
-- **Relate capabilities:** the Python library (`relate-db` 1.5.0), WebAssembly (`@relate/relate-wasm` 1.5.0, store in
+- **Relate capabilities:** the Python library (`relate-db` 1.6.0), WebAssembly (`@relate/relate-wasm` 1.6.0, store in
   OPFS), the `relate` CLI, Relate's MCP server, and in Cypher: quantified paths, `CALL` subqueries with `UNION`, a
   graph type, a full-text index, explicit transactions (see [What Relate does here](#what-relate-does-here)).
 - **Third-party:** three.js (the graph view, from jsDelivr), PyYAML; for harvesting requests, mwparserfromhell and
@@ -290,5 +321,5 @@ runs 1-4's questions, which is why only fresh runs are quoted here.
 ## Credits and licences
 
 Code: Apache-2.0 ([LICENSE](LICENSE)). Data: Wikidata (CC0), Wikipedia (CC BY-SA; every Wikipedia-derived edge cites the exact revision), VGHF /
-SPN survey (CC BY 4.0), store and catalogue pages cited per edge. Built with Relate 1.5.0 (Apache 2.0). Not affiliated
+SPN survey (CC BY 4.0), store and catalogue pages cited per edge. Built with Relate 1.6.0 (Apache 2.0). Not affiliated
 with Nintendo, Sony, Microsoft, Valve, GOG or Neo4j. Built with help from Claude Code (Anthropic).
