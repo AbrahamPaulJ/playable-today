@@ -4,7 +4,7 @@ You have a Switch 2 and Game Pass. Is the game you loved still playable on them,
 would make it so? Playable Today answers with every legal way to play it, as of any date, each answer a path through
 a Relate graph with a source on every hop.
 
-**Try it in the browser (no install):** <PAGES_URL> · **Video (2 min):** <VIDEO_URL>
+**Try it in the browser (no install):** https://abrahampaulj.github.io/playable-today/ · **Video (2 min):** [demo/video/playable-today.mp4](demo/video/playable-today.mp4)
 
 ```
 $ playable "Super Mario Sunshine" --own switch2,nso-expansion
@@ -33,7 +33,7 @@ Each Relate feature below carries part of the answer; the [details](#how-it-uses
 | Full-text index and `SEARCH` | Finds the game from a misspelt title ("super mario sunshin") | the search box; `playable "<title>"` |
 | Transactions | The nightly Game Pass update lands as one transaction; "what would one delisting erase" writes, measures and rolls back | [`live.py`](src/playable/live.py); `playable what-if` |
 | Single-file store, read-only connections | One <!--s:mb-->7.8 MB<!--/s--> `.rl` file in git; the CLI, the MCP server and the tests read it at the same time | [`data/playable.rl`](data/playable.rl) |
-| WebAssembly and OPFS | The whole graph runs in a browser tab: no server, no account | <PAGES_URL> |
+| WebAssembly and OPFS | The whole graph runs in a browser tab: no server, no account | https://abrahampaulj.github.io/playable-today/ |
 | Relate CLI | Runs the same `.cypher` files with no Python installed | `relate query` on [`routes.cypher`](queries/routes.cypher) ([command](#setup-and-run)) |
 | MCP (`relate serve --mcp`) | Agents query the graph directly; our MCP server adds task tools on top | [`relate-mcp-transcript.md`](docs/relate-mcp-transcript.md) |
 
@@ -144,7 +144,7 @@ Prerequisites: Python 3.10+ (tested on 3.11; on a Mac use a python.org or Homebr
 Nothing else for the CLI; the store is in the repo.
 
 ```bash
-git clone <REPO_URL> && cd playable-today
+git clone https://github.com/AbrahamPaulJ/playable-today && cd playable-today
 python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
 python -m pip install -U pip && pip install -e .     # relate-db==1.5.0 and pyyaml
 
@@ -180,7 +180,7 @@ Tools: `find_game`, `ways_to_play`, `what_to_buy`, `what_opens_my_list`, `what_i
 saved queries, the refused route query) is in [`docs/relate-mcp-transcript.md`](docs/relate-mcp-transcript.md), and a
 test checks its answers equal the Python library's.
 
-**Browser.** <PAGES_URL>, or locally:
+**Browser.** https://abrahampaulj.github.io/playable-today/, or locally:
 
 ```bash
 python -m playable.export && python tools/web_assets.py   # packs the store into web/public/data/
