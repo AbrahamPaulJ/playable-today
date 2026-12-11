@@ -20,7 +20,7 @@ jobs:
         continue-on-error: true
         shell: bash
         run: |
-          curl -sSfL https://relatedb.ai/install.sh | bash
+          bash tools/install_relate_cli.sh
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Unit tests (fixture graph)
         run: python -m pytest -q tests

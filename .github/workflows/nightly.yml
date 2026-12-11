@@ -18,7 +18,7 @@ jobs:
       - run: pip install -e ".[harvest,dev]"
       - name: Relate CLI (for relate clone, which compacts the store)
         run: |
-          curl -sSfL https://relatedb.ai/install.sh | bash
+          bash tools/install_relate_cli.sh
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Refresh Game Pass from the live feed (dated joins and leaves into data/sources/xbox)
         run: python src/playable/harvest/xbox.py --gamepass-only | tee gamepass-diff.txt
