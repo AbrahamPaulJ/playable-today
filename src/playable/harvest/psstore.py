@@ -42,6 +42,9 @@ from .common import RAW, ROOT, SOURCES, UA, write_csv
 H = "psstore"
 STORE = "ps-store"
 CHECKLIST = ROOT / "data" / "checklists" / "ps-store.csv"
+# PS4/PS5 releases from the PS Plus catalogue history (playable.harvest.subs_history), checked the same way: a game that
+# left PS Plus Extra or Premium is often still sold on the store (added Dec 11 after a spot check found four such games).
+CHECKLIST_PSPLUS = ROOT / "data" / "checklists" / "ps-store-psplus.csv"
 CACHE = RAW / "psstore"
 API = "https://web.np.playstation.com/api/graphql/v1/op"
 SEARCH_HASH = "4df6284f982e57bec70f23c77e2c219dc792eb19af7fb3d3a81767aa3f1958aa"
@@ -320,6 +323,8 @@ def decide(row: dict, res: dict) -> tuple[str, str, dict | None]:
 def main() -> None:
     sys.stdout.reconfigure(errors="replace")
     rows = list(csv.DictReader(CHECKLIST.open(encoding="utf-8")))
+    if CHECKLIST_PSPLUS.exists():
+        rows += list(csv.DictReader(CHECKLIST_PSPLUS.open(encoding="utf-8")))
     works_by_title: dict[str, set] = {}
     for row in rows:
         works_by_title.setdefault(core(clean(row["title"])), set()).add(row["work"] or row["release"])
@@ -374,6 +379,14 @@ def main() -> None:
     for r in sells:
         r["from"] = r["from"].result()
     dates.shutdown()
+    # Listings a person reviewed as the wrong game (a same-title remake or reboot: tools/audit_store_match.py,
+    # data/sources/fixes2/store_match_reviewed.csv) stay out, so a re-run cannot bring them back.
+    with (SOURCES / "fixes2" / "store_match_reviewed.csv").open(encoding="utf-8", newline="") as f:
+        wrong = {r["release"] for r in csv.DictReader(f)
+                 if r["table"] == "sells" and r["seller"] == "ps-store" and r["verdict"] == "wrong"}
+    dropped = [r for r in sells if r["release"] in wrong]
+    sells = [r for r in sells if r["release"] not in wrong]
+    print(f"left out {len(dropped)} listing(s) reviewed as the wrong game", file=sys.stderr)
     write_csv(H, "sells.csv", ["store", "release", "from", "until", "source"], sells)
     write_csv(H, "not_listed.csv", ["store", "release", "checked", "query", "source"], not_listed)
     (CACHE / "decisions.json").write_text(json.dumps(decisions, indent=0), encoding="utf-8")

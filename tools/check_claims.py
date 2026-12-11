@@ -68,6 +68,15 @@ def claims() -> list[tuple[str, str, str]]:
             (f"{L['dated_antstream_only']} more on Antstream", "Antstream-only dated lost", "eval/changed-since.json"),
             (f"{sv['came_back_core']} games the survey found out of print", "came back, whole-game sheets",
              "eval/changed-since.json")]
+    m = re.search(r"20 of the (\d+) non-Antstream", (ROOT / "eval/lost-check/sample.json").read_text(encoding="utf-8"))
+    out.append((f"20 of the {m.group(1)} it held then", "spot check sample, from the list's first version",
+                "eval/lost-check/sample.json"))
+    import csv
+    ps = {r["release"] for r in csv.DictReader((ROOT / "data/checklists/ps-store-psplus.csv").open(encoding="utf-8"))}
+    sold = {r["release"] for r in csv.DictReader((ROOT / "data/sources/psstore/sells.csv").open(encoding="utf-8"))
+            if r["release"] in ps}
+    out += [(f"one of the {len(ps)} PS4", "PS Plus releases checked against the PS Store", "data/checklists/ps-store-psplus.csv"),
+            (f"{len(sold)} of them are still sold", "of those, listed", "data/sources/psstore/sells.csv")]
     chk = ROOT / "eval" / "lost-check" / "check.md"
     if chk.exists():
         m = re.search(r"non-Antstream group \(20\): (\d+) GONE, (\d+) AVAILABLE, (\d+) UNSURE", chk.read_text(encoding="utf-8"))

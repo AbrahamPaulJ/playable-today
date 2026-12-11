@@ -1,6 +1,6 @@
 # PlayStation Store (US) listing check
 
-Run: 2026-12-07. Input: `data/checklists/ps-store.csv` (1001 PS4/PS5 releases).
+Run: 2026-12-11. Input: `data/checklists/ps-store.csv` (2351 PS4/PS5 releases).
 
 ## Method
 
@@ -16,33 +16,37 @@ Run: 2026-12-07. Input: `data/checklists/ps-store.csv` (1001 PS4/PS5 releases).
 
 | decision | releases |
 |---|---|
-| listed (`sells.csv`) | 797 (793 with a store release date) |
-| not listed (`not_listed.csv`) | 66 (of which product page exists but unavailable: 0) |
-| unsure (no row) | 138 |
-| total | 1001 |
+| listed (`sells.csv`) | 1791 (1783 with a store release date) |
+| not listed (`not_listed.csv`) | 302 (of which product page exists but unavailable: 1) |
+| unsure (no row) | 253 |
+| total | 2351 |
 
 By reason:
 
-- listed: exact: 749
+- listed: exact: 1710
 - listed: exact (classic serial): 1
-- listed: exact (editions): 29
+- listed: exact (editions): 50
 - listed: exact (not the classic): 1
-- listed: exact (several SKUs): 11
+- listed: exact (several SKUs): 28
 - listed: store name (hand-checked alias): 6
-- not_listed: no match: 66
-- searches: extra pages read: 346
+- not_listed: no match: 301
+- not_listed: unavailable: 1
+- searches: extra pages read: 946
 - unsure: add-ons only (1): 2
-- unsure: add-ons only (4): 1
+- unsure: add-ons only (2): 1
+- unsure: add-ons only (4): 2
+- unsure: add-ons only (77): 1
 - unsure: concept only: 3
-- unsure: demo/trial only: 1
-- unsure: near matches: 77
-- unsure: other platform only: 17
+- unsure: demo/trial only: 2
+- unsure: near matches: 148
+- unsure: other platform only: 25
 - unsure: renamed on the store (hand review): 5
-- unsure: similar names: 32
+- unsure: several exact matches: 4
+- unsure: similar names: 60
 
 ## Not listed although a product page exists (not purchasable)
 
-- none
+- local:new-world-aeternum@ps5 NEW WORLD: AETERNUM (ps5): NEW WORLD: AETERNUM https://store.playstation.com/en-us/product/UP5267-PPSA07398_00-NWSTANDARDBUNDLE price 'None'
 
 ## Unsure (no row written)
 
@@ -135,6 +139,7 @@ By reason:
 - Q48835284@ps4 Oddworld: Soulstorm (ps4, original): near matches: Oddworld: Soulstorm Enhanced Edition
 - Q2014577@ps4 Odin Sphere (ps4, port): near matches: Odin Sphere Leifthrasir
 - Q1565343@ps4 Q*bert (ps4, port): near matches: Q*Bert: Rebooted
+- Q54920200 Resident Evil 2 (ps5, remake): several exact matches: RESIDENT EVIL 2 [UP0102-PPSA04288_00-BH2R000000000001] PS4/PS5; Resident Evil 2 [UP0102-PPSA07813_00-CLASSICRE2000001] PS4/PS5
 - Q66770729 Resident Evil HD Remaster (ps4, remaster): near matches: Resident Evil
 - Q140073669@ps5 Resident Evil Veronica (ps5, original): concept only: Resident Evil Veronica
 - Q1050284@ps4 Resident Evil – Code: Veronica (ps4, port): near matches: Resident Evil
@@ -184,6 +189,120 @@ By reason:
 - Q92203796 Wolfenstein: The Two-Pack (ps5, compilation): other platform only: Wolfenstein: The Two-Pack (PS4)
 - Q680816@ps4 Worms World Party (ps4, port): near matches: Worms World Party [PS1 Emulation]; Worms World Party [PS1 Emulation]
 - Q5931905@ps4 Zero Escape: Virtue's Last Reward (ps4, port): similar names: RESEARCH and DESTROY - Zero Escape: Virtue's Last Reward Costume Pack; RESEARCH and DESTROY - Zero Escape: Virtue's Last Reward Costume Pack PS5
+- Q106234942@ps4 Tennis World Tour 2 (ps4, ): other platform only: Tennis World Tour 2 - Complete Edition (PS5)
+- Q106974937@ps4 Sea of Stars (ps4, ): near matches: Sea of Stars: Sunset Edition
+- Q106974937@ps5 Sea of Stars (ps5, ): near matches: Sea of Stars: Sunset Edition
+- Q107209787@ps4 Tiny Tina's Wonderlands (ps4, ): near matches: Tiny Tina's Wonderlands: Chaotic Great Edition
+- Q108532561@ps4 Destiny 2: The Witch Queen (ps4, ): near matches: Destiny 2 PS4™ & PS5™
+- Q108532561@ps5 Destiny 2: The Witch Queen (ps5, ): near matches: Destiny 2 PS4™ & PS5™
+- Q108578775@ps4 Destroy All Humans! 2 - Reprobed (ps4, ): other platform only: Destroy All Humans! 2 - Reprobed (PS5)
+- Q109942761@ps4 MXGP 2021 (ps4, ): near matches: MXGP 2021 - The Official Motocross Videogame
+- Q109942761@ps5 MXGP 2021 (ps5, ): near matches: MXGP 2021 - The Official Motocross Videogame
+- Q111982641@ps4 Foreclosed (ps4, ): other platform only: FORECLOSED (PS5)
+- Q124395933@ps4 Until Dawn (ps4, ): other platform only: Until Dawn™ (PS5)
+- Q12496422@ps4 Surgeon Simulator: Anniversary Edition (ps4, ): similar names: Surgeon Simulator: A&E Anniversary Edition
+- Q13427836@ps4 The Crew (ps4, ): near matches: The Crew Motorfest; The Crew Motorfest Cross-Gen Bundle; The Crew Motorfest Headliners Edition
+- Q138331782@ps4 Killzone: Shadow Fall Intercept (ps4, ): near matches: Killzone Shadow Fall™
+- Q15916270@ps5 Wreckfest (ps5, ): other platform only: Wreckfest (PS4), Wreckfest - Complete Edition (PS4)
+- Q17184024@ps4 Whispering Willows (ps4, ): near matches: Whispering Willows (Game and Theme)
+- Q17194812@ps4 LittleBigPlanet 3 (ps4, ): add-ons only (77): LittleBigPlanet™ 3 Summer Seasonal Creator Kit
+- Q18608589@ps4 Street Fighter V (ps4, ): similar names: Sticker Set: Street Fighter V Set
+- Q19866549@ps4 Marvel Puzzle Quest (ps4, ): near matches: Marvel Puzzle Quest: Dark Reign
+- Q19880755@ps4 The Last of Us: Left Behind (ps4, ): near matches: The Last of Us: Left Behind Stand Alone
+- Q22131519@ps4 DRAGON QUEST HEROES II (ps4, ): near matches: DRAGON QUEST HEROES II™ Explorer's Edition
+- Q30639185@ps4 Surviving Mars (ps4, ): add-ons only (4): Surviving Mars: Relaunched - Prime Mission
+- Q3825402@ps4 Up (ps4, ): add-ons only (2): Up 2 You DLC
+- Q3825402@ps5 Up (ps5, ): near matches: Up Cliff Drive
+- Q4267401@ps4 The Witcher 3: Wild Hunt (ps4, ): near matches: The Witcher 3: Wild Hunt — Remastered
+- Q4267401@ps5 The Witcher 3: Wild Hunt (ps5, ): near matches: The Witcher 3: Wild Hunt — Remastered
+- Q5319170@ps4 Dynasty Warriors 8 (ps4, ): near matches: DYNASTY WARRIORS 8 Empires; DYNASTY WARRIORS 8: Xtreme Legends Complete Edition ; DYNASTY WARRIORS 8 Empires Free Alliances Version
+- Q63175157@ps5 Ape Escape P (ps5, ): near matches: Ape Escape
+- Q755186@ps4 Doom II (ps4, ): near matches: DOOM II (Classic)
+- Q765963@ps4 Disaster Report 4 Plus: Summer Memories (ps4, ): similar names: Disaster Report 4: Summer Memories
+- Q80533334@ps4 Spiritfarer (ps4, ): near matches: Spiritfarer®: Farewell Edition
+- Q96216443@ps4 Horizon Forbidden West (ps4, ): several exact matches: Horizon Forbidden West™ [UP9000-CUSA28561_00-FORBIDDENWESTPS4] PS4; Horizon Forbidden West™ [UP9000-PPSA04072_00-FORBIDDENWESTPS5] PS4/PS5
+- Q96316031@ps4 JETT: The Far Shore (ps4, ): near matches: JETT: The Far Shore + Given Time
+- Q96316031@ps5 JETT: The Far Shore (ps5, ): near matches: JETT: The Far Shore + Given Time
+- Q96743139@ps4 Alex Kidd in Miracle World DX (ps4, ): other platform only: Alex Kidd in Miracle World DX (PS5)
+- Q96991833@ps5 Mortal Shell (ps5, ): other platform only: Mortal Shell (PS4)
+- emu:ps-store:Q7273276 R-Type Dimensions (ps4, emulated): near matches: R-Type Dimensions EX
+- emu:ps-store:Q874200 PixelJunk Monsters (ps4, emulated): demo/trial only: PixelJunk™ Monsters 2 Demo
+- emu:ps-store:Q967889 Alone in the Dark: Inferno (ps4, emulated): similar names: Alone in the Dark; Alone in the Dark - Digital Deluxe Edition
+- emu:ps-store:local:worms-pinball Worms Pinball (ps5;ps4, emulated): near matches: Worms Pinball [PS1 Emulation]
+- local:anno-1800-console-edition-standard@ps5 Anno 1800 Console Edition - Standard (ps5, ): near matches: Anno 1800
+- local:chicken-police@ps4 Chicken Police (ps4, ): near matches: Chicken Police – Paint it RED!; Chicken Police – Paint it RED! PS4 & PS5
+- local:damascus-gear-operation-tokyo-hd-edition@ps4 Damascus Gear: Operation Tokyo HD Edition (ps4, ): near matches: Damascus Gear: Operation Tokyo HD Edtion
+- local:de-exit@ps4 De-Exit (ps4, ): near matches: DE-EXIT - Eternal Matters
+- local:destiny-2-legacy-collection@ps4 Destiny 2: Legacy Collection (2024) (ps4, ): near matches: Destiny 2 PS4™ & PS5™
+- local:destiny-2-legacy-collection@ps5 Destiny 2: Legacy Collection (2024) (ps5, ): near matches: Destiny 2 PS4™ & PS5™
+- local:for-ps-plusresident-evil-3@ps4 【For PS Plus】RESIDENT EVIL 3 (ps4, ): similar names: RESIDENT EVIL 3
+- local:for-ps-plusresident-evil-3@ps5 【For PS Plus】RESIDENT EVIL 3 (ps5, ): similar names: RESIDENT EVIL 3
+- local:resident-evil-2@ps4 RESIDENT EVIL 2 (ps4, ): several exact matches: RESIDENT EVIL 2 [UP0102-PPSA04288_00-BH2R000000000001] PS4/PS5; Resident Evil 2 [UP0102-PPSA07813_00-CLASSICRE2000001] PS4/PS5
+- local:resident-evil-2@ps5 RESIDENT EVIL 2 (ps5, ): several exact matches: RESIDENT EVIL 2 [UP0102-PPSA04288_00-BH2R000000000001] PS4/PS5; Resident Evil 2 [UP0102-PPSA07813_00-CLASSICRE2000001] PS4/PS5
+- local:resident-evil@ps5 Resident Evil (ps5, ): other platform only: Resident Evil (PS4)
+- local:the-elder-scrolls-online-tamriel-unlimited@ps4 The Elder Scrolls Online: Tamriel Unlimited (ps4, ): near matches: The Elder Scrolls Online (PS4)
+- local:the-sims-4-city-living@ps4 The Sims 4 City Living (ps4, ): near matches: The Sims™ 4
+- local:the-sims-4-island-living@ps4 The Sims 4 Island Living (ps4, ): near matches: The Sims™ 4
+- local:tom-clancys-rainbow-six-siege-ps5-upgrade-edition@ps4 Tom Clancy's Rainbow Six Siege PS5 Upgrade Edition (ps4, ): similar names: Tom Clancy's Rainbow Six Siege - Elite Edition; Tom Clancy's Rainbow Six Siege - Ultimate Edition
+- local:twisted-metal-world-tour@ps4 Twisted Metal World Tour (ps4, ): near matches: Twisted Metal
+- local:twisted-metal-world-tour@ps5 Twisted Metal World Tour (ps5, ): near matches: Twisted Metal
+- local:world-war-z-aftermath@ps4 World War Z: Aftermath (ps4, ): near matches: World War Z
+- local:world-war-z-aftermath@ps5 World War Z: Aftermath (ps5, ): similar names: World War Z
+- local:yet-another-zombie-defense@ps4 Yet Another Zombie Defense (ps4, ): near matches: Yet Another Zombie Defense HD
+- stream:psplus-premium:Q1053024 Resident Evil: The Umbrella Chronicles (ps5;ps4, ): near matches: Resident Evil
+- stream:psplus-premium:Q107424272 Skullgirls Encore (ps5;ps4, ): similar names: Skullgirls 2nd Encore
+- stream:psplus-premium:Q1136685 Star Raiders (ps5;ps4, ): similar names: RiftStar Raiders
+- stream:psplus-premium:Q1140712 Resident Evil Operation Raccoon City (ps5;ps4, ): near matches: Resident Evil
+- stream:psplus-premium:Q1168536 DEAD OR ALIVE 5 (ps5;ps4, ): near matches: DEAD OR ALIVE 5 Last Round; DEAD OR ALIVE 5 Last Round: Core Fighters
+- stream:psplus-premium:Q1206683 The King of Fighters XIII (ps5;ps4, ): near matches: THE KING OF FIGHTERS XIII GLOBAL MATCH
+- stream:psplus-premium:Q13628078 Atelier Escha & Logy ~Alchemists of the Dusk Sky~ (ps5;ps4, ): near matches: Atelier Escha & Logy: Alchemists of the Dusk Sky DX
+- stream:psplus-premium:Q16185839 Atelier Shallie ~Alchemists of the Dusk Sea~ (ps5;ps4, ): near matches: Atelier Shallie: Alchemists of the Dusk Sea DX
+- stream:psplus-premium:Q16259253 SkyDrift (ps5;ps4, ): near matches: SkyDrift Infinity
+- stream:psplus-premium:Q17209763 Tokyo Twilight Ghost Hunters (ps5;ps4, ): near matches: Tokyo Twilight Ghost Hunters Daybreak: Special Gigs
+- stream:psplus-premium:Q17509508 Escape Dead Island (ps5;ps4, ): similar names: Dead Island Definitive Edition
+- stream:psplus-premium:Q2127932 Puzzle Agent (ps5;ps4, ): similar names: Agent A: A puzzle in disguise
+- stream:psplus-premium:Q2298167 God of War: Ascension (ps5;ps4, ): near matches: God of War; God of War Digital Deluxe Edition
+- stream:psplus-premium:Q2311673 MEGA MAN 10 (ps5;ps4, ): near matches: Mega Man X Legacy Collection; Mega Man X: Command Mission; Mega Man X Legacy Collection 2
+- stream:psplus-premium:Q2353348 Karateka (ps5;ps4, ): similar names: The Making of Karateka PS4 & PS5
+- stream:psplus-premium:Q2364816 Ninja Gaiden Sigma (ps5;ps4, ): near matches: Arcade Archives NINJA GAIDEN
+- stream:psplus-premium:Q245749 The Darkness II (ps5;ps4, ): similar names: Nioh 2 - Darkness in the Capital; Nioh 2 - Darkness in the Capital
+- stream:psplus-premium:Q2709973 Ratchet & Clank: All 4 One (ps5;ps4, ): near matches: Ratchet & Clank™
+- stream:psplus-premium:Q2712152 The Darkness (ps5;ps4, ): similar names: Formido - The Darkness Remembers; The Church In The Darkness; Sker Ritual - Friends in the Darkness
+- stream:psplus-premium:Q2756548 Ratchet & Clank: Full Frontal Assault (ps5;ps4, ): near matches: Ratchet & Clank™
+- stream:psplus-premium:Q3037447 Double Dragon Neon (ps5;ps4, ): near matches: DOUBLE DRAGON; Arcade Archives DOUBLE DRAGON
+- stream:psplus-premium:Q3459548 Yaiba: Ninja Gaiden Z (ps5;ps4, ): similar names: Arcade Archives NINJA GAIDEN
+- stream:psplus-premium:Q3636865 Battle vs. Chess (ps5;ps4, ): similar names: Chess Battle; Chess Battle
+- stream:psplus-premium:Q3702723 Dark Mist (ps5;ps4, ): similar names: Yu-Gi-Oh! Legacy of the Duelist! ZEXAL Dark Mist Saga
+- stream:psplus-premium:Q379045 Shatter (ps5;ps4, ): near matches: Shatter Remastered Deluxe PS4 & PS5
+- stream:psplus-premium:Q3841762 MX vs ATV Reflex (ps5;ps4, ): similar names: MX vs ATV Legends - Reflex Pack
+- stream:psplus-premium:Q3939772 Rocket Knight (ps5;ps4, ): near matches: Rocket Knight Adventures: Re-Sparked PS4 & PS5
+- stream:psplus-premium:Q3980389 Tales from Space: About a Blob (ps5;ps4, ): similar names: From Space
+- stream:psplus-premium:Q4813026 Atelier Ayesha: The Alchemist of Dusk (ps5;ps4, ): near matches: Atelier Ayesha: The Alchemist of Dusk DX
+- stream:psplus-premium:Q4927533 BloodRayne: Betrayal (ps5;ps4, ): near matches: BloodRayne Betrayal: Fresh Bites; BloodRayne Betrayal: Fresh Bites
+- stream:psplus-premium:Q49607 THE ELDER SCROLLS IV: OBLIVION (ps5;ps4, ): near matches: The Elder Scrolls IV: Oblivion Remastered
+- stream:psplus-premium:Q5327065 Earth Defense Force: Insect Armageddon (ps5;ps4, ): near matches: Arcade Archives EARTH DEFENSE FORCE
+- stream:psplus-premium:Q5505260 Frogger Returns (ps5;ps4, ): near matches: Arcade Archives FROGGER
+- stream:psplus-premium:Q580202 Syberia (ps5;ps4, ): near matches: Syberia - Remastered; Syberia - The World Before; Syberia - The World Before
+- stream:psplus-premium:Q5949982 Hustle Kings (ps5;ps4, ): near matches: Hustle Kings™ Free to Play; Hustle Kings VR
+- stream:psplus-premium:Q665135 Brave (ps5;ps4, ): near matches: Brave Escape; Brave × Junction; Brave × Junction
+- stream:psplus-premium:Q714782 Sniper Elite V2 (ps5;ps4, ): near matches: Sniper Elite V2 Remastered
+- stream:psplus-premium:Q7679260 Tales from Space: Mutant Blobs Attack (ps5;ps4, ): similar names: From Space
+- stream:psplus-premium:Q779699 Ninja Gaiden 3 (ps5;ps4, ): similar names: Console Archives Ninja Gaiden III: The Ancient Ship of Doom
+- stream:psplus-premium:Q8068965 Zen Pinball 2 (ps5;ps4, ): similar names: Zen Pinball 2 Full Tilt Bundle; Zen Pinball 2 Originals Season 1 Bundle; Zen Pinball 2 Originals Season 2 Bundle
+- stream:psplus-premium:Q866162 Ragnarok Odyssey ACE (ps5;ps4, ): similar names: DOA5LR Ragnarok Odyssey ACE Costume
+- stream:psplus-premium:Q933890 RAGE (ps5;ps4, ): near matches: Rage of the Dragons NEO; Rage Room; Rage Among the Stars PS4 & PS5
+- stream:psplus-premium:local:dragons-lair Dragon's Lair (ps5;ps4, ): near matches: Dragon's Lair Trilogy
+- stream:psplus-premium:local:echochrome-prelude Echochrome: Prelude (ps5;ps4, ): near matches: echochrome
+- stream:psplus-premium:local:god-of-war-hd God of War HD (ps5;ps4, ): near matches: God of War; God of War Digital Deluxe Edition
+- stream:psplus-premium:local:jetpack-joyride-deluxe Jetpack Joyride Deluxe (ps5;ps4, ): similar names: Jetpack Joyride; Jetpack Joyride - Wave Rider; Jetpack Joyride - Coin Mega Pack (50,000)
+- stream:psplus-premium:local:ratchet-clank-deadlocked Ratchet & Clank: Deadlocked (ps5;ps4, ): near matches: Ratchet & Clank™
+- stream:psplus-premium:local:resident-evil-5-gold-edition-alternative-edition Resident Evil 5 Gold Edition (Alternative Edition) (ps5;ps4, ): near matches: RESIDENT EVIL 5
+- stream:psplus-premium:local:sacred-3-gold Sacred 3 Gold (ps5;ps4, ): similar names: DOUBLE DRAGON Ⅲ: The Sacred Stones
+- stream:psplus-premium:local:sam-max-the-devils-playhouse-episode-1-the-penal-zone Sam & Max The Devil's Playhouse Episode 1: The Penal Zone (ps5;ps4, ): near matches: Sam & Max: The Devil's Playhouse
+- stream:psplus-premium:local:sam-max-the-devils-playhouse-episode-2-the-tomb-of-sammun-mak Sam & Max The Devil's Playhouse Episode 2 The Tomb of Sammun-Mak (ps5;ps4, ): near matches: Sam & Max: The Devil's Playhouse
+- stream:psplus-premium:local:sam-max-the-devils-playhouse-episode-3-they-stole-maxs-brain Sam & Max The Devil's Playhouse Episode 3 They Stole Max's Brain (ps5;ps4, ): near matches: Sam & Max: The Devil's Playhouse
+- stream:psplus-premium:local:sky-fighter Sky Fighter (ps5;ps4, ): similar names: Air Fight - Sky Fighters; Air Fight - Sky Fighters
+- stream:psplus-premium:local:warlords Warlords (ps5;ps4, ): similar names: The Division 2 - Warlords of New York - Expansion; Onimusha: Warlords; Puzzle Quest: Challenge of the Warlords™
 
 ## Hand spot-check
 

@@ -1,24 +1,20 @@
 {
  "then": "2023-04-15",
  "now": "2026-12-11",
- "statement_seconds_store_wide": 302,
+ "statement_seconds_store_wide": 286,
  "works_in_store": 29691,
  "lost": {
-  "total": 423,
-  "dated": 390,
+  "total": 385,
+  "dated": 352,
   "undated": 33,
   "dated_antstream_only": 189,
-  "dated_other": 201,
-  "dated_other_subscription_only": 108,
+  "dated_other": 163,
+  "dated_other_subscription_only": 70,
   "dated_other_buy": 93,
   "dated_other_by_route": [
    [
     "Steam",
     63
-   ],
-   [
-    "PlayStation Plus Extra + PlayStation Plus Premium",
-    46
    ],
    [
     "PC Game Pass + Xbox Game Pass Ultimate",
@@ -30,7 +26,11 @@
    ],
    [
     "PlayStation Plus Premium",
-    21
+    16
+   ],
+   [
+    "PlayStation Plus Extra + PlayStation Plus Premium",
+    13
    ],
    [
     "Xbox Game Pass Ultimate",
@@ -85,18 +85,6 @@
    "via_2023": [
     "PC Game Pass",
     "Xbox Game Pass Ultimate"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:adr1ft",
-   "title": "Adr1ft",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
    ],
    "kind": "subscription",
    "dated": true,
@@ -376,28 +364,6 @@
    "antstream_only": false
   },
   {
-   "work": "Q18844761",
-   "title": "Borderlands: The Handsome Collection",
-   "year": 2015,
-   "via_2023": [
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "Q18844761@ps4",
-   "title": "Borderlands: The Handsome Collection",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "Q4948386",
    "title": "Bot Colony",
    "year": 2014,
@@ -405,17 +371,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "Q733561",
-   "title": "Bulletstorm",
-   "year": 2011,
-   "via_2023": [
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },
@@ -431,18 +386,6 @@
    "antstream_only": false
   },
   {
-   "work": "local:chocobos-mystery-dungeon-every-buddy",
-   "title": "Chocobo's Mystery Dungeon EVERY BUDDY!",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "Q5104836",
    "title": "Choplifter HD",
    "year": 2012,
@@ -450,30 +393,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:chronos-before-the-ashes",
-   "title": "Chronos: Before the Ashes",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:clouds-sheep-2",
-   "title": "Clouds & Sheep 2",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },
@@ -510,18 +429,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:connectank",
-   "title": "ConnecTank",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },
@@ -622,30 +529,6 @@
    "antstream_only": false
   },
   {
-   "work": "local:dragon-quest-heroes-ii-explorers-edition",
-   "title": "DRAGON QUEST HEROES II Explorer's Edition",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:damascus-gear-operation-tokyo-hd-edtion",
-   "title": "Damascus Gear: Operation Tokyo HD Edtion",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "Q768818",
    "title": "Damnation",
    "year": 2009,
@@ -664,17 +547,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "Q107424171",
-   "title": "Dead Nation: Apocalypse Edition",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },
@@ -916,30 +788,6 @@
    "antstream_only": false
   },
   {
-   "work": "local:fighting-ex-layer-standard-version",
-   "title": "FIGHTING EX LAYER - Standard Version",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:fluster-cluck",
-   "title": "FLUSTER CLUCK",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "Q3067167",
    "title": "Fatal Labyrinth",
    "year": 1991,
@@ -961,18 +809,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:final-fantasy-xii-the-zodiac-age",
-   "title": "Final Fantasy XII The Zodiac Age",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },
@@ -1034,35 +870,11 @@
    "antstream_only": false
   },
   {
-   "work": "local:gal-gunvolt-burst",
-   "title": "GAL GUNVOLT BURST",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "Q135062163",
    "title": "GRID",
    "year": 2019,
    "via_2023": [
     "Xbox Game Pass Ultimate"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:gabbuchi",
-   "title": "Gabbuchi",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
    ],
    "kind": "subscription",
    "dated": true,
@@ -1291,30 +1103,6 @@
    "antstream_only": false
   },
   {
-   "work": "local:how-to-survive-2",
-   "title": "How to Survive 2",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "Q6028768",
-   "title": "Infamous: Second Son",
-   "year": 2014,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "Q6072561",
    "title": "Iron Grip: Warlord",
    "year": 2008,
@@ -1322,18 +1110,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:jett-the-far-shore-given-time",
-   "title": "JETT: The Far Shore + Given Time",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },
@@ -1360,30 +1136,6 @@
    "antstream_only": false
   },
   {
-   "work": "local:kingdom-hearts-hd-1-5-2-5-remix",
-   "title": "KINGDOM HEARTS HD 1.5 +2.5 ReMIX",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:kingdom-hearts-hd-2-8-final-chapter-prologue",
-   "title": "KINGDOM HEARTS HD 2.8 FINAL CHAPTER PROLOGUE",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "local:killer-instinct-2013",
    "title": "Killer Instinct (2013): Anniversary Edition",
    "year": 2013,
@@ -1402,42 +1154,6 @@
    "via_2023": [
     "PC Game Pass",
     "Xbox Game Pass Ultimate"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:life-is-strange-2-complete-season",
-   "title": "Life is Strange 2 Complete Season",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:life-is-strange-complete-season",
-   "title": "Life is Strange Complete Season",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:life-is-strange-before-the-storm-complete-season",
-   "title": "Life is Strange: Before the Storm Complete Season",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
    ],
    "kind": "subscription",
    "dated": true,
@@ -1474,18 +1190,6 @@
    "via_2023": [
     "PC Game Pass",
     "Xbox Game Pass Ultimate"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:marvel-puzzle-quest-dark-reign",
-   "title": "Marvel Puzzle Quest: Dark Reign",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
    ],
    "kind": "subscription",
    "dated": true,
@@ -1596,18 +1300,6 @@
    "antstream_only": false
   },
   {
-   "work": "local:onee-chanbara-origin",
-   "title": "Onee Chanbara Origin",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "Q1979057",
    "title": "Operation Flashpoint: Dragon Rising",
    "year": 2009,
@@ -1680,18 +1372,6 @@
    "antstream_only": false
   },
   {
-   "work": "Q107424248",
-   "title": "Pure Hold'em World Poker Championship",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "Q7273276",
    "title": "R-Type and R-Type II",
    "year": 2014,
@@ -1710,30 +1390,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "Q90134858",
-   "title": "Rapala Fishing: Pro Series",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:reel-fishing-road-trip-adventure",
-   "title": "Reel Fishing: Road Trip Adventure",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },
@@ -1767,18 +1423,6 @@
    "via_2023": [
     "PC Game Pass",
     "Xbox Game Pass Ultimate"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:romance-of-the-three-kingdoms-13",
-   "title": "Romance of The Three Kingdoms 13",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
    ],
    "kind": "subscription",
    "dated": true,
@@ -1945,18 +1589,6 @@
    "title": "Spelunker HD",
    "year": null,
    "via_2023": [
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:star-ocean-first-departure-r",
-   "title": "Star Ocean First Departure R",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
     "PlayStation Plus Premium"
    ],
    "kind": "subscription",
@@ -2182,18 +1814,6 @@
    "antstream_only": false
   },
   {
-   "work": "local:the-wonderful-101-remastered",
-   "title": "The Wonderful 101: Remastered",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
    "work": "Q7800668",
    "title": "Ticket to Ride",
    "year": 2008,
@@ -2203,18 +1823,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:torquel",
-   "title": "TorqueL",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },
@@ -2237,29 +1845,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:touhou-genso-rondo-bullet-ballet",
-   "title": "Touhou Genso Rondo: Bullet Ballet",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:toukiden-kiwami",
-   "title": "Toukiden: Kiwami",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },
@@ -2324,18 +1909,6 @@
   {
    "work": "Q106460549",
    "title": "WWE 2K22",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:wild-guns-reloaded",
-   "title": "Wild Guns Reloaded",
    "year": null,
    "via_2023": [
     "PlayStation Plus Extra",
@@ -2415,30 +1988,6 @@
     "Steam"
    ],
    "kind": "buy",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:wreckfest-playstation5-version",
-   "title": "Wreckfest PlayStation5 Version",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
-   "dated": true,
-   "antstream_only": false
-  },
-  {
-   "work": "local:yet-another-zombie-defense-hd",
-   "title": "Yet Another Zombie Defense HD",
-   "year": null,
-   "via_2023": [
-    "PlayStation Plus Extra",
-    "PlayStation Plus Premium"
-   ],
-   "kind": "subscription",
    "dated": true,
    "antstream_only": false
   },

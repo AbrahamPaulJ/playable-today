@@ -41,12 +41,16 @@ can use. Three dates, three different answers, all from one query.
 
 **What changed since the survey, and how far to trust it.** One statement
 ([`changed-since.cypher`](queries/changed-since.cypher), generated from the route query) replays every game in the
-store on the survey date (April 15, 2023) and today. It finds **201 games** that lost every legal way to play through
-the big stores and subscriptions (108 left a subscription and 93 were delisted), and 189 more on Antstream, whose end
-dates we infer from archived copies of its games list. Read that list as leads, not verdicts: a random spot check
-found 11 of 20 confirmed gone, 6 still sold somewhere the graph does not list (mostly games that left PS Plus but
-stayed on the PlayStation Store) and 3 unsure, and 4 of 6 Antstream games confirmed gone
-([`eval/lost-check/check.md`](eval/lost-check/check.md): checked by Claude Code, one evidence link per game). The other
+store on the survey date (April 15, 2023) and today. It finds **163 games** that lost every legal way to play through
+the big stores and subscriptions (70 left a subscription and 93 were delisted), and 189 more on Antstream, whose end
+dates we infer from archived copies of its games list. Read that list as leads, not verdicts. A random spot check of
+its first version (20 of the 201 it held then) found 11 of 20 confirmed gone, 6 still sold somewhere the graph did
+not list and 3 unsure, and 4 of 6 Antstream games confirmed gone
+([`eval/lost-check/check.md`](eval/lost-check/check.md): checked by Claude Code, one evidence link per game). Most
+misses were games that left PS Plus but stayed on the PlayStation Store, so we then checked every one of the 1350 PS4
+and PS5 games in our PS Plus history against the store: 999 of them are still sold, those misses are routes now, and
+the list fell to its current size. Two misses remain gaps: Crysis 2 Maximum Edition (Steam) and Guild Wars Nightfall
+(inside Guild Wars Reforged). The other
 way, 34 games the survey found out of print can be played today; an earlier check of 26 of them confirmed 20
 ([`eval/came-back-check.md`](eval/came-back-check.md)). All lists: [`eval/changed-since.md`](eval/changed-since.md).
 
@@ -112,9 +116,9 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
 - **What the graph models:** <!--s:works-->29.7k<!--/s--> games and compilations (Wikidata items),
   <!--s:releases-->66.8k<!--/s--> releases (Hamster's Arcade Archives line among them),
   <!--s:platforms-->36<!--/s--> platforms, <!--s:services-->11<!--/s--> subscription tiers and
-  <!--s:stores-->11<!--/s--> stores, joined by <!--s:rels-->186.6k<!--/s--> relationships
-  (<!--s:dated-->56.7k<!--/s--> of them carry the real date a listing, offer or port started or ended); store listings
-  checked by harvesters, with hand-audited title matches, for <!--s:checked-->25.7k<!--/s--> releases, Xbox 360
+  <!--s:stores-->11<!--/s--> stores, joined by <!--s:rels-->187.8k<!--/s--> relationships
+  (<!--s:dated-->57.7k<!--/s--> of them carry the real date a listing, offer or port started or ended); store listings
+  checked by harvesters, with hand-audited title matches, for <!--s:checked-->26.7k<!--/s--> releases, Xbox 360
   backward-compatible titles included (counts are read from the store by
   [`tools/readme_stats.py`](tools/readme_stats.py); sources in
   [Where the data lives](#where-the-data-lives)).
