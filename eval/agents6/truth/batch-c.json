@@ -1,0 +1,454 @@
+{
+ "checked": "2026-12-11",
+ "by": "Claude Code agent (Sonnet)",
+ "games": {
+  "l07.1": {
+   "title": "Shogun: Total War",
+   "work": "Q528310",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "SHOGUN: Total War - Collection (original game plus Mongol Invasion expansion)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 2000 Windows game",
+     "evidence": "https://store.steampowered.com/app/345240/"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Total War: SHOGUN 2",
+     "why": "sequel, different game",
+     "evidence": "https://store.steampowered.com/app/201270/"
+    }
+   ],
+   "unsure": "",
+   "notes": "Not on GOG (catalog search empty). No console or subscription route found."
+  },
+  "l07.2": {
+   "title": "Space Empires III",
+   "work": "Q3492568",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Space Empires III",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game (Steam release Oct 8, 2020)",
+     "evidence": "https://store.steampowered.com/app/1430200/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Space Empires Complete Pack (Space Empires I, II, III, IV Deluxe, V)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game, in a 5-game pack",
+     "evidence": "https://www.gog.com/en/game/space_empires_complete_pack"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": ""
+  },
+  "l07.3": {
+   "title": "The Lost World: Jurassic Park",
+   "work": "Q7748782",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found. Steam 'Lost World' (2126990) is an unrelated game."
+  },
+  "l07.4": {
+   "title": "Crypto Cube",
+   "work": "Q108742583",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found. 1983 DesignWare educational game; no re-release found."
+  },
+  "l07.5": {
+   "title": "Shin Megami Tensei III: Nocturne",
+   "work": "Q1067771",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Shin Megami Tensei III Nocturne HD Remaster",
+     "devices": [
+      "pc"
+     ],
+     "version": "HD remaster of the same game",
+     "evidence": "https://store.steampowered.com/app/1413480/"
+    },
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "Shin Megami Tensei III Nocturne HD Remaster (PS4 product, $49.99; Digital Deluxe $69.99)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "HD remaster of the same game; PS5 plays the PS4 product via backward compatibility",
+     "evidence": "https://store.playstation.com/en-us/product/UP0177-CUSA24919_00-SMT3NOCTURNEHDRE"
+    },
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "Shin Megami Tensei III Nocturne HD Remaster",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "HD remaster of the same game; Switch 2 via Switch backward compatibility",
+     "evidence": "https://www.nintendo.com/us/store/products/shin-megami-tensei-iii-nocturne-hd-remaster-switch/"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No PS5-native, Xbox or Game Pass version exists (launched PS4, Switch, Steam on May 25, 2021). Nintendo page fetch gave no price text; Switch availability rests on the store page existing plus the 2021 launch. Not in the PS Plus lists."
+  },
+  "l07.6": {
+   "title": "GT Advance 2: Rally Racing",
+   "work": "Q5514768",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found."
+  },
+  "l07.7": {
+   "title": "Jim Henson's Muppets",
+   "work": "Q115325093",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found."
+  },
+  "l07.8": {
+   "title": "Gangsters: Organized Crime",
+   "work": "Q2043898",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Gangsters: Organized Crime",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 1998 Windows game (Hothouse Creations, now Square Enix)",
+     "evidence": "https://www.gog.com/en/game/gangsters_organized_crime"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search found no Gangsters: Organized Crime (only the unrelated City of Gangsters and Omerta). GOG page shows Add to cart; GOG notes Windows-only support."
+  },
+  "l08.1": {
+   "title": "Fight Fever",
+   "work": "Q3071624",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found. No ACA NeoGeo or other re-release found (Viccom 1994)."
+  },
+  "l08.2": {
+   "title": "Little Big Adventure (Relentless: Twinsen's Adventure)",
+   "work": "Q1141140",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Little Big Adventure",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 1994 game (Classic)",
+     "evidence": "https://store.steampowered.com/app/397330/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Little Big Adventure 1+2 (pack with the original Little Big Adventure and LBA 2)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 1994 game",
+     "evidence": "https://www.gog.com/en/game/little_big_adventure_12"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Little Big Adventure - Twinsen's Quest (2024)",
+     "why": "remake, different game",
+     "evidence": "https://store.steampowered.com/app/2318070/"
+    }
+   ],
+   "unsure": "",
+   "notes": "The Steam 'Little Big Adventure - 2015 Edition' (1972490) is free DLC for the base game (mobile port), so adds nothing separate. No console or subscription route found."
+  },
+  "l08.3": {
+   "title": "Harvest Moon: Friends of Mineral Town",
+   "work": "Q1313985",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Story of Seasons: Friends of Mineral Town (2019 remake; Switch, Steam, PS4, Xbox One; in PS Plus Extra list)",
+     "why": "remake of the GBA game, treated as a different game",
+     "evidence": "https://store.playstation.com/en-us/concept/10002035"
+    }
+   ],
+   "unsure": "",
+   "notes": "The original GBA game is not on the Nintendo Switch Online GBA list (checked Nintendo Life list). Whether the grader treats the 2019 remake as the same game is a judgement call; counted as not matching per the brief."
+  },
+  "l08.4": {
+   "title": "Sub Rebellion",
+   "work": "Q11184764",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found."
+  },
+  "l08.5": {
+   "title": "MDK",
+   "work": "Q1881315",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "MDK",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 1997 Windows game",
+     "evidence": "https://store.steampowered.com/app/38450/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "MDK",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 1997 Windows game",
+     "evidence": "https://www.gog.com/en/game/mdk"
+    },
+    {
+     "how": "subscription",
+     "where": "Antstream Arcade",
+     "product": "MDK (PlayStation version)",
+     "devices": [
+      "pc",
+      "ps4",
+      "ps5",
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "PlayStation version, streamed",
+     "evidence": "https://www.purexbox.com/news/2023/11/these-1400plus-games-are-included-with-antstream-arcade-on-xbox"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Antstream evidence is the Nov 2023 Pure Xbox catalogue list (MDK listed under its PlayStation section) plus a 2023 TechRadar mention; its current catalogue was not retrievable (SPA site). Antstream is not on Switch. MDK 2 / MDK2 HD are sequels, not counted."
+  },
+  "l08.6": {
+   "title": "Myst III: Exile",
+   "work": "Q2588591",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Myst III: Exile",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 2001 game (Windows and Mac)",
+     "evidence": "https://store.steampowered.com/app/925930/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Myst III: Exile",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 2001 game",
+     "evidence": "https://www.gog.com/en/game/myst_3_exile"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No console or subscription route found."
+  },
+  "l08.7": {
+   "title": "Commander Keen in Keen Dreams",
+   "work": "Q5152196",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Commander Keen in Keen Dreams: Definitive Edition ($3.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "reworked Definitive Edition with 12 new levels",
+     "evidence": "https://store.steampowered.com/app/2496830/"
+    },
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "Commander Keen in Keen Dreams: Definitive Edition ($4.99)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "reworked Definitive Edition with 12 new levels (Diplodocus Games, 2020)",
+     "evidence": "https://www.nintendo.com/us/store/products/commander-keen-in-keen-dreams-definitive-edition-switch/"
+    },
+    {
+     "how": "buy",
+     "where": "Microsoft Store",
+     "product": "Commander Keen in Keen Dreams Definitive Edition ($4.99)",
+     "devices": [
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "reworked Definitive Edition with 12 new levels",
+     "evidence": "https://xbox.com/en-US/games/store/commander-keen-in-keen-dreams-definitive-edition/9NF11LLLTPHF"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Commander Keen Complete Pack (GOG)",
+     "why": "contains Keen 1 to 5 only, not Keen Dreams",
+     "evidence": "https://www.gog.com/en/game/commander_keen_complete_pack"
+    }
+   ],
+   "unsure": "Borderline: the Definitive Edition is described as a modernised, reworked version of Keen Dreams with 12 added levels and a new score; the original is not included. Counted as a remaster of the same game; a strict grader may call it a different game.",
+   "notes": "Xbox listing confirmed purchasable via Microsoft's display catalog API (Purchase action, $4.99, no end date). The original 1991 DOS release has no official store listing found."
+  },
+  "l09.1": {
+   "title": "Side Pocket",
+   "work": "Q2034580",
+   "routes": [
+    {
+     "how": "subscription",
+     "where": "Antstream Arcade",
+     "product": "Side Pocket",
+     "devices": [
+      "pc",
+      "ps4",
+      "ps5",
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "the 1986 Data East arcade game, streamed",
+     "evidence": "https://www.purexbox.com/news/2023/11/these-1400plus-games-are-included-with-antstream-arcade-on-xbox"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Antstream evidence is the Nov 2023 Pure Xbox list (Arcade section) plus a cloud-gaming tracker saying it is on Antstream; Antstream's current catalogue was not retrievable. No Switch, Arcade Archives, Johnny Turbo or Steam release found. Antstream devices: Xbox, PS4/PS5 (launched Sep 6, 2024), PC."
+  },
+  "l09.2": {
+   "title": "Brain Challenge",
+   "work": "Q840742",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Microsoft Store",
+     "product": "Brain Challenge ($4.99, Gameloft, published by Microsoft Studios)",
+     "devices": [
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "the Xbox 360 (XBLA) version of the same game, backward compatible; released Dec 16, 2009",
+     "evidence": "https://www.xbox.com/en-US/games/store/brain-challenge/BVMNMC4J8KLH"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Microsoft's display catalog API shows a Purchase action at $4.99 whose availability window ends 2026-12-16 19:59 UTC (5 days from the check date), so this listing may disappear. Also on Wikipedia's Xbox backward-compatibility list. A PS3 PSN version (2008) exists but PS3 is not a current device and no PS Plus listing was found."
+  },
+  "l09.3": {
+   "title": "NHL 07",
+   "work": "Q3494256",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found. Not on Wikipedia's Xbox One/Series backward-compatibility list."
+  },
+  "l09.4": {
+   "title": "Frontline: Fields of Thunder",
+   "work": "Q15301576",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found. Steam 'Frontline: World War II' (1394500) and 'World At War' (2545560) are different games; only a GOG dreamlist entry exists."
+  },
+  "l09.5": {
+   "title": "Bill & Ted's Excellent Game Boy Adventure: A Bogus Journey!",
+   "work": "Q4907850",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Bill & Ted's Excellent Adventure Arcade (Steam 5359820)",
+     "why": "different game, no price/unreleased",
+     "evidence": "https://store.steampowered.com/app/5359820/"
+    }
+   ],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found."
+  },
+  "l09.6": {
+   "title": "Airforce Delta Storm",
+   "work": "Q107138227",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found."
+  },
+  "l09.7": {
+   "title": "Mercenary Force",
+   "work": "Q11443252",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Searched Steam store search, GOG catalog, PlayStation Plus lists, Nintendo Classics lists (GB/GBC/GBA), Microsoft backward-compatibility list and Antstream's 2023 list; no official route found. Antstream's 2023 list has 'Mercenary: Compendium Edition' and 'Mirax Force', which are different games."
+  },
+  "l09.8": {
+   "title": "Cosmo's Cosmic Adventure",
+   "work": "Q1159321",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Cosmo's Cosmic Adventure ($4.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 1992 DOS game (Windows and Mac)",
+     "evidence": "https://store.steampowered.com/app/358250/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Cosmo's Cosmic Adventure",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 1992 DOS game",
+     "evidence": "https://www.gog.com/en/game/cosmos_cosmic_adventure"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": ""
+  }
+ }
+}

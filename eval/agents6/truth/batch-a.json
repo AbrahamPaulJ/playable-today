@@ -1,0 +1,633 @@
+{
+ "checked": "2026-12-11",
+ "by": "Claude Code agent (Sonnet)",
+ "games": {
+  "l01.1": {
+   "title": "Metroid",
+   "work": "Q2530723",
+   "routes": [
+    {
+     "how": "subscription",
+     "where": "Nintendo Switch Online (NES - Nintendo Classics, base tier)",
+     "product": "Metroid (NES)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "the original NES release (1987 NA version of the 1986 Famicom Disk System game)",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Metroid: Zero Mission (GBA, in Nintendo Switch Online + Expansion Pack)",
+     "why": "remake, a different game",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    },
+    {
+     "product": "Classic NES Series: Metroid (GBA 2004, the VGHF row)",
+     "why": "not on any current store or subscription (not in the NSO GBA list)",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "unsure": "",
+   "notes": "Listed in the NES section of Nintendo Classics, NA column yes; the Switch 2 Nintendo Classics app carries the NES library too."
+  },
+  "l01.2": {
+   "title": "The Lord of the Rings: The Third Age",
+   "work": "Q6581169",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "The Lord of the Rings: The Third Age (PS2 / Xbox / GameCube console game, 2004)",
+     "why": "no current store or subscription lists it; original Xbox titles are not in the Xbox One / Series backward-compatibility list (Wikipedia rev 1390752967)",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1390752967"
+    },
+    {
+     "product": "The Lord of the Rings: Return to Moria / War in the North / Tales of the Shire",
+     "why": "different games",
+     "evidence": "https://www.playstation.com/bin/imagic/gameslist?locale=en-us&categoryList=plus-games-list"
+    }
+   ],
+   "unsure": "",
+   "notes": "Checked, nothing found for this game on 2026-12-11: Steam store search, GOG catalogue, Xbox/Microsoft store catalogue, Nintendo eShop US search, PlayStation Plus Extra/Premium catalogue lists, Nintendo Classics list (Wikipedia rev 1390099471), Game Pass catalogue lists, Antstream games-catalog.json (generated 2026-12-10)."
+  },
+  "l01.3": {
+   "title": "Soldier of Fortune: Platinum Edition",
+   "work": "Q127527181",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Soldier of Fortune: Platinum Edition ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the 2001 Windows edition (base game plus expansion content)",
+     "evidence": "https://www.gog.com/en/game/soldier_of_fortune_platinum_edition"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Soldier of Fortune: Payback (2007) and Soldier of Fortune II: Double Helix",
+     "why": "sequel / different games",
+     "evidence": "https://catalog.gog.com/v1/catalog?query=like%3ASoldier%20of%20Fortune&countryCode=US"
+    }
+   ],
+   "unsure": "",
+   "notes": "Not on Steam (Steam search returns only unrelated DLC), not on consoles or subscriptions. GOG catalogue API productState is default (purchasable) on 2026-12-11."
+  },
+  "l01.4": {
+   "title": "Elite Warriors: Vietnam",
+   "work": "Q16259467",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Elite Warriors: Vietnam ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the 2005 Windows game",
+     "evidence": "https://store.steampowered.com/app/514140/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Elite Warriors Vietnam ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the 2005 Windows game",
+     "evidence": "https://www.gog.com/en/game/elite_warriors_vietnam"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam appdetails (cc=us) success with price $9.99; GOG productState default."
+  },
+  "l01.5": {
+   "title": "Inca",
+   "work": "Q3797547",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Inca (1992) on GOG",
+     "why": "only a GOG dreamlist (vote) page exists, no purchasable listing",
+     "evidence": "https://www.gog.com/dreamlist/game/inca-1992"
+    },
+    {
+     "product": "Antstream 'Adventure B: Inca Curse' (ZX Spectrum), Steam 'Tales of Inca' / 'Legend of Inca'",
+     "why": "different games",
+     "evidence": "https://www.antstream.com/games-catalog.json"
+    }
+   ],
+   "unsure": "",
+   "notes": "Checked, nothing found for this game on 2026-12-11: Steam store search, GOG catalogue, Xbox/Microsoft store catalogue, Nintendo eShop US search, PlayStation Plus Extra/Premium catalogue lists, Nintendo Classics list (Wikipedia rev 1390099471), Game Pass catalogue lists, Antstream games-catalog.json (generated 2026-12-10). Evidence is absence on every store and catalogue named; the GOG dreamlist page confirms GOG does not sell it."
+  },
+  "l01.6": {
+   "title": "Final Fantasy XII",
+   "work": "Q327594",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "FINAL FANTASY XII THE ZODIAC AGE ($49.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "remaster of the PS2 game (Zodiac Age)",
+     "evidence": "https://store.steampowered.com/app/595520/"
+    },
+    {
+     "how": "buy",
+     "where": "Microsoft Store (Windows PC)",
+     "product": "FINAL FANTASY XII THE ZODIAC AGE ($49.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "remaster of the PS2 game (Zodiac Age)",
+     "evidence": "https://www.xbox.com/en-US/games/store/_/9NM6NG7KNHWJ"
+    },
+    {
+     "how": "buy",
+     "where": "Microsoft Store (Xbox)",
+     "product": "FINAL FANTASY XII THE ZODIAC AGE ($49.99)",
+     "devices": [
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "remaster of the PS2 game (Zodiac Age)",
+     "evidence": "https://www.xbox.com/en-US/games/store/_/BXDH919M16G9"
+    },
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "Final Fantasy XII The Zodiac Age (PS4, runs on PS5)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "remaster of the PS2 game (Zodiac Age)",
+     "evidence": "https://store.playstation.com/en-us/concept/228209"
+    },
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "FINAL FANTASY XII THE ZODIAC AGE (Switch 2 plays Switch eShop games by backward compatibility)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "remaster of the PS2 game (Zodiac Age)",
+     "evidence": "https://www.nintendo.com/us/store/products/final-fantasy-xii-the-zodiac-age-switch/"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Original PS2 FFXII",
+     "why": "not sold digitally; not in PS Plus Premium classics list",
+     "evidence": "https://www.playstation.com/bin/imagic/gameslist?locale=en-us&categoryList=plus-classics-list"
+    }
+   ],
+   "unsure": "",
+   "notes": "The only current product is the Zodiac Age remaster (job system changes); counted as a remaster per the brief. PS Store price shown $49.99 base, $14.99 discounted on 2026-12-11; Xbox/MS offers show a sale end date of 2026-12-16."
+  },
+  "l01.7": {
+   "title": "Chicken Run",
+   "work": "Q2963395",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Chicken Run: Eggstraction (2025, Steam / consoles)",
+     "why": "different game (new stealth game)",
+     "evidence": "https://store.steampowered.com/app/3419690/"
+    },
+    {
+     "product": "Steam 'Chicken_Run' (appid 4901590, Aug 2026)",
+     "why": "different, unrelated indie game",
+     "evidence": "https://store.steampowered.com/app/4901590/"
+    }
+   ],
+   "unsure": "",
+   "notes": "Checked, nothing found for this game on 2026-12-11: Steam store search, GOG catalogue, Xbox/Microsoft store catalogue, Nintendo eShop US search, PlayStation Plus Extra/Premium catalogue lists, Nintendo Classics list (Wikipedia rev 1390099471), Game Pass catalogue lists, Antstream games-catalog.json (generated 2026-12-10). GOG has only a dreamlist (vote) page for the 2000 game."
+  },
+  "l01.8": {
+   "title": "Rats!",
+   "work": "Q3930487",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Steam 'Rat Game', 'Dungeon Rats', 'Bad Rats' etc.",
+     "why": "different games",
+     "evidence": "https://store.steampowered.com/api/storesearch/?term=Rats&cc=us&l=en"
+    }
+   ],
+   "unsure": "",
+   "notes": "Checked, nothing found for this game on 2026-12-11: Steam store search, GOG catalogue, Xbox/Microsoft store catalogue, Nintendo eShop US search, PlayStation Plus Extra/Premium catalogue lists, Nintendo Classics list (Wikipedia rev 1390099471), Game Pass catalogue lists, Antstream games-catalog.json (generated 2026-12-10)."
+  },
+  "l02.1": {
+   "title": "NFL 2K3",
+   "work": "Q56688277",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "NFL 2K3 (original Xbox)",
+     "why": "original Xbox games are not playable on Xbox One / Series (not in the Xbox One / Series backward-compatibility list, Wikipedia rev 1390752967)",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=List_of_backward-compatible_games_for_Xbox_One_and_Series_X/S&oldid=1390752967"
+    }
+   ],
+   "unsure": "",
+   "notes": "Checked, nothing found for this game on 2026-12-11: Steam store search, GOG catalogue, Xbox/Microsoft store catalogue, Nintendo eShop US search, PlayStation Plus Extra/Premium catalogue lists, Nintendo Classics list (Wikipedia rev 1390099471), Game Pass catalogue lists, Antstream games-catalog.json (generated 2026-12-10). Not in the PS Plus Premium classics list either."
+  },
+  "l02.2": {
+   "title": "Shantae",
+   "work": "Q7489029",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "Shantae ($9.99) (Switch 2 plays Switch eShop games by backward compatibility)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "the original 2002 Game Boy Color game (re-release with GBC mode and GBA-enhanced mode)",
+     "evidence": "https://www.nintendo.com/us/store/products/shantae-switch/"
+    },
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "Shantae ($9.99, PS4 and PS5, concept 10005306)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "the original 2002 Game Boy Color game (re-release)",
+     "evidence": "https://store.playstation.com/en-us/concept/10005306"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Shantae Advance: Risky Revolution (Steam, GOG, Xbox, PS, Switch)",
+     "why": "different game (GBA-style new game, 2025)",
+     "evidence": "https://store.steampowered.com/app/3055950/"
+    },
+    {
+     "product": "Shantae: Risky's Revenge, Pirate's Curse, Half-Genie Hero, Seven Sirens",
+     "why": "sequels",
+     "evidence": "https://displaycatalog.mp.microsoft.com/v7.0/productFamilies/autosuggest?market=US&languages=en-US&productFamilyNames=Games&query=shantae"
+    },
+    {
+     "product": "3DS Virtual Console Shantae (2013)",
+     "why": "3DS eShop is closed to new purchases",
+     "evidence": "https://en.wikipedia.org/wiki/Shantae_(video_game)"
+    }
+   ],
+   "unsure": "",
+   "notes": "No Steam, GOG, Xbox or Microsoft Store listing for the original (Steam search, GOG catalogue, Xbox autosuggest checked). Not in PS Plus or Game Pass lists."
+  },
+  "l02.3": {
+   "title": "The King of Fighters 2003",
+   "work": "Q1071749",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "ACA NEOGEO THE KING OF FIGHTERS 2003 (Switch 2 plays Switch eShop games by backward compatibility)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "the Neo Geo MVS arcade version (Hamster ACA NEOGEO)",
+     "evidence": "https://www.nintendo.com/us/store/products/aca-neogeo-the-king-of-fighters-2003-switch/"
+    },
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "ACA NEOGEO THE KING OF FIGHTERS 2003 ($7.99, PS4, runs on PS5)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "the Neo Geo MVS arcade version",
+     "evidence": "https://store.playstation.com/en-us/concept/10003917"
+    },
+    {
+     "how": "buy",
+     "where": "Microsoft Store (Xbox and Windows PC)",
+     "product": "ACA NEOGEO THE KING OF FIGHTERS 2003 ($7.99)",
+     "devices": [
+      "xboxone",
+      "xboxseries",
+      "pc"
+     ],
+     "version": "the Neo Geo MVS arcade version",
+     "evidence": "https://www.xbox.com/en-US/games/store/aca-neogeo-the-king-of-fighters-2003/C5140GRN09VF"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "The King of Fighters 2002 / XIII / XIV / XV, KOF 2002 Unlimited Match",
+     "why": "other games",
+     "evidence": "https://store.steampowered.com/api/storesearch/?term=King%20of%20Fighters&cc=us&l=en"
+    }
+   ],
+   "unsure": "",
+   "notes": "Not on Steam or GOG (searched; GOG sells KOF 2002, not 2003). Microsoft catalogue API shows packages for Windows.Desktop and Windows.Xbox, purchasable $7.99."
+  },
+  "l02.4": {
+   "title": "Gurumin: A Monstrous Adventure",
+   "work": "Q840547",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Gurumin: A Monstrous Adventure ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the Windows game",
+     "evidence": "https://store.steampowered.com/app/322290/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Gurumin: A Monstrous Adventure ($1.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the Windows game",
+     "evidence": "https://www.gog.com/en/game/gurumin_a_monstrous_adventure"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "PSP and 3DS versions are not purchasable on current devices; no console or subscription listing found."
+  },
+  "l02.5": {
+   "title": "Jack Nicklaus Golf",
+   "work": "Q126185436",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Checked, nothing found for this game on 2026-12-11: Steam store search, GOG catalogue, Xbox/Microsoft store catalogue, Nintendo eShop US search, PlayStation Plus Extra/Premium catalogue lists, Nintendo Classics list (Wikipedia rev 1390099471), Game Pass catalogue lists, Antstream games-catalog.json (generated 2026-12-10)."
+  },
+  "l03.1": {
+   "title": "Game & Watch Gallery 3",
+   "work": "Q7885948",
+   "routes": [
+    {
+     "how": "subscription",
+     "where": "Nintendo Switch Online (Game Boy - Nintendo Classics app, base tier)",
+     "product": "Game & Watch Gallery 3 (Game Boy Color)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "the original Game Boy Color game",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "3DS Virtual Console Game & Watch Gallery 3",
+     "why": "3DS eShop closed to new purchases",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "unsure": "",
+   "notes": "Listed in the Game Boy / Game Boy Color section of Nintendo Classics, NA column yes, in the 2023-02-08 launch lineup. Also confirmed by nintendo.com Game Boy Nintendo Classics page (search snippet)."
+  },
+  "l03.2": {
+   "title": "Doom II",
+   "work": "Q755186",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "DOOM + DOOM II ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "enhanced re-release containing DOOM II (the original 1994 game)",
+     "evidence": "https://store.steampowered.com/app/2280/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "DOOM + DOOM II ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "enhanced re-release containing DOOM II",
+     "evidence": "https://www.gog.com/en/game/doom_doom_ii"
+    },
+    {
+     "how": "buy",
+     "where": "Microsoft Store (Xbox and Windows PC)",
+     "product": "DOOM + DOOM II ($9.99)",
+     "devices": [
+      "xboxone",
+      "xboxseries",
+      "pc"
+     ],
+     "version": "enhanced re-release containing DOOM II",
+     "evidence": "https://www.xbox.com/en-US/games/store/_/9P46M5JQ2PTF"
+    },
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "DOOM + DOOM II ($9.99, PS4 and PS5)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "enhanced re-release containing DOOM II",
+     "evidence": "https://store.playstation.com/en-us/concept/10010353"
+    },
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "DOOM + DOOM II (Switch 2 plays Switch eShop games by backward compatibility)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "enhanced re-release containing DOOM II",
+     "evidence": "https://www.nintendo.com/us/store/products/doom-plus-doom-ii-switch/"
+    },
+    {
+     "how": "subscription",
+     "where": "Xbox Game Pass (Ultimate; catalogue list 'All Console Games'; PC Game Pass list also has it)",
+     "product": "DOOM + DOOM II",
+     "devices": [
+      "xboxone",
+      "xboxseries",
+      "pc"
+     ],
+     "version": "enhanced re-release containing DOOM II (Microsoft product id 9P46M5JQ2PTF)",
+     "evidence": "https://catalog.gamepass.com/sigls/v2?id=f6f1f99f-9b49-4ccd-b3bf-4d9767a77f5e&language=en-us&market=US"
+    },
+    {
+     "how": "subscription",
+     "where": "PlayStation Plus Premium (Classics catalogue)",
+     "product": "DOOM II (Classic)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "the 2019 PS4 re-release of the original DOOM II; store page says 'Included' with Premium",
+     "evidence": "https://store.playstation.com/en-us/concept/233883"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Xbox One 'DOOM II' (2019, product BRJXN52GVNLG)",
+     "why": "no purchase action in the Microsoft catalogue (not purchasable); the DOOM + DOOM II product covers it",
+     "evidence": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=BRJXN52GVNLG&market=US&languages=en-US"
+    },
+    {
+     "product": "Steam 'DOOM II' (appid 2300)",
+     "why": "store page has no price or package in appdetails (no purchase option); DOOM + DOOM II covers the game",
+     "evidence": "https://store.steampowered.com/app/2300/"
+    }
+   ],
+   "unsure": "Game Pass tier: the catalogue API does not say Essential vs Premium vs Ultimate; Ultimate stated as the safe tier.",
+   "notes": "Games in DOOM + DOOM II: DOOM, DOOM II plus expansions and Legacy of Rust."
+  },
+  "l03.3": {
+   "title": "Spyro: Attack of the Rhynocs",
+   "work": "Q2569809",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Spyro Reignited Trilogy (Steam, Xbox, PS, Switch)",
+     "why": "remake of the three PS1 games, does not include Attack of the Rhynocs",
+     "evidence": "https://store.steampowered.com/app/996580/"
+    },
+    {
+     "product": "Spyro: A Realm Beyond (2026)",
+     "why": "different, new game",
+     "evidence": "https://displaycatalog.mp.microsoft.com/v7.0/productFamilies/autosuggest?market=US&languages=en-US&productFamilyNames=Games&query=spyro"
+    }
+   ],
+   "unsure": "",
+   "notes": "Checked, nothing found for this game on 2026-12-11: Steam store search, GOG catalogue, Xbox/Microsoft store catalogue, Nintendo eShop US search, PlayStation Plus Extra/Premium catalogue lists, Nintendo Classics list (Wikipedia rev 1390099471), Game Pass catalogue lists, Antstream games-catalog.json (generated 2026-12-10). Not in the NSO GBA list."
+  },
+  "l03.4": {
+   "title": "Earthworm Jim 2",
+   "work": "Q577926",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Earthworm Jim 2 ($19.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the Windows port of the 1995 game",
+     "evidence": "https://store.steampowered.com/app/38490/"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Earthworm Jim 2 ($19.99); also in Earthworm Jim Collection ($41.98)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the Windows port of the 1995 game",
+     "evidence": "https://www.gog.com/en/game/earthworm_jim_2"
+    },
+    {
+     "how": "subscription",
+     "where": "Nintendo Switch Online (SNES - Nintendo Classics, base tier)",
+     "product": "Earthworm Jim 2 (SNES)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "the SNES version, added 2022-03-30, NA yes",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Earthworm Jim HD (Xbox 360, backward compatible list)",
+     "why": "HD remake of the first game, not EWJ2 (and no purchase action in the catalogue)",
+     "evidence": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=BT0ZPG6H6096&market=US&languages=en-US"
+    },
+    {
+     "product": "Earthworm Jim (Genesis in NSO Expansion Pack), Earthworm Jim 3D",
+     "why": "different games",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "unsure": "",
+   "notes": "Steam appdetails (cc=us) success with price; GOG productState default."
+  },
+  "l03.5": {
+   "title": "Mortal Kombat",
+   "work": "Q150294",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Mortal Kombat: Legacy Kollection ($49.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "contains Mortal Kombat (1992): the arcade original plus the SNES, Genesis, Game Boy and Game Gear ports",
+     "evidence": "https://store.steampowered.com/app/3454980/"
+    },
+    {
+     "how": "buy",
+     "where": "Microsoft Store (Xbox)",
+     "product": "Mortal Kombat: Legacy Kollection ($49.99)",
+     "devices": [
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "same collection",
+     "evidence": "https://www.xbox.com/en-US/games/store/_/9PKVPJ0NHCTS"
+    },
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "Mortal Kombat: Legacy Kollection PS4 & PS5 ($49.99)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "same collection",
+     "evidence": "https://store.playstation.com/en-us/concept/10013904"
+    },
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "Mortal Kombat: Legacy Kollection (Switch and Switch 2 editions)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "same collection",
+     "evidence": "https://www.nintendo.com/us/store/products/mortal-kombat-legacy-kollection-switch-2/"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Mortal Kombat Arcade Kollection (2012, Steam / Xbox 360)",
+     "why": "not found in the Steam search or the Xbox store catalogue today (delisted)",
+     "evidence": "https://store.steampowered.com/api/storesearch/?term=Mortal%20Kombat%20Arcade&cc=us&l=en"
+    },
+    {
+     "product": "Mortal Kombat 1 (2023), MK11, MK Trilogy (GOG), MK 4 (GOG)",
+     "why": "different games",
+     "evidence": "https://catalog.gog.com/v1/catalog?query=like%3AMortal%20Kombat&countryCode=US"
+    }
+   ],
+   "unsure": "",
+   "notes": "Release 2025-10-30 (Digital Eclipse / Atari). Contents per Wikipedia (Mortal Kombat: Legacy Kollection): MK 1992 in arcade, SNES, Genesis, Game Boy and Game Gear versions. Not in Game Pass, PS Plus or Antstream catalogue. The Xbox price window shows an end date 2026-12-16 (a sale/offer), still purchasable today."
+  }
+ }
+}

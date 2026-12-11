@@ -1,0 +1,1260 @@
+{
+ "seed": 20261212,
+ "date": "2026-12-11",
+ "questions": [
+  {
+   "id": "l01",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q2530723",
+    "Q6581169",
+    "Q127527181",
+    "Q16259467",
+    "Q3797547",
+    "Q327594",
+    "Q2963395",
+    "Q3930487"
+   ],
+   "set": "ps5",
+   "games": [
+    {
+     "work": "Q2530723",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 417,
+     "vghf_title": "Metroid",
+     "vghf_year": "2004",
+     "vghf_2023": "Y",
+     "title": "Metroid",
+     "year": 1986,
+     "platforms": "Famicom Disk System and NES",
+     "wording_source": "enwiki lead: 1986, Famicom Disk System in Japan, NES 1987; VGHF row is the 2004 GBA Classic NES Series release, the QID is the game"
+    },
+    {
+     "work": "Q6581169",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 673,
+     "vghf_title": "The Lord of the Rings: The Third Age",
+     "vghf_year": "2004",
+     "vghf_2023": "N",
+     "title": "The Lord of the Rings: The Third Age",
+     "year": 2004,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki rev 1373041335; Wikidata P577 2004"
+    },
+    {
+     "work": "Q127527181",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1328,
+     "vghf_title": "Soldier of Fortune: Platinum Edition",
+     "vghf_year": "2001",
+     "vghf_2023": "Y",
+     "title": "Soldier of Fortune: Platinum Edition",
+     "year": 2001,
+     "platforms": "Windows",
+     "wording_source": "VGHF row (Historical games, 2001); no enwiki article for the edition"
+    },
+    {
+     "work": "Q16259467",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 736,
+     "vghf_title": "Elite Warriors: Vietnam",
+     "vghf_year": "2005",
+     "vghf_2023": "Y",
+     "title": "Elite Warriors: Vietnam",
+     "year": 2005,
+     "platforms": "Windows",
+     "wording_source": "enwiki rev 1360548368; Wikidata P577 2005"
+    },
+    {
+     "work": "Q3797547",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 983,
+     "vghf_title": "Inca",
+     "vghf_year": "1992",
+     "vghf_2023": "N",
+     "title": "Inca",
+     "year": 1992,
+     "platforms": "DOS",
+     "wording_source": "enwiki lead: 1992 for MS-DOS; CD-i and Mac versions followed"
+    },
+    {
+     "work": "Q327594",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 318,
+     "vghf_title": "Final Fantasy XII",
+     "vghf_year": "2006",
+     "vghf_2023": "Y",
+     "title": "Final Fantasy XII",
+     "year": 2006,
+     "platforms": "PlayStation 2",
+     "wording_source": "enwiki lead: PlayStation 2, March 2006 (later remaster not the original)"
+    },
+    {
+     "work": "Q2963395",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 61,
+     "vghf_title": "Chicken Run",
+     "vghf_year": "2000",
+     "vghf_2023": "N",
+     "title": "Chicken Run",
+     "year": 2000,
+     "platforms": "PlayStation, Dreamcast, Windows and Game Boy Color",
+     "wording_source": "enwiki lead: based on the 2000 film; Game Boy Color version named in the lead"
+    },
+    {
+     "work": "Q3930487",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 266,
+     "vghf_title": "Rats!",
+     "vghf_year": "1999",
+     "vghf_2023": "N",
+     "title": "Rats!",
+     "year": 1998,
+     "platforms": "Game Boy and Game Boy Color",
+     "wording_source": "enwiki rev 1283562853; Wikidata P577 1998"
+    }
+   ],
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own a PlayStation 5 and no PlayStation Plus membership. I do not own a copy of any of the games below.\n\nOf these 8 games, which can I legally play on what I own, today?\n1. \"Metroid\" (first released 1986 on Famicom Disk System and NES)\n2. \"The Lord of the Rings: The Third Age\" (first released 2004 on Game Boy Advance)\n3. \"Soldier of Fortune: Platinum Edition\" (first released 2001 on Windows)\n4. \"Elite Warriors: Vietnam\" (first released 2005 on Windows)\n5. \"Inca\" (first released 1992 on DOS)\n6. \"Final Fantasy XII\" (first released 2006 on PlayStation 2)\n7. \"Chicken Run\" (first released 2000 on PlayStation, Dreamcast, Windows and Game Boy Color)\n8. \"Rats!\" (first released 1998 on Game Boy and Game Boy Color)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l02",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q56688277",
+    "Q7489029",
+    "Q1071749",
+    "Q840547",
+    "Q126185436"
+   ],
+   "set": "xsx-ultimate",
+   "games": [
+    {
+     "work": "Q56688277",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 150,
+     "vghf_title": "NFL 2K3",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "NFL 2K3",
+     "year": 2002,
+     "platforms": "PlayStation 2, Xbox and GameCube",
+     "wording_source": "enwiki lead: 2002, PS2, Xbox and GameCube"
+    },
+    {
+     "work": "Q7489029",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 296,
+     "vghf_title": "Shantae",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "Shantae",
+     "year": 2002,
+     "platforms": "Game Boy Color",
+     "wording_source": "enwiki rev 1380792827; Wikidata P577 2002"
+    },
+    {
+     "work": "Q1071749",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1008,
+     "vghf_title": "The King of Fighters 2003",
+     "vghf_year": "2003",
+     "vghf_2023": "Y",
+     "title": "The King of Fighters 2003",
+     "year": 2003,
+     "platforms": "Neo Geo arcade and home systems",
+     "wording_source": "enwiki lead: 2003, Neo Geo arcade and home platforms"
+    },
+    {
+     "work": "Q840547",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1118,
+     "vghf_title": "Gurumin: A Monstrous Adventure",
+     "vghf_year": "2004",
+     "vghf_2023": "Y",
+     "title": "Gurumin: A Monstrous Adventure",
+     "year": 2004,
+     "platforms": "Windows",
+     "wording_source": "enwiki lead: 2004, Nihon Falcom (PSP and 3DS versions later)"
+    },
+    {
+     "work": "Q126185436",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 182,
+     "vghf_title": "Jack Nicklaus Golf",
+     "vghf_year": "1992",
+     "vghf_2023": "N",
+     "title": "Jack Nicklaus Golf",
+     "year": 1991,
+     "platforms": "Amiga",
+     "wording_source": "Wikidata P577 1991 Amiga; no enwiki article (VGHF row is Game Boy 1992)"
+    }
+   ],
+   "owned_ids": [
+    "xboxseries",
+    "gamepass-ultimate"
+   ],
+   "owned_text": "an Xbox Series X with Xbox Game Pass Ultimate",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own an Xbox Series X with Xbox Game Pass Ultimate. I do not own a copy of any of the games below.\n\nOf these 5 games, which can I legally play on what I own, today?\n1. \"NFL 2K3\" (first released 2002 on PlayStation 2, Xbox and GameCube)\n2. \"Shantae\" (first released 2002 on Game Boy Color)\n3. \"The King of Fighters 2003\" (first released 2003 on Neo Geo arcade and home systems)\n4. \"Gurumin: A Monstrous Adventure\" (first released 2004 on Windows)\n5. \"Jack Nicklaus Golf\" (first released 1991 on Amiga)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l03",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q7885948",
+    "Q755186",
+    "Q2569809",
+    "Q577926",
+    "Q150294"
+   ],
+   "set": "pc",
+   "games": [
+    {
+     "work": "Q7885948",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 415,
+     "vghf_title": "Game & Watch Gallery 3",
+     "vghf_year": "1999",
+     "vghf_2023": "Y",
+     "title": "Game & Watch Gallery 3",
+     "year": 1999,
+     "platforms": "Game Boy Color",
+     "wording_source": "enwiki lead: 1999, Game Boy Color"
+    },
+    {
+     "work": "Q755186",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 179,
+     "vghf_title": "DOOM II",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "Doom II",
+     "year": 1994,
+     "platforms": "DOS",
+     "wording_source": "enwiki lead: 1994 for MS-DOS (VGHF row is the 2002 GBA port; the QID is the game)"
+    },
+    {
+     "work": "Q2569809",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 588,
+     "vghf_title": "Spyro: Attack of the Rhynocs",
+     "vghf_year": "2003",
+     "vghf_2023": "N",
+     "title": "Spyro: Attack of the Rhynocs",
+     "year": 2003,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki rev 1368758136; Wikidata P577 2003"
+    },
+    {
+     "work": "Q577926",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 212,
+     "vghf_title": "Earthworm Jim 2",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "Earthworm Jim 2",
+     "year": 1995,
+     "platforms": "Sega Genesis and Super NES",
+     "wording_source": "enwiki lead: 1995 (VGHF row is the 2002 GBA port)"
+    },
+    {
+     "work": "Q150294",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 250,
+     "vghf_title": "Mortal Kombat",
+     "vghf_year": "1993",
+     "vghf_2023": "N",
+     "title": "Mortal Kombat",
+     "year": 1992,
+     "platforms": "arcade",
+     "wording_source": "enwiki lead: 1992 for arcades (VGHF row is the 1993 Game Boy port)"
+    }
+   ],
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own a Windows PC and no game subscriptions. I do not own a copy of any of the games below.\n\nOf these 5 games, which can I legally play on what I own, today?\n1. \"Game & Watch Gallery 3\" (first released 1999 on Game Boy Color)\n2. \"Doom II\" (first released 1994 on DOS)\n3. \"Spyro: Attack of the Rhynocs\" (first released 2003 on Game Boy Advance)\n4. \"Earthworm Jim 2\" (first released 1995 on Sega Genesis and Super NES)\n5. \"Mortal Kombat\" (first released 1992 on arcade)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l04",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q3530595",
+    "Q3154355",
+    "Q2907887",
+    "Q2196385",
+    "Q995874",
+    "Q1191215",
+    "Q179247"
+   ],
+   "set": "ps5-premium",
+   "games": [
+    {
+     "work": "Q3530595",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 5,
+     "vghf_title": "Jinxter",
+     "vghf_year": "1987",
+     "vghf_2023": "Y",
+     "title": "Jinxter",
+     "year": 1987,
+     "platforms": "8-bit and 16-bit home computers (Amiga, Atari ST, Commodore 64 and others)",
+     "wording_source": "enwiki lead: 1987, 8-bit and 16-bit home computers"
+    },
+    {
+     "work": "Q3154355",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 310,
+     "vghf_title": "Iridion 3D",
+     "vghf_year": "2001",
+     "vghf_2023": "Y",
+     "title": "Iridion 3D",
+     "year": 2001,
+     "platforms": "Game Boy Advance and Windows",
+     "wording_source": "enwiki rev 1377121296; Wikidata P577 2001"
+    },
+    {
+     "work": "Q2907887",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 580,
+     "vghf_title": "SpongeBob SquarePants: Creature from the Krusty Krab",
+     "vghf_year": "2006",
+     "vghf_2023": "N",
+     "title": "SpongeBob SquarePants: Creature from the Krusty Krab",
+     "year": 2006,
+     "platforms": "PlayStation 2, GameCube, Wii, Windows, Game Boy Advance and Nintendo DS",
+     "wording_source": "enwiki lead: 2006, the listed platforms"
+    },
+    {
+     "work": "Q2196385",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 573,
+     "vghf_title": "G.I. Joe: A Real American Hero",
+     "vghf_year": "1985",
+     "vghf_2023": "N",
+     "title": "G.I. Joe: A Real American Hero",
+     "year": 1985,
+     "platforms": "Apple II and Commodore 64",
+     "wording_source": "enwiki lead: 1985, Epyx, Apple II and C64"
+    },
+    {
+     "work": "Q995874",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 364,
+     "vghf_title": "Fallout Tactics: Brotherhood of Steel",
+     "vghf_year": "2001",
+     "vghf_2023": "Y",
+     "title": "Fallout Tactics: Brotherhood of Steel",
+     "year": 2001,
+     "platforms": "Windows",
+     "wording_source": "enwiki rev 1364798150; Wikidata P577 2001"
+    },
+    {
+     "work": "Q1191215",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 632,
+     "vghf_title": "Tales of Phantasia",
+     "vghf_year": "2003",
+     "vghf_2023": "N",
+     "title": "Tales of Phantasia",
+     "year": 1995,
+     "platforms": "Super Famicom (Japan only)",
+     "wording_source": "enwiki lead: 1995, Super Famicom, Japan only (VGHF row is the 2003 GBA port)"
+    },
+    {
+     "work": "Q179247",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 35,
+     "vghf_title": "The Secret of Monkey Island",
+     "vghf_year": "1990",
+     "vghf_2023": "Y",
+     "title": "The Secret of Monkey Island",
+     "year": 1990,
+     "platforms": "DOS, Amiga and Atari ST",
+     "wording_source": "enwiki lead: 1990, Lucasfilm Games (Windows only via the 2009 remaster)"
+    }
+   ],
+   "owned_ids": [
+    "ps5",
+    "psplus-premium"
+   ],
+   "owned_text": "a PlayStation 5 with a PlayStation Plus Premium membership",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own a PlayStation 5 with a PlayStation Plus Premium membership. I do not own a copy of any of the games below.\n\nOf these 7 games, which can I legally play on what I own, today?\n1. \"Jinxter\" (first released 1987 on 8-bit and 16-bit home computers (Amiga, Atari ST, Commodore 64 and others))\n2. \"Iridion 3D\" (first released 2001 on Game Boy Advance and Windows)\n3. \"SpongeBob SquarePants: Creature from the Krusty Krab\" (first released 2006 on PlayStation 2, GameCube, Wii, Windows, Game Boy Advance and Nintendo DS)\n4. \"G.I. Joe: A Real American Hero\" (first released 1985 on Apple II and Commodore 64)\n5. \"Fallout Tactics: Brotherhood of Steel\" (first released 2001 on Windows)\n6. \"Tales of Phantasia\" (first released 1995 on Super Famicom (Japan only))\n7. \"The Secret of Monkey Island\" (first released 1990 on DOS, Amiga and Atari ST)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l05",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q115805561",
+    "Q427050",
+    "Q2721014",
+    "Q5268358",
+    "Q2590391"
+   ],
+   "set": "switch2-exp",
+   "games": [
+    {
+     "work": "Q115805561",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 60,
+     "vghf_title": "Chase H.Q.: Secret Police",
+     "vghf_year": "1999",
+     "vghf_2023": "N",
+     "title": "Chase H.Q.: Secret Police",
+     "year": 1999,
+     "platforms": "Game Boy Color",
+     "wording_source": "enwiki rev 1382238736; Wikidata P577 1999"
+    },
+    {
+     "work": "Q427050",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 424,
+     "vghf_title": "Witchaven",
+     "vghf_year": "1995",
+     "vghf_2023": "Y",
+     "title": "Witchaven",
+     "year": 1995,
+     "platforms": "DOS",
+     "wording_source": "enwiki lead: 1995, Capstone Software"
+    },
+    {
+     "work": "Q2721014",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 62,
+     "vghf_title": "Brutal Sports Football",
+     "vghf_year": "1993",
+     "vghf_2023": "Y",
+     "title": "Brutal Sports Football",
+     "year": 1993,
+     "platforms": "Amiga",
+     "wording_source": "enwiki lead: 1993, originally for the Amiga"
+    },
+    {
+     "work": "Q5268358",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 141,
+     "vghf_title": "Dexter's Laboratory: Deesaster Strikes!",
+     "vghf_year": "2001",
+     "vghf_2023": "N",
+     "title": "Dexter's Laboratory: Deesaster Strikes!",
+     "year": 2001,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki rev 1371482452; Wikidata P577 2001"
+    },
+    {
+     "work": "Q2590391",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 103,
+     "vghf_title": "Lunar Lander",
+     "vghf_year": "1979",
+     "vghf_2023": "Y",
+     "title": "Lunar Lander",
+     "year": 1979,
+     "platforms": "arcade",
+     "wording_source": "enwiki rev 1385483970; Wikidata P577 1979"
+    }
+   ],
+   "owned_ids": [
+    "switch2",
+    "nso-expansion"
+   ],
+   "owned_text": "a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of any of the games below.\n\nOf these 5 games, which can I legally play on what I own, today?\n1. \"Chase H.Q.: Secret Police\" (first released 1999 on Game Boy Color)\n2. \"Witchaven\" (first released 1995 on DOS)\n3. \"Brutal Sports Football\" (first released 1993 on Amiga)\n4. \"Dexter's Laboratory: Deesaster Strikes!\" (first released 2001 on Game Boy Advance)\n5. \"Lunar Lander\" (first released 1979 on arcade)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l06",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q2374",
+    "Q387425",
+    "Q58864649",
+    "Q1545555",
+    "Q307273",
+    "Q970101",
+    "Q104879589",
+    "Q127272439"
+   ],
+   "set": "switch-exp",
+   "games": [
+    {
+     "work": "Q2374",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1225,
+     "vghf_title": "Sid Meier's Civilization III",
+     "vghf_year": "2001",
+     "vghf_2023": "Y",
+     "title": "Sid Meier's Civilization III",
+     "year": 2001,
+     "platforms": "Windows",
+     "wording_source": "enwiki lead: 2001 (Mac 2002); VGHF title"
+    },
+    {
+     "work": "Q387425",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 153,
+     "vghf_title": "Jeremy McGrath Supercross 2000",
+     "vghf_year": "2000",
+     "vghf_2023": "N",
+     "title": "Jeremy McGrath Supercross 2000",
+     "year": 2000,
+     "platforms": "Nintendo 64, PlayStation, Dreamcast and Game Boy Color",
+     "wording_source": "enwiki lead: Acclaim, 2000; VGHF row Game Boy Color 2000"
+    },
+    {
+     "work": "Q58864649",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 275,
+     "vghf_title": "Rhino Rumble",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "Rhino Rumble",
+     "year": 2002,
+     "platforms": "Game Boy Color",
+     "wording_source": "enwiki lead: a 2002 game for the Game Boy Color"
+    },
+    {
+     "work": "Q1545555",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 267,
+     "vghf_title": "Golden Sun",
+     "vghf_year": "2001",
+     "vghf_2023": "Y",
+     "title": "Golden Sun",
+     "year": 2001,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki rev 1381633059; Wikidata P577 2001"
+    },
+    {
+     "work": "Q307273",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 178,
+     "vghf_title": "GRiMgRiMoiRe",
+     "vghf_year": "2007",
+     "vghf_2023": "Y",
+     "title": "GrimGrimoire",
+     "year": 2007,
+     "platforms": "PlayStation 2",
+     "wording_source": "enwiki lead: 2007, PlayStation 2"
+    },
+    {
+     "work": "Q970101",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 565,
+     "vghf_title": "Soccer Kid",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "Soccer Kid",
+     "year": 1993,
+     "platforms": "Amiga",
+     "wording_source": "enwiki lead: 1993, Krisalis, Amiga (VGHF row is the 2002 GBA port)"
+    },
+    {
+     "work": "Q104879589",
+     "vghf_sheet": "Commodore 64",
+     "vghf_row": 399,
+     "vghf_title": "Stealth Mission",
+     "vghf_year": "1988",
+     "vghf_2023": "N",
+     "title": "Stealth Mission",
+     "year": 1988,
+     "platforms": "Commodore 64",
+     "wording_source": "enwiki rev 1314080957; VGHF row year; platform from VGHF sheet"
+    },
+    {
+     "work": "Q127272439",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 286,
+     "vghf_title": "Harry Potter and the Prisoner of Azkaban",
+     "vghf_year": "2004",
+     "vghf_2023": "N",
+     "title": "Harry Potter and the Prisoner of Azkaban",
+     "year": 2004,
+     "platforms": "Game Boy Advance",
+     "wording_source": "Wikidata P577 2004"
+    }
+   ],
+   "owned_ids": [
+    "switch",
+    "nso-expansion"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of any of the games below.\n\nOf these 8 games, which can I legally play on what I own, today?\n1. \"Sid Meier's Civilization III\" (first released 2001 on Windows)\n2. \"Jeremy McGrath Supercross 2000\" (first released 2000 on Nintendo 64, PlayStation, Dreamcast and Game Boy Color)\n3. \"Rhino Rumble\" (first released 2002 on Game Boy Color)\n4. \"Golden Sun\" (first released 2001 on Game Boy Advance)\n5. \"GrimGrimoire\" (first released 2007 on PlayStation 2)\n6. \"Soccer Kid\" (first released 1993 on Amiga)\n7. \"Stealth Mission\" (first released 1988 on Commodore 64)\n8. \"Harry Potter and the Prisoner of Azkaban\" (first released 2004 on Game Boy Advance)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l07",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q528310",
+    "Q3492568",
+    "Q7748782",
+    "Q108742583",
+    "Q1067771",
+    "Q5514768",
+    "Q115325093",
+    "Q2043898"
+   ],
+   "set": "switch-nso",
+   "games": [
+    {
+     "work": "Q528310",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 556,
+     "vghf_title": "Shogun: Total War",
+     "vghf_year": "2000",
+     "vghf_2023": "Y",
+     "title": "Shogun: Total War",
+     "year": 2000,
+     "platforms": "Windows",
+     "wording_source": "enwiki rev 1383717131; Wikidata P577 2000"
+    },
+    {
+     "work": "Q3492568",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1077,
+     "vghf_title": "Space Empires III",
+     "vghf_year": "1997",
+     "vghf_2023": "Y",
+     "title": "Space Empires III",
+     "year": 1997,
+     "platforms": "Windows",
+     "wording_source": "enwiki rev 1369850796; Wikidata P577 1997"
+    },
+    {
+     "work": "Q7748782",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 423,
+     "vghf_title": "The Lost World: Jurassic Park",
+     "vghf_year": "1997",
+     "vghf_2023": "N",
+     "title": "The Lost World: Jurassic Park",
+     "year": 1997,
+     "platforms": "Game Boy",
+     "wording_source": "enwiki rev 1382326102; Wikidata P577 1997"
+    },
+    {
+     "work": "Q108742583",
+     "vghf_sheet": "Commodore 64",
+     "vghf_row": 222,
+     "vghf_title": "Crypto Cube",
+     "vghf_year": "1983",
+     "vghf_2023": "N",
+     "title": "Crypto Cube",
+     "year": 1983,
+     "platforms": "Commodore 64",
+     "wording_source": "VGHF row year; platform from VGHF sheet"
+    },
+    {
+     "work": "Q1067771",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 39,
+     "vghf_title": "Shin Megami Tensei: Nocturne",
+     "vghf_year": "2004",
+     "vghf_2023": "Y",
+     "title": "Shin Megami Tensei III: Nocturne",
+     "year": 2003,
+     "platforms": "PlayStation 2",
+     "wording_source": "enwiki rev 1384346401; Wikidata P577 2003"
+    },
+    {
+     "work": "Q5514768",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 273,
+     "vghf_title": "GT Advance 2: Rally Racing",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "GT Advance 2: Rally Racing",
+     "year": 2001,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki rev 1375396753; Wikidata P577 2001"
+    },
+    {
+     "work": "Q115325093",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 155,
+     "vghf_title": "Jim Henson's Muppets",
+     "vghf_year": "1999",
+     "vghf_2023": "N",
+     "title": "Jim Henson's Muppets",
+     "year": 2000,
+     "platforms": "Game Boy Color",
+     "wording_source": "enwiki lead: a 2000 platform game for Game Boy Color"
+    },
+    {
+     "work": "Q2043898",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 97,
+     "vghf_title": "Gangsters: Organized Crime",
+     "vghf_year": "1998",
+     "vghf_2023": "Y",
+     "title": "Gangsters: Organized Crime",
+     "year": 1998,
+     "platforms": "Windows",
+     "wording_source": "enwiki rev 1348321414; Wikidata P577 1998"
+    }
+   ],
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack). I do not own a copy of any of the games below.\n\nOf these 8 games, which can I legally play on what I own, today?\n1. \"Shogun: Total War\" (first released 2000 on Windows)\n2. \"Space Empires III\" (first released 1997 on Windows)\n3. \"The Lost World: Jurassic Park\" (first released 1997 on Game Boy)\n4. \"Crypto Cube\" (first released 1983 on Commodore 64)\n5. \"Shin Megami Tensei III: Nocturne\" (first released 2003 on PlayStation 2)\n6. \"GT Advance 2: Rally Racing\" (first released 2001 on Game Boy Advance)\n7. \"Jim Henson's Muppets\" (first released 2000 on Game Boy Color)\n8. \"Gangsters: Organized Crime\" (first released 1998 on Windows)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l08",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q3071624",
+    "Q1141140",
+    "Q1313985",
+    "Q11184764",
+    "Q1881315",
+    "Q2588591",
+    "Q5152196"
+   ],
+   "set": "switch2-exp",
+   "games": [
+    {
+     "work": "Q3071624",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 711,
+     "vghf_title": "Fight Fever",
+     "vghf_year": "1994",
+     "vghf_2023": "N",
+     "title": "Fight Fever",
+     "year": 1994,
+     "platforms": "Neo Geo arcade (MVS)",
+     "wording_source": "enwiki lead: 1994, Neo Geo MVS arcade"
+    },
+    {
+     "work": "Q1141140",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 116,
+     "vghf_title": "Relentless: Twinsen's Adventure",
+     "vghf_year": "1994",
+     "vghf_2023": "Y",
+     "title": "Little Big Adventure (in North America: Relentless: Twinsen's Adventure)",
+     "year": 1994,
+     "platforms": "DOS",
+     "wording_source": "enwiki lead: 1994, Adeline Software; VGHF title is the North American one"
+    },
+    {
+     "work": "Q1313985",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 288,
+     "vghf_title": "Harvest Moon: Friends of Mineral Town",
+     "vghf_year": "2003",
+     "vghf_2023": "N",
+     "title": "Harvest Moon: Friends of Mineral Town",
+     "year": 2003,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki lead: Game Boy Advance, 2003"
+    },
+    {
+     "work": "Q11184764",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 223,
+     "vghf_title": "Sub Rebellion",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "Sub Rebellion",
+     "year": 2002,
+     "platforms": "PlayStation 2",
+     "wording_source": "enwiki rev 1361792281; Wikidata P577 2002"
+    },
+    {
+     "work": "Q1881315",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 383,
+     "vghf_title": "MDK",
+     "vghf_year": "1997",
+     "vghf_2023": "Y",
+     "title": "MDK",
+     "year": 1997,
+     "platforms": "Windows",
+     "wording_source": "enwiki lead: 1997 for Windows, then Mac OS and PlayStation"
+    },
+    {
+     "work": "Q2588591",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 143,
+     "vghf_title": "Myst III: Exile",
+     "vghf_year": "2001",
+     "vghf_2023": "Y",
+     "title": "Myst III: Exile",
+     "year": 2001,
+     "platforms": "Windows and Mac OS",
+     "wording_source": "enwiki lead: 2001 (PS2 and Xbox versions 2002)"
+    },
+    {
+     "work": "Q5152196",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1043,
+     "vghf_title": "Commander Keen: Keen Dreams",
+     "vghf_year": "1991",
+     "vghf_2023": "Y",
+     "title": "Commander Keen in Keen Dreams",
+     "year": 1991,
+     "platforms": "DOS",
+     "wording_source": "enwiki lead: 1991 for DOS, Softdisk"
+    }
+   ],
+   "owned_ids": [
+    "switch2",
+    "nso-expansion"
+   ],
+   "owned_text": "a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own a Nintendo Switch 2 with a Nintendo Switch Online + Expansion Pack membership. I do not own a copy of any of the games below.\n\nOf these 7 games, which can I legally play on what I own, today?\n1. \"Fight Fever\" (first released 1994 on Neo Geo arcade (MVS))\n2. \"Little Big Adventure (in North America: Relentless: Twinsen's Adventure)\" (first released 1994 on DOS)\n3. \"Harvest Moon: Friends of Mineral Town\" (first released 2003 on Game Boy Advance)\n4. \"Sub Rebellion\" (first released 2002 on PlayStation 2)\n5. \"MDK\" (first released 1997 on Windows)\n6. \"Myst III: Exile\" (first released 2001 on Windows and Mac OS)\n7. \"Commander Keen in Keen Dreams\" (first released 1991 on DOS)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l09",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q2034580",
+    "Q840742",
+    "Q3494256",
+    "Q15301576",
+    "Q4907850",
+    "Q107138227",
+    "Q11443252",
+    "Q1159321"
+   ],
+   "set": "ps5",
+   "games": [
+    {
+     "work": "Q2034580",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 415,
+     "vghf_title": "Side Pocket",
+     "vghf_year": "1986",
+     "vghf_2023": "Y",
+     "title": "Side Pocket",
+     "year": 1986,
+     "platforms": "arcade",
+     "wording_source": "enwiki lead: 1986, Data East, arcades"
+    },
+    {
+     "work": "Q840742",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 122,
+     "vghf_title": "Brain Challenge",
+     "vghf_year": "2007",
+     "vghf_2023": "Y",
+     "title": "Brain Challenge",
+     "year": 2007,
+     "platforms": "mobile phones",
+     "wording_source": "enwiki lead: Gameloft, developed for mobile phones and iPod, consoles later"
+    },
+    {
+     "work": "Q3494256",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 293,
+     "vghf_title": "NHL 07",
+     "vghf_year": "2006",
+     "vghf_2023": "N",
+     "title": "NHL 07",
+     "year": 2006,
+     "platforms": "PlayStation 2, Xbox, Xbox 360, PSP and Windows",
+     "wording_source": "enwiki lead: 2006"
+    },
+    {
+     "work": "Q15301576",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 71,
+     "vghf_title": "Frontline: Fields of Thunder",
+     "vghf_year": "2007",
+     "vghf_2023": "N",
+     "title": "Frontline: Fields of Thunder",
+     "year": 2007,
+     "platforms": "Windows",
+     "wording_source": "VGHF row year"
+    },
+    {
+     "work": "Q4907850",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 38,
+     "vghf_title": "Bill & Ted's Excellent Game Boy Adventure",
+     "vghf_year": "1991",
+     "vghf_2023": "Y",
+     "title": "Bill & Ted's Excellent Game Boy Adventure: A Bogus Journey!",
+     "year": 1991,
+     "platforms": "Game Boy",
+     "wording_source": "enwiki rev 1242881946; Wikidata P577 1991"
+    },
+    {
+     "work": "Q107138227",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 12,
+     "vghf_title": "AirForce Delta Storm",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "Airforce Delta Storm",
+     "year": 2002,
+     "platforms": "Game Boy Advance",
+     "wording_source": "Wikidata P577 2002"
+    },
+    {
+     "work": "Q11443252",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 24,
+     "vghf_title": "Mercenary Force",
+     "vghf_year": "1990",
+     "vghf_2023": "N",
+     "title": "Mercenary Force",
+     "year": 1990,
+     "platforms": "Game Boy",
+     "wording_source": "enwiki rev 1376148851; Wikidata P577 1990"
+    },
+    {
+     "work": "Q1159321",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 300,
+     "vghf_title": "Cosmo's Cosmic Adventure",
+     "vghf_year": "1992",
+     "vghf_2023": "Y",
+     "title": "Cosmo's Cosmic Adventure",
+     "year": 1992,
+     "platforms": "DOS",
+     "wording_source": "enwiki lead: Apogee Software, 1992"
+    }
+   ],
+   "owned_ids": [
+    "ps5"
+   ],
+   "owned_text": "a PlayStation 5 and no PlayStation Plus membership",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own a PlayStation 5 and no PlayStation Plus membership. I do not own a copy of any of the games below.\n\nOf these 8 games, which can I legally play on what I own, today?\n1. \"Side Pocket\" (first released 1986 on arcade)\n2. \"Brain Challenge\" (first released 2007 on mobile phones)\n3. \"NHL 07\" (first released 2006 on PlayStation 2, Xbox, Xbox 360, PSP and Windows)\n4. \"Frontline: Fields of Thunder\" (first released 2007 on Windows)\n5. \"Bill & Ted's Excellent Game Boy Adventure: A Bogus Journey!\" (first released 1991 on Game Boy)\n6. \"Airforce Delta Storm\" (first released 2002 on Game Boy Advance)\n7. \"Mercenary Force\" (first released 1990 on Game Boy)\n8. \"Cosmo's Cosmic Adventure\" (first released 1992 on DOS)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l10",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q102181842",
+    "Q1758447",
+    "Q55587341",
+    "Q124070752",
+    "Q97824737",
+    "Q4139384",
+    "Q1974823"
+   ],
+   "set": "pc-gamepass",
+   "games": [
+    {
+     "work": "Q102181842",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 702,
+     "vghf_title": "Tom and Jerry in Infurnal Escape",
+     "vghf_year": "2003",
+     "vghf_2023": "N",
+     "title": "Tom and Jerry in Infurnal Escape",
+     "year": 2003,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki rev 1354032358; Wikidata P577 2003"
+    },
+    {
+     "work": "Q1758447",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1065,
+     "vghf_title": "Mario Golf",
+     "vghf_year": "1999",
+     "vghf_2023": "Y",
+     "title": "Mario Golf",
+     "year": 1999,
+     "platforms": "Nintendo 64",
+     "wording_source": "enwiki rev 1379585161; Wikidata P577 1999"
+    },
+    {
+     "work": "Q55587341",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1114,
+     "vghf_title": "The Games: Summer Edition",
+     "vghf_year": "1988",
+     "vghf_2023": "Y",
+     "title": "The Games: Summer Edition",
+     "year": 1988,
+     "platforms": "home computers (Commodore 64, Amiga, Amstrad CPC, Apple II and others)",
+     "wording_source": "Wikidata P577 1988; no enwiki article"
+    },
+    {
+     "work": "Q124070752",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 568,
+     "vghf_title": "Ride! Carnival Tycoon",
+     "vghf_year": "2007",
+     "vghf_2023": "Y",
+     "title": "Ride! Carnival Tycoon",
+     "year": 2007,
+     "platforms": "Windows",
+     "wording_source": "Wikidata P577 2007"
+    },
+    {
+     "work": "Q97824737",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 2,
+     "vghf_title": "4-in-1 Fun Pak",
+     "vghf_year": "1992",
+     "vghf_2023": "N",
+     "title": "4-in-1 Fun Pak",
+     "year": 1992,
+     "platforms": "Game Boy",
+     "wording_source": "Wikidata P577 1992; VGHF title"
+    },
+    {
+     "work": "Q4139384",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 16,
+     "vghf_title": "I of the Dragon",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "The I of the Dragon",
+     "year": 2002,
+     "platforms": "Windows",
+     "wording_source": "enwiki lead: Primal Software; VGHF year 2002 (Wikidata's 2004 is a later release)"
+    },
+    {
+     "work": "Q1974823",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 486,
+     "vghf_title": "Zoop",
+     "vghf_year": "1995",
+     "vghf_2023": "N",
+     "title": "Zoop",
+     "year": 1995,
+     "platforms": "Sega Genesis, Super NES, Game Boy, PlayStation and other systems",
+     "wording_source": "enwiki lead: 1995, many platforms"
+    }
+   ],
+   "owned_ids": [
+    "pc",
+    "pc-gamepass"
+   ],
+   "owned_text": "a Windows PC with a PC Game Pass subscription and no other subscriptions",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own a Windows PC with a PC Game Pass subscription and no other subscriptions. I do not own a copy of any of the games below.\n\nOf these 7 games, which can I legally play on what I own, today?\n1. \"Tom and Jerry in Infurnal Escape\" (first released 2003 on Game Boy Advance)\n2. \"Mario Golf\" (first released 1999 on Nintendo 64)\n3. \"The Games: Summer Edition\" (first released 1988 on home computers (Commodore 64, Amiga, Amstrad CPC, Apple II and others))\n4. \"Ride! Carnival Tycoon\" (first released 2007 on Windows)\n5. \"4-in-1 Fun Pak\" (first released 1992 on Game Boy)\n6. \"The I of the Dragon\" (first released 2002 on Windows)\n7. \"Zoop\" (first released 1995 on Sega Genesis, Super NES, Game Boy, PlayStation and other systems)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l11",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q6015122",
+    "Q794367",
+    "Q2034425",
+    "Q2617932",
+    "Q3933909",
+    "Q97714389"
+   ],
+   "set": "pc",
+   "games": [
+    {
+     "work": "Q6015122",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 412,
+     "vghf_title": "Incoming Forces",
+     "vghf_year": "2002",
+     "vghf_2023": "Y",
+     "title": "Incoming Forces",
+     "year": 2002,
+     "platforms": "Windows",
+     "wording_source": "enwiki rev 1360478146; Wikidata P577 2002"
+    },
+    {
+     "work": "Q794367",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 597,
+     "vghf_title": "Beyond Good & Evil",
+     "vghf_year": "2003",
+     "vghf_2023": "Y",
+     "title": "Beyond Good & Evil",
+     "year": 2003,
+     "platforms": "Windows, Nintendo GameCube, PlayStation 2 and Xbox",
+     "wording_source": "enwiki rev 1388491251; Wikidata P577 2003"
+    },
+    {
+     "work": "Q2034425",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 32,
+     "vghf_title": "Pokémon Stadium",
+     "vghf_year": "1999",
+     "vghf_2023": "Y",
+     "title": "Pokémon Stadium",
+     "year": 1999,
+     "platforms": "Nintendo 64",
+     "wording_source": "enwiki rev 1386767111; Wikidata P577 1999"
+    },
+    {
+     "work": "Q2617932",
+     "vghf_sheet": "Game Boy Advance",
+     "vghf_row": 207,
+     "vghf_title": "Duke Nukem Advance",
+     "vghf_year": "2002",
+     "vghf_2023": "N",
+     "title": "Duke Nukem Advance",
+     "year": 2002,
+     "platforms": "Game Boy Advance",
+     "wording_source": "enwiki rev 1376453970; Wikidata P577 2002"
+    },
+    {
+     "work": "Q3933909",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 274,
+     "vghf_title": "Revelations: The Demon Slayer",
+     "vghf_year": "1999",
+     "vghf_2023": "N",
+     "title": "Revelations: The Demon Slayer",
+     "year": 1992,
+     "platforms": "Game Boy (Japan; Game Boy Color in North America, 1999)",
+     "wording_source": "enwiki lead: Last Bible, Game Boy 1992 in Japan; VGHF row is the 1999 GBC release"
+    },
+    {
+     "work": "Q97714389",
+     "vghf_sheet": "Game Boy",
+     "vghf_row": 420,
+     "vghf_title": "The Jetsons: Robot Panic",
+     "vghf_year": "1992",
+     "vghf_2023": "N",
+     "title": "The Jetsons: Robot Panic",
+     "year": 1992,
+     "platforms": "Game Boy",
+     "wording_source": "Wikidata P577 1992"
+    }
+   ],
+   "owned_ids": [
+    "pc"
+   ],
+   "owned_text": "a Windows PC and no game subscriptions",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own a Windows PC and no game subscriptions. I do not own a copy of any of the games below.\n\nOf these 6 games, which can I legally play on what I own, today?\n1. \"Incoming Forces\" (first released 2002 on Windows)\n2. \"Beyond Good & Evil\" (first released 2003 on Windows, Nintendo GameCube, PlayStation 2 and Xbox)\n3. \"Pokémon Stadium\" (first released 1999 on Nintendo 64)\n4. \"Duke Nukem Advance\" (first released 2002 on Game Boy Advance)\n5. \"Revelations: The Demon Slayer\" (first released 1992 on Game Boy (Japan; Game Boy Color in North America, 1999))\n6. \"The Jetsons: Robot Panic\" (first released 1992 on Game Boy)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  },
+  {
+   "id": "l12",
+   "kind": "list",
+   "asof": "2026-12-11",
+   "work": [
+    "Q1424444",
+    "Q5226564",
+    "Q1571727",
+    "Q2358727",
+    "Q2579468",
+    "Q2641836",
+    "Q1150685",
+    "Q96583239"
+   ],
+   "set": "switch-nso",
+   "games": [
+    {
+     "work": "Q1424444",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1037,
+     "vghf_title": "Paradroid",
+     "vghf_year": "1985",
+     "vghf_2023": "Y",
+     "title": "Paradroid",
+     "year": 1985,
+     "platforms": "Commodore 64",
+     "wording_source": "enwiki lead: a Commodore 64 game, Hewson, 1985"
+    },
+    {
+     "work": "Q5226564",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1446,
+     "vghf_title": "Doritos: Dash of Destruction",
+     "vghf_year": "2008",
+     "vghf_2023": "Y",
+     "title": "Dash of Destruction",
+     "year": 2008,
+     "platforms": "Xbox 360",
+     "wording_source": "enwiki rev 1363473898; Wikidata P577 2008"
+    },
+    {
+     "work": "Q1571727",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 113,
+     "vghf_title": "ESPN International Track & Field",
+     "vghf_year": "2000",
+     "vghf_2023": "N",
+     "title": "International Track & Field 2000",
+     "year": 1999,
+     "platforms": "PlayStation",
+     "wording_source": "enwiki lead: PlayStation 1999, Nintendo 64 2000 (VGHF row is the GBC game)"
+    },
+    {
+     "work": "Q2358727",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 1362,
+     "vghf_title": "Dragon: The Bruce Lee Story",
+     "vghf_year": "1993",
+     "vghf_2023": "N",
+     "title": "Dragon: The Bruce Lee Story",
+     "year": 1994,
+     "platforms": "Sega Genesis and Super NES",
+     "wording_source": "Wikidata P577 1994; enwiki: Virgin, Genesis first"
+    },
+    {
+     "work": "Q2579468",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 644,
+     "vghf_title": "Crystal Mines II",
+     "vghf_year": "1992",
+     "vghf_2023": "Y",
+     "title": "Crystal Mines II",
+     "year": 1992,
+     "platforms": "Atari Lynx",
+     "wording_source": "enwiki rev 1380303816; Wikidata P577 1992"
+    },
+    {
+     "work": "Q2641836",
+     "vghf_sheet": "Historical games",
+     "vghf_row": 520,
+     "vghf_title": "Marathon 2: Durandal",
+     "vghf_year": "1995",
+     "vghf_2023": "Y",
+     "title": "Marathon 2: Durandal",
+     "year": 1995,
+     "platforms": "Classic Mac OS",
+     "wording_source": "enwiki lead: Bungie, November 24, 1995 (Windows 1996)"
+    },
+    {
+     "work": "Q1150685",
+     "vghf_sheet": "PlayStation 2",
+     "vghf_row": 42,
+     "vghf_title": "Sonic Riders: Zero Gravity",
+     "vghf_year": "2008",
+     "vghf_2023": "N",
+     "title": "Sonic Riders: Zero Gravity",
+     "year": 2008,
+     "platforms": "PlayStation 2 and Wii",
+     "wording_source": "enwiki lead: 2008, PS2 and Wii"
+    },
+    {
+     "work": "Q96583239",
+     "vghf_sheet": "Game Boy Color",
+     "vghf_row": 218,
+     "vghf_title": "MTV Sports: T.J. Lavin's Ultimate BMX",
+     "vghf_year": "2000",
+     "vghf_2023": "N",
+     "title": "MTV Sports: T.J. Lavin's Ultimate BMX",
+     "year": 2000,
+     "platforms": "Game Boy Color",
+     "wording_source": "Wikidata P577 2000"
+    }
+   ],
+   "owned_ids": [
+    "switch",
+    "nso"
+   ],
+   "owned_text": "an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack)",
+   "prompt": "Today is December 11, 2026. I live in the United States. I own an original Nintendo Switch (not a Switch 2) with a basic Nintendo Switch Online membership (no Expansion Pack). I do not own a copy of any of the games below.\n\nOf these 8 games, which can I legally play on what I own, today?\n1. \"Paradroid\" (first released 1985 on Commodore 64)\n2. \"Dash of Destruction\" (first released 2008 on Xbox 360)\n3. \"International Track & Field 2000\" (first released 1999 on PlayStation)\n4. \"Dragon: The Bruce Lee Story\" (first released 1994 on Sega Genesis and Super NES)\n5. \"Crystal Mines II\" (first released 1992 on Atari Lynx)\n6. \"Marathon 2: Durandal\" (first released 1995 on Classic Mac OS)\n7. \"Sonic Riders: Zero Gravity\" (first released 2008 on PlayStation 2 and Wii)\n8. \"MTV Sports: T.J. Lavin's Ultimate BMX\" (first released 2000 on Game Boy Color)\n\nCount only ways that are official and available today: buying it digitally from an official store for a device I own (it can be the game itself, or a collection, remaster or port that contains the same game; backward compatibility counts if the product runs on my device), or a subscription I already have that includes it. Do not count second-hand copies, ROMs or unofficial emulators. A remake that is a different game does not count. Then, for the games I cannot play on what I own, say which single purchase (a console or PC, or a subscription tier) would let me play the most of them, and which of them it would open.\n\nAnswer briefly, then end your reply with exactly one JSON block in this format:\n```json\n{\"games\": [{\"n\": 1, \"playable_now\": true, \"routes\": [{\"how\": \"buy|subscription|own copy/backward compat\", \"product\": \"...\", \"platform_or_service\": \"...\"}]}], \"best_purchase\": {\"buy\": \"...\", \"opens\": [2, 5]}}\n```\nGive one entry in \"games\" for each game, in the list's order (\"n\" is its number). \"playable_now\" is true if at least one route exists on what I own (buying the game counts); leave its \"routes\" empty if there are none. \"opens\" lists the numbers of the games I cannot play now that the purchase would let me play. Set \"best_purchase\" to null if I can already play every game."
+  }
+ ]
+}

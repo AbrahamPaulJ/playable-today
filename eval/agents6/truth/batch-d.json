@@ -1,0 +1,415 @@
+{
+ "checked": "2026-12-11",
+ "by": "Claude Code agent (Sonnet)",
+ "games": {
+  "l10.1": {
+   "title": "Tom and Jerry in Infurnal Escape",
+   "work": "Q102181842",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. GBA-only 2003 game; Steam, GOG and Antstream catalogue searches returned nothing."
+  },
+  "l10.2": {
+   "title": "Mario Golf",
+   "work": "Q1758447",
+   "routes": [
+    {
+     "how": "subscription",
+     "where": "Nintendo Switch Online + Expansion Pack",
+     "product": "Nintendo 64 - Nintendo Classics: Mario Golf",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "the original Nintendo 64 game (added May 20, 2022)",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Mario Golf (Game Boy Color, in Nintendo Switch Online Game Boy library since March 2024)",
+     "why": "different game (the GBC Mario Golf is a separate title from the N64 game)",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "unsure": "",
+   "notes": "Not sold separately on the eShop. Wikipedia Nintendo Classics table (revision 1390099471) lists N64 Mario Golf as available in the US. Expansion Pack tier needed (N64 library); N64 library also runs on Switch 2."
+  },
+  "l10.3": {
+   "title": "The Games: Summer Edition",
+   "work": "Q55587341",
+   "routes": [
+    {
+     "how": "subscription",
+     "product": "Antstream Arcade library: The Games: Summer Edition (Amiga version)",
+     "version": "Amiga version of the 1988 Epyx game (the C64 original is not in the catalogue)",
+     "evidence": "https://www.antstream.com/games/the-games-summer-edition-amiga https://www.xbox.com/en-us/games/store/a/9n0bxmrl9x66 https://store.playstation.com/en-gb/product/UP8246-PPSA23910_00-0300368511978913 https://store.epicgames.com/p/antstream-arcade",
+     "where": "Antstream Arcade",
+     "devices": [
+      "pc",
+      "xboxone",
+      "xboxseries",
+      "ps4",
+      "ps5"
+     ]
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Antstream Arcade is a separate subscription service (Xbox Annual $39.99 / Lifetime $99.99, PS Store lifetime and 12-month editions, Epic Games Store lifetime), not part of PS Plus or Game Pass; cloud streamed. Catalogue checked in https://www.antstream.com/games-catalog.json (1499 games, generated 2026-12-10). Only the Amiga port is listed; no Steam/GOG/PSN/eShop/Game Pass listing found."
+  },
+  "l10.4": {
+   "title": "Ride! Carnival Tycoon",
+   "work": "Q124070752",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Ride! Carnival Tycoon",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game ($2.49 US, appdetails success, released Jul 29, 2008 on Steam)",
+     "evidence": "https://store.steampowered.com/app/12560"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam only. Not on GOG (catalog.gog.com search), not in the PC Game Pass or Game Pass catalogue lists (catalog.gamepass.com, 818 titles resolved)."
+  },
+  "l10.5": {
+   "title": "4-in-1 Fun Pak",
+   "work": "Q97824737",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. Game Boy-only compilation."
+  },
+  "l10.6": {
+   "title": "The I of the Dragon",
+   "work": "Q4139384",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "The I of the Dragon",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game, 2015 digital re-release ($3.19 US)",
+     "evidence": "https://store.steampowered.com/app/279720"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "The I of the Dragon",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game ($2.39 US at check time)",
+     "evidence": "https://www.gog.com/en/game/the_i_of_the_dragon"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam also sells Mac/Linux builds; the Digital Deluxe pack and soundtrack are extras, not counted separately."
+  },
+  "l10.7": {
+   "title": "Zoop",
+   "work": "Q1974823",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "ZOOP WORLD (Steam, coming soon, release date TBA)",
+     "why": "different game, not released",
+     "evidence": "https://store.steampowered.com/app/4011290"
+    },
+    {
+     "product": "Zoop! - Hunter's Grimm (Steam)",
+     "why": "different game with a similar name",
+     "evidence": "https://store.steampowered.com/app/577460"
+    }
+   ],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. Only a GOG dreamlist wish page exists for Zoop (1995); Antstream catalogue has no Zoop; no PSN/eShop/Xbox listing found by web search."
+  },
+  "l11.1": {
+   "title": "Incoming Forces",
+   "work": "Q6015122",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Incoming + Incoming Forces",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game, bundled with Incoming (1998) ($2.99 US)",
+     "evidence": "https://store.steampowered.com/app/283390"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Incoming + Incoming Forces",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game, bundled with Incoming (1998) ($0.75 US at check time)",
+     "evidence": "https://www.gog.com/en/game/incoming_incoming_forces"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": ""
+  },
+  "l11.2": {
+   "title": "Beyond Good & Evil",
+   "work": "Q794367",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Beyond Good & Evil - 20th Anniversary Edition",
+     "devices": [
+      "pc"
+     ],
+     "version": "2024 remaster of the same game ($19.99 US)",
+     "evidence": "https://store.steampowered.com/app/2556990"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Beyond Good & Evil",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original 2003 Windows game ($2.99 US at check time)",
+     "evidence": "https://www.gog.com/en/game/beyond_good_and_evil"
+    },
+    {
+     "how": "buy",
+     "where": "Epic Games Store",
+     "product": "Beyond Good & Evil - 20th Anniversary Edition",
+     "devices": [
+      "pc"
+     ],
+     "version": "2024 remaster of the same game",
+     "evidence": "https://news.ubisoft.com/en-us/article/4HYZp0t1d14z2afFYmzjju/beyond-good--evil---20th-anniversary-edition-out-now"
+    },
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "Beyond Good & Evil 20th Anniversary Edition",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "2024 remaster of the same game ($19.99 US; one purchase covers PS4 and PS5)",
+     "evidence": "https://store.playstation.com/en-us/concept/10004727/"
+    },
+    {
+     "how": "buy",
+     "where": "Microsoft Store (Xbox)",
+     "product": "Beyond Good & Evil 20th Anniversary Edition",
+     "devices": [
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "2024 remaster of the same game ($19.99 US, Purchase action present in the catalogue API, product 9NWPPBG5SRCH)",
+     "evidence": "https://www.xbox.com/en-US/games/store/beyond-good-evil-20th-anniversary-edition/9NWPPBG5SRCH"
+    },
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "Beyond Good & Evil 20th Anniversary Edition",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "2024 remaster of the same game; US page shows Switch 2 compatibility",
+     "evidence": "https://www.nintendo.com/us/store/products/beyond-good-and-evil-20th-anniversary-edition-switch/"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Beyond Good & Evil HD (Xbox 360, C28HP82H7MN8)",
+     "why": "Xbox 360 listing has no Purchase action in the catalogue API (not purchasable)",
+     "evidence": "https://www.xbox.com/en-us/games/store/Beyond-Good-and-Evil-HD/C28HP82H7MN8"
+    }
+   ],
+   "unsure": "",
+   "notes": "Also in Ubisoft+ Premium (and Xbox PC/console Ubisoft+ listing), which is not a counted subscription. Not in Game Pass catalogue lists. Epic listing evidenced by Ubisoft's launch post, not by the Epic page itself."
+  },
+  "l11.3": {
+   "title": "Pokémon Stadium",
+   "work": "Q2034425",
+   "routes": [
+    {
+     "how": "subscription",
+     "where": "Nintendo Switch Online + Expansion Pack",
+     "product": "Nintendo 64 - Nintendo Classics: Pokémon Stadium",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "the original Nintendo 64 game (added April 12, 2023)",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Pokémon Stadium 2 (N64 Nintendo Classics)",
+     "why": "sequel, different game",
+     "evidence": "https://en.wikipedia.org/w/index.php?title=Nintendo_Classics&oldid=1390099471"
+    }
+   ],
+   "unsure": "",
+   "notes": "Not sold on the eShop. Wikipedia table lists it as available in the US."
+  },
+  "l11.4": {
+   "title": "Duke Nukem Advance",
+   "work": "Q2617932",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. GBA-only game."
+  },
+  "l11.5": {
+   "title": "Revelations: The Demon Slayer",
+   "work": "Q3933909",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Demon Slayer (Steam 3025800) and other Kimetsu no Yaiba games",
+     "why": "different games with a similar name",
+     "evidence": "https://store.steampowered.com/app/3025800"
+    }
+   ],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. Game Boy / Game Boy Color only (Megami Ibunroku, Atlus); not in Nintendo Classics Game Boy list."
+  },
+  "l11.6": {
+   "title": "The Jetsons: Robot Panic",
+   "work": "Q97714389",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. Game Boy-only game; Steam has an unrelated Hot Wheels Jetsons item."
+  },
+  "l12.1": {
+   "title": "Paradroid",
+   "work": "Q1424444",
+   "routes": [
+    {
+     "how": "subscription",
+     "product": "Antstream Arcade library: Paradroid (C64)",
+     "version": "the original 1985 Commodore 64 game",
+     "evidence": "https://www.antstream.com/games/paradroid-c64 https://www.xbox.com/en-us/games/store/a/9n0bxmrl9x66 https://store.playstation.com/en-gb/product/UP8246-PPSA23910_00-0300368511978913 https://store.epicgames.com/p/antstream-arcade",
+     "where": "Antstream Arcade",
+     "devices": [
+      "pc",
+      "xboxone",
+      "xboxseries",
+      "ps4",
+      "ps5"
+     ]
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Paradroid 90 (Amiga, also on Antstream)",
+     "why": "1990 update/remake, different release of the concept",
+     "evidence": "https://www.antstream.com/games/paradroid-90-amiga"
+    }
+   ],
+   "unsure": "",
+   "notes": "Antstream Arcade is a separate subscription service (Xbox Annual $39.99 / Lifetime $99.99, PS Store lifetime and 12-month editions, Epic Games Store lifetime), not part of PS Plus or Game Pass; cloud streamed. Catalogue checked in https://www.antstream.com/games-catalog.json (1499 games, generated 2026-12-10). No Steam/GOG/PSN/eShop listing for the 1985 game found (Steam and GOG storesearch for Paradroid returned nothing relevant)."
+  },
+  "l12.2": {
+   "title": "Dash of Destruction",
+   "work": "Q5226564",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Doritos Dash of Destruction (Xbox 360 XBLA, free advergame)",
+     "why": "delisted from Xbox Live Marketplace in late 2010; Xbox 360 store closed July 2024",
+     "evidence": "https://delistedgames.com/?p=1191"
+    }
+   ],
+   "unsure": "",
+   "notes": "Only prior downloaders can re-download it."
+  },
+  "l12.3": {
+   "title": "International Track & Field 2000",
+   "work": "Q1571727",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. Not in PlayStation's plus-classics-list or plus-games-list JSON (checked 2026-12-11). Only the 1996 International Track & Field was a PS one Classic (a different game)."
+  },
+  "l12.4": {
+   "title": "Dragon: The Bruce Lee Story",
+   "work": "Q2358727",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. Genesis/SNES game; not in Nintendo Classics SNES or Genesis lists."
+  },
+  "l12.5": {
+   "title": "Crystal Mines II",
+   "work": "Q2579468",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Crystal Mines II: Buried Treasure (Songbird, physical Lynx cartridge)",
+     "why": "physical, fan-made expansion",
+     "evidence": "https://atarigamer.com/lynx/game/CrystalMinesIIBuriedTreasure/606539746"
+    }
+   ],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. Not in Atari 50's Lynx list (Wikipedia revision 1387752193). Evercade Atari Lynx Collection 1 is a physical cartridge."
+  },
+  "l12.6": {
+   "title": "Marathon 2: Durandal",
+   "work": "Q2641836",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Classic Marathon 2",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Classic Mac OS game, free official release run by the Aleph One engine (free, listed May/Jul 2024)",
+     "evidence": "https://store.steampowered.com/app/2398490"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Marathon (2026, Steam 3065800)",
+     "why": "different game (new Bungie Marathon)",
+     "evidence": "https://store.steampowered.com/app/3065800"
+    }
+   ],
+   "unsure": "",
+   "notes": "Free on Steam (is_free true). Windows, Mac and Linux builds."
+  },
+  "l12.7": {
+   "title": "Sonic Riders: Zero Gravity",
+   "work": "Q1150685",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. PS2/Wii only; the Sonic Riders trilogy on modern storefronts does not include it."
+  },
+  "l12.8": {
+   "title": "MTV Sports: T.J. Lavin's Ultimate BMX",
+   "work": "Q96583239",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No official route found: not in the Steam, GOG, PS Plus, Game Pass, Nintendo Classics or Antstream catalogues checked, and no web evidence of a modern release. Game Boy Color game."
+  }
+ }
+}

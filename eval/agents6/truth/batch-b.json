@@ -1,0 +1,562 @@
+{
+ "checked": "2026-12-11",
+ "by": "Claude Code agent (Sonnet)",
+ "games": {
+  "l04.1": {
+   "title": "Jinxter",
+   "work": "Q3530595",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Jinxter (Revived), Strand Games, Windows/macOS",
+     "why": "sold only on itch.io, not one of the listed stores",
+     "evidence": "https://strandgames.itch.io/jinxter"
+    }
+   ],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit."
+  },
+  "l04.2": {
+   "title": "Iridion 3D",
+   "work": "Q3154355",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Iridion 3D (Majesco/Piko, released Apr 8 2020, $12.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "Windows port of the Game Boy Advance game",
+     "evidence": "https://store.steampowered.com/app/1132220"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Iridion 3D ($5.19 in the GOG US catalog API)",
+     "devices": [
+      "pc"
+     ],
+     "version": "Windows port of the Game Boy Advance game",
+     "evidence": "https://www.gog.com/en/game/iridion_3d"
+    },
+    {
+     "how": "subscription",
+     "where": "Antstream Arcade",
+     "product": "Antstream Arcade (monthly, annual or lifetime plan; cloud-streamed)",
+     "devices": [
+      "pc",
+      "ps4",
+      "ps5",
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "the Game Boy Advance game",
+     "evidence": "https://www.antstream.com/games/iridion-3d-gameboy-advance"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Iridion II",
+     "why": "sequel",
+     "evidence": "https://store.steampowered.com/app/1132230"
+    }
+   ],
+   "unsure": "",
+   "notes": "No Switch, PlayStation or Xbox listing found by web search."
+  },
+  "l04.3": {
+   "title": "SpongeBob SquarePants: Creature from the Krusty Krab",
+   "work": "Q2907887",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit. Web search for console store listings also found nothing."
+  },
+  "l04.4": {
+   "title": "G.I. Joe: A Real American Hero",
+   "work": "Q2196385",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit."
+  },
+  "l04.5": {
+   "title": "Fallout Tactics: Brotherhood of Steel",
+   "work": "Q995874",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Fallout Tactics: Brotherhood of Steel ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game",
+     "evidence": "https://store.steampowered.com/app/38420"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Fallout Tactics ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game",
+     "evidence": "https://www.gog.com/en/game/fallout_tactics"
+    },
+    {
+     "how": "buy",
+     "where": "Microsoft Store (Windows PC)",
+     "product": "Fallout Tactics (product 9NDV7FRVD7ML, Purchase action in the Microsoft display catalogue, US, Windows.Desktop only)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game",
+     "evidence": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9NDV7FRVD7ML&market=US&languages=en-US"
+    },
+    {
+     "how": "subscription",
+     "where": "PC Game Pass (also included in Xbox Game Pass Ultimate on PC)",
+     "product": "Fallout Tactics (listed in the 'All PC Games' catalogue)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the original Windows game",
+     "evidence": "https://catalog.gamepass.com/sigls/v2?id=fdd9e2a7-0fee-49f6-ad69-4354098401ff&language=en-US&market=US"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Not in the console Game Pass catalogue; PC only."
+  },
+  "l04.6": {
+   "title": "Tales of Phantasia",
+   "work": "Q1191215",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit. Web search found no re-release; the 2026 remaster news is Tales of Eternia Remastered, a different game. The Super Famicom, PS1, PSP and GBA versions were never sold by the stores in the brief; Nintendo Classics has no entry."
+  },
+  "l04.7": {
+   "title": "The Secret of Monkey Island",
+   "work": "Q179247",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "The Secret of Monkey Island: Special Edition ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "2009 remaster, with a switch to the classic game",
+     "evidence": "https://store.steampowered.com/app/32360"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "The Secret of Monkey Island: Special Edition ($9.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "2009 remaster, with a switch to the classic game",
+     "evidence": "https://www.gog.com/en/game/the_secret_of_monkey_island_special_edition"
+    },
+    {
+     "how": "buy",
+     "where": "Xbox store (Xbox 360 digital title, backward compatible)",
+     "product": "Monkey Island: SE ($9.99, US page lists 'Play with Xbox One, Xbox Series X|S')",
+     "devices": [
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "2009 remaster (Special Edition, with classic mode)",
+     "evidence": "https://www.xbox.com/en-US/games/store/1/C1DNPSJ9362C"
+    },
+    {
+     "how": "subscription",
+     "where": "Antstream Arcade",
+     "product": "Antstream Arcade (monthly, annual or lifetime plan; cloud-streamed)",
+     "devices": [
+      "pc",
+      "ps4",
+      "ps5",
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "the Amiga version of the original game",
+     "evidence": "https://www.antstream.com/games/the-secret-of-monkey-island-amiga"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Return to Monkey Island (PS Plus Extra)",
+     "why": "sequel / different game",
+     "evidence": "https://store.playstation.com/en-us/concept/10006133"
+    }
+   ],
+   "unsure": "The Xbox page text did not show a buy button label; the $9.99 price and the Xbox One / Series X|S 'Play with' line are on the page.",
+   "notes": ""
+  },
+  "l05.1": {
+   "title": "Chase H.Q.: Secret Police",
+   "work": "Q115805561",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit. Chase H.Q. Secret Police is a separate installment (GBC, Metro3D/Taito), not a port of the 1988 arcade Chase H.Q.; no Chase H.Q. product of any kind was found on the Switch eShop Arcade Archives line by web search."
+  },
+  "l05.2": {
+   "title": "Witchaven",
+   "work": "Q427050",
+   "routes": [],
+   "not_counted": [
+    {
+     "product": "Witchaven and Witchaven II: Blood Vengeance (GOG, Steam; SNEG)",
+     "why": "delisted from stores on 2026-06-15 (publisher SNEG announcement); gog.com/en/game/witchaven now redirects to the store front page and the GOG catalog API returns no product",
+     "evidence": "https://gamingonlinux.com/2026/05/retro-fantasy-slashers-witchaven-and-witchaven-ii-blood-vengeance-get-delisted-in-june"
+    }
+   ],
+   "unsure": "",
+   "notes": "Steam storesearch returns no Witchaven listing. Not found on Antstream, PS Plus, Game Pass or Nintendo Classics."
+  },
+  "l05.3": {
+   "title": "Brutal Sports Football",
+   "work": "Q2721014",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Brutal Sports - Football (Piko Interactive, 2019, $6.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "PC re-release of the Teque/Millennium game (Steam text is the Spectrum HoloByte PC blurb; DOS vs Amiga build not stated)",
+     "evidence": "https://store.steampowered.com/app/1134120"
+    },
+    {
+     "how": "subscription",
+     "where": "Antstream Arcade",
+     "product": "Antstream Arcade (monthly, annual or lifetime plan; cloud-streamed)",
+     "devices": [
+      "pc",
+      "ps4",
+      "ps5",
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "the Amiga version, listed there as 'Brutal Football' (the European title)",
+     "evidence": "https://www.antstream.com/games/brutal-football-amiga"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "No GOG, console store, PS Plus, Game Pass or Nintendo Classics listing found."
+  },
+  "l05.4": {
+   "title": "Dexter's Laboratory: Deesaster Strikes!",
+   "work": "Q5268358",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit."
+  },
+  "l05.5": {
+   "title": "Lunar Lander",
+   "work": "Q2590391",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Atari 50: The Anniversary Celebration ($39.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the 1979 Atari arcade game (Arcade section, base game, entry 14 of 25)",
+     "evidence": "https://store.steampowered.com/app/1919470"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Atari 50: The Anniversary Celebration ($39.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "the 1979 Atari arcade game",
+     "evidence": "https://www.gog.com/en/game/atari_50_the_anniversary_celebration"
+    },
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "Atari 50: The Anniversary Celebration (PS5 and PS4 products)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "the 1979 Atari arcade game",
+     "evidence": "https://store.playstation.com/en-us/product/UP0182-PPSA08601_00-3457497289089255/"
+    },
+    {
+     "how": "buy",
+     "where": "Xbox store",
+     "product": "Atari 50: The Anniversary Celebration ($39.99+)",
+     "devices": [
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "the 1979 Atari arcade game",
+     "evidence": "https://www.xbox.com/en-us/games/store/-/9N3TFDSQ531T"
+    },
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "Atari 50: The Anniversary Celebration (Switch; Switch 2 'Supported')",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "the 1979 Atari arcade game",
+     "evidence": "https://www.nintendo.com/us/store/products/atari-50-the-anniversary-celebration-switch/"
+    },
+    {
+     "how": "subscription",
+     "where": "Antstream Arcade",
+     "product": "Antstream Arcade (monthly, annual or lifetime plan; cloud-streamed)",
+     "devices": [
+      "pc",
+      "ps4",
+      "ps5",
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "the Atari arcade game",
+     "evidence": "https://www.antstream.com/games/lunar-lander-arcade"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "Lunar Lander Beyond (Steam 2376270) and Lunar Lander (Flawed Spoon, Steam 2284870, coming soon)",
+     "why": "different games with similar names",
+     "evidence": "https://store.steampowered.com/app/2376270"
+    }
+   ],
+   "unsure": "",
+   "notes": "Lunar Lander is in the base game list per Nintendo Life's Atari 50 guide, not in either paid DLC pack."
+  },
+  "l06.1": {
+   "title": "Sid Meier's Civilization III",
+   "work": "Q2374",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Sid Meier's Civilization III Complete ($4.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "Windows original plus both expansions",
+     "evidence": "https://store.steampowered.com/app/3910"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Sid Meier's Civilization III Complete ($5.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "Windows original plus both expansions",
+     "evidence": "https://www.gog.com/en/game/sid_meiers_civilization_iii_complete"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Not in Game Pass, PS Plus or Antstream lists; no console store listing found."
+  },
+  "l06.2": {
+   "title": "Jeremy McGrath Supercross 2000",
+   "work": "Q387425",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit."
+  },
+  "l06.3": {
+   "title": "Rhino Rumble",
+   "work": "Q58864649",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit."
+  },
+  "l06.4": {
+   "title": "Golden Sun",
+   "work": "Q1545555",
+   "routes": [
+    {
+     "how": "subscription",
+     "where": "Nintendo Switch Online + Expansion Pack (Game Boy Advance Nintendo Classics)",
+     "product": "Golden Sun (added 2024-01-17, still listed in the GBA library in Game Informer's guide dated 2026-11-25)",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "the original GBA game",
+     "evidence": "https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "Switch 2 is listed because the Nintendo Classics GBA app runs on both; not separately confirmed on a Nintendo page.",
+   "notes": "No eShop purchase exists."
+  },
+  "l06.5": {
+   "title": "GrimGrimoire",
+   "work": "Q307273",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "GrimGrimoire OnceMore ($49.99, PS4 and PS5)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "HD remaster of the 2007 PS2 game (NIS America, US release 2023-04-04)",
+     "evidence": "https://store.playstation.com/en-us/concept/10004766"
+    },
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "GrimGrimoire OnceMore ($49.99; Switch 2 'Supported')",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "HD remaster of the 2007 PS2 game",
+     "evidence": "https://www.nintendo.com/us/store/products/grimgrimoire-oncemore-switch/"
+    }
+   ],
+   "not_counted": [],
+   "unsure": "OnceMore is called a remaster by Game Informer, Gematsu and Nintendo Life (same game, new UI, skill tree, gallery), so it is counted; if a judge treats it as a remake it would be an empty route list.",
+   "notes": "No PS2 Classics release on the US store; Steam has no listing."
+  },
+  "l06.6": {
+   "title": "Soccer Kid",
+   "work": "Q970101",
+   "routes": [
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Soccer Kid (Piko Interactive, 2019, $8.99)",
+     "devices": [
+      "pc"
+     ],
+     "version": "PC release of the 1993 Krisalis game (DOS or Amiga build not stated on the page)",
+     "evidence": "https://store.steampowered.com/app/1104480"
+    },
+    {
+     "how": "buy",
+     "where": "Steam",
+     "product": "Soccer Kid Collection (QUByte Classics) ($9.99, 2026-06-18)",
+     "devices": [
+      "pc"
+     ],
+     "version": "SNES and MS-DOS versions",
+     "evidence": "https://store.steampowered.com/app/4447890"
+    },
+    {
+     "how": "buy",
+     "where": "GOG",
+     "product": "Soccer Kid (price in catalog API $3.59, page showed a sale price)",
+     "devices": [
+      "pc"
+     ],
+     "version": "SNES and DOS versions",
+     "evidence": "https://www.gog.com/en/game/soccer_kid"
+    },
+    {
+     "how": "buy",
+     "where": "Epic Games Store",
+     "product": "Soccer Kid Collection (QUByte Classics)",
+     "devices": [
+      "pc"
+     ],
+     "version": "SNES and MS-DOS versions",
+     "evidence": "https://store.epicgames.com/p/qubyte-classics-soccer-kid-collection-808f6a"
+    },
+    {
+     "how": "buy",
+     "where": "PlayStation Store",
+     "product": "Soccer Kid Collection (QUByte Classics) ($9.99, PS4 and PS5)",
+     "devices": [
+      "ps4",
+      "ps5"
+     ],
+     "version": "SNES and MS-DOS versions",
+     "evidence": "https://store.playstation.com/en-us/concept/10018808"
+    },
+    {
+     "how": "buy",
+     "where": "Xbox store",
+     "product": "Soccer Kid Collection (QUByte Classics) ($9.99)",
+     "devices": [
+      "xboxone",
+      "xboxseries",
+      "pc"
+     ],
+     "version": "SNES and MS-DOS versions",
+     "evidence": "https://www.xbox.com/en-us/games/store/soccer-kid-collection-qubyte-classics/9PH89D469PMH"
+    },
+    {
+     "how": "buy",
+     "where": "Nintendo eShop",
+     "product": "Soccer Kid Collection (QUByte Classics) ($9.99; Switch 2 'Supported')",
+     "devices": [
+      "switch",
+      "switch2"
+     ],
+     "version": "SNES and MS-DOS versions",
+     "evidence": "https://www.nintendo.com/us/store/products/soccer-kid-collection-qubyte-classics-switch/"
+    },
+    {
+     "how": "subscription",
+     "where": "Antstream Arcade",
+     "product": "Antstream Arcade (monthly, annual or lifetime plan; cloud-streamed)",
+     "devices": [
+      "pc",
+      "ps4",
+      "ps5",
+      "xboxone",
+      "xboxseries"
+     ],
+     "version": "the Amiga version (a SNES version is also listed at antstream.com/games/soccer-kid-snes)",
+     "evidence": "https://www.antstream.com/games/soccer-kid-amiga"
+    }
+   ],
+   "not_counted": [
+    {
+     "product": "World Soccer Kid, Soccer Kids Alpha",
+     "why": "different games",
+     "evidence": "https://store.steampowered.com/app/2252170"
+    }
+   ],
+   "unsure": "",
+   "notes": "GOG's catalog price and page price differ because of a sale; GOG gogdb shows its downloads were re-added/removed on 2026-06-22, but the store page showed Add to cart on 2026-12-11."
+  },
+  "l06.7": {
+   "title": "Stealth Mission",
+   "work": "Q104879589",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit."
+  },
+  "l06.8": {
+   "title": "Harry Potter and the Prisoner of Azkaban",
+   "work": "Q127272439",
+   "routes": [],
+   "not_counted": [],
+   "unsure": "",
+   "notes": "Steam search (storesearch API, cc=us), GOG catalog API (US), PlayStation Plus Extra/Premium/Classics lists (playstation.com gameslist API), Game Pass console and PC catalogue (catalog.gamepass.com, US), Nintendo Classics list (Game Informer 2026-11-25) and Antstream site search all checked: no hit. The GBA game is a different game from the console and PC versions of the same film tie-in, and none of those is sold on the listed stores either."
+  }
+ }
+}
