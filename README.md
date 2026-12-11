@@ -26,8 +26,10 @@ can use. Three dates, three different answers, all from one query.
 | **Creativity (10)** | Legal availability as a graph you can replay on any date. |
 
 **Measured, including where it is weak.**
-- **Survey replay** (n = 1200 games on its whole-game sheets): recall goes from 66% to 83% (finding the game sold as
-  itself, then walking the graph) at 91% / 90% precision ([Evaluation](#evaluation)).
+- **Survey replay against outside ground truth**: the Video Game History Foundation's researchers labelled each
+  game in release or not on April 15, 2023; we replay the graph on that date. On the n = 1200 games of its whole-game
+  sheets, recall goes from 66% to 83% (finding the game sold as itself, then walking the graph: same games, same
+  date) at 91% / 90% precision ([Evaluation](#evaluation)). Rerun on Relate 1.6.0: the same numbers.
 - **Against AI assistants**, 55 fresh pre-registered questions: a tie. The graph got 50/53, the best web-search arm
   51/53. The graph is ahead on lists ("which one purchase opens most of my list", a pre-registered secondary
   measure): 7/10 lists fully right against 6/10 and 5/10 for Claude and GPT with web search, and
@@ -158,9 +160,10 @@ refused (`SHOW CURRENT GRAPH TYPE` prints it; saved query
     gives exactly the Python answers.
 - **We helped improve Relate itself: four issues found while building, all four confirmed by the maintainers and fixed
   in merged pull requests, all four shipped in [Relate 1.6.0](https://github.com/relatedb/relate/releases/tag/v1.6.0)**
-  (Dec 8). This repo now runs on 1.6.0 and has dropped its workarounds; the evaluations below ran on the 1.5.0 build
-  of the store (its sha256 is in each report). Each report came with a minimal repro script, kept in
-  [`docs/upstream/`](docs/upstream/):
+  (Dec 8). This repo now runs on 1.6.0 and has dropped its workarounds. Rerun on 1.6.0, the survey replay gives the
+  same numbers, and the AI evaluation's graph arm gives the same 65 of 65 answers on its frozen store
+  ([`graph_answers_relate160.json`](eval/agents5/graph_answers_relate160.json)); the model arms were not rerun. Each
+  report came with a minimal repro script, kept in [`docs/upstream/`](docs/upstream/):
 
   | Issue | What we found | Fixed by |
   |---|---|---|

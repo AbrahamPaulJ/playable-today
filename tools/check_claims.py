@@ -54,6 +54,11 @@ def claims() -> list[tuple[str, str, str]]:
             (f"{cw['list_games']['wrong_routes']}/{cw['list_games']['claimed_routes']} and "
              f"{gw['list_games']['wrong_routes']}/{gw['list_games']['claimed_routes']}",
              "run 5 lists, web arms' wrong routes", "eval/agents5/scores.json")]
+    old_, new_ = load("eval/agents5/graph_answers.json"), load("eval/agents5/graph_answers_relate160.json")
+    strip = lambda d: {k: v for k, v in d.items() if k != "seconds"}
+    same = sum(strip(old_[k]) == strip(new_.get(k, {})) for k in old_)
+    out.append((f"same {same} of {len(old_)} answers", "graph arm re-answered under Relate 1.6.0, identical",
+                "eval/agents5/graph_answers*.json"))
     c = load("eval/changed-since.json")
     L, sv = c["lost"], c["survey"]
     out += [(f"**{L['dated_other']} games**", "lost since 2023-04-15, dated, stores and big subscriptions",
